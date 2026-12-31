@@ -154,12 +154,14 @@
   const HOW = [[/fishing/i, "Fishing"], [/underwater/i, "Underwater"], [/salvaging/i, "Salvaging"], [/digging|sparkling holes/i, "Digging"], [/mining/i, "Mining"]];
   const MINED = /^(Silver Ore|Grassy Ore)$/;
   const PAVING = /\b(Road|Path|Pathway|Trolley Tracks)\b|^Ancient Tile/;
+  // The game lists this one under both Materials and Ingredients. It is one item, so ticking it in either place counts in both.
+  const kelp = listOf("foraging").find(i => i.name === "Electric Eel Kelp");
   const menu = [
     ["characters", "Characters", split(listOf("characters"), {}, () => "Characters")],
     ["adventure", "Adventure Companions", split(listOf("companions").filter(i => DC.adventureCompanions.split("; ").includes(i.name)), {}, () => "Adventure Companions")],
     ["companions", "Companions", split(listOf("companions").filter(i => !DC.adventureCompanions.split("; ").includes(i.name)).concat(critters), { "Notable Companions": DC.notableCompanions }, () => "Companions")],
     ["meals", "Cooking Recipes", ordered(["Appetizers", "Entrées", "Desserts"], meals, i => i.group === "Other" ? "Course not known yet" : i.group + "s")],
-    ["ingredients", "Ingredients", split(listOf("ingredients").concat(fish.filter(i => i.name !== "Balloon Fish")), DC.ingredientGroups, () => "Fish")],
+    ["ingredients", "Ingredients", split(listOf("ingredients").concat(kelp, fish.filter(i => i.name !== "Balloon Fish")), DC.ingredientGroups, i => i === kelp ? "Vegetables" : "Fish")],
     ["crafting", "Crafting Recipes", split(crafting, DC.craftingGroups, i => /\bFence\b/.test(i.name) ? "Fences" : PAVING.test(i.name) ? "Paving" : "Furniture")],
     ["materials", "Materials", ordered(["Foraging", "Fishing", "Mining", "Underwater", "Digging", "Salvaging"], listOf("foraging").concat(gems, fish.filter(i => i.name === "Balloon Fish")), i => i.id.startsWith("gems:") ? "Mining" : i.id.startsWith("fish:") ? "Fishing" : MINED.test(i.name) ? "Mining" : (HOW.find(h => h[0].test(i.detail)) || [0, "Foraging"])[1])],
     ...BIG.filter(c => c.items.length).map(c => [c.id, c.title, ordered([], c.items, i => i.group)]),
