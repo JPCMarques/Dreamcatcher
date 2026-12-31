@@ -175,6 +175,13 @@
   ];
   DC.menu = menu.map(([id, title, groups]) => ({ id, title, groups, items: groups.flatMap(g => g.items), note: (DC.collections.find(c => c.id === id) || {}).note }));
   DC.menu.find(c => c.id === "companions").note = "Includes wild critters. Times are your local time.";
+  // What the game keeps apart under "Premium & Limited Time": Premium Shop, Star Path, event and bonus items, judged by where they come from.
+  // A recipe counts too when one of its ingredients only exists during an event. Unknown sources stay in the regular lists.
+  const SPECIAL = /premium (shop|mount|reward)|star path|moonstone|\bevents?\b|limited time|founder's pack|deluxe edition|twitch|redemption code|early adopter|floating festival|memory mania/i;
+  const inSection = DC.menu.filter(c => !["characters", "adventure"].includes(c.id)).flatMap(c => c.items);
+  for (const i of inSection) i.special = SPECIAL.test(i.detail + " " + (DC.extraWhere[i.name] || "")) || i.id.startsWith("memories:") && i.group === "Events";
+  const eventOnly = new Set(inSection.filter(i => i.special && /^(ingredients|foraging):/.test(i.id)).map(i => i.name));
+  for (const i of meals.concat(crafting)) if (i.detail.split(", ").some(x => eventOnly.has(x.replace(/^[\d,]+ (× )?/, "")))) i.special = true;
   DC.findList = id => DC.menu.find(c => c.id === id) || DC.collections.find(c => c.id === id);
   // Adds up what it takes to make each given recipe once. Amounts are written "2 × Butter" in meals and "5 Clay" in crafting.
   const UNKNOWN = ["Materials to be added", "Recipe to be added"];

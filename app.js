@@ -85,18 +85,22 @@
   const showCompact = () => main.classList.toggle("tiles", state.compact);
   const filters = { text: "", missing: false, area: "" };
   const openGroups = new Set(); // which groups were left open, while the page stays loaded
+  // The game keeps premium and limited-time items apart from its areas, so they only show and count when that section is chosen.
+  const SPECIAL = "Premium & Limited Time";
+  const areasOf = items => allAreas.filter(a => items.some(i => owned(i) && !i.special && i.area === a)).concat(items.some(i => owned(i) && i.special) ? "special" : []);
+  const inArea = (i, area) => area === "special" ? !!i.special : !i.special && (!area || i.area === area);
+  const areaSelect = (areas, picked) => areas.length > 1 ? `<label>Area <select id="area"><option value="">All areas</option>${areas.map(a => `<option value="${a}"${picked === a ? " selected" : ""}>${esc(DC.areas[a] || SPECIAL)}</option>`).join("")}</select></label>` : "";
   function listPage(title, note, items, back, groups, scanId) {
     const byGroup = title.includes("quests"), nested = !!groups && groups.length > 1;
-    // Areas this list has something from, leaving out the ones hidden in Settings. The choice carries over to other lists that have the area.
-    const areas = byGroup ? [] : allAreas.filter(a => state.areas.includes(a) && items.some(i => i.area === a));
-    const picked = () => areas.includes(filters.area) ? filters.area : "";
-    const inArea = i => !picked() || i.area === picked();
-    const tallyOf = list => count(list.filter(inArea));
+    // The areas this list has something from. The choice carries over to other lists that have the area.
+    const areas = byGroup ? [] : areasOf(items);
+    const picked = () => areas.includes(filters.area) ? filters.area : areas[0] === "special" ? "special" : "";
+    const tallyOf = list => count(list.filter(i => inArea(i, picked())));
     main.innerHTML = `${back}<h1>${esc(title)}</h1><p class="total" id="total">${bar(tallyOf(items))}</p>${note ? `<p class="note">${esc(note)}</p>` : ""}
       <div class="tools"><label>Search <input type="search" id="q" value="${esc(filters.text)}" autocomplete="off"></label>
-      <label class="check"><input type="checkbox" id="missing"${filters.missing ? " checked" : ""}> Only show missing</label>${byGroup ? "" : `${areas.length > 1 ? `<label>Area <select id="area"><option value="">All areas</option>${areas.map(a => `<option value="${a}"${picked() === a ? " selected" : ""}>${esc(DC.areas[a])}</option>`).join("")}</select></label>` : ""}${compactBox()}`}${nested ? `<button type="button" id="openall">Open all groups</button>` : ""}${scanId ? `<a class="button" href="#/scan/${scanId}">Scan from photo</a>` : ""}</div>${byGroup ? "" : `<p class="note tilenote">Turn off Compact to see each item's details.</p>`}<div id="list"></div>`;
+      <label class="check"><input type="checkbox" id="missing"${filters.missing ? " checked" : ""}> Only show missing</label>${byGroup ? "" : `${areaSelect(areas, picked())}${compactBox()}`}${nested ? `<button type="button" id="openall">Open all groups</button>` : ""}${scanId ? `<a class="button" href="#/scan/${scanId}">Scan from photo</a>` : ""}</div>${byGroup ? "" : `<p class="note tilenote">Turn off Compact to see each item's details.</p>`}<div id="list"></div><p id="elsewhere"></p>`;
     const list = document.getElementById("list");
-    const tile = i => row(i, [i.area === "dv" || picked() || meta(i).includes(esc(DC.areas[i.area])) ? "" : esc(DC.areas[i.area]), meta(i)].filter(Boolean).join("<br>"));
+    const tile = i => row(i, [i.area === "dv" || DC.areas[picked()] || meta(i).includes(esc(DC.areas[i.area])) ? "" : esc(DC.areas[i.area]), meta(i)].filter(Boolean).join("<br>"));
     const rowsOf = list => `<ul class="rows fit">${list.map(tile).join("")}</ul>`;
     const sets = (groups || []).map(g => new Set(g.items));
     const tally = g => { const n = tallyOf(g.items); return `${n.done} / ${n.all}`; };
@@ -110,7 +114,11 @@
     const label = () => { const b = document.getElementById("openall"), all = [...list.querySelectorAll(".nest")]; if (b) { b.textContent = all.length && all.every(d => d.open) ? "Close all groups" : "Open all groups"; b.disabled = !all.length; } };
     const draw = () => {
       const words = filters.text.toLowerCase().split(/\s+/).filter(Boolean);
-      const shown = items.filter(i => owned(i) && inArea(i) && !(filters.missing && isDone(i)) && words.every(w => (i.name + " " + i.detail + " " + (i.group || "")).toLowerCase().includes(w)));
+      const fits = i => !(filters.missing && isDone(i)) && words.every(w => (i.name + " " + i.detail + " " + (i.group || "")).toLowerCase().includes(w));
+      const shown = items.filter(i => owned(i) && inArea(i, picked()) && fits(i));
+      // A search says when the other section has matches too, so an item never seems to be missing.
+      const special = picked() === "special", more = words.length ? items.filter(i => owned(i) && !!i.special !== special && fits(i)).length : 0;
+      document.getElementById("elsewhere").innerHTML = more ? `<button type="button">Show ${more} more in ${special ? "All areas" : esc(SPECIAL)}</button>` : "";
       if (!byGroup) shown.sort((a, b) => az.compare(sortName(a), sortName(b)));
       if (nested) return drawNested(shown, words.length);
       const groups = new Map();
@@ -124,6 +132,7 @@
     const total = () => { document.getElementById("total").innerHTML = bar(tallyOf(items)); };
     const areaBox = document.getElementById("area");
     if (areaBox) areaBox.onchange = e => { filters.area = e.target.value; total(); draw(); };
+    document.getElementById("elsewhere").onclick = e => { if (e.target.tagName === "BUTTON") { filters.area = areaBox.value = picked() === "special" ? "" : "special"; total(); draw(); areaBox.focus(); } };
     if (nested) {
       document.getElementById("openall").onclick = e => { const open = e.target.textContent.startsWith("Open"); list.querySelectorAll(".nest").forEach(d => { d.open = open; }); };
       list.addEventListener("toggle", e => { const k = e.target.dataset.g; if (k === undefined) return; if (!filters.text) openGroups[e.target.open ? "add" : "delete"](title + k); label(); }, true);
@@ -145,21 +154,29 @@
     };
     draw();
   }
-  const cards = (list, path) => `<ul class="cards">${list.filter(c => c.items.some(owned)).map(c => `<li><a href="#/${path}/${c.id}">${DC.sectionIcons[c.id] ? icon(DC.sectionIcons[c.id]) : ""}<b>${esc(c.title)}</b>${bar(count(c.items))}</a></li>`).join("")}</ul>`;
+  const cards = (list, path, area = "") => `<ul class="cards">${list.map(c => ({ ...c, items: c.items.filter(i => owned(i) && inArea(i, area)) })).filter(c => c.items.length).map(c => `<li><a href="#/${path}/${c.id}">${DC.sectionIcons[c.id] ? icon(DC.sectionIcons[c.id]) : ""}<b>${esc(c.title)}</b>${bar(count(c.items))}</a></li>`).join("")}</ul>`;
 
   // Totals for everything not ticked yet. Worked out from the saved ticks on every visit, so it is always current.
   let totalsOpen = false;
+  const every = () => [...new Set(DC.menu.flatMap(c => c.items))];
+  const specialCard = () => `<ul class="cards"><li><a href="#/collect/premium"><b>${esc(SPECIAL)}</b>${bar(count(every().filter(i => i.special)))}</a></li></ul>`;
   function collectPage() {
-    const recipes = DC.collections.filter(c => c.id === "meals" || c.id === "crafting").flatMap(c => c.items).filter(i => owned(i) && !isDone(i));
+    const areas = areasOf(every()), area = areas.includes(filters.area) ? filters.area : "", special = area === "special";
+    const recipes = DC.collections.filter(c => c.id === "meals" || c.id === "crafting").flatMap(c => c.items).filter(i => owned(i) && inArea(i, area) && !isDone(i));
     const m = DC.materials(recipes);
-    main.innerHTML = `<h1>Collectibles</h1>
+    main.innerHTML = `<h1>${special ? esc(SPECIAL) : "Collectibles"}</h1>
+      <div class="tools">${areaSelect(areas, area)}</div>
+      <p class="total">${bar(count(every().filter(i => inArea(i, area))))}</p>
       <details id="totals"${totalsOpen ? " open" : ""}><summary><h2>Materials you still need</h2> <span class="count">${m.kinds} kinds</span></summary>
-      ${m.kinds ? `<p class="note">Enough to make every meal and crafting recipe you haven't ticked, once each. Totals drop as you tick them off. Items you craft first are counted as they are, not broken down.${m.unknown ? ` ${m.unknown} recipe${m.unknown === 1 ? " isn't" : "s aren't"} counted because we don't have the materials yet.` : ""}</p>
-      ${m.groups.map(([title, list]) => `<h3>${title}</h3><ul class="totals">${list.map(x => `<li>${icon(x.name)}<span>${esc(x.name[0].toUpperCase() + x.name.slice(1))}</span><b>${x.amount.toLocaleString("en-US")}</b></li>`).join("")}</ul>`).join("")}` : `<p class="empty">You've ticked every meal and crafting recipe we have materials for.</p>`}</details>
-      ${cards(DC.menu, "collect")}
+      ${m.kinds ? `<p class="note">Enough to make every meal and crafting recipe${area ? " in this section" : ""} you haven't ticked, once each. Totals drop as you tick them off. Items you craft first are counted as they are, not broken down.${m.unknown ? ` ${m.unknown} recipe${m.unknown === 1 ? " isn't" : "s aren't"} counted because we don't have the materials yet.` : ""}</p>
+      ${m.groups.map(([title, list]) => `<h3>${title}</h3><ul class="totals">${list.map(x => `<li>${icon(x.name)}<span>${esc(x.name[0].toUpperCase() + x.name.slice(1))}</span><b>${x.amount.toLocaleString("en-US")}</b></li>`).join("")}</ul>`).join("")}` : `<p class="empty">You've ticked every meal and crafting recipe${area ? " in this section" : ""} we have materials for.</p>`}</details>
+      ${cards(DC.menu, "collect", area)}
+      ${special ? `<p class="note">Items from the Premium Shop, Star Paths, events and special editions, kept apart like in the game. They don't count toward the other areas. An item whose source we don't know yet is still in the regular lists.</p>` : area ? "" : `<h2>Kept apart, like in the game</h2>${specialCard()}`}
       <p class="note">In the same order as the game's Collection menu.${DC.notYet.length ? ` Still to be added: ${DC.notYet.join(", ").replace(/, ([^,]*)$/, " and $1")}.` : ""} To tick many at once, open a category and choose Scan from photo. Wild critters also have <a href="#/collect/critters">a list of their own</a>.</p>`;
     const box = document.getElementById("totals");
     box.ontoggle = () => { totalsOpen = box.open; };
+    const areaBox = document.getElementById("area");
+    if (areaBox) areaBox.onchange = e => { filters.area = e.target.value; if (location.hash === "#/collect/premium") location.hash = "#/collect"; else { collectPage(); document.getElementById("area").focus(); } };
   }
 
   // ---- Available now ----
@@ -414,12 +431,13 @@
   }
 
   function home() {
-    const every = DC.collections.concat(DC.questLists).flatMap(c => c.items);
+    filters.area = "";
+    const regular = every().filter(i => !i.special).concat(DC.questLists.flatMap(c => c.items));
     const now = new Date(), on = eventsOn(now), open = DC.timed.filter(i => owned(i) && !isDone(i) && !weather(i) && !DC.isAlways(i.week) && DC.isOpen(i.week, now));
-    main.innerHTML = `<h1>Your Dreamlight Valley checklist</h1><p class="total">${bar(count(every))}</p>
+    main.innerHTML = `<h1>Your Dreamlight Valley checklist</h1><p class="total">${bar(count(regular))}</p>
       <p class="lead"><a href="#/now">${open.length} limited-time collectible${open.length === 1 ? "" : "s"} you're missing ${open.length === 1 ? "is" : "are"} out now</a></p>
       ${on.length ? `<p class="lead"><a href="#/events">${on.length} event${on.length === 1 ? " is" : "s are"} on now. Next to end: ${on.filter(e => +e.closes === +on[0].closes).map(e => esc(e.title)).join(" and ")}, ${["today", "tomorrow"][daysLeft(on[0], now)] || day(lastDay(on[0]))}</a></p>` : ""}
-      <h2>Collectibles</h2>${cards(DC.menu, "collect")}<h2>Quests</h2>${cards(DC.questLists, "quests")}
+      <h2>Collectibles</h2>${cards(DC.menu, "collect")}${specialCard()}<h2>Quests</h2>${cards(DC.questLists, "quests")}
       <p class="note">Don't own every expansion? <a href="#/settings">Hide the areas you don't have</a></p>`;
   }
 
@@ -441,7 +459,7 @@
     else if (page === "tasks") tasksPage();
     else if (page === "collect" && col) listPage(col.title, col.note, col.items, `<a class="back" href="#/collect">All collectibles</a>`, col.groups, col.groups && DC.scan.has(col) ? id : "");
     else if (page === "scan" && DC.menu.includes(col) && DC.scan.has(col)) DC.scan.page(main, col, { esc, isDone, tick: tickAll });
-    else if (page === "collect") collectPage();
+    else if (page === "collect") { if (id === "premium") filters.area = "special"; collectPage(); }
     else if (page === "where") wherePage(id);
     else if (page === "quests" && quest) listPage(quest.title, "", quest.items, `<a class="back" href="#/quests">All quests</a>`);
     else if (page === "quests") main.innerHTML = `<h1>Quests</h1>${cards(DC.questLists, "quests")}`;
