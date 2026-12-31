@@ -79,7 +79,7 @@ DC.memoryGroups = [
 ];
 // "group|area|name|where it comes from"
 DC.puzzles = `
-Keepsake Sea|ks|A Picture for Wendy|
+Keepsake Sea|ks|A Picture for Wendy|Quest: The Pinky Promise
 Keepsake Sea|ks|Shell Map|
 Keepsake Sea|ks|The Mysterious Paper...|
 Oogie Boogie|dv|A Skeleton and His Ghost Dog|Quest: The Ghost in the Portrait
@@ -93,5 +93,5 @@ Hercules|dv|Repairing the Urn|Quest: The Grecian Urn
 Hercules|dv|Ruined Mosaic of the Gods|Quest: A Real Godly Mess
 Lady and the Tramp|dv|The Most Precious Present|Quest: Critters and Compassion
 Lady and the Tramp|dv|Tramp's Feeling of... Guilt?|Quest: And How Did That Make You Feel?
-Megara|ks|Candy Bridge|
+Megara|ks|Candy Bridge|Quest: A Slippery Situation
 The Haunted Floating Festival|dv|A Haunted Festival Tale|Event: The Haunted Floating Festival`;
