@@ -245,7 +245,7 @@
       else if (id === "timebending") way(f, "Timebending", "Use the Royal Hourglass on Eternity Isle. " + d, more);
       else if (id === "scramblecoin") way(f, "Scramblecoin figure", d, more);
       else if (id === "tales") way(f, "Lorekeeper tale", i.quest ? "Opened by " + i.quest + "." : "", Object.assign(more, { materials: i.cost }));
-      else if (id === "furniture" || id === "clothing" || id === "motifs") { if (d) way(f, "How to get it", d, more); }
+      else if (id === "furniture" || id === "clothing" || id === "motifs") { if (d) way(f, "How to get it", d, { ...more, sure: !d.includes("We don't know") }); }
       else if (id === "puzzles") { const m = d.match(/^(Quest|Event): (.*)/); way(f, "Solve it", m ? (m[1] === "Quest" ? "During the quest " : "At ") + m[2] : "In the Keepsake Sea. We don't know which quest yet.", Object.assign(more, { sure: !!m })); }
       else if (id === "gear") { if (/^Quest: /.test(d)) way(f, "Quest reward", d.slice(7), more); else way(f, "Mount gear", d, more); }
       else if (id === "mounts") { if (/premium/i.test(d)) way(f, d, "", more); }
