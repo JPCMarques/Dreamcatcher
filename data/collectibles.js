@@ -68,7 +68,7 @@ Red and White Striped Capybara|Capybaras|ei|Wild Tangle|S@12-18
 Toon Capybara|Capybaras|ei|Wild Tangle|*
 Brown Owl|Owls|sv|The Bind: Library of Lore|MTWRF|One source adds Saturday
 Dark Owl|Owls|sv|The Bind: Library of Lore|US|One source lists Sunday only
-Light Owl|Owls|sv|The Bind|*@15-20
+White Owl|Owls|sv|The Bind|*@15-20
 Purple Owl|Owls|sv|The Bind: Library of Lore|*@0-9
 Blue Pegasus|Pegasi|sv|Mythopia: Fiery Plains|MTW
 Peach Pegasus|Pegasi|sv|Mythopia: Mount Olympus|*@6-14
