@@ -1484,4 +1484,292 @@ Talk to the station to open a connection.
 Gather 10 Fabric, 3 Gold Ingot and 10 Red Bromeliad, and bring them to Minnie.
 Bring the Dress to Impress to Vanellope.
 Return to Daisy.
+# I CaaAAAannn SpeeeaAAAAAAKKkk WWWHHAAAAALEeee!!!|Captain Hook|Donut of Destiny|
+Talk to Captain Hook in Sweetwater Wharf.
+Mine 10 Rock Candy in Candy Cove.
+Buy Sherbet Cane Straw Seeds at Goofy's Stall in Candy Cove, plant them and harvest 5 Sherbet Cane Straw.
+Harvest 15 Gummy Bean from the wild plants in Candy Cove.
+Catch 4 Igloo Crab in the white ripples in Candy Cove.
+Take Dory as your Adventure Companion and talk to her. Swim out and talk to the Narwhal.
+Cook 2 Candied Oyster, each with 1 Oyster and 1 Gummy Bean.
+Cook 2 Cute Cake Pops, each with 1 Sherbet Cane Straw, 1 grain of any kind, 1 Butter and 1 Milk.
+Give both meals to the Narwhal. She moves away from a whirlpool. Dive in.
+First cookie puzzle: open both fridges, put all the ingredients on the counter, then put all the plates in the oven.
+Second cookie puzzle: green cookies go to the back door, red to the left door and magenta to the right door.
+Take the Keepsake and return to the surface.
+Meet Meg where Hook's ship was, sail to the Guardian of Expression and place all three Keepsakes in front of her.
+# Burying the Eel|Maui|Maui at friendship level 2, and Goofy|180 Friendship
+Talk to Goofy.
+Gather 3 Worms around the ponds in the Peaceful Meadow, and 8 Softwood.
+Craft a Fishing Trap and place it in the water near the dock on Dazzle Beach.
+Put the Worms in the trap and keep checking it until you catch an Eel.
+Bring the Eel to Maui.
+Plant the Eel on Dazzle Beach and water it.
+Harvest a Coconut from the tree that grows and bring it to Maui.
+# A Tale of Stone and Fire|Maui|Maui at friendship level 4|360 Friendship; pickaxe upgrade that breaks large sea debris
+Follow Maui to Dazzle Beach and talk to him.
+Take 5 Scraping Stones from Maui's basket in the Moana Realm and give them to him.
+Cook a fresh 5-star meal and give it to him.
+Follow him to the large sea debris on the beach. Break it and collect the Broken Sandstone.
+Show it to Maui.
+Gather 20 Sand, 25 Stone, 10 Coal Ore and 3 Red Falling Penstemon.
+Craft a Granite Fire Bowl and place it in the Valley.
+Return to Maui.
+# Demigod of the Wind and Sun|Maui|Maui at friendship level 7, Merlin, Goofy, and WALL-E|900 Friendship
+Gather 18 Softwood and 30 Fiber, and craft 3 Kites.
+Show the Kites to Maui.
+Bring one Kite each to Goofy, Merlin and WALL-E, then return to Maui.
+Follow Maui to where the missing island was and talk to him.
+Fish where the island used to be, and bring Maui the Limestone you find.
+# The Heart of Dreamlight Valley|Maui|Maui at friendship level 10, Merlin, Moana, the Forgotten Lands, Frosted Heights, and the Forest of Valor|1,260 Friendship; Maui's #1 Fan
+Clean the Limestone at a crafting station and show Maui the shard.
+Find the missing piece of the Heart at the fountain at the top of the Dream Castle.
+Talk to Maui, then to Merlin.
+Gather 3 Purified Night Shard, water from the Forgotten Lands and water from Frosted Heights.
+Craft the Heart of Dreamlight Valley and bring it to Maui.
+Place it in the hand of the statue in the castle.
+Talk to Maui.
+# Training Games: The Shapeshifter|Maui|During Mulan's Training Games|1,000 Friendship
+Talk to Maui.
+Gather Maui's Frozen Flag, 1 Mint, 1 Ginger and 2 Carrot.
+Cook the frozen flag with the ingredients at a cooking station.
+Bring Maui's Flag to him.
+# Fixing the Boat|Moana|Moana at friendship level 2, and Dazzle Beach open|180 Friendship; Moana's Boat
+Follow Moana to the broken boat and talk to her about it.
+Gather 30 Softwood, 50 Fiber and 3 Pink Hydrangea.
+Craft 3 Rustic Wooden Cases, 3 Baskets and 4 Ropes.
+Meet Moana at the boat and give her everything.
+Pick up the strange object that appears and give it to her.
+# Peacemakers|Moana|Moana at friendship level 4, Maui, and the Forest of Valor|360 Friendship
+Cook a Seafood Salad, a Fruit Salad and a Seafood Platter, and bring them to Maui.
+Return to Moana.
+Gather 10 Softwood, craft an Oar and bring it to Moana.
+Watch her give it to Maui.
+Pick up the Leader Shard that appears and bring it to Moana.
+# The Remembering|Moana|Moana at friendship level 6, and the Forest of Valor open|540 Friendship
+Remove the Night Thorns from Moana's House and talk to her.
+Pick 10 flowers that grow in the Forest of Valor.
+Look at the new memory, then talk to Moana and to Maui.
+Look at the next piece of the memory and talk to Moana.
+Harvest 6 fruit in the Forest of Valor.
+Look at the fourth piece of the memory and talk to Moana.
+Gather 3 Coconut and bring them to Moana.
+Pick up the Leader Shard that appears.
+# The Search for Pua|Moana|Moana at friendship level 8|700 Friendship; Pua as a companion
+Follow Moana to the fishing boat and talk to her.
+Track Pua in the Peaceful Meadow and tell Moana about the hoofprints.
+Track Pua near the restaurant and tell Moana about the leftover food.
+Track Pua in the forest and free him from the Night Thorns.
+Pick up the new Leader Shard and give it to Moana.
+# The Ceremony|Moana|Moana at friendship level 10, and Maui|900 Friendship; Tropical Flourish Gown
+Gather 50 Stone and 10 Iron Ingot.
+Find 3 Conch in the Moana Realm.
+Craft the Honored Place and put it near your house.
+Talk to Moana.
+Place the Leader Shards on the Honored Place.
+Celebrate with Moana, then talk to her again.
+# Whispers in the Wind|Moana|Glowing Algae picked up, Dazzle Beach, and the Forest of Valor|Unlocks Pocahontas
+Bring the Glowing Algae to Moana and meet her in her house.
+Use the boating equipment there to sail to the Mystery Island, then talk to Moana.
+Find the swirling flower petals in the wind. Talk to Moana beside them, pick up the Memory Orb and talk to her again.
+Dig at the 2 dig spots on the island and bring the jewelry pieces to Moana by the winds.
+Touch the orb to put the jumbled memory in order, then talk to Moana.
+Follow her to the boat at the dock, sail to the place in the memory and talk to her on board.
+Find 3 floating planks by boat and bring them to Moana.
+Sail back east to the glowing whirlpool and place the planks on the boat.
+Fish the last jewelry piece from the whirlpool by the rocks to the east.
+Return to the Mystery Island, repair the jewelry at the crafting station by the dock and bring the necklace to Moana.
+Talk to Pocahontas.
+Return to the Valley with the boating gear near the dock.
+Place Pocahontas's Yehakin and pay for it at the Scrooge McDuck sign.
+Welcome Pocahontas and talk to her.
+# A Restaurant Makeover|Remy|Remy unlocked, and progress with Scrooge|180 Friendship; opens Chez Remy
+Meet Remy at the restaurant, look around inside and talk to him.
+Buy a Restaurant Furniture Kit from Scrooge and bring it to Remy.
+Gather 10 Oregano, 15 Carrot, 15 Raspberry and 25 Wheat, and bring them to Remy.
+Follow Remy to the restaurant and talk to him.
+Enter the newly opened restaurant and talk to Remy.
+# Remy's Recipe Book|Remy|Remy at friendship level 4, progress with Merlin, and Dazzle Beach|360 Friendship; Peanuts for sale at Chez Remy
+Ask Mickey about Remy's recipe books and look at his list.
+Dig the sparkling spot in the Peaceful Meadow, beside the southern stairs to Dazzle Beach.
+Dig the sparkling spot on the bottom level of the Mystical Cave.
+Dig the sparkling spot on Dazzle Beach, beside the dock.
+Bring all 3 books to Remy.
+Find the bag of Peanuts in the Ratatouille Realm and bring it to him.
+Cook 2 meals that contain Peanuts, then talk to Remy.
+# The Price of Fame|Remy|Remy at friendship level 7|540 Friendship
+Put on the cooking outfit Remy gives you and show it to him.
+Serve 3 orders at Chez Remy. Customers can come at any time. Goofy usually comes for lunch, and Merlin in the morning and at night.
+Return to Remy.
+# The Unknown Flavor|Remy|Remy at friendship level 10, WALL-E, Dazzle Beach, the Sunlit Plateau, and Frosted Heights|720 Friendship; Remy's "Best Chef" Shelf
+Ask Merlin for help and find his notes in his house, the Dreamlight Library.
+Gather 3 Purified Night Shard and have WALL-E grind them to powder.
+Gather 15 Snowballs, and use 1 of the powder with them to craft Slush Ice.
+Bring it to Remy.
+Cook a Vanilla Ice Cream and return to Remy.
+# A Three-Course Thank-You|Remy|The Bag of Ingredients, on the ground in the Forest of Valor|Mediterranean Salad, Ratatouille and Banana Split
+Bring the Bag of Ingredients to Remy.
+Cook four 5-star meals.
+Bring one each to Merlin, Mickey, Scrooge and Goofy.
+Return to Remy.
+# Bon Appétit!|Remy|These 17 characters unlocked: Anna, Ariel, Belle, Donald, Elsa, the Fairy Godmother, Jack Skellington, Minnie, Mirabel, Mother Gothel, Nala, Olaf, Scar, Simba, Stitch, Vanellope, and Woody|500 Friendship; 3 Wrought Iron
+Look at Remy's Mysterious Menu in your inventory, then talk to Remy.
+Bring Elsa something made with Slush Ice.
+Bring Belle a dessert.
+Bring Nala a meal made with fish.
+Bring Ariel a 5-star meal.
+Return to Remy.
+Craft a Parisian Chair, Parisian Table, Ornate Parisian Chair or Ornate Parisian Table with the Wrought Iron. Remy's daily deliveries give more.
+Place it near Chez Remy and return to Remy.
+# A Taste for Literature|Remy|The Mysterious Cajun Recipe Book from the Glade of Trust, the Pillar of Trust restored, Moana, and Chez Remy open|500 Friendship; unlocks Tiana
+Ask Remy about the cookbook at Chez Remy.
+Look at the memory that appears in the restaurant, then talk to Remy and to the villagers in the memory.
+Gather Shrimp, Onion, Rice and Milk, and cook Enchanted Shrimp Étouffée.
+Share it with Moana, Mickey, Merlin and Remy. Keep some for Tiana.
+Bring Tiana some to taste.
+Place Tiana's House and pay for it at the Scrooge McDuck sign.
+Bring the cookbook to Tiana.
+# Chaos in the Kitchen|Remy|Mannequin Madness. Starts when you enter Chez Remy|
+Talk to Remy.
+Clear the Cheshire Cat's 4 messes from the restaurant and pick up the recipe book that appears.
+Use the book from your inventory, cook a Cheshire Cat Tail and bring it to Remy.
+Go outside and clean the 3 messes around the restaurant.
+Go back in and talk to the Cheshire Cat, then to Remy.
+# Staking Your Territory|Nala|Nala at friendship level 2, progress with Scrooge, and Dazzle Beach open|
+Order Scar's Lounging Rock from Scrooge's Store, unless you have one already.
+Use it to turn part of Dazzle Beach into a hunting ground, then talk to Nala.
+Put on whiskers (a mustache) and 2 pieces of rustic clothing.
+Meet Nala at Dazzle Beach for pouncing lessons.
+Catch 3 common or uncommon fish and 3 rare or unique fish, then talk to Nala.
+Bring Nala any meal made with fish, then talk to her.
+# Fishy Business|Nala|Nala at friendship level 4, Ursula, progress with Mickey, the Glade of Trust, and Frosted Heights|530 Friendship
+Pick up the half-buried Blue Lioness Statue on Skull Rock, near Dazzle Beach.
+Photograph the mystical rift, then show Nala the statue and the photo.
+Dig up the Purple Lioness Statue near the rift in Frosted Heights.
+Dig up the Orange Lioness Statue near the rift in the Glade of Trust.
+Return to Nala, then ask Goofy about the rift.
+Catch the Weird Fish near the rift off Dazzle Beach and talk to Nala.
+Bring the 3 statues and the Weird Fish to Ursula.
+Return to Nala.
+# The Heart of a Lioness|Nala|Nala at friendship level 7, Moana, Remy, Donald, and progress with Mickey|1,320 Friendship
+Catch a Swordfish for Moana, a Crab for Remy and a Tuna for Donald, then talk to Nala.
+In Pride Rock, look at the Lion's Paw Tablet and at Memory 19. Talk to Nala.
+Catch 3 Weird Fish near the rifts.
+Gather 9 Dream Shard.
+Ask Minnie to lend you her bow.
+Craft 3 Enchanted Hearts and bring them to Nala.
+# Here and There and Back Again|Nala|Nala at friendship level 10, and progress with Remy|1,850 Friendship; Nala's Waterfall
+Talk to Ursula.
+Gather 18 Clay, 18 Sand, 1 Aquamarine, 1 Citrine and 1 Amethyst.
+Craft the Aquamarine, Amethyst and Citrine Lioness Statues.
+Place each one beside a rift: aquamarine at Dazzle Beach, amethyst in Frosted Heights and citrine in the Glade of Trust.
+Talk to Nala.
+Catch a Here and There Fish anywhere in the Valley, in the morning or evening.
+Bring it to Remy.
+Cook a Lioness Feast and bring it to Nala.
+# Training Games: The Lioness|Nala|During Mulan's Training Games|1,000 Friendship
+Talk to Nala.
+Fish out Nala's Flag. Her clue is a place that smells of salt, fish and sand.
+Bring the flag to Nala.
+# Friends Aren't Food|Scar|Scar at friendship level 2, and progress with Remy|260 Friendship
+Talk to Mother Gothel.
+Gather 10 Fiber, 4 Fabric, 2 Citrine and 1 Iron Ingot, and bring them to her.
+Put on the Brown Faux Trim Jacket and return to Scar.
+Talk to Remy.
+Cook 2 Tekka Maki and 2 Sake Maki, and bring them to Remy.
+Follow Remy while he feeds Scar, then talk to Scar.
+# Breaking Bones|Scar|Scar at friendship level 4|510 Friendship; shovel upgrade that removes small wildebeest bones
+Talk to Scrooge, then return to Scar.
+Dig up 5 Lion's Claws near the cliffs on the Sunlit Plateau.
+Gather 5 Dry Wood and 5 Iron Ingot.
+Craft the Lion's Claw Shovel Head and upgrade your shovel with it.
+Remove 5 small wildebeest bones on the Sunlit Plateau.
+Return to Scar.
+# The Circle of Life|Scar|Scar at friendship level 7|1,320 Friendship; shovel upgrade that removes large wildebeest bones
+Talk to Mother Gothel.
+Gather 10 Purified Night Shard.
+Find the Old Bones in the Vitalys Mines under the Sunlit Plateau. Take the second left after the entrance, and look beside the second stack of bricks.
+Return to Scar.
+Put the Old Bones in the volcanic geyser in Scar's cave and pick up the ashes.
+Plant the ashes on the Sunlit Plateau and look after the Flower of Bones. It takes about 10 minutes.
+Craft the Roaring Shovel Head.
+# The Making of a Monarch|Scar|Scar at friendship level 10|1,850 Friendship; Volcanic Stove
+Meet Scar at his cave.
+Bring him Teriyaki Salmon and Snow White's Gooseberry Pie.
+Talk to Merlin.
+Gather 40 Softwood, 20 Cotton, 10 Dark Wood, 6 Red Bromeliad and 6 Pink Houseleek.
+Craft 2 Sunbird Feeders and place them near the pond on the Sunlit Plateau. Return to Scar.
+Feed flowers to 2 sunbirds on the plateau.
+Talk to Scar, then again in his cave.
+Pick up the Mysterious Mirror Shard that appears there.
+# A Holiday Treat for Scar|Jack Skellington|Jack at friendship level 7, and The Holiday Poll|875 Friendship
+In the Forgotten Lands, grow and harvest 6 Bell Pepper, 6 Tomato, 8 Potato and 12 Zucchini.
+Bring them all to Jack.
+# Scar's Campaign: A Suspicious Stew|Scar|During Vote for Cogsworth!, with Cogsworth at friendship level 10|
+Talk to Scar.
+Gather 3 Fugu and 3 Chili Pepper.
+Cook 3 Scar's Winning Stew with them and the Black Passion Lily he gave you.
+Bring one each to Olaf, Mother Gothel and Jack Skellington.
+Return to Scar.
+# Hakuna Matata|Simba|Simba at friendship level 2, progress with Scrooge, and Dazzle Beach|260 Friendship; Relaxing Oasis
+Put on 3 pieces of casual clothing and talk to Simba.
+Place 3 seats and 5 landscaping items in the Peaceful Meadow, then return to him.
+Talk to Scrooge.
+Buy the Relaxing Oasis for 9,000 Star Coins, or trade him 2 Shiny Aquamarine, 2 Shiny Peridot, 3 Topaz, 5 Peridot and 5 Garnet.
+Place it in the Peaceful Meadow and return to Simba.
+# The Great Gathering|Simba|Simba at friendship level 4, progress with Remy, Minnie, and Maui|530 Friendship
+Talk to Remy and find the last ingredient for the cake.
+Cook Aurora's Cake with Wheat, Egg, Milk, any fruit and Sugarcane.
+Cook a Large Seafood Platter with 4 seafood of any kind and 1 Lemon.
+Bring both to Simba.
+Invite Goofy, Minnie and Maui, then return to Simba.
+Place the "No Worries" Banquet and start the party.
+Talk to Simba, listen to him apologize to Nala, and talk to him again.
+Grow 9 Carrot in the Peaceful Meadow and feed 5 animals around the Valley.
+Talk to Nala, then to Simba.
+# Seed of Memories|Simba|Simba at friendship level 7, progress with Scar, and the Forgotten Lands|1,320 Friendship; a Dreamlight Fruit tree
+Talk to Scar.
+Find the hidden entrance in the Vitalys Mines by interacting with the strange rocks.
+Look at the drawing on the wall and the table of tubes and beakers, then tell Merlin.
+Gather 3 Dream Shard, 3 Night Shard, 6 Blueberry, 3 Orange Marsh Milkweed and 2 Empty Vial.
+Craft a Potion of Growth and a Potion of Dust.
+Place both on the table in the hidden Herbalist Room and take the Dreamlight Tree Seed.
+Return to Simba and follow him.
+Plant the seed near the pond on the Sunlit Plateau. Water it and look after it until it is fully grown.
+Go to the tree, listen to Simba and Scar, then talk to Simba.
+# The Dreamlight Grove|Simba|Simba at friendship level 10, the Forgotten Lands, and Frosted Heights|1,850 Friendship; Simba's "Circle of Life" Window; three more Dreamlight Fruit trees
+Harvest a Dreamlight Fruit and give it to Simba.
+Talk to Mother Gothel.
+Gather 5 Vitalys Crystal, 2 Purified Night Shard, water from the Sunlit Plateau, 3 Dreamlight Fruit and 1 Empty Vial.
+Craft Dreamlight Tree Fertilizer, use it from your inventory and return to Simba.
+Water 5 flowers each in the Forgotten Lands, Frosted Heights and the Glade of Trust. Return to Simba.
+Follow him to the Dreamlight Tree and talk to him.
+Listen to Simba and Nala, then talk to Simba.
+# The Lonely Island|Ariel|The Mysterious Wreck|260 Friendship; unlocks Ariel
+Explore the deserted island and find Ariel in the water.
+Talk to her, then return to the Valley.
+Place Ariel's Sea Castle in the water near Dazzle Beach and pay for it at the Scrooge McDuck sign.
+Welcome Ariel and talk to her.
+# The Missing Prince|Ariel|Ariel at friendship level 3, Kristoff, Maui, Donald, and the Glade of Trust|530 Friendship
+Ask Merlin, Maui and Kristoff about Eric.
+Find the Expedition Record in Kristoff's House and bring it to him.
+Fish out the clue to the right of Skull Rock on Dazzle Beach. Show it to Ariel, then to Kristoff.
+Find a statue piece in Kristoff's House.
+Ask Donald about the statue, then dig up the second piece near the water in the Glade of Trust.
+Ask Scrooge about the piece he owns, and trade him 5 Peridot for it.
+Tell Ariel you have all the pieces, then repair the statue at a crafting station.
+Place it near the base of the big staircase on Dazzle Beach.
+Pick up the memory and tell Ariel what you saw.
+# Thingamabobs, Gadgets, and Gizmos|Ariel|Ariel at friendship level 7|880 Friendship
+Get the spinning top from Donald's House, the gramophone from Minnie's House and the kitchen whisk from Remy's House.
+Get the story book from WALL-E.
+Give all four to Ariel.
+Gather 40 Sand, 20 Hardwood, 10 Scallop, 10 Gold Ingot and 3 Aquamarine.
+Craft Ariel's Crafting Station and give it to her.
+# The Ancient Doorway|Ariel|Ariel at friendship level 10, Moana, Ursula, and progress with Merlin|1,850 Friendship; Ariel's Seafoam Gown; Ariel's Seafoam Suit
+Ask Merlin about the Stone Slab, then talk to Ariel.
+Ask Remy about his passions, Moana about excitement and Ursula about anger.
+Find where the Stone Slab fits in the Mystical Cave and place it.
+Pick up the Mystical Crystal.
+Meet Ariel at her house.
 `;
