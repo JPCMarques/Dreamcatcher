@@ -520,4 +520,116 @@ Bring everything to Mickey.
 Confront Jafar in the throne room of the Agrabah Palace, then talk to Mickey.
 Pick up Jafar's Lamp and the Spark of Imagination.
 Talk to Merlin inside the palace, then meet him outside.
+# Welcome to the Storybook Vale|A letter in your mailbox|The Storybook Vale; The Dream Castle; Friendship Is Everything; Making Cents of Things; Scrooge McDuck's Grand Re-opening; Fishing Expedition|Royal Net
+Claim the message "The Storybook Vale awaits..." from your mailbox.
+Go to the Stardust Port through the gate in the Dream Castle (see The Port of Many Worlds).
+Board the Hummingbird Airship to the Storybook Vale.
+Free Merida from the ink, talk to her, follow her and talk again.
+Talk to the Lorekeeper.
+Search the Library of Lore for the Royal Net and pick it up. Merida gives a hint if you ask.
+Catch 4 Snippets in the main hall, then talk to Merida.
+Swing the Royal Net at the 2 golden wheels to open the wings, and catch all 6 Snippets there.
+Return to Merida.
+Put the first tale in order with Reorder Stories in the Lorekeeper's pages.
+Talk to the Lorekeeper, then to Merida.
+# A New Chapter|Merida|Welcome to the Storybook Vale|1,000 Friendship; unlocks Merida
+Meet Merida by the well outside the Library of Lore.
+Remove the wall of ink that blocks the Bind with Story Magic. You earn it from duties and achievements.
+Remove 15 Inkies and catch 15 Snippets in the Bind, then tell Merida.
+Check in on Goofy, then ask Scrooge about his store in the Bind.
+Catch 3 fish or seafood and mine 10 gems or minerals in the Bind.
+Tell Goofy, then Scrooge.
+Open Goofy's stall and Scrooge's store at the Scrooge McDuck signs.
+Return to Merida about the fountains, follow her and talk to her.
+Open the door under the bridge in the Bind and search the secret room. Tell Merida.
+Use the Royal Net on the wheel in the secret room to get behind the wall. The fountain starts.
+Return to Merida.
+Place her house in the Bind and pay for it at the Scrooge McDuck sign.
+Welcome Merida, then talk to her.
+# A Land of Myths and Legends|Merida|The Elysian Fields in Mythopia opened for 1,000 Storybook Magic. Starts by itself|
+Find the ink-filled gateway deep in the Elysian Fields and ask the Lorekeeper about it.
+Catch 2 Snippets by hand. The Royal Net doesn't work on these.
+Meet Merida near the trial entrance.
+Try the wheel with the Royal Net, then power it up. Look at the torches nearby.
+Use the Royal Net on the powered wheel to open the Mythic Trial.
+# The Promethean Flame|Hades|A Moth to a Flame, and the Fiery Plains trial opened with the Royal Net|600 Friendship; 500 Storybook Magic
+Enter the Mythic Trial in the Fiery Plains and talk to Hades.
+Move the 3 flaming torches to their correct spots, then return to Hades.
+Interact with the corruption at the heart of the trial.
+# The Marble Colossus|Hades|The Statue's Shadow in Mythopia opened for 2,000 Storybook Magic. Starts by itself|600 Friendship; 250 Storybook Magic
+Explore the Statue's Shadow and try the panel that extends the bridge.
+Find Hades in the Elysian Fields and talk to him.
+Gather 10 Marble, 4 Gold Ingot and 4 Squid.
+Craft 2 Pain & Panic Vases. Place the Pain vase on the left and the Panic vase on the right.
+Use the panel to lower the bridge.
+Open the Mythic Trial with the Royal Net.
+# Losing Your Marbles|Hades|A Moth to a Flame and The Marble Colossus|600 Friendship; 500 Storybook Magic
+Enter the trial under the Hades statue, find Hades and talk to him.
+Pull the lever to lower the drawbridge. When it fails, try again and talk to Hades.
+Find something to hold up the drawbridge, talk to Hades, follow him and pull the lever again.
+Follow Hades, turn the rotating platform and talk to him.
+Find something to block the bridge from turning, then follow Hades and talk to him.
+Turn the platform again and go deeper into the trial.
+Push the cart and follow Hades.
+Interact with the source of the corruption, then return to Hades.
+# The Wolf of the Wilds|Merida|The Wild Woods in Everafter opened for 1,000 Storybook Magic|2,200 Friendship; 250 Storybook Magic
+Find the ink-filled gateway deep in the Wild Woods, then talk to Merida.
+Follow her to the Fairy Tale Trial. Watch out for wolves. Talk to her there.
+Search nearby for the wheel a wolf tore off and put it back.
+Use the Royal Net on the wheel to open the trial.
+# Not by the Hair on My Chinny Chin Chin|Starts by itself|During A Sheep in Wolf's Clothing, after you open the passage on the right in the trial|
+Explore the room with the building materials.
+Pick up each material through the Furniture menu and place it at its site: hay at the first, wood at the second, bricks at the third.
+Pick up the Howling Gramophone behind the curtain.
+# Curiouser and Curiouser...|Flynn|Teapot Falls in Everafter opened for 2,000 Storybook Magic, and A Sheep in Wolf's Clothing for the later steps|500 Friendship; 250 Storybook Magic
+Photograph the giant teacups at Teapot Falls.
+Find Flynn in the Wild Woods, show him the pictures, then talk to the Lorekeeper.
+Catch 10 Green Frog, 5 Pink Frog and 3 Blue Bird Snippets.
+Restore the tale "The Aurora and the Teapot Falls" in the Lorekeeper's pages, in your Collection.
+Search the bookshelf in the Bind for Aurora's Notes.
+Gather 5 Sour Berry, 5 Yellow Tale Cone Flowers, 4 Volcanic Rock and 3 Slate Gray Rose.
+Craft the Teacup Shovel Potion and use it from your inventory.
+Remove the debris at Teapot Falls.
+Open the Fairy Tale Trial with the Royal Net.
+# Teapot Falls|Flynn|Curiouser and Curiouser...|
+Enter the trial at Teapot Falls with Flynn.
+Move the Ornate Pink, Sturdy Wooden and Elegant Blue Chairs to their spots at the table, through the Furniture menu.
+Place the Stout and Tall Tea Pots on the tray at the end of the table.
+Work out what to do with the wall clock.
+Interact with the source of the corruption.
+# The Mistress of All Evil|Maleficent|The Beanstalk Marshes in Everafter opened for 4,000 Storybook Magic. Starts by itself|1,000 Storybook Magic
+Explore the marshes around Maleficent's castle.
+Complete the three Fairy Tale Trials in Everafter: the Wild Woods, Teapot Falls and The Knights of the Round Table.
+Enter the castle and talk to Maleficent.
+Find her throne and spinning wheel in the castle.
+Put the throne, candelabra, fire and spinning wheel back in their spots, through the Furniture menu.
+Go through the portal to her throne room.
+Catch her pets, then talk to her.
+# A Long-Awaited Invitation|The Lorekeeper|The Mistress of All Evil and Mount Olympus, and every area in the Storybook Vale open. Starts by itself|
+Ask the Lorekeeper for advice.
+Put The Spark of Spite in order in the Lorekeeper's pages, then talk to the Lorekeeper.
+Gather 3 Fuchsia Eternal Poppy, 3 Pink Rose, 12 Petrified Wood, 14 Fairy Bubbles and 14 Lightning Spice.
+Craft 2 Neverafter Council Invitations.
+Deliver one to Maleficent's castle and one to Hades.
+Talk to the Lorekeeper to start the meeting.
+When Maleficent vanishes, talk to the Lorekeeper, then to Hades.
+# The Unwritten Realms: The Spinning Wheel|Maleficent|The Unwritten Realms: Maleficent's Gift|
+Go to the second review floor and talk to the Magic Quill.
+Answer as a supervisor: 500 seats, 4 Magic Quills on duty, floor 2.
+Pick up the Conveyor Belt Wheel on that floor.
+Spin the conveyor's wheels with the Royal Net to unblock it, then enter Processing Room B.
+Solve the puzzles there to find Maleficent's second Anchor Moment.
+Give it to Maleficent.
+# The Missing Princess|Flynn|The Unwritten Realms: Maleficent's Demise|
+Talk to Flynn.
+Dig up a page of Aurora's Diary near a waterfall in the west of the Bind.
+Dig up a page near a beanstalk root by Maleficent's castle in Everafter.
+Dig up a page by the water in the Elysian Fields in Mythopia.
+Open all three pages, then return to Flynn.
+# The Trial of Virtue|Fauna|During The Ink-Stained World|
+Talk to the stained glass Fauna in the chamber.
+Use the Furniture menu to stop the shadows scaring the critters: put the raven's shadow in the cage and give the lion mouse ears.
+Cook Carrot Salad from 4 of these, starting with Enchanted Carrot: Enchanted Carrot, Tomato, Lettuce or Cucumber. Bring it to the rabbit.
+Cook Barley Salad from 3 of these, starting with Enchanted Barley: Enchanted Barley, Wheat or Carrot. Bring it to the Pegasus.
+Pick up the Sword of Truth and bring it to Fauna.
 `;
