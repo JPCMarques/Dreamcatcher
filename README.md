@@ -15,3 +15,5 @@ GitHub Pages: Settings, Pages, Deploy from a branch, then pick the branch that h
 ## Data license
 
 Data in `data/` is adapted from the [Dreamlight Valley Wiki](https://dreamlightvalleywiki.com/) and shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Other sources are listed on the site's Sources page. Not affiliated with Disney or Gameloft.
+
+Item icons in `icons/` come from the wiki, resized to 80px. The artwork is © Disney and Gameloft and is not covered by the data license. `data/icons.js` lists the files that exist.

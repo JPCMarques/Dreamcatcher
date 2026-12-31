@@ -37,7 +37,10 @@
 
   // ---- Shared pieces ----
   const bar = c => `<progress max="${c.all || 1}" value="${c.done}" aria-label="${c.done} of ${c.all}"></progress><span class="count">${c.done} of ${c.all}</span>`;
-  const row = (i, meta, tag) => `<li><label><input type="checkbox" data-id="${esc(i.id)}"${isDone(i) ? " checked" : ""}><span><b>${esc(i.name)}</b>${tag ? ` <em class="tag">${tag}</em>` : ""}${meta ? `<small>${meta}</small>` : ""}</span></label></li>`;
+  const has = new Set(DC.icons.split(" "));
+  const icon = name => { const f = DC.slug(name); return has.has(f) ? `<img class="icon" src="icons/${f}.webp" alt="" width="40" height="40" loading="lazy" decoding="async">` : ""; };
+  const iconOf = i => icon(i.icon || i.name);
+  const row = (i, meta, tag) => `<li><label><input type="checkbox" data-id="${esc(i.id)}"${isDone(i) ? " checked" : ""}>${iconOf(i)}<span><b>${esc(i.name)}</b>${tag ? ` <em class="tag">${tag}</em>` : ""}${meta ? `<small>${meta}</small>` : ""}</span></label></li>`;
   const foods = Object.fromEntries(DC.species.map(s => [s[0], s[3]]));
   function meta(i) {
     const parts = [];
@@ -63,7 +66,7 @@
       const byGroup = title.includes("quests");
       const groups = new Map();
       shown.forEach(i => { const k = byGroup ? i.group : i.area; groups.set(k, (groups.get(k) || []).concat(i)); });
-      list.innerHTML = [...groups].map(([k, g]) => `<details open><summary><h2>${esc(byGroup ? k : DC.areas[k])}</h2> <span class="count">${g.length}</span></summary><ul class="rows">${g.map(i => row(i, byGroup ? "" : meta(i))).join("")}</ul></details>`).join("")
+      list.innerHTML = [...groups].map(([k, g]) => `<details open><summary>${byGroup ? icon(k) : ""}<h2>${esc(byGroup ? k : DC.areas[k])}</h2> <span class="count">${g.length}</span></summary><ul class="rows">${g.map(i => row(i, byGroup ? "" : meta(i))).join("")}</ul></details>`).join("")
         || `<p class="empty">${items.some(owned) ? "Nothing matches. Clear the search or show collected items." : `This belongs to an area you've hidden. <a href="#/settings">Change your areas</a>`}</p>`;
     };
     document.getElementById("q").oninput = e => { filters.text = e.target.value; draw(); };
@@ -71,7 +74,7 @@
     main.ondone = () => { document.getElementById("total").innerHTML = bar(count(items)); };
     draw();
   }
-  const cards = (list, path) => `<ul class="cards">${list.filter(c => c.items.some(owned)).map(c => `<li><a href="#/${path}/${c.id}"><b>${esc(c.title)}</b>${bar(count(c.items))}</a></li>`).join("")}</ul>`;
+  const cards = (list, path) => `<ul class="cards">${list.filter(c => c.items.some(owned)).map(c => `<li><a href="#/${path}/${c.id}">${DC.sectionIcons[c.id] ? icon(DC.sectionIcons[c.id]) : ""}<b>${esc(c.title)}</b>${bar(count(c.items))}</a></li>`).join("")}</ul>`;
 
   // ---- Available now ----
   const DAY = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
@@ -80,6 +83,15 @@
     // Midnight belongs to the day that is ending, which is how people say it.
     const ref = d.getHours() === 0 ? new Date(d - 1) : d;
     return clock(d) + (ref.toDateString() === now.toDateString() ? "" : " on " + DAY[ref.getDay()]);
+  }
+  let materialsOpen = false;
+  function materialsList() {
+    const recipes = DC.collections.filter(c => c.id === "meals" || c.id === "crafting").flatMap(c => c.items).filter(i => owned(i) && !isDone(i));
+    const m = DC.materials(recipes);
+    if (!recipes.length) return "";
+    return `<details id="materials"${materialsOpen ? " open" : ""}><summary><h2>Materials you still need</h2> <span class="count">${m.kinds} kinds</span></summary>
+      <p class="note">Enough to make every meal and crafting recipe you haven't ticked, once each. Items you craft first are counted as they are, not broken down.${m.unknown ? ` ${m.unknown} recipes aren't counted because we don't have their materials yet.` : ""}</p>
+      ${m.groups.map(([title, list]) => `<h3>${title}</h3><ul class="mats">${list.map(x => `<li>${icon(x.name)}<span>${esc(x.name[0].toUpperCase() + x.name.slice(1))}</span><b>${x.amount.toLocaleString("en-US")}</b></li>`).join("")}</ul>`).join("")}</details>`;
   }
   const weather = i => /\brain/.test(i.note || "");
   function nowPage() {
@@ -96,6 +108,7 @@
     const leaving = next ? open.filter(i => !next.items.includes(i)) : [];
     const none = pool.length ? "No limited-time collectibles are out right now." : "You've collected everything that keeps a schedule.";
     main.innerHTML = `<h1>Available now</h1><p class="lead">${DAY[now.getDay()]}, ${clock(now)} your time.${next ? ` Next change at ${when(next.at, now)}.` : ""}</p>
+      ${materialsList()}
       <div class="tools"><label class="check"><input type="checkbox" id="hide"${state.hideCollected ? " checked" : ""}> Hide ones I've collected</label></div>
       <section id="open"><h2>Out right now <span class="count">${open.length}</span></h2><p class="note">These keep a schedule. Critters also need to be fed, usually over several days.</p>
       ${open.length ? `<ul class="rows">${open.sort(soon).map(i => row(i, info(i, until(i)))).join("")}</ul>` : `<p class="empty">${none}</p>`}</section>
@@ -104,6 +117,8 @@
       ${nextRows.length ? `<ul class="rows">${nextRows.map(i => row(i, info(i, DC.describeSchedule(i.week)), openIds.has(i.id) ? "" : "New")).join("")}</ul>` : `<p class="empty">Nothing with a schedule will be out.</p>`}</section>` : ""}
       ${rain.length ? `<details id="rain"><summary><h2>Depends on the weather</h2> <span class="count">${rain.length}</span></summary><ul class="rows">${rain.map(i => row(i, info(i))).join("")}</ul></details>` : ""}
       ${always.length ? `<details id="always"><summary><h2>Out at any time</h2> <span class="count">${always.length}</span></summary><ul class="rows">${always.map(i => row(i, info(i))).join("")}</ul></details>` : ""}`;
+    const mats = document.getElementById("materials");
+    if (mats) mats.ontoggle = () => { materialsOpen = mats.open; };
     document.getElementById("hide").onchange = e => { state.hideCollected = e.target.checked; save(); nowPage(); document.getElementById("hide").focus(); };
     main.ondone = (id, on) => {
       const expanded = [...main.querySelectorAll("details[open]")].map(d => d.id);
@@ -181,6 +196,7 @@
   function sourcesPage() {
     main.innerHTML = `<h1>Sources and known gaps</h1>
       <p>Most data comes from the <a href="https://dreamlightvalleywiki.com/">Dreamlight Valley Wiki</a>, shared under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. We reformatted and shortened it, and the data on this site is shared under the same license.</p>
+      <p>Item icons are the ones used on the wiki, resized. The artwork is from the game and belongs to Disney and Gameloft, so the license above does not cover it.</p>
       <h2>Also used</h2><ul class="prose">
       <li>Critter hours: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3231918177">Steam critter guide</a>, <a href="https://www.destructoid.com/disney-dreamlight-valley-critter-schedule/">Destructoid</a> and <a href="https://www.phoenixuprising.net/ddlv-critters-companions-guide/">Phoenix Uprising</a></li>
       <li>Recipes: <a href="https://www.videogameschronicle.com/guide/disney-dreamlight-valley-guide-recipe-list/">VGC</a> and Destructoid's lists for <a href="https://www.destructoid.com/all-disney-dreamlight-valley-wishblossom-ranch-recipes/">Wishblossom</a>, <a href="https://www.destructoid.com/all-disney-dreamlight-valley-honeyglow-woods-recipes/">Honeyglow Woods</a> and <a href="https://www.destructoid.com/all-disney-dreamlight-valley-the-keepsake-sea-recipes/">Keepsake Sea</a></li>
@@ -189,7 +205,7 @@
       <li>Flowers: <a href="https://www.destructoid.com/all-flowers-and-where-to-find-them-in-disney-dreamlight-valley/">Destructoid</a>. Villager unlocks: <a href="https://gamesradar.com/disney-dreamlight-valley-characters-how-to-get">GamesRadar</a>. Salvaging: <a href="https://www.theclick.gg/?p=117851">The Click</a></li></ul>
       <h2>Still to be added</h2><ul class="prose">
       <li>Furniture and clothing</li>
-      <li>Materials for some crafting recipes, mostly for Eternity Isle and Wishblossom Mountains, and possibly a few base Valley recipes</li>
+      <li>Materials for a few crafting recipes, and possibly some event recipes</li>
       <li>Event memories, and journals other than the Old Ruler's</li>
       <li>Storybook Vale companions that aren't wild critters</li>
       <li>Exact spots for some expansion ingredients</li>

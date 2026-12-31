@@ -96,7 +96,7 @@
   const memories = [];
   for (let n = 1; n <= 101; n++) {
     const area = Object.keys(DC.memoryAreas).find(a => DC.memoryAreas[a].includes(n)) || "dv";
-    memories.push(item("memories", "Memory " + n, area, DC.memoryNotes[n], { group: "Memories" }));
+    memories.push(item("memories", "Memory " + n, area, DC.memoryNotes[n], { group: "Memories", icon: "Dreamlight Valley Memory " + n }));
   }
   for (let n = 1; n <= 62; n++) memories.push(item("memories", "Old Ruler's Lost Diaries " + n, n >= 50 && n <= 58 ? "ei" : "dv", "", { group: "Old Ruler's Lost Diaries" }));
 
@@ -109,12 +109,35 @@
     { id: "foraging", title: "Foraging and materials", items: grouped("foraging", DC.foraging) },
     { id: "ingredients", title: "Ingredients", items: grouped("ingredients", DC.ingredients) },
     { id: "meals", title: "Meals", items: meals },
-    { id: "crafting", title: "Crafting recipes", items: crafting, note: `${crafting.filter(c => c.detail === "Materials to be added").length} recipes still need their materials filled in, and a few base Valley recipes may be missing.` },
+    { id: "crafting", title: "Crafting recipes", items: crafting, note: `${crafting.filter(c => c.detail === "Materials to be added").length} recipes still need their materials filled in, and some event recipes may be missing.` },
     { id: "memories", title: "Memories", items: memories, note: "Numbered as on the wiki. Where we couldn't confirm an area, the memory is listed under Dreamlight Valley. Event memories and other journals are still to be added." },
     { id: "timebending", title: "Timebending finds", items: grouped("timebending", DC.timebending) },
-    { id: "snippets", title: "Snippets", items: grouped("snippets", DC.snippets) },
+    { id: "snippets", title: "Snippets", items: grouped("snippets", DC.snippets).map(i => Object.assign(i, { icon: i.name + " Snippet" })) },
     { id: "mounts", title: "Mounts", items: grouped("mounts", DC.mounts) }
   ];
+  // Adds up what it takes to make each given recipe once. Amounts are written "2 × Butter" in meals and "5 Clay" in crafting.
+  const UNKNOWN = ["Materials to be added", "Recipe to be added"];
+  const MATERIAL_GROUPS = [["ingredients", "Ingredients"], ["foraging", "Foraging and materials"], ["fish", "Fish"], ["gems", "Gems"], ["snippets", "Snippets"], ["timebending", "Timebending finds"], ["meals", "Meals"], ["crafting", "Items you craft first"]];
+  let groupOf;
+  DC.materials = recipes => {
+    if (!groupOf) {
+      groupOf = new Map([["Dreamlight", "Currency"], ["Storybook Magic", "Currency"]]);
+      for (const [id, title] of MATERIAL_GROUPS) for (const i of DC.collections.find(c => c.id === id).items) { const n = id === "snippets" ? i.icon : i.name; if (!groupOf.has(n)) groupOf.set(n, title); }
+    }
+    const totals = new Map(), unknown = recipes.filter(r => UNKNOWN.includes(r.detail)).length;
+    for (const r of recipes) {
+      if (UNKNOWN.includes(r.detail)) continue;
+      for (const part of r.detail.replace(/ \([^)]*\)/g, "").split(", ")) {
+        const m = part.match(/^([\d,]+) (?:× )?(.+)$/), name = m ? m[2] : part;
+        totals.set(name, (totals.get(name) || 0) + (m ? +m[1].replace(/,/g, "") : 1));
+      }
+    }
+    const order = MATERIAL_GROUPS.map(g => g[1]).concat("Currency", "Other", "Your choice"), groups = new Map(order.map(t => [t, []]));
+    for (const [name, amount] of totals) groups.get(/^any /.test(name) ? "Your choice" : groupOf.get(name) || "Other").push({ name, amount });
+    for (const g of groups.values()) g.sort((a, b) => a.name.localeCompare(b.name));
+    return { groups: [...groups].filter(g => g[1].length), kinds: totals.size, unknown };
+  };
+
   DC.questLists = [
     { id: "story", title: "Story quests", items: grouped("quest", DC.quests.story, true) },
     { id: "realm", title: "Realm quests", items: grouped("quest", DC.quests.realm, true) },
