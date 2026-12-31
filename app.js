@@ -85,7 +85,7 @@
   const showCompact = () => main.classList.toggle("tiles", state.compact);
   const filters = { text: "", missing: false, area: "" };
   const openGroups = new Set(); // which groups were left open, while the page stays loaded
-  function listPage(title, note, items, back, groups) {
+  function listPage(title, note, items, back, groups, scanId) {
     const byGroup = title.includes("quests"), nested = !!groups && groups.length > 1;
     // Areas this list has something from, leaving out the ones hidden in Settings. The choice carries over to other lists that have the area.
     const areas = byGroup ? [] : allAreas.filter(a => state.areas.includes(a) && items.some(i => i.area === a));
@@ -94,7 +94,7 @@
     const tallyOf = list => count(list.filter(inArea));
     main.innerHTML = `${back}<h1>${esc(title)}</h1><p class="total" id="total">${bar(tallyOf(items))}</p>${note ? `<p class="note">${esc(note)}</p>` : ""}
       <div class="tools"><label>Search <input type="search" id="q" value="${esc(filters.text)}" autocomplete="off"></label>
-      <label class="check"><input type="checkbox" id="missing"${filters.missing ? " checked" : ""}> Only show missing</label>${byGroup ? "" : `${areas.length > 1 ? `<label>Area <select id="area"><option value="">All areas</option>${areas.map(a => `<option value="${a}"${picked() === a ? " selected" : ""}>${esc(DC.areas[a])}</option>`).join("")}</select></label>` : ""}${compactBox()}`}${nested ? `<button type="button" id="openall">Open all groups</button>` : ""}</div>${byGroup ? "" : `<p class="note tilenote">Turn off Compact to see each item's details.</p>`}<div id="list"></div>`;
+      <label class="check"><input type="checkbox" id="missing"${filters.missing ? " checked" : ""}> Only show missing</label>${byGroup ? "" : `${areas.length > 1 ? `<label>Area <select id="area"><option value="">All areas</option>${areas.map(a => `<option value="${a}"${picked() === a ? " selected" : ""}>${esc(DC.areas[a])}</option>`).join("")}</select></label>` : ""}${compactBox()}`}${nested ? `<button type="button" id="openall">Open all groups</button>` : ""}${scanId ? `<a class="button" href="#/scan/${scanId}">Scan from photo</a>` : ""}</div>${byGroup ? "" : `<p class="note tilenote">Turn off Compact to see each item's details.</p>`}<div id="list"></div>`;
     const list = document.getElementById("list");
     const tile = i => row(i, [i.area === "dv" || picked() || meta(i).includes(esc(DC.areas[i.area])) ? "" : esc(DC.areas[i.area]), meta(i)].filter(Boolean).join("<br>"));
     const rowsOf = list => `<ul class="rows fit">${list.map(tile).join("")}</ul>`;
@@ -157,7 +157,7 @@
       ${m.kinds ? `<p class="note">Enough to make every meal and crafting recipe you haven't ticked, once each. Totals drop as you tick them off. Items you craft first are counted as they are, not broken down.${m.unknown ? ` ${m.unknown} recipe${m.unknown === 1 ? " isn't" : "s aren't"} counted because we don't have the materials yet.` : ""}</p>
       ${m.groups.map(([title, list]) => `<h3>${title}</h3><ul class="totals">${list.map(x => `<li>${icon(x.name)}<span>${esc(x.name[0].toUpperCase() + x.name.slice(1))}</span><b>${x.amount.toLocaleString("en-US")}</b></li>`).join("")}</ul>`).join("")}` : `<p class="empty">You've ticked every meal and crafting recipe we have materials for.</p>`}</details>
       ${cards(DC.menu, "collect")}
-      <p class="note">In the same order as the game's Collection menu.${DC.notYet.length ? ` Still to be added: ${DC.notYet.join(", ").replace(/, ([^,]*)$/, " and $1")}.` : ""} Wild critters also have <a href="#/collect/critters">a list of their own</a>.</p>`;
+      <p class="note">In the same order as the game's Collection menu.${DC.notYet.length ? ` Still to be added: ${DC.notYet.join(", ").replace(/, ([^,]*)$/, " and $1")}.` : ""} To tick many at once, open a category and choose Scan from photo. Wild critters also have <a href="#/collect/critters">a list of their own</a>.</p>`;
     const box = document.getElementById("totals");
     box.ontoggle = () => { totalsOpen = box.open; };
   }
@@ -403,6 +403,7 @@
       <li>Memories and journals: <a href="https://gamerant.com/">Game Rant</a> (Gaston's Journal and Rapunzel's Lyrics) and <a href="https://www.thegamer.com/">TheGamer</a> (film memories)</li>
       <li>Resets and daily tasks: <a href="https://www.thegamer.com/disney-dreamlight-valley-daily-reset-respawn-times-schedule-guide/">TheGamer</a> and <a href="https://gamerant.com/disney-dreamlight-valley-what-do-each-every-day/">Game Rant</a></li>
       <li>Flowers: <a href="https://www.destructoid.com/all-flowers-and-where-to-find-them-in-disney-dreamlight-valley/">Destructoid</a>. Villager unlocks: <a href="https://gamesradar.com/disney-dreamlight-valley-characters-how-to-get">GamesRadar</a>. Salvaging: <a href="https://www.theclick.gg/?p=117851">The Click</a></li></ul>
+      <p>Photo scans use <a href="https://github.com/naptha/tesseract.js">Tesseract.js</a>, under the Apache License 2.0. It runs on your device.</p>
       <h2>Still to be added</h2><ul class="prose">
       ${DC.notYet.map(t => `<li>${t}</li>`).join("")}
       <li>Materials for a few crafting recipes, and possibly some event recipes</li>
@@ -422,6 +423,14 @@
       <p class="note">Don't own every expansion? <a href="#/settings">Hide the areas you don't have</a></p>`;
   }
 
+  // Ticks several items at once and offers to take back just those.
+  function tickAll(items, undone) {
+    const added = items.filter(i => !isDone(i));
+    added.forEach(i => { state.done[i.id] = 1; });
+    save();
+    say(`Ticked ${added.length} item${added.length === 1 ? "" : "s"}.`, () => { added.forEach(i => { delete state.done[i.id]; }); save(); undone(); });
+  }
+
   // ---- Routing ----
   function render() {
     const [page = "", id] = location.hash.replace(/^#\/?/, "").split("/");
@@ -430,7 +439,8 @@
     const col = DC.findList(id), quest = DC.questLists.find(c => c.id === id), guide = DC.guides.find(g => g.id === id), event = DC.events.find(e => e.id === id);
     if (page === "now") nowPage();
     else if (page === "tasks") tasksPage();
-    else if (page === "collect" && col) listPage(col.title, col.note, col.items, `<a class="back" href="#/collect">All collectibles</a>`, col.groups);
+    else if (page === "collect" && col) listPage(col.title, col.note, col.items, `<a class="back" href="#/collect">All collectibles</a>`, col.groups, col.groups && DC.scan.has(col) ? id : "");
+    else if (page === "scan" && DC.menu.includes(col) && DC.scan.has(col)) DC.scan.page(main, col, { esc, isDone, tick: tickAll });
     else if (page === "collect") collectPage();
     else if (page === "where") wherePage(id);
     else if (page === "quests" && quest) listPage(quest.title, "", quest.items, `<a class="back" href="#/quests">All quests</a>`);
@@ -443,7 +453,7 @@
     else if (page === "settings") settingsPage();
     else if (page === "sources") sourcesPage();
     else home();
-    document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#/" + (page === "quest" ? "quests" : page) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#/" + (page === "quest" ? "quests" : page === "scan" ? "collect" : page) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     const h = main.querySelector("h1");
     const found = page === "where" && main.querySelector(".answer h2");
     document.title = (found ? found.textContent + ": " : "") + (page ? h.textContent + " | " : "") + "Dreamcatcher";
