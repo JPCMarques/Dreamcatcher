@@ -90,6 +90,8 @@
   const areasOf = items => allAreas.filter(a => items.some(i => owned(i) && !i.special && i.area === a)).concat(items.some(i => owned(i) && i.special) ? "special" : []);
   const inArea = (i, area) => area === "special" ? !!i.special : !i.special && (!area || i.area === area);
   const areaSelect = (areas, picked) => areas.length > 1 ? `<label>Area <select id="area"><option value="">All areas</option>${areas.map(a => `<option value="${a}"${picked === a ? " selected" : ""}>${esc(DC.areas[a] || SPECIAL)}</option>`).join("")}</select></label>` : "";
+  // Searches ignore case, accents and punctuation, and read "&" and "'n'" as "and".
+  const plain = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, " and ").replace(/(\s)['\u2018\u2019]?n['\u2019]?(?=\s+\S)/g, "$1and").replace(/[\u2018\u2019']/g, "").replace(/[^a-z0-9]+/g, " ").trim();
   function listPage(title, note, items, back, groups, scanId) {
     const byGroup = title.includes("quests"), nested = !!groups && groups.length > 1;
     // The areas this list has something from. The choice carries over to other lists that have the area.
@@ -113,8 +115,8 @@
     };
     const label = () => { const b = document.getElementById("openall"), all = [...list.querySelectorAll(".nest")]; if (b) { b.textContent = all.length && all.every(d => d.open) ? "Close all groups" : "Open all groups"; b.disabled = !all.length; } };
     const draw = () => {
-      const words = filters.text.toLowerCase().split(/\s+/).filter(Boolean);
-      const fits = i => !(filters.missing && isDone(i)) && words.every(w => (i.name + " " + i.detail + " " + (i.group || "")).toLowerCase().includes(w));
+      const words = plain(filters.text).split(" ").filter(Boolean);
+      const fits = i => !(filters.missing && isDone(i)) && words.every(w => (i.find || (i.find = plain(`${i.name} ${i.detail} ${i.group || ""}`))).includes(w));
       const shown = items.filter(i => owned(i) && inArea(i, picked()) && fits(i));
       // A search says when the other section has matches too, so an item never seems to be missing.
       const special = picked() === "special", more = words.length ? items.filter(i => owned(i) && !!i.special !== special && fits(i)).length : 0;
@@ -290,7 +292,6 @@
   // ---- Where to get ----
   let findsCache;
   const finds = () => findsCache || (findsCache = DC.buildFinds());
-  const plain = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[\u2019']/g, "").replace(/[^a-z0-9]+/g, " ").trim();
   const whereUrl = f => "#/where/" + f.key;
   // Best matches first: the name starts with the text, then a word in it does, then the text is anywhere.
   function suggest(text) {

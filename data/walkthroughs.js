@@ -821,7 +821,7 @@ Find the steel barrier on the east edge of Modish Marsh and have Khan kick it do
 Go through Sundae Shores to the Hundred-Acre Fields: turn left at the waterfalls and go through the giant hollow log.
 Talk to Tigger, up in the Ginormous Flowering Tree.
 Photograph the word HELP for Tinker Bell.
-Bring her 2 Yellow, 2 Blue and 2 Pink Lily of the Valley and 2 Bonsai Starfruit.
+Bring her 2 Yellow, 2 Blue and 2 Pink Lily of the Valley and 2 Bonsai Star Fruit.
 Break each HELP near the tree with your pickaxe for 3 letter Hs, and use them on the tree to build a ladder.
 Ask Snow White how to get Tigger talking, then cook Honey Pancakes and bring them to him.
 Break each HONEY in the lower Hundred-Acre Fields, past the hollow log, for 3 more Hs.
