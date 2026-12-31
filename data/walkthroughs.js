@@ -626,10 +626,643 @@ Dig up a page of Aurora's Diary near a waterfall in the west of the Bind.
 Dig up a page near a beanstalk root by Maleficent's castle in Everafter.
 Dig up a page by the water in the Elysian Fields in Mythopia.
 Open all three pages, then return to Flynn.
-# The Trial of Virtue|Fauna|During The Ink-Stained World|
+# The Trial of Truth|Fauna|During The Ink-Stained World|
 Talk to the stained glass Fauna in the chamber.
 Use the Furniture menu to stop the shadows scaring the critters: put the raven's shadow in the cage and give the lion mouse ears.
-Cook Carrot Salad from 4 of these: Enchanted Carrot, Tomato, Lettuce or Cucumber. Bring it to the rabbit.
-Cook Barley Salad from 3 of these: Enchanted Barley, Wheat or Carrot. Bring it to the Pegasus.
+Cook Carrot Salad with one each of Enchanted Carrot, Tomato, Lettuce and Cucumber. Bring it to the rabbit.
+Cook Barley Salad with one each of Enchanted Barley, Wheat and Carrot. Bring it to the Pegasus.
 Pick up the Sword of Truth and bring it to Fauna.
+# A Moth to a Flame|Hades|The Fiery Plains in Mythopia opened for 2,000 Storybook Magic, and A Land of Myths and Legends|600 Friendship; 250 Storybook Magic
+Explore the Fiery Plains and photograph the mysterious flames.
+Show the photo to Hades in the Elysian Fields.
+Ask the Lorekeeper where the Sacred Spring is.
+Catch 10 Red Bird, 5 Pink Demon and 2 Blue Demon Snippets in Mythopia.
+Put "Aurora and the Sacred Spring" in order in the Lorekeeper's Tales, in your Collection.
+Use the clues in the tale to find the Sacred Spring and collect a Vial of Sacred Water.
+Return to Hades.
+Gather 5 Crimson Eternal Poppy, 3 Magma and 2 Hippocampus in Mythopia.
+Craft a Watering Can Potion and use it from your inventory.
+Put out the mysterious flames with your watering can.
+Open the Mythic Trial in the Fiery Plains with the Royal Net.
+# Mount Olympus|Hades|Mount Olympus opened for 4,000 Storybook Magic. Starts by itself|600 Friendship; 1,000 Storybook Magic
+Complete the three Mythic Trials: Guts & Glory, The Promethean Flame and Losing Your Marbles.
+Enter Mount Olympus and talk to Hades.
+Find 2 Greek Vases further in and use them to open the first gates. Follow Hades and talk to him.
+Rotate the platform, then follow Hades.
+Find 2 more vases, lower the bridge and cross it.
+Open the second gate, follow Hades and talk to him.
+Raise the first gate. You need a missing wheel for it. Follow Hades and talk to him.
+Open the second drawbridge, cross it and follow Hades.
+Raise the second gate, find 2 more vases and follow Hades.
+Open the third gate.
+Catch 1 Neverafter Demon Snippet in the throne room, then the 2 that appear after it.
+Talk to Hades.
+# The Fallen Fortress|Flynn|The Fallen Fortress in Everafter opened for 5,000 Storybook Magic, A Sheep in Wolf's Clothing, and Flynn at friendship level 2|500 Friendship; Fairytale Armor
+Explore the fortress and look for a way to lower the drawbridge.
+Find Flynn in the Wild Woods and ask him about it.
+Look at Flynn's drawing of the armor in your inventory.
+Gather the materials it needs, craft the Fairytale Armor and return to Flynn.
+Follow his steps to become an official knight.
+Lower the drawbridge.
+Enter the grounds and open the Fairy Tale Trial with the Royal Net.
+# The Knights of the Round Table|Flynn|The Fallen Fortress|500 Friendship; 500 Storybook Magic
+Enter the trial near the Fallen Fortress.
+Find the flag, helm and shield, and give each of the 3 knights the missing piece.
+Turn each knight to face its foe.
+Interact with the source of the corruption.
+# The Unwritten Realms: Maleficent's Gift|Maleficent|A Storm of Stories|
+Explore the waiting room, then talk to Maleficent and to the Magic Quill.
+Take a number, or ask Maleficent for a faster way.
+Find the 3 pieces of Maleficent's ticket in the waiting room.
+Set the "Now Serving" board to 9375 and give the ticket to the Quill.
+Talk to the Quill on the review floor.
+Hit the wheel beside it with the Royal Net to open the Processing Room.
+Solve the puzzles there to find Maleficent's first Anchor Moment.
+Bring it to her in the waiting room.
+# The Unwritten Realms: Maleficent's Demise|Maleficent|The Unwritten Realms: The Spinning Wheel. Starts by itself|Unlocks Maleficent
+Hit the wheel with the Royal Net to call the last portal. It may take more than one try.
+Talk to the Magic Quill near the void on the second floor and find a way to get the portal back.
+Enter the processing room and solve the puzzles to find the third Anchor Moment.
+Get the message from one of the Quills, then talk to the Quill that blocks the way on the second floor.
+Return to Maleficent and decide what to do.
+Talk to the Lorekeeper.
+Welcome Maleficent to the Vale, then talk to her.
+# The Ink-Stained World|The Lorekeeper|A Hero of Ink and Paper. Starts when you enter the tapestry|Cap of Song; Prince Phillip's Sword and Shield
+Explore the storybook world and reach the door at the back of the room.
+Talk to the enchanted stained glass.
+Find the first chamber and complete Merryweather's Trial of Virtue.
+Find the next chamber and complete Fauna's Trial of Truth.
+Find the last chamber and complete Flora's Trial of Song.
+Talk to Flora in the entrance hall.
+Wear the Sword and Shield of Truth and Virtue, the Cap of Song and the Hero of the Vale Coat.
+Explore the tower.
+# The Trial of Song|Flora|During The Ink-Stained World, after the other two trials|
+Talk to the stained glass Flora in the grand ballroom.
+Push the two statues at the top of the platform, near the window. Don't use furniture mode for these.
+In furniture mode, place the pieces in this order: piano, dancer, cello, harp, dancer, lute.
+Pick up the Cap of Song and bring it to Flora.
+# The Tales That Bind|Aurora|The Ink-Stained World|Unlocks Aurora
+Talk to Aurora in the Unwritten Realms, then find the Lorekeeper and talk to them.
+Catch 3 Rainbow Bird Snippets and talk to Aurora.
+Find the Lorekeeper again, talk, and catch 3 Rainbow Frog Snippets.
+Find the Lorekeeper again, talk, and catch 2 Rainbow Demon Snippets.
+Find the Lorekeeper, talk, and complete The Story of Dreamlight Valley in the Lorekeeper's pages.
+Talk to the Lorekeeper.
+Place Aurora's house in the Vale and pay for it at the Scrooge McDuck sign.
+Welcome Aurora, then talk to her.
+# A Wishful Invitation|Snow White|Wishblossom Ranch; The Dream Castle; Friendship Is Everything; Making Cents of Things; Scrooge McDuck's Grand Re-opening; Fishing Expedition; A Restaurant Makeover|Wishblossom Horse
+Claim the "free vacation" message in your mailbox.
+Go to the Stardust Port through the gate in the Dream Castle (see The Port of Many Worlds) and board the train.
+Find Snow White and redeem the voucher.
+Look for a way past the bees: investigate the strange flower in the cave up the path outside the ranch.
+Ride the horse. Gallop, and jump 3 hay bales.
+Return to Snow White, then use the horse to push the flower cart toward the bees.
+Talk to Snow White, search the wishing well near her, and talk about the memory you find.
+Search the ruins near her and return.
+Search the ruined stable with the horse's jump and push. Take the Strange Feather to Snow White.
+Upgrade the stable at its sign to open a new stall.
+Talk to Snow White.
+# Tales of a Broken Heart|Snow White|A Wishful Invitation. Starts by itself|Unlocks Snow White
+Follow Snow White to the entrance of the Wishblossom Heart and talk to her.
+Ride up to the red crystals to remove them, then enter the Heart.
+Remove the red crystals at the ends of three roots: the left one on top of the rock spire, the right one inside the cave, and the back one on the ledge. Jump over large roots.
+Look closely at the Giant Wishblossom, then talk to Tinker Bell.
+Gallop through 10 Dead Wishblossoms to harvest them.
+Return to Tinker Bell, follow her and talk to her.
+Go back to the ranch and talk to Snow White.
+Brush your horse. Daily care raises its level.
+Talk to Scrooge about a house for Snow White.
+Place the house near the ranch, on foot, and pay for it at the sign.
+Welcome Snow White, then talk to her.
+# Ghost Town|Scrooge McDuck|Tales of a Broken Heart. Starts by itself|
+Pet your horse.
+Raise the horse's level until it can push the large boulder.
+Push the boulder to lower the drawbridge.
+# Wheel Big Trouble|Goofy|Ghost Town|Goofy's Caravan; Crystal Key
+Follow Goofy to his caravan, northeast of Wishblossom Village, and talk to him.
+Wheel 1: finish Equine Delicacies with Remy.
+Wheel 2: finish Water Tower of Terror with Scrooge.
+Wheel 3: fish in the water south of Wishing Way.
+Wheel 4: dig near the entrance to Delver Dale.
+Bring all four to Goofy.
+Take the trail to the Ranch Highlands and find the glowing cave.
+Enter it, find the Crystal Key and work out how to reach it.
+# Equine Delicacies|Remy|During Wheel Big Trouble. Starts after you talk to Goofy|Goofy's Repaired Caravan Wheel; Chez Remy in the Mountains; Scarlet Bouquet Salad recipe
+Bring Goofy's bag of random seeds to Remy.
+Plant and harvest Mystery Seed #1 five times and Mystery Seed #2 five times.
+Return to Remy.
+Feed your horse one of its favorite foods of the day, then tell Remy.
+Open Chez Remy at the Scrooge McDuck sign and talk to Remy.
+Craft a new caravan wheel at the crafting station near your house in the Mountains.
+# Water Tower of Terror|Scrooge McDuck|During Wheel Big Trouble. Starts after you talk to Goofy|Brand-New Caravan Wheel; Alpine Water Tower; Scrooge's Store in the Mountains
+Talk to Scrooge, follow him to the water tower and talk to him again.
+Gallop through Dead Wishblossoms for 5 Pixie Dust.
+Forage 5 Reclaimed Barn Wood, mine 5 Silver Ore and dig up 5 Pebbles.
+Fish outside the ripples for 3 Old Braided Rope.
+Bring everything to the sign at the water tower to repair it.
+Return to Scrooge.
+Open his store at the sign, then talk to him.
+# Crystal Cavern: Wishing Alps|Tinker Bell|Wheel Big Trouble|Unlocks Maximus
+Bring the Crystal Key to Tinker Bell in the Wishblossom Heart and follow her to the first cavern.
+Stand your horse and large objects on the pressure plates to open the door.
+Go deeper and use the lever to start the elevator.
+Find the Wishblossom of Hope and talk to it.
+Break the Decay crystals on its roots: one in the blue area by the right root, one in the green area behind it, one in the pink area on its left.
+Talk to the Wishblossom again.
+Find Maximus and ride him. Gallop at a chasm to leap over it.
+Leap the water to the crystal archway behind the Wishblossom, and leave the cavern.
+# Reindeer Are Better Than People|Kristoff|Deluxe or Ultimate Edition, and Crystal Cavern: Wishing Alps|Unlocks Sven
+Summon Sven and ride him, then talk to Kristoff.
+Pet Sven, summon him with Summon Mount, and feed him one of his favorite foods.
+Return to Kristoff.
+Gallop around the Mountains until the counter reaches 200, and jump 5 obstacles.
+Return to Kristoff.
+# The Decay of Fashion|Cruella|Crystal Cavern: Wishing Alps|Scarlet Bell Tower; Afternoon Tea recipe; Afternoon Tea Party
+Talk to Snow White at the ranch.
+Raise Maximus to friendship level 3. Ride, jump, and pet, brush and feed your horses every day.
+Talk to Snow White and follow her to the bridge to Glamour Gulch.
+Follow the tire tracks, leap the broken bridge on Maximus and go on to the Quarry.
+Search the Quarry and pick up Cruella's Makeup Kit.
+While riding Maximus, interact with the kit, then follow the scent to Cruella.
+Photograph the Quarry mine tracks, the iron bridge and the lighthouse near the beach.
+Talk to Cruella in the cave near the Quarry, follow her to the Bell Tower and talk again.
+Gather 20 Pixie Dust, 10 Sequin Strands, 10 Antique Clothes Iron, 10 Beady Soil and 5 Jasper.
+Repair the Bell Tower on the Haute Plateau and talk to Cruella.
+Read the Afternoon Tea recipe, then talk to Goofy.
+Buy 1 Dark Chocolate Coffee Beans, 1 Pearly Barley and 1 Pincushion Peach from Goofy's Caravan, and add any vegetable.
+Cook the Afternoon Tea and give it to Cruella.
+Place the tea set in Glamour Gulch, have tea with her and talk to her.
+# The De Vil Crash|Cruella|The Decay of Fashion|Chic Equestrian Uniform; Mod Saddle
+Talk to Cruella, put on the Chic Equestrian Uniform and talk to her again.
+Find three journal fragments: on the beach near the Quarry entrance, at the bottom of the Quarry, and near a waterfall on the east edge of Glamour Gulch at the foot of the Fortress.
+Talk to Cruella at the Quarry.
+Gather 10 Pearly Barley and 10 Beady Soil.
+Fish outside the ripples for 3 Wire Coat Hangers, and in Glamour Gulch for 2 Measuring-Tape Snail.
+Craft the Rope and Pulley Repair Kit and use it on the rope and pulley.
+Talk to Cruella.
+Put the Mod Saddle on your Wishblossom Horse, then talk to Cruella twice.
+# The Skunk Rebellion|Cruella|The De Vil Crash|Crystal Key
+Craft a house for the skunks. The recipe shows the materials.
+Place it in Glamour Gulch.
+Find the cave near the east border of Glamour Gulch. A flag with a fashionable skunk's face marks it.
+# Crystal Caverns: Glamour Gulch|Tinker Bell|The Skunk Rebellion|Unlocks Khan
+Bring the Crystal Key to Tinker Bell in the Wishblossom Heart.
+In the second cavern, ride Maximus and interact with the lever base. Follow the scent to the handle.
+Put the handle back on the lever.
+Use the lowered elevator as a platform for Maximus to jump on.
+Break the Decay crystals: in the blue area on the mezzanine near the entrance, in the flooded green area to its right, and in the pink area behind the cluttered elevator on its left.
+Talk to the Wishblossom of Ambition.
+Ride Khan and break the wooden barricade behind the Giant Wishblossom.
+Take that shortcut back to the Heart.
+# Bounce Up, Never Down|Tigger|Crystal Caverns: Glamour Gulch|Honey Pancakes recipe
+Tell Snow White you found Khan.
+Raise Khan to friendship level 4, then talk to Snow White.
+Find the steel barrier on the east edge of Modish Marsh and have Khan kick it down.
+Go through Sundae Shores to the Hundred-Acre Fields: turn left at the waterfalls and go through the giant hollow log.
+Talk to Tigger, up in the Ginormous Flowering Tree.
+Photograph the word HELP for Tinker Bell.
+Bring her 2 Yellow, 2 Blue and 2 Pink Lily of the Valley and 2 Bonsai Starfruit.
+Break each HELP near the tree with your pickaxe for 3 letter Hs, and use them on the tree to build a ladder.
+Ask Snow White how to get Tigger talking, then cook Honey Pancakes and bring them to him.
+Break each HONEY in the lower Hundred-Acre Fields, past the hollow log, for 3 more Hs.
+Finish the ladder, then talk to Tigger.
+# The BallOOn Family|Tigger|Bounce Up, Never Down|BallOOn Family BOuquet
+Talk to Tigger and follow him to the beach at Sundae Shores.
+Ask about the balloon, then break the rock that traps it.
+Chase and catch Red BallOOn and bring it to Tigger.
+Find Sister BallOOn past the waterfalls and butterflies in the Hundred-Acre Fields. Ignore the decoys.
+Find Mama BallOOn uphill from the Sundae Shores beach. Bring both to Tigger.
+Follow Tigger, then fish Papa BallOOn out of the pond near the waterfalls and bring him back.
+Gather 6 Copter Seeds, 12 Giant Acorn and 2 Balloon Fish. The fish bite outside the ripples.
+Repair the helium tank and bring it to Tigger.
+Place the BallOOn Family BOuquet anywhere in the Mountains and take a picture with it.
+Talk to Tigger.
+# Fun! Fun! Fun!|Tigger|The BallOOn Family|Crystal Key; unlocks Tigger
+Talk to Tigger about his wish and about STOP, then follow him toward Pixie Flats.
+In Pixie Acres, mine 12 Grassy Ore, gather 4 Pixie Dust and 4 Fairy Sprinkles, and fish up 4 Honey Coral.
+Give them to Tigger for a Pickaxe potion.
+Break the STOP barrier and follow Tigger into Pixie Flats.
+Win 10 tickets at each game: Test Your Strength, Catch the Lucky Lily Pad and Solve the Puzzle.
+Trade the tickets at the prize stand for the Crystal Key.
+Talk to Tigger.
+Place his house in the Mountains and pay for it at the Scrooge McDuck sign.
+Welcome Tigger, then talk to him.
+# Test Your Strength|Tigger|During Fun! Fun! Fun!|Prize tickets
+Go to the Strength-Testing Flower at Tigger's Fun Fair and talk to Tigger.
+Find the flower's bell near the tall white dandelions and put it back.
+Hit the mark on the flower with your pickaxe.
+Claim your tickets at the prize stand.
+# Catch the Lucky Lily Pad|Tigger|During Fun! Fun! Fun!|Prize tickets
+Go to the lily pad pond at Tigger's Fun Fair.
+Fish for the winning lily pad.
+Claim your tickets at the prize stand.
+# Crystal Cavern: Pixie Acres|Tinker Bell|Fun! Fun! Fun!|Unlocks Pegasus
+Bring the Crystal Key to Tinker Bell in the Wishblossom Heart and enter the third cavern.
+Break the barricade with Khan, then find a way to open the door.
+Go deeper and talk to the Wishblossom.
+Clear the Decay crystals. Green area: break the barricade with Khan and take the elevator. Blue area: use Maximus to find the elevator lever. Pink area: push a block onto the pressure plate with your Wishblossom Horse.
+Talk to the Wishblossom again.
+Ride Pegasus and gallop into the wind tunnel behind the Giant Wishblossom.
+Talk to Snow White.
+Break 18 Decay crystals in each of the Wishing Alps, Glamour Gulch and Pixie Acres.
+Talk to Tinker Bell in the Heart.
+# The Decay|Tinker Bell|Crystal Cavern: Pixie Acres|Fairy Dust; Hope Necklace, Ambition Bracelet and Dream Earrings
+Talk to Tinker Bell.
+Raise Pegasus to friendship level 5.
+Talk to Snow White, Cruella and Tigger.
+Wear the Hope Necklace, Ambition Bracelet and Dream Earrings.
+Talk to the Giant Wishblossom in the Heart.
+Fly Pegasus through the wind tunnel into the maelstrom and break the 3 Decay crystals at the entrance.
+Take the wind tunnel to the first island, talk to the Wishblossom of Hope and break 5 crystals.
+Do the same on the second island with the Wishblossom of Ambition.
+Do the same on the third island with the Wishblossom of Dreams.
+Reach the last wind tunnel.
+# The Trial of Virtue|Merryweather|During The Ink-Stained World|
+Talk to the stained glass Merryweather in the chamber.
+Find the Dragon's Flame and the Knight's Arm.
+In furniture mode, place both so that the knight is protected from the dragon.
+Pick up the Shield of Virtue and bring it to Merryweather.
+# A Sheep in Wolf's Clothing|Flynn|The Wolf of the Wilds|Unlocks Flynn
+Enter the Fairy Tale Trial in the Wild Woods. Talk to the wolf at the main door, then to the wolf behind the large wooden door inside.
+Clue 1, the Wolf Slippers: go right to the closed door and spin the wheel to open it. In the corridor, match the symbols and Roman numerals to the machine on the back wall. Look left, right by the stones, and behind you for them.
+Clue 2, the wolf's smell: right of the door, climb the raised platform and use the Royal Net on the wheel. Cook Oil, Woodland Pine Fragrance and Wolf Fur in the pot.
+Clue 3, the Howling Gramophone: at the far right door with the green question mark, dig the pressure plate until it matches the symbol above the door. Then finish Not by the Hair on My Chinny Chin Chin.
+Give all three to the wolf. The door opens and you meet Flynn.
+Interact with the source of the corruption behind him.
+Place Flynn's house.
+# Prologue: Childhood Treasures|Winnie the Pooh|Honeyglow Woods; Welcome to Dreamlight Valley; Friendship Is Everything; Making Cents of Things; Scrooge McDuck's Grand Re-opening; Fishing Expedition|Honeyglow Tree Gate
+The wiki doesn't list the steps yet. The quest ends when you get the Honeyglow Tree Gate, which leads to the Woods.
+# Chapter 1: All You Need Is Honey|Winnie the Pooh|Prologue: Childhood Treasures|Busy Bees' House
+Enter the Honeyglow Tree Gate, find Pooh in the mist and talk to him.
+Clear the Honey Swirls around him and bring him a honeypot.
+Play four rounds of hide-and-seek. Each time, find Pooh, photograph him and talk to him.
+Touch the memory near the last hiding spot, talk to Pooh and follow him to the place it shows.
+Pick up the note near the overgrown Twistroots and talk to Pooh.
+Gather 3 Oak Leaves under trees, fish up 2 Driftwood outside the ripples and mine 1 Shiny Honey Agate. Bring them to Pooh.
+Use the Diggy-Wiggy Potion, then dig out 4 Twistroots.
+Find the Busy Bees' House pieces: dig up 2 near the river and fish up 2 by the bridge.
+Craft the house, show it to Pooh and place it in Drowsybloom Acre with 3 flowers from the Acre around it.
+Look inside it for honey, talk to Pooh and wait for it to make 1 Golden Honey. More flowers make it faster.
+Gather 5 Driftwood, 1 Golden Honey and 1 Sweet Chestnut.
+Cook a Honeycrunch Bar and give it to Pooh.
+# Chapter 2: About Thought, Fog, and Light|Winnie the Pooh|Chapter 1: All You Need Is Honey|Pooh's Thoughtful Spot
+Talk to Pooh, follow him into the fog and talk again.
+Explore the memory near the fog.
+Get the ingredients for the Honeyglow Elixir: Sweet Chestnut, Parsnip, Tree Resin, Fog Dust and Golden Honey. Dig for the resin, search the fog for the dust, and buy Parsnip seeds at the stall (see Sketch: Woodland Trade).
+Cook the Honeyglow Elixir and use it from your inventory.
+Water the lantern near Pooh, follow him up the path and talk to him.
+Gather 3 Golden Honey, 15 Tree Resin, 12 Driftwood, 10 Oak Leaves and 15 Soft Limestone.
+Repair the Thoughtful Spot in Drowsybloom Acre, then talk to Pooh.
+# Interlude: The Misplaced Honey|Winnie the Pooh|Chapter 3: A Very Satisfied Bear|
+Use the Colorful Crayons on the empty drawing space near the Everoak Tree, then enter the tree.
+Talk to Pooh, explore, read the note on the wall and talk to him again.
+Bring Pooh any honeypot. Pick up the memory that appears, view it and talk to him.
+Dig up the honeypot behind a shelf and bring it to Pooh. View the second memory and talk to him.
+Cook Tummy Tonic with the ingredients on the table and bring it to Pooh. View the third memory and talk to him.
+Find the Sun-Glow Honey shown in the memory and place it in the alcove at the top of the stairs.
+Pick up the fourth memory and talk to Pooh.
+Leave the tree, talk to Pooh and follow him to the entrance of the Gloommeadow.
+Clear the Corrupted Honey Wall.
+# Chapter 4: A Tail Tale|Eeyore|Interlude: The Misplaced Honey|
+Enter the Gloommeadow with Pooh and find Eeyore.
+Search the dry riverbed for his tail, then talk to him about the debris.
+Gather 6 Hardwood, 5 Juniper Berry, 2 White & Pink Foxglove and 6 Soft Limestone.
+Craft a Hedgehog Companion Home, place it in the Gloommeadow and feed a hedgehog fruit or Golden Honey.
+Talk to Eeyore, break the debris with your pickaxe and talk to him again.
+Fish out the 2 floating items: the Cuckoo Clock Tail and the Steel Spring Tail.
+Bring Eeyore the Cuckoo Clock Tail, photograph him in it and show him. Do the same with the Steel Spring Tail.
+Talk to Pooh, follow him and dig up the Umbrella Tail.
+Bring it to Eeyore, photograph him and ask if he likes it.
+Follow them to the bridge and play Pooh Sticks.
+Fish for Eeyore's Tail when it comes out from under the bridge, and bring it to him.
+# Chapter 6: A Place for Eeyore|Eeyore|Chapter 5: The Big Red Monster|Unlocks Eeyore
+Talk to Eeyore.
+Gather 4 Juniper Berry, 2 Acorn Snail and 1 Honey Agate.
+Craft the Amber Brushwoods upgrade for your pickaxe and use it.
+Smash 8 Amber Brushwoods around Eeyore's house and check in with him.
+Gather 10 Driftwood, 5 Tree Resin, 3 Oak Leaves and 12 Soft Limestone, and repair the house.
+Talk to Eeyore, then to Pooh about a gift.
+Gather 6 Golden Honey, 4 Honey Agate, 2 Acorn Snail and 4 Driftwood.
+Craft 2 Acorn Lanterns and 16 Driftwood Paths and place them around the house.
+Talk to Eeyore, then photograph Pooh and Eeyore next to the house.
+Welcome Eeyore, then check in with him.
+# Interlude 2: The Gloomy Hollow|Eeyore|Chapter 6: A Place for Eeyore|
+In the Gloommeadow, interact with the Art-full Place next to the Everoak Tree and enter the tree.
+Explore, read the note beside the alcove and talk to Eeyore.
+Find the broken honeypot pieces, craft them into the Repaired Sun-Glow Honeypot and place it in the alcove. Talk to Eeyore.
+Solve the ground puzzle with your shovel for a Primary Colors Potion. Put it in your watering can and water 7 gray honeypots.
+Talk to Eeyore, find the missing puzzle tile and put it back.
+Solve the new puzzle for a Secondary Colors Potion and water the remaining gray honeypots, in 3 more colors.
+Talk to Eeyore, then water the honeypot in the alcove.
+View the memory that appears and talk to Eeyore.
+Leave the tree, talk to Eeyore and follow him to the entrance of Braveheart Grove.
+Clear the Corrupted Honey Wall with a Toasted Picnic Sandwich, a Foresty Quiche, Honey Macarons, 5 Golden Honey and 3 Shiny Honey Agate.
+# Chapter 8: The Little Big Forest|Piglet|Chapter 7: A Voice Behind the Door|
+Talk to Piglet and follow him to where the sounds went silent.
+Gather 5 Sweet Chestnut, 6 Oak Leaves, 5 Soft Limestone, 5 Yellow & Orange Foxglove, 3 Yellow Thistle, 5 Tree Resin, 8 Golden Honey and 4 Honey Agate.
+Craft a Chime Arch and a Buzzing Hive Cluster and place both in Braveheart Grove.
+Talk to Piglet, follow him to the last missing sound and talk again.
+Follow him to his special spot, then search his house for the Very Important Instructions.
+Gather 5 Rose & Cream Foxglove, 5 Purple & White Foxglove, 5 Driftwood, 2 Shiny Honey Agate and 5 Truffle.
+Craft the Prickle-Popper Potion and use it, then clear 4 Large Twistroots around the Babbling Pond.
+Talk to Piglet.
+Gather 15 Soft Limestone, 10 Tree Resin, 10 Driftwood, 4 Honey Agate and 10 Oak Leaves, and repair the pond.
+Pick up the mysterious note near the pond and talk to Piglet and friends.
+Talk to Piglet at the Everoak Tree in the Grove.
+# Chapter 9: How to Meet a Best Friend (Again)|Piglet|Chapter 8: The Little Big Forest|Unlocks Piglet
+Talk to Piglet and friends about the Everoak Tree.
+Search the Grove for the missing paints, starting near the river. Check where Piglet found the pink paint.
+Use Pink Watercolor on the canvas near the tree and talk to Piglet.
+Follow the paint trail into Piglet's house, then ask Eeyore about it.
+Use Blue Watercolor on the canvas, then talk to Piglet and to Pooh.
+Photograph the big waterfall near Piglet's house, the bridge where you played Pooh Sticks, and the broken bridge between Drowsybloom Acre and Braveheart Grove.
+Show Pooh the pictures, follow him and talk about the broken bridge.
+Gather 10 Tree Resin, 10 Driftwood, 10 Soft Limestone and 5 Golden Honey.
+Talk to Pooh about the Bridge Repair Kit, then repair the Shortcut Bridge.
+Talk to Piglet and welcome him to the Woods.
+# Interlude 3: The Shadowy Surprise|Piglet|Chapter 9: How to Meet a Best Friend (Again)|
+Follow Piglet to the Everoak Tree, add the Yellow Watercolor to the Art-full Place and enter the tree.
+Read the note beside the alcove, talk to Piglet and go downstairs.
+Talk to Piglet, then set the tiles to sunflower, honeypot, honeypot to open the door.
+Talk to Piglet and water the Honeyglow Lantern to light the dark room.
+Photograph the 3 shadows on the walls and show Piglet.
+Collect 4 honeypots in the room, put one on each ring, and turn the rings by their handles until the picture is complete.
+Talk to Piglet, then widen the crack in the wall with your pickaxe.
+Pick up the Sun-Glow Honeypot, tell Piglet and put it in the alcove.
+View the memory that appears and talk to Piglet.
+Step outside, talk to Piglet and follow him to the bridge.
+Restore the bridge to the Nectar Apiary.
+# Chapter 10: Most Grand Adventure|Winnie the Pooh|Interlude 3: The Shadowy Surprise|
+Explore the misty Nectar Apiary and talk to Pooh and friends.
+Put the green, orange, blue and yellow flags on their poles.
+Catch the red flag that blew away and put it on its pole.
+Dig under the last flag, open the time capsule and look at the old map.
+Tell Pooh and friends, then go to the campsite on the map and talk to Eeyore and friends.
+Get a Rainbow Foxglove in Braveheart Grove and a Soft Pillow in Pooh's house.
+Craft the Bright Imagination Potion and use it to upgrade your pickaxe.
+Clear the 6 obstacles around the campsite and talk to Pooh and friends.
+Gather 10 Driftwood, 8 Tree Resin and 10 Soft Limestone, and repair the campsite.
+# Chapter 11: The Anti-monster Camp|Winnie the Pooh|Chapter 10: Most Grand Adventure|
+Talk to Pooh and cook 4 Toasted Picnic Sandwiches.
+Give 3 to your friends at the campfire and eat one yourself.
+Gather 5 Driftwood, 5 White & Pink Foxglove, 3 Tree Resin, 1 Golden Honey, 5 Oak Leaves, 1 Welcoming Honey Treat, 5 Rose & Cream Foxglove and 5 White Thistle.
+Craft a Welcoming Signpost and a Welcoming Picnic Blanket.
+Talk to Piglet and follow him to the edge of the thick fog. Place both there.
+Return to the campsite and talk to Eeyore.
+Hurry back to the picnic to see who took the honey.
+Talk to Piglet, Eeyore and Pooh.
+# Chapter 12: Old Plans, New Wind|Winnie the Pooh|Chapter 11: The Anti-monster Camp|
+Look for the cause of the fog and try to water the corrupted lantern.
+View the memory that appears, then ask Pooh how to clear the lantern.
+Collect 18 Golden Honey and craft 3 Honeyed Memories.
+Give one each to Eeyore, Piglet and Pooh.
+Check the Woods for changes, then water the lantern again.
+Explore past the fog, pick up the Worn Scout's Journal and view its memory. Talk to Pooh and friends.
+Gather 5 Golden Honey, 10 Driftwood, 10 Tree Resin, 15 Soft Limestone and 10 Oak Leaves, and repair the Old Windmill.
+Find the faded old photo near the windmill and show it to Pooh.
+Take a new picture near the windmill, then talk to Pooh.
+# Interlude 4: Curiosity Satisfied|Winnie the Pooh|Chapter 12: Old Plans, New Wind|Honeyglow Woods Map
+Follow Pooh to the Everoak Tree, use the Bright New Photo on the Art-full Place and enter from the Nectar Apiary.
+Look at the back wall and talk to Pooh.
+Catch 5 flying Honey Bee Pots and bring them to him.
+Talk to Eeyore, unblock the flow of honey to fill the pond, and take the second orb piece from it. Talk to Eeyore.
+Pick up the giant honeypots and talk to Piglet about the hedgehog.
+Cook a Hedgehog Treat, give it to the hedgehog and pick up the third orb piece.
+Talk to Pooh, then place the pieces in the Pillar and talk to him again.
+Send the honey to the Pillar: remove the 5 honeypots in its way.
+View the new memory and talk to Pooh and friends.
+Step outside to see the Nectar Apiary, then talk to Pooh.
+# Epilogue: See You Next Summer|Winnie the Pooh|Interlude 4: Curiosity Satisfied|
+Talk to Pooh and friends.
+Cook a Honey Hero Cake.
+Gather 5 Oak Leaves, 4 Tree Resin, 7 Driftwood and 5 White & Pink Foxglove.
+Craft a Party Table with them and the cake, and place it in Drowsybloom Acre.
+Talk to Piglet, then gather 4 Golden Honey and 1 each of the four foxgloves and the four thistles.
+Craft a purple, a red, a pink and a yellow Honeyglow Flower Pot.
+Return to the party, talk to Piglet, then to Pooh and friends about the missing cake.
+Place the four flower pots, enjoy the party and talk to everyone.
+Craft a Paper Boat and set it sailing near the bridge in Drowsybloom Acre.
+Talk to Pooh and friends.
+# Sketch: Woodland Trade|Starts by itself|The Shopping List, on the ground in Drowsybloom Acre|Goofy's stall in Honeyglow Woods
+Pick up the Shopping List and use it to restore the stall.
+# Just Keep Swimming|Ursula|The Keepsake Sea; With Great Power...; Friendship Is Everything; Making Cents of Things; Scrooge McDuck's Grand Re-opening; Fishing Expedition|Merfolk form
+Claim Ursula's letter from your mailbox and look at the torn label in your inventory.
+Talk to Ursula in the cursed cave on Dazzle Beach.
+Meet her in the water outside and use the Strange Gem to become a merfolk.
+Follow her through the water.
+Hold the interact button at the water's edge to change form when you need to.
+Catch 3 fish from ripples as a merfolk.
+Swim 200 meters and catch 7 fish while swimming fast on the surface.
+Swim with Ursula to the secret beach and talk to her.
+# A Kingdom Across the Sea|Milo|Just Keep Swimming. Starts by itself|Mysterious Mermaid Statue; Cartographer's Crafting Station; Submarine Cooking Station
+Investigate the strange statue on Ursula's beach, behind Skull Rock.
+On land, place the statue in the water at Dazzle Beach in furniture mode.
+Swim to it as a merfolk and dive into the whirlpool at its base.
+Explore the ruins. Swim fast to break through the bubble.
+Interact with the glowing binoculars and finish Sunken Echo: The Binoculars.
+Talk to Milo in the submarine, take the whirlpool up and meet him on land.
+Explore Barnacle Bay and meet Milo at the cave in the east.
+Place the bottled binoculars in front of the giant mermaid statue and talk to it.
+Talk to Milo.
+# Sunken Echo: The Binoculars|Starts by itself|During A Kingdom Across the Sea|
+Solve the three underwater puzzles, one after the other. The note in front of each one gives its clue.
+Pick up the bottled binoculars.
+# The Four Guardians|Milo|A Kingdom Across the Sea. Starts by itself|
+Finish the Guardian of Discovery's riddles. They are in the Guardian Trials menu.
+Return to the Guardian at the grotto in Barnacle Bay.
+Look at the map in your inventory and meet Milo at the gate to Peddler's Post.
+Follow him to the dock, swim out and take the whirlpool down.
+Find Dory and follow her to Milo's key at the bottom of the Doubloon Depths.
+Equip Dory under Adventure Companions in the Wardrobe.
+Return to Barnacle Bay, talk to Milo and open the gate with the key.
+Talk to Milo and follow him to the Pirate Ship Archway.
+Gather the materials it asks for and repair it.
+# Undersea Reunion|Ariel|The Keepsake Sea Deluxe Edition, and The Four Guardians|Flounder and Sebastian as companions
+Open the letter with your edition rewards, then talk to Ariel.
+Swim down to the Doubloon Depths as a merfolk and talk to her there.
+Follow her to her friends and talk to Sebastian.
+Talk to Ariel and choose to hang out.
+Equip Sebastian and Flounder as Adventure Companions.
+Swim with them through 6 bubbles, then talk to Ariel.
+# Sunken Echo: The Rain Boots|Milo|The Four Guardians|
+Take the whirlpool in Peddler's Post and interact with the rain boots.
+Solve the three puzzles. The note in front of each one gives its clue.
+Pick up the bottled rain boots.
+# Sunken Echo: First Aid Kit|Milo|During Captain of the Dead. Starts by itself|
+Take the whirlpool in the Infernal Fortress and interact with the first aid kit.
+Solve the two puzzles. The note in front of each one gives its clue.
+Pick up the bottled first aid kit.
+# The Enchanted Ship|Captain Jack Sparrow|Captain of the Dead. Starts by itself|Enchanted Pirate Ship; unlocks Captain Jack Sparrow
+Follow Jack Sparrow.
+Find the five ship parts: the crow's nest in Barnacle Bay, the wheel in Peddler's Post, the sail in the Infernal Fortress, the crane in Galleon Gulf, and the anchor at the bottom of the Doubloon Depths.
+Bring them to Jack.
+Find the drawbridge in the Infernal Fortress and lower it.
+Find the hidden whirlpool near the tail of Sharkfin Isle and finish Sunken Echo: The Helmet.
+Return to Jack at the Galleon Gulf dock and ring the bell to call your ship.
+Open the Crew menu near the ship and put Jack at the bow. Then board.
+Sail to the Guardian of Resilience's island and place the keepsakes on the pedestal.
+Talk to the Guardian, then to Jack.
+Place Jack's house on Shipwreck Shores and pay for it at the Scrooge McDuck sign.
+Welcome Jack, then talk to him.
+# Sunken Echo: The Helmet|Milo|During The Enchanted Ship|
+Take the whirlpool on Sharkfin Isle and interact with the helmet.
+Solve the three puzzles. The note in front of each one gives its clue.
+Pick up the bottled helmet.
+# A Slippery Situation|Megara|The Enchanted Ship|
+Finish the Guardian of Resilience's riddles, then return to her grotto near the Galleon Gulf dock.
+Sail to Candy Cove, dock at Frosted Fjord and explore.
+Take the whirlpool in Frosted Fjord to the Dessert Depths and talk to Dory.
+Find 4 broken pieces of the Ribbon Candy Bridge there and return to Megara.
+Interact with the floating memory in Frosted Fjord to repair the bridge, then follow Megara.
+Dig up 5 Candy Pebbles, mine 5 Nougat Nugget and 1 Rock Candy, and forage 2 Vanilla and 2 Mint Neapolitan Oxalis.
+Repair the giant gumball machine and talk to Megara.
+Follow her to the icy slope, talk to her, then follow her to the Oracle and talk again.
+Return to the Guardian of Resilience.
+# A Piece of Cake|Megara|A Slippery Situation|Unlocks Megara; Confectioner's Hat, Outfit and Dress
+Meet Megara near the archway at the base of the mountain.
+On Shortcake Summit, answer the riddle pillars: Igloo Crab for the fishing hook, Nougat Nugget for the pickaxe, Candy Pebbles for the shovel.
+Open the pouches beside them and wear the Confectioner's Hat with the Dress or the Outfit.
+Return to Megara, then clear 3 frosting blockers with your shovel.
+Climb the cake and light every candle on each of its three layers.
+Talk to Megara and enter the whirlpool at the peak.
+Finish Sunken Echo: The Art Supplies, then return to Megara at the peak.
+Place her house and pay for it at the Scrooge McDuck sign.
+Welcome Megara, then talk to her.
+# Sunken Echo: The Art Supplies|Milo|During A Piece of Cake|
+Take the whirlpool on top of Shortcake Summit and interact with the art supplies.
+Solve the two puzzles. The note in front of each one gives its clue.
+Pick up the keepsake.
+# Donut of Destiny|Captain Hook|A Piece of Cake|Enchanted Candy Glasses
+Search Peppermint Plaza for signs of Captain Hook, then investigate the memory in the pirate hideout in Candy Cove.
+Sail around Candy Cove to Donut Island and talk to Hook.
+Search the island for the broken sunglasses and show him.
+Ask Jack Sparrow for advice.
+Gather 2 Gummiberry Juice, 5 Mapleberry and 4 Pumice Stone, and repair the sunglasses at a crafting station.
+Return to Donut Island, talk to Hook and put them on.
+Look around the island. This leads you to Cinnamon Roll Island and its whirlpool.
+Finish Sunken Echo: The Fancy Hat, then talk to Hook.
+Add Hook to your crew at any dock.
+Sail to the gate behind the giant cake and open it with Hook.
+Dock at Sweetwater Wharf and talk to Hook.
+# Sunken Echo: The Fancy Hat|Milo|During Donut of Destiny. Starts by itself|
+Take the whirlpool and interact with the hat.
+Solve the two puzzles. The note in front of each one gives its clue.
+Pick up the bottled hat.
+# Sunken Echo: The Cookie Cutters|Milo|During I CaaAAAannn SpeeeaAAAAAAKKkk WWWHHAAAAALEeee!!! Starts by itself|
+Take the whirlpool in Sweetwater Wharf and interact with the cookie cutters.
+Solve the two puzzles. The note in front of each one gives its clue.
+Pick up the bottled cookie cutters.
+# No Pirates Allowed|Captain Hook|I CaaAAAannn SpeeeaAAAAAAKKkk WWWHHAAAAALEeee!!!|Unlocks Captain Hook; The Jolly Roger; recipes for Gourd-geous Casserole, Taro Turtle Bread and Mermaid Milkshake
+Finish the Guardian of Expression's riddles and talk to her on her island in Sweetwater Wharf.
+Sail through the tunnel beside the island and dock in the Kingdom of Oublié.
+Search the Coral Coast for signs of Wendy.
+Open the Grand Garden gate with blue, red, green, pink. The floor mosaics show the code.
+Look for the W mark in the garden and talk to Hook in his cage.
+Find the tablet between the waterfall and the garden gate and bring it to him.
+Cook 1 Gourd-geous Casserole, 1 Taro Turtle Bread and 2 Mermaid Milkshakes, and bring them to Hook.
+As a merfolk, catch the Rare Mango Wrasse near his ship off the Coral Coast and bring it to him.
+Place the Jolly Roger and pay for it at the Scrooge McDuck sign.
+Welcome Hook, then talk to him.
+# The Pinky Promise|Wendy|No Pirates Allowed|Regal Coral Aquarium
+Find Wendy in the Grand Garden and talk to her.
+Interact with the axolotl fountains to repair them, then repair the Regal Coral Aquarium.
+Photograph a real axolotl, not a statue, and return to Wendy.
+Take the whirlpool off the Coral Coast beach to the Coral Depths.
+Burst bubbles there to collect 6 pieces of Wendy's picture, then return to her.
+Put the pieces in order at the table in Wendy's study.
+Find the place in the picture: a secret grotto on the Coral Coast. Take the whirlpool there.
+Finish Sunken Echo: The Pool Floatie, then return to Wendy.
+# Sunken Echo: The Pool Floatie|Milo|During The Pinky Promise|
+Take the whirlpool behind the waterfall on the Coral Coast and interact with the pool floatie.
+Solve the two puzzles. The note in front of each one gives its clue.
+Pick up the keepsake.
+# The Forgotten Throne Room|Wendy|The Pinky Promise|
+Meet Wendy at the gate in the Grand Garden, follow her and talk to Captain Hook.
+Salvage three keys from shipwrecks: south of Sharkfin Isle, east of Sweetwater Wharf, and southwest of the Forgotten Lagoon.
+Put each key in its lock at the throne room door in Saltwater Square and follow Wendy.
+Look at the floor of the throne room. It is a map. Talk to Wendy and interact with its center.
+Investigate the magical door and dive into the whirlpool.
+Finish Sunken Echo: The Seashell, then return to Wendy.
+# Sunken Echo: The Seashell|Milo|During The Forgotten Throne Room|
+Take the whirlpool in the throne room and interact with the seashell.
+Solve the two puzzles. The note in front of each one gives its clue.
+Pick up the keepsake.
+# Forging Friendships|Wendy|The Forgotten Throne Room|Unlocks Wendy; Wendy's house
+Meet Wendy in the Forgotten Lagoon and dive into the whirlpool in the overgrown grotto.
+Investigate the broken keepsake bottle, return to Wendy and follow her.
+Gather 5 Pomegranate, 4 Iridescent Seashells and 4 Mermaid Gourd.
+Craft the Narwhal Treat, bring it to Wendy and follow her across the bridge.
+In your ship's cabin, ask Wendy, Jack Sparrow, Milo, Megara and Hook what boldness means to them.
+Meet Wendy by the kiln in the Forge, put all the boldness items in it and pick up the new keepsake.
+Meet her by the statue of the Guardian of Boldness and place the 3 keepsakes on the altar.
+Talk to the Guardian.
+Place Wendy's house and pay for it at the Scrooge McDuck sign.
+Welcome Wendy, then talk to her.
+# You Have to Believe|Wendy|Forging Friendships. Starts by itself|Keepsake Ship
+Finish the Guardian of Boldness's riddles and return to her.
+Sail out and dock at Memento Island.
+Find the way up through the island's three levels.
+Talk to the last Guardian at the top and enter the whirlpool behind them.
+Finish Sunken Echo: The Most Valuable Treasure and return to the surface.
+Place the last Sunken Echo in front of the Guardian and talk to them.
+Talk to Wendy.
+# Sunken Echo: The Most Valuable Treasure|Milo|During You Have to Believe. Starts by itself|
+Take the whirlpool on Memento Island and interact with the mysterious box.
+Solve the three puzzles. The note in front of each one gives its clue.
+Pick up the final keepsake.
+# A Storm of Stories|The Lorekeeper|A Long-Awaited Invitation|Opens the Unwritten Realms
+Claim the Lorekeeper's message from your mailbox and talk to them in the Library of Lore.
+Find Merida, follow her to the bridge in the Bind and talk to her by the storm.
+Catch the 5 Shadowy Bird Snippets near the bridge, pick up the floating story page and talk to Merida.
+Find Flynn and go with him to the whirlwind in the south of Everafter.
+Catch the 5 Shadowy Frog Snippets, pick up the story page and talk to him.
+Find Hades and follow him to the whirlwind near Mount Olympus.
+Catch the 5 Shadowy Demon Snippets, which need several hits each. Pick up the story page and give it to him.
+Return to the Lorekeeper, choose to reorder stories, and unlock and complete Maleficent's Journey.
+Turn the three posts by the floor puzzle in the Library: the face to the east, the horns to the north, the scepter's base and orb to the south.
+Interact with the floating book above the puzzle.
+# A Hero of Ink and Paper|The Lorekeeper|The Missing Princess|Hero of the Vale Costume
+Talk to the Lorekeeper, then try to enter the tapestry behind the book.
+Pick up Aurora's notes in the secret room under the bridge in the Bind.
+Find the first fairy tale book in the ruins on the left near the trial gate at the Fallen Fortress.
+Find the second at the windmills on the west side of Mythopia, up the ramps. The well at Mount Olympus is close.
+Return both to the Lorekeeper.
+Get a piece of clothing from each of Merida, Flynn, Hades and Maleficent.
+Gather 4 each of Yellow, Blue, Olive Green and Beige Tale Cone Flowers, in the Bind.
+Fish up 10 Posidonia in Mythopia, outside the ripples.
+Catch 4 Blue Bird Snippets in the Bind, 4 Red Demon Snippets in the Statue's Shadow, and 4 Green Frog Snippets in the Wild Woods or Teapot Falls.
+Craft the Hero of the Vale Costume and talk to the Lorekeeper before you put it on.
+Wear it and step into the tapestry.
+# Chapter 3: A Very Satisfied Bear|Winnie the Pooh|Chapter 2: About Thought, Fog, and Light|
+Talk to Pooh when it starts to rain near the Thoughtful Spot.
+Wear the Yellow Rain Boots and follow Pooh through six puddles.
+Pick up the doorbell near his house after the sixth puddle.
+Water the lantern beside the house and put the doorbell on the front door.
+Go in and talk to Pooh.
+Find the Box of Colorful Crayons on the floor near the blue furniture and give it to him.
+# Chapter 5: The Big Red Monster|Eeyore|Chapter 4: A Tail Tale|
+Talk to Eeyore.
+Craft the Storybook Sword with 4 Hardwood, 2 Driftwood, 3 Rose & Cream Foxglove and 2 Honey Agate.
+Craft the Heroic Helmet with 10 Soft Limestone, 3 Driftwood, 10 Tree Resin and 8 Sweet Chestnut.
+Wear both, pick up the Fog Dust inside the fog and talk to Eeyore.
+Get 1 Juniper Berry in the Gloommeadow, 1 Golden Pattypan grown from seeds, 1 Plush Fish from a gold ripple, and 1 Truffle near the trees in Drowsybloom Acre.
+Cook the Fog-Busting Potion, put it in your watering can and water the lantern nearby.
+Meet Pooh near the Big Red Monster.
+Break the 6 branches that pin it down with your shovel.
+Return to Eeyore.
+# Chapter 7: A Voice Behind the Door|Piglet|Interlude 2: The Gloomy Hollow|
+Clear the honey swirls in front of Piglet's house, north of the bridge in Braveheart Grove, and knock.
+Ask Pooh and Eeyore for advice.
+Cook Rabbit's Garden Pie with Golden Pattypan, Parsnip, Pufflebud Pods, Carrot and any grain.
+Cook Blustery Day Soup with mushrooms, Truffle, Golden Honey and any dairy.
+Give both to Piglet.
+Craft Door Grease with 3 Truffle and 3 Acorn Snail, go in and talk to Piglet.
+Photograph the broom right behind the house.
+Water and photograph three lanterns: next to the wishing well, at the south end of the river, and across the wooden bridge in the east.
+Return to Piglet and talk him into coming out.
+Talk to Piglet, Eeyore and Pooh outside.
+# After the Storm|Moana|The Moana Realm opened in the Dream Castle|
+Explore the island and talk to Moana.
+Collect 8 wood around the island and dig up 3 silk.
+Bring everything to Moana.
 `;
