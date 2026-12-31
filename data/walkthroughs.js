@@ -2126,4 +2126,304 @@ Water the Mini Boutique in Daisy's House, pick it up and place the Boutique in t
 Go inside and talk to Daisy.
 Put one of your Touch of Magic creations on a mannequin or furniture pedestal, then talk to Daisy.
 Fill the Challenge Space with furniture that isn't Touch of Magic, and dress its mannequins. Talk to Daisy.
+# The Language of Flowers|Minnie Mouse|Minnie at friendship level 2, progress with Mickey and Merlin, the Forest of Valor, and Dazzle Beach|260 Friendship
+Talk to Minnie.
+Gather hydrangeas, bell flowers and star lilies.
+Fill the vase with them and talk to Minnie.
+Bring the arrangement to Mickey.
+Tell Minnie whether he liked the flowers.
+# Remembering Old Times|Minnie Mouse|Minnie at friendship level 7, the Glade of Trust, and the Sunlit Plateau|1,320 Friendship; Straw Sunhat with Orange Band; Blue Jean Overalls
+Gather 10 Stone, 10 Hardwood, 10 Iron Ingot and 10 Clay, then talk to Minnie.
+Craft a Rustic Clock Tower and place it in the Valley.
+Return to Minnie.
+# The Club Renewal|Minnie Mouse|Minnie at friendship level 10, Anna, Woody, the Glade of Trust, the Sunlit Plateau, and Frosted Heights|1,230 Friendship; Minnie's Dinner-Party Gown
+Find the old banner in the Glade of Trust, at the base of a tree to the left of the front of Mother Gothel's house.
+Talk to Minnie.
+Gather 20 Fabric and 10 Gold Nugget, and craft a Red Dye.
+Craft the Cheerful Chums Club Banner and place it in your house.
+Relaunch the club, then talk to Minnie.
+# Very Magical Minnie|Minnie Mouse|On the Trail of Minnie's Memory, and the Borrowed Spellbook from just outside the north-west corner of the Plaza|
+Ask Merlin about Minnie's problem.
+Talk to Moana, Anna and Elsa.
+Gather 6 Dream Shard and return to Merlin to finish the spell.
+Talk to Minnie.
+# Dreamlight Valley Economy 101|Scrooge McDuck|Progress with Goofy, and the pickaxe|110 Friendship
+Sell 7 gems at Goofy's Stall.
+Talk to Scrooge.
+Upgrade your house at the elevator inside it for 1,000 Star Coins.
+Talk to Scrooge.
+# The Haunting of Dreamlight Valley|Scrooge McDuck|You at level 5|500 Friendship
+Talk to Scrooge.
+Look for the specter in the Dream Castle. It is at the top of the stairs by the fountain.
+Talk to it. It is Vanellope.
+Take a picture of something outside the castle and share it.
+# Customers Know Best|Scrooge McDuck|Scrooge at friendship level 2, and Merlin|210 Friendship
+Buy blue furniture for Merlin's study.
+Bring it to Merlin.
+Return to Scrooge.
+# The Treasure Hunt|Scrooge McDuck|Scrooge at friendship level 8, Dazzle Beach, and the Glade of Trust|770 Friendship
+Talk to Scrooge and take the gold coin.
+Use your magic on the coin to turn it into a memory. It shows where to look.
+Dig the sparkling spot in the Glade of Trust, near the northern lake.
+Pick up the map piece from the floor in front of Merlin's desk, in his house.
+Dig the sparkling spot on Dazzle Beach, near the entrance to the Forest of Valor.
+Bring the pieces to Scrooge.
+# The Treasure Hunt Part 2|Scrooge McDuck|Scrooge at friendship level 10, the Forest of Valor, the Glade of Trust, Frosted Heights, and the Forgotten Lands|790 Friendship; 2,000 Star Coins; Scrooge McDuck's Spare Safe
+Take the map from Scrooge and bring it to Merlin.
+Use your magic on the treasure map pieces in your inventory and look at the memory they become.
+Ask Scrooge about the Lenses of Shadows.
+Put them on and find the treasure chest and the 2 parts of a broken key.
+Return to Scrooge.
+Gather 2 Gold Ingot and repair the key at a crafting station.
+Bring the key and the chest to Scrooge.
+# A Garden in the Desert|Scrooge McDuck|A Rift in Time|1,000 Friendship; 250 Mist; 3 Shiny Evergem
+Talk to Scrooge about Eternity Isle's economy.
+Unlock Goofy's Stall in the Wild Tangle and in the Glittering Dunes.
+Plant and harvest 6 Celery, 6 Broccoli and 6 Cabbage in the Glittering Dunes.
+Return to Scrooge.
+# Village Project: Gear Loose and Fancy Free|Scrooge McDuck|A Garden in the Desert|1,000 Friendship; 500 Mist; Ancient Core (Level 1)
+Talk to Scrooge.
+Upgrade your Royal Hourglass to level 1.
+Search with it for the parts of any Ancient Machine, and build the machine at a Timebending Table.
+Place it in the Glittering Dunes.
+Return to Scrooge.
+# Mannequin Madness|Scrooge McDuck|Leaving Wonderland. Starts when you enter Scrooge's Store|
+Clean up the 8 pieces of trash in the store and talk to Scrooge.
+Talk to Alice in the store.
+Interact with the strange mannequin, then the new one, then the other one again.
+Pick up the Pink and Purple Coupon and bring it to Scrooge.
+Order the Purple Cat Ears and the Cheshire Cat Slippers from Scrooge, and put them on.
+Talk to Alice.
+# Dreamlight Parks Fest: Dig It|Scrooge McDuck|Dreamlight Parks Fest: Decorate!|
+Hang out with Scrooge and mine 10 minerals of any kind.
+Show them to him.
+# A Space Ranger Recruit|Buzz Lightyear|Buzz at friendship level 2, Dazzle Beach, and the Forest of Valor|260 Friendship
+Gather 3 Glass, 10 Hardwood and 5 Iron Ingot.
+Craft a Space Ranger Ship, place it near Buzz's RV and return to Buzz.
+Talk to Scrooge.
+Craft Navy Blue Dye with 3 Blue Falling Penstemon, 10 Coal Ore, 15 Blueberry and 1 Empty Vial.
+Bring Scrooge the dye, 15 Fiber, 15 Softwood and 1 Topaz.
+Put on the Space Ranger Helmet and Wings, then report to Buzz.
+# A Space Ranger Reputation|Buzz Lightyear|Buzz at friendship level 4, Ursula, Maui, and progress with Donald|510 Friendship
+Listen to Buzz and Ursula, then talk to Buzz.
+In the Toy Story Realm, find 3 Buzz Lightyear playing cards in the books around Bonnie's room.
+Return to Buzz.
+Find 3 blank sheets of paper in the houses of Merlin, Donald and Mickey.
+Craft 3 Buzz Lightyear Leaflets and show them to Buzz.
+Bring one each to Donald, Maui and Ursula.
+Return to Buzz.
+# The Fragmented Past|Buzz Lightyear|Buzz at friendship level 6, and progress with Scar and Remy|1,320 Friendship
+Go to the river in the Forest of Valor with Buzz and dig up the clue along it.
+Talk to Buzz, then to Scar.
+Bring Scar a Fish Soup and a Tuna Burger.
+Search Scar's cave for proof of his friendship with Buzz, then talk to Buzz about Memory 15.
+Fish the next clue out of the river on the Sunlit Plateau.
+Look at the Old Fishing Rod in your inventory and talk to Buzz.
+Listen to Buzz and Scar, then return to Buzz.
+# The Definition of a Hero|Buzz Lightyear|Buzz at friendship level 10, Moana, Remy, and progress with Scrooge|
+Watch Buzz apologize to Ursula, then talk to him.
+Gather 3 Iron Ingot, 3 Fabric and 3 Blue Ink, and craft 3 Space Ranger Badges.
+Bring them to the villagers in your objectives, then talk to Buzz.
+Craft the items for the Star Command Academy's opening and place them around Buzz's RV. The game lists them.
+Return to Buzz and place the Space Ranger Buffet near his RV.
+Start the opening. The Space Ranger Uniform is optional.
+Return to Buzz.
+# Collect 'Em All: Little Green Men!|Buzz Lightyear||Space Ranger Supply Kit: 5 Iron Ingot, 5 Clay and 20 Hardwood
+Report to Buzz.
+Find 25 Alien Toys in the Valley's biomes. 9 appear at once: one in each biome and one extra.
+About 36 hours later 8 more appear, one in each biome. The last 8 follow about 36 hours after that.
+Bring the toys to Buzz.
+# Collect 'Em All: Strangers from the Outside!|Buzz Lightyear|Collect 'Em All: Little Green Men!|Space Ranger Supply Kit: 5 Fabric, 5 Fiber, 5 Glass and 2 Tinkering Parts
+Report to Buzz.
+Find 8 Alien Toys, one in each of these: Buzz's RV, Woody's Carousel, S.S. Daisy, Goofy's House, Mickey's House, the Dreamlight Library, Remy's House and Arendelle Castle.
+About 36 hours later, find 7 more in seven of the same eight houses.
+Bring all 15 to Buzz.
+# Collect 'Em All: Attic Mode|Buzz Lightyear|Collect 'Em All: Strangers from the Outside!, then a wait of about two days|Space Ranger Supply Kit with flowers
+Report to Buzz.
+Find 15 Alien Toys. 8 appear at once and 7 about 36 hours later.
+There is 1 in Chez Remy, and 2 in each of these: the Dream Castle, the secret room, the cursed cave, the Mystical Cave, the Vitalys Mines (check the Herbalist Room), the secret chamber in Frosted Heights and Scrooge's Store.
+Bring them to Buzz.
+# Training Games: The Space Ranger|Buzz Lightyear|During Mulan's Training Games|1,000 Friendship
+Talk to Buzz.
+Dig up Buzz's Flag on the Sunlit Plateau.
+Bring it to Buzz.
+# Failing Better|Woody|Progress with Remy, Dazzle Beach, and the Peaceful Meadow|260 Friendship
+Talk to Remy.
+Eat the two meals Woody made, then tell Remy how they tasted.
+Talk to Woody.
+Cook a Vegetarian Pizza and a Cheesecake, and bring them to Remy.
+Talk to Woody and follow him to Dazzle Beach.
+Gather 3 Wheat and 3 Cod, then talk to Woody.
+Bring them to Goofy.
+Meet Woody at the Carousel and clean up the 7 pieces of trash.
+Look at the memory in the Carousel, then return to Woody.
+# A Bit of a Fixer Upper|Woody|Woody at friendship level 4|530 Friendship
+Talk to Kristoff.
+Gather 12 Softwood, 5 Hardwood, 2 Fabric and 1 Iron Ingot.
+Craft a Carousel Repair Kit, give it to Woody and follow him to the Carousel.
+Talk to WALL-E.
+Find 3 Replacement Fuses and 2 Electrical Components in the WALL-E Realm.
+Craft a Fuse Box with them and 1 Glass, 5 Hardwood and 1 Iron Ingot.
+Give it to Woody, follow him to the Carousel and talk to him.
+Look at the damage inside and talk to Woody again.
+Pick up 10 Claw Machine Pieces, 3 Alien Toys and The Claw in the Carousel, and bring them to Woody.
+# Wanted: Aliens|Woody|Woody at friendship level 7, Buzz Lightyear, progress with Scar, Frosted Heights, and the Glade of Trust|1,280 Friendship
+Gather 10 Hardwood, 2 Iron Ingot and 12 Glass.
+Craft the new Claw Machine and bring it to Woody in the Carousel.
+Talk to Buzz.
+Find the 4 Alien Toys: under the sand on Dazzle Beach, frozen in ice near a waterfall, in the ground near the giant willow, and in Scar's cave.
+Give them to Woody.
+# The Illumination|Woody|Woody at friendship level 10, Ariel, Moana, and progress with Mother Gothel|1,790 Friendship
+Look at the toy chest in the Carousel, pick up the Old Ruler's lost diary page and talk to Woody.
+Get a childhood item from each villager in your objectives, and bring them to Woody.
+Gather the materials for the Blanket Fort and craft it. The game lists them.
+Place the fort when you are ready for the slumber party. Playful clothes are optional.
+# Fire Alarm|The Fairy Godmother|The Fairy Godmother at friendship level 2|260 Friendship; watering can upgrade that removes green fires
+Listen to the Fairy Godmother and Merlin, then talk to her.
+Gather 3 Tourmaline, 15 Snowballs, 5 Dream Shard, 5 Purple Impatiens and 1 Empty Vial.
+Craft an Icy Enchantment and use it from your inventory.
+Put out 5 green fires in the Forgotten Lands with your watering can, then talk to her.
+In the Forgotten Lands, place 3 seats, 4 outdoor lights and 25 paths.
+Talk to the Fairy Godmother, follow her and talk to her again.
+# A Lost Book|The Fairy Godmother|The Fairy Godmother at friendship level 4, Anna, and progress with Remy|530 Friendship
+Cook a Pumpkin Soup and bring it to Anna.
+Bring 100 sticks of any wood to Olaf.
+Bring 3 Amethyst to Ursula.
+Talk to the Fairy Godmother and find Merlin's book in her house.
+Talk to her, then put the book back on the left bookshelf in the Dreamlight Library.
+Return to the Fairy Godmother.
+# Bibbidi-Bobbidi-Oops|The Fairy Godmother|The Fairy Godmother at friendship level 7, WALL-E, and Minnie|1,320 Friendship
+Make a Peppermint Tea and bring it to Minnie.
+Photograph the object that looks out of place in Minnie's House, then return to the Fairy Godmother.
+Gather 2 Diamond, 3 Glass, 5 Dream Shard and 5 Crystal, and ask WALL-E for a lens. Bring everything to her.
+Use the Enchanted Lens from your inventory.
+Between 4 PM and midnight, photograph the broken object in Minnie's House.
+In the same hours, photograph the transformed objects: a brown coin-op game in Minnie's House, a yellow bear armchair outside Goofy's House, a brown spool seat in Chez Remy, green hot steam rocks on Dazzle Beach, and a brown shell couch and starfish pillow in Mother Gothel's house.
+Return to the Fairy Godmother.
+# A Magical Moment|The Fairy Godmother|The Fairy Godmother at friendship level 10|1,850 Friendship; Fairytale Gazebo; Fairytale Table; Pumpkin Carriage
+Talk to Merlin, then to Ursula.
+Cook 1 Mint Chocolate, craft 1 Basket and gather 3 White Impatiens.
+Craft a Care Package and bring it to the Fairy Godmother.
+Ask Merlin about the party.
+Gather 80 Dry Wood, 30 Glass, 10 Fabric and 9 Yellow Daisy, and craft 2 Fairytale Gazebos.
+Place a gazebo on Dazzle Beach and start the party. 3 pieces of elegant clothing are optional.
+Talk to the Fairy Godmother, follow her through the Forgotten Lands and talk to her at each stop.
+# The Pumpkin and the Princess|The Fairy Godmother|Miracles Take Time, and a Lost Shoe from the ground|Unlocks Cinderella
+Bring the Lost Shoe to the Fairy Godmother's House.
+Gather 5 Ginger, 5 Gooseberry, 1 Orange Nasturtium and 1 Diamond.
+Craft the Wish Enchantment and use it on your watering can.
+Meet the Fairy Godmother in her house to talk about the Small Spell Pumpkin.
+Plant the pumpkin, water it and wait about 15 minutes to harvest it. Tell her it vanished.
+Get the Spell Pumpkin back from Remy at Chez Remy and show it to her.
+Place Cinderella's House and pay for it at the Scrooge McDuck sign.
+Place the pumpkin near the Wishing Well in the Plaza, with 8 pieces of elegant white, yellow or blue furniture around it.
+Interact with the pumpkin to summon Cinderella and welcome her.
+Talk to the Fairy Godmother.
+# Healing House|Mirabel|Mirabel at friendship level 2, and progress with Scrooge|530 Friendship
+Go into the Mini-Casita and talk to Mirabel.
+Bring her 15 Softwood, 20 Stone, 2 Yellow Daisy, 3 Dandelion and 3 Green Rising Penstemon.
+In your own house, change the wallpaper and the floor, and add 5 pieces of furniture. Scrooge's Store sells some.
+Return to Mirabel, go into your house with her and talk to her.
+# A Taste of Home|Mirabel|Mirabel at friendship level 4, and progress with Remy|790 Friendship
+Bring the Plate of Buñuelos to Remy.
+Work out the recipe: Milk, Wheat, Eggs and Cheese.
+Bring fresh Buñuelos to Mirabel.
+Cook 3 more, and bring one each to Mickey, Scrooge and Goofy.
+Return to Mirabel.
+# Meddling Mirabel|Mirabel|Mirabel at friendship level 7|1,060 Friendship
+Ask Scrooge and Donald what happened, then return to Mirabel.
+Feed 2 raccoons.
+Dig up the Cash Register Key in the Forest of Valor, at the sparkling spot on the south-east side, beside the ramp from the beach.
+Bring it to Scrooge, then return to Mirabel.
+Craft a Seashell Frame with 8 Glass, 10 Softwood, 5 Clam and 5 Scallop.
+Cook a Fruit Pie, and bring both to Mirabel.
+Listen to her apologize to Scrooge, then talk to her.
+# A Festival of Friendship|Mirabel|Mirabel at friendship level 10, Moana, Elsa, and the Glade of Trust|1,320 Friendship; Emerald Dreamlore Skirt; Teal Dreamlore Ruana; Madrigal Table; 4 Yellow Floral Chair
+Look at the Torn Cloth and talk to Mirabel.
+Find the 4 pieces of the broken table on Dazzle Beach: the sparkling spot by the water in the north-east, near the Mystical Cave, beside the raft near Skull Rock, and the sparkling spot in the south-west.
+Tell Mirabel, then ask her friends for help. Bring the pieces to Anna and talk to Moana.
+Cook Buñuelos, a Large Seafood Platter and Chocolate Chip Cookies.
+Wait 24 hours of real time while the friends finish their work.
+Bring the meals to Anna, take the Madrigal Table and talk to Mirabel.
+Place the Festival of Friendship Table near the Mini-Casita and celebrate. A casual and cute outfit is optional.
+Talk to Mirabel.
+# A Letter for Antonio|Mirabel|The Lagoon in the Wild Tangle, unlocked for 10,000 Mist|1,000 Friendship; Coconut Cake or Banana Split
+Talk to Mirabel.
+Photograph her with the capybaras in the Wild Tangle, then talk to her.
+Feed a capybara its favorite food. The Critters list on this site has it.
+Talk to Mirabel.
+# Dreamlight Parks Fest: Critter Snaps|Mirabel|Dreamlight Parks Fest: Decorate More!|
+In the Plaza, photograph Mirabel with four squirrels: Classic, Red, Gray and Black.
+Show her the photos.
+# Book Hunt|Belle|Belle at friendship level 2, Remy, Mirabel, and Dazzle Beach|260 Friendship
+Talk to Goofy, Remy, Mirabel and Scrooge about the missing books.
+Get "Bear in Mind" from Goofy.
+Find "Crafty Creatures" in the Plaza.
+Fish "Extraordinary RATventures" out of the water at Dazzle Beach.
+Dig up "Coin Pool Theory" on Dazzle Beach.
+Bring all four to Belle and watch her talk to Merlin.
+Go to the Dreamlight Library and talk to Belle.
+Shelve "Crafty Creatures" under Wandless Arts and Crafts, "Coin Pool Theory" under Monetary Physics and Swim Strokes, and "Cursed Negotiations" under Magical Contract Law.
+# Breaking the Code|Belle|Belle at friendship level 4, and WALL-E|810 Friendship
+Find Maurice's 3 design pages in the Beauty and the Beast Realm: in the Beast's bedroom near the globe, beside the rose garden in the center, and in the back left corner of the library.
+Bring them to Belle.
+Gather 30 Softwood, 4 Tinkering Parts and 20 Glass, and get the motherboard from WALL-E.
+Craft the Translation Machine and give it to Belle.
+# The Best Mystery Solver in Dreamlight Valley|Belle|Belle at friendship level 7, progress with Mickey and Scrooge, and the Glade of Trust|1,320 Friendship
+Look at the page from the journal and talk to Belle.
+Fish in the Glade of Trust at the spot shown in Memory 22.
+Look at the Fishing Hat and return to Belle.
+Find the board in the secret room shown in the memory. Look at the board and the notes on it.
+Return to Belle.
+Order an Elegant Armchair from Scrooge, and ask the Beast for a Writing Desk.
+Bring both to Belle.
+Take a selfie with her in her office, then talk to her.
+# The Chronicles of the Ancients|Belle|Belle at friendship level 10|1,850 Friendship; Royal Gold Ballroom Suit; Royal Gold Ball Gown
+Look at Belle's journal in the Beast's Castle and the diary page that falls out. Return to Belle.
+Talk to Ariel. Take the raft on Dazzle Beach to her island and look at the chest behind the rocks. Return to Belle.
+Bring the Beast 4 Rope and 2 Iron Ingot.
+Return to the island, talk to the Beast and take the scroll from the chest. Look at it, then talk to Belle.
+Photograph the first symbol on Ariel's beach and return to Belle. Symbols are easier to see at night.
+In the Valley, photograph the others: under the icy peaks in Frosted Heights, near the watery ruins in the Glade of Trust and in the darkest part of the Forgotten Lands.
+Get the chest's contents from the Beast's Castle and talk to Belle.
+Bring the Chronicles of the Ancients to the Fairy Godmother, with 1 Sapphire, 10 Gold Ingot, 3 Vitalys Crystal and 5 Dream Shard.
+Bring the Chronicles to Belle, place them near the Dreamlight Library and return to her.
+# The Beast with No Bite|The Beast|The Beast at friendship level 2, Mirabel, progress with Remy and Scrooge, and Dazzle Beach|260 Friendship; Date-Night Exterior Table
+Photograph the Beast in the Dream Castle, in Chez Remy and anywhere outdoors in the Valley.
+Talk to him about the pictures.
+Ask Mickey and Mirabel for relationship advice, then return to the Beast.
+Order the Date-Night Exterior Table from Scrooge and talk to the Beast.
+Cook 2 Vegetable Soup, 2 Seafood Pasta and 2 Gray Stuff.
+Wait for a clear night, after sunset, and bring the food to the Beast.
+Set up the table.
+# Be Our Friend|The Beast|The Beast at friendship level 4, WALL-E, and Kristoff|810 Friendship
+Take 3 books from Merlin's library and bring them to Belle.
+Ask the villagers in your objectives about meeting the Beast, then return to him and hang out with him.
+For Mirabel: show the Beast how to craft what she needs, talk to him, take him to her and check on him.
+For WALL-E: plant and harvest 10 crops with the Beast, talk to him, take him to WALL-E and check on him.
+Ask Kristoff about his fishing contest, then talk to the Beast.
+For the contest, catch 2 saltwater fish, 2 freshwater fish, 1 fish of 3 pounds or more, 1 Herring and 1 Bream.
+Meet the Beast and Kristoff again, then return to the Beast.
+# The Crown or the Claw|The Beast|The Beast at friendship level 7, Mother Gothel, the Sunlit Plateau, and the Glade of Trust|1,320 Friendship
+Follow the Beast to Mother Gothel, then talk to him.
+Let him cool off. Hear Mother Gothel's side of the story, then ask him how he is.
+Pick up 5 pieces of broken furniture in the Beast's Castle.
+Gather 12 Hardwood, 20 Softwood, 10 Dry Wood and 5 Fabric, and repair the furniture at a crafting station.
+Give the repaired couch and low table to the Beast in his castle.
+Talk to Merlin.
+Craft the Mirror of True Seeing with 1 Gold Ingot, 3 Purified Night Shard, 5 Glass and 5 Dream Shard.
+Place it by the entrance to the giant willow tree and talk to Mother Gothel.
+Return to the Beast.
+# A Gift in Crimson|The Beast|The Beast at friendship level 10, and the Forgotten Lands|1,850 Friendship; The Beast's Royal Blue Brocade Suit; Beast's Greenhouse
+Gather 20 Glass, 10 Dry Wood, 5 Gold Ingot, 5 Crystal and 30 Soil.
+Craft the Greenhouse, place it in the Valley and return to the Beast.
+In the Beauty and the Beast Realm, water the 12 dry rose bushes in the Beast's old garden and pick 12 healthy roses.
+Bring them to the Beast.
+Bring roses to WALL-E, Mirabel and Mother Gothel, then talk to the Beast.
+Watch him give his best rose to Belle, then talk to him.
+# Belle's Enchanted Day|The Beast|A Mysterious Page from the ground in the Bind|1,000 Friendship; 500 Storybook Magic; 10 Petrified Wood; 4 Moss; 10 Pine Cone; 4 Common Club Rush; 4 Teal Eternal Poppies
+Find the loose pages scattered around the Bind.
+Talk to the Beast about them.
+Find the rest of the book, starting with the shelves in the Library of Lore.
+Bring the mended book to the Beast.
 `;
