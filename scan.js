@@ -232,9 +232,10 @@
     let slots = [], problems = [], missing = 0, busy = false;
     main.innerHTML = `<a class="back" href="#/collect/${list.id}">${esc(list.title)}</a><h1>Scan ${esc(list.title)} from a photo</h1>
       <p class="lead">Take a picture of this category in the game's Collection menu, and the slots you've collected get ticked here.</p>
-      <ul class="prose"><li>Open ${esc(list.title)} in the game${list.groups.length > 1 ? " and open a group, so you see its slots" : ""}.</li><li>Hold still and get the whole screen in view. The names under the slots must be sharp.</li><li>Scroll and take another picture for the rest. A slot counts when its name and part of its picture show.</li></ul>
-      <p class="buttons"><label class="button shoot">Take a photo<input type="file" id="shoot" accept="image/*" capture="environment"></label> <label class="button">Choose photos<input type="file" id="pick" accept="image/*" multiple></label></p>
+      <ul class="prose"><li>Open ${esc(list.title)} in the game${list.groups.length > 1 ? " and open a group, so you see its slots" : ""}.</li><li>Hold still and get the whole screen in view. The names under the slots must be sharp.</li><li>Scroll and take another picture for the rest, as many as you need in a row. A slot counts when its name and part of its picture show.</li></ul>
+      <p class="buttons"><button type="button" class="shoot" id="camera">Take photos</button><label class="button shoot" id="phone" hidden>Take a photo<input type="file" id="shoot" accept="image/*" capture="environment"></label> <label class="button">Choose photos<input type="file" id="pick" accept="image/*" multiple></label></p>
       <p class="note">Photos are read on this device and never uploaded. The first scan downloads about 6 MB.</p>
+      <dialog id="cam" aria-label="Camera"><video autoplay playsinline muted></video><p id="shots" role="status"></p><div class="camera"><img id="lastshot" alt="" hidden><button type="button" id="snap"><span class="sr">Take photo</span></button><button type="button" id="camdone">Done</button></div></dialog>
       <p id="scanning" role="status"></p><div id="slots"></div>`;
     const status = main.querySelector("#scanning"), out = main.querySelector("#slots"), here = () => status.isConnected;
 
@@ -257,7 +258,7 @@
     function draw() {
       const fresh = slots.map((s, k) => [s, k]).filter(([s]) => !(s.sure && app.isDone(byId.get(s.id)))), known = slots.length - fresh.length;
       const sure = fresh.filter(([s]) => s.sure), unsure = fresh.filter(([s]) => !s.sure);
-      const facts = [known && `${known} already ticked`, missing && `${missing} faded slot${missing === 1 ? "" : "s"} left as ${missing === 1 ? "it is" : "they are"}`].filter(Boolean);
+      const facts = [known && `${known} already ticked`, missing && "Faded slots are left as they are"].filter(Boolean);
       out.innerHTML = `${problems.map(p => `<p class="empty">${esc(p)}</p>`).join("")}${slots.length || missing ? `<h2>Check what we found</h2>${facts.length ? `<p class="note">${facts.join(". ")}.</p>` : ""}` : ""}
         ${sure.length ? `<ul class="rows slots">${sure.map(([s, k]) => `<li><label><input type="checkbox" data-k="${k}"${s.on ? " checked" : ""}><img src="${s.url}" alt=""><span><b>${esc(byId.get(s.id).name)}</b></span></label></li>`).join("")}</ul>` : ""}
         ${unsure.length ? `<h3>Not sure about ${unsure.length === 1 ? "this one" : "these " + unsure.length}</h3><p class="note">Compare the picture with our guess. Tick it if it's right, or type the right name.</p>
@@ -280,36 +281,94 @@
       }
     };
 
-    async function scan(files) {
-      if (busy || !files.length) return;
-      busy = true; problems = []; missing = 0; label();
-      main.querySelectorAll(".button input").forEach(i => { i.disabled = true; });
-      for (const [n, file] of files.entries()) {
-        const which = files.length > 1 ? `photo ${n + 1} of ${files.length}` : "your photo";
-        status.textContent = `Reading ${which}. The first one takes longer.`;
+    // Photos wait in line, so more can be taken while earlier ones are read. The review appears once all are read and the camera is closed.
+    const line = [], cam = main.querySelector("#cam");
+    let added = 0, unshown = false;
+    function show() {
+      if (busy || cam.open || !unshown || !here()) return;
+      unshown = false; status.textContent = "";
+      draw();
+      out.scrollIntoView({ block: "start" });
+    }
+    function scan(files) {
+      if (!files.length) return;
+      if (!busy && !unshown) { problems = []; missing = 0; added = 0; }
+      line.push(...files); added += files.length; unshown = true;
+      if (!busy) work();
+    }
+    async function work() {
+      busy = true; label();
+      while (line.length && here()) {
+        const file = line.shift(), nth = added - line.length;
+        const which = () => added > 1 ? `photo ${nth} of ${added}` : "your photo", where = () => added > 1 ? "photo " + nth : "that photo";
+        status.textContent = `Reading ${which()}. The first one takes longer.`;
         let image;
-        try { image = await createImageBitmap(file); } catch (e) { problems.push(`We couldn't open ${file.name}. Try a JPG or PNG.`); continue; }
+        try { image = await createImageBitmap(file); } catch (e) { problems.push(`We couldn't open ${file.name || where()}. Try a JPG or PNG.`); continue; }
         try {
-          const all = await readPhoto(image, items, (i, of) => { if (here()) status.textContent = `Reading ${which}: slot ${i} of ${of}`; });
+          const all = await readPhoto(image, items, (i, of) => { if (here()) status.textContent = `Reading ${which()}: slot ${i} of ${of}`; });
           const got = all.filter(s => s.collected), legible = got.some(s => s.matches.length && s.matches[0].off < 0.45);
-          if (!all.length || (got.length && !legible)) problems.push(`We couldn't read any ${list.title} slots in ${files.length > 1 ? "photo " + (n + 1) : "that photo"}. Check that the slots and their names are in view and sharp, and that the game shows ${list.title}.`);
+          if (!all.length || (got.length && !legible)) problems.push(`We couldn't read any ${list.title} slots in ${where()}. Check that the slots and their names are in view and sharp, and that the game shows ${list.title}.`);
           else {
             missing += all.length - got.length;
             // Keep a small picture of each slot instead of the big one.
             slots = tidy(slots.concat(got.map(s => { const c = canvas(120, 120 * s.crop.height / s.crop.width); pen(c).drawImage(s.crop, 0, 0, c.width, c.height); return { photo: file, sure: s.sure, matches: s.matches, url: c.toDataURL("image/jpeg", 0.8) }; })));
           }
-        } catch (e) { problems.push("The text reader didn't load. Check your connection and try again."); image.close(); break; }
+        } catch (e) { problems.push("The text reader didn't load. Check your connection and try again."); line.length = 0; }
         image.close();
-        if (!here()) return;
       }
       busy = false;
-      if (!here()) return;
-      status.textContent = "";
-      main.querySelectorAll(".button input").forEach(i => { i.disabled = false; i.value = ""; });
-      draw();
-      out.scrollIntoView({ block: "start" });
+      show();
     }
-    main.querySelectorAll("#shoot,#pick").forEach(i => { i.onchange = e => { e.stopPropagation(); scan([...e.target.files]); }; });
+    main.querySelectorAll("#shoot,#pick").forEach(i => { i.onchange = e => { e.stopPropagation(); scan([...e.target.files]); e.target.value = ""; }; });
+
+    // ---- The camera, which stays open between photos ----
+    const video = cam.querySelector("video"), shots = cam.querySelector("#shots"), snap = cam.querySelector("#snap"), last = cam.querySelector("#lastshot");
+    let stream, taken = 0;
+    const stop = () => { if (stream) stream.getTracks().forEach(t => t.stop()); stream = null; video.srcObject = null; };
+    const leave = () => { stop(); window.removeEventListener("hashchange", leave); };
+    cam.onclose = () => { leave(); show(); };
+    cam.querySelector("#camdone").onclick = () => cam.close();
+    main.querySelector("#camera").onclick = async e => {
+      const button = e.currentTarget;
+      button.disabled = true;
+      try {
+        const got = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: "environment" }, width: { ideal: 3840 }, height: { ideal: 2160 } } });
+        if (!here()) { got.getTracks().forEach(t => t.stop()); return; }
+        stream = got; taken = 0; last.hidden = true; snap.disabled = false;
+        shots.textContent = "Fill the view with the game's screen";
+        video.srcObject = got;
+        got.getVideoTracks()[0].onended = () => { if (stream === got) cam.close(); };
+        window.addEventListener("hashchange", leave);
+        cam.showModal(); snap.focus();
+      } catch (err) {
+        // No permission or no camera here: the phone's own camera app still works, one photo at a time.
+        button.hidden = true; main.querySelector("#phone").hidden = false;
+        status.textContent = "We couldn't open the camera here. Take a photo now opens your phone's camera app instead, and you can keep adding photos while we read.";
+      }
+      button.disabled = false;
+    };
+    // The full-size still where the browser offers it, otherwise the current picture from the video.
+    async function still() {
+      const track = stream.getVideoTracks()[0];
+      if (window.ImageCapture) try { return await Promise.race([new ImageCapture(track).takePhoto(), new Promise((ok, no) => setTimeout(no, 4000))]); } catch (e) { /* use the video */ }
+      const c = canvas(video.videoWidth, video.videoHeight);
+      c.getContext("2d").drawImage(video, 0, 0);
+      return new Promise((ok, no) => c.toBlob(b => b ? ok(b) : no(new Error("empty")), "image/jpeg", 0.95));
+    }
+    snap.onclick = async () => {
+      if (!video.videoWidth || snap.disabled) return;
+      snap.disabled = true; shots.textContent = "Hold still";
+      try {
+        const photo = await still();
+        if (!here()) return;
+        taken++;
+        if (last.src) URL.revokeObjectURL(last.src);
+        last.src = URL.createObjectURL(photo); last.hidden = false;
+        shots.textContent = `${taken} photo${taken === 1 ? "" : "s"} taken. Scroll the game and take the next, or tap Done.`;
+        scan([photo]);
+      } catch (e) { shots.textContent = "That photo didn't work. Try again."; }
+      snap.disabled = false;
+    };
   };
   Object.assign(DC.scan, { findSlots, readPhoto });
 })();
