@@ -291,7 +291,10 @@ const parts = part.split(/ and | or /).map(tidy), list = finds.has(slug(part)) |
       }
     }
     // Things that recipes ask for but that no list has.
-    for (const [title, list] of DC.materials(meals.concat(crafting)).groups.map(g => [g[0], g[1].map(x => x.name)])) if (title === "Other") list.forEach(n => entry(n, / Seed$/.test(n) ? "Seed" : "Material"));
+    for (const [title, list] of DC.materials(meals.concat(crafting)).groups.map(g => [g[0], g[1].map(x => x.name)])) if (title === "Other") list.forEach(n => {
+      const f = entry(n, / Seed$/.test(n) ? "Seed" : "Material");
+      if (DC.extraWhere[n] && !f.ways.length) { const [how, text] = extra(n); way(f, how, text); }
+    });
     for (const f of finds.values()) {
       if (!f.ways.length && f.items.some(i => i.detail === "Quest reward")) way(f, "Quest reward", "We don't know which quest yet.", { sure: false });
       const crop = / Seed$/.test(f.name) && (finds.get(slug(f.name.replace(/ Seed$/, ""))) || finds.get(slug(f.name.replace(/ Seed$/, "s"))));
