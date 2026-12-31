@@ -1265,4 +1265,223 @@ Talk to Piglet, Eeyore and Pooh outside.
 Explore the island and talk to Moana.
 Collect 8 wood around the island and dig up 3 silk.
 Bring everything to Moana.
+# Solve the Puzzle|Tigger|During Fun! Fun! Fun!|Prize tickets
+Go to the far north end of Pixie Flats. Take the left side of the stalls, pass under the horseshoe arch in the corner and climb the ramp.
+Gather 8 Hardwood, 2 Honeycomb Stone and 10 Clay for the puzzle.
+Take the broken tile from behind the puzzle's fence.
+Flip the tiles with your shovel until they show Tigger's face on a blue background. Do the eight outer tiles first and the center one last.
+Claim your tickets at the prize stand.
+# Guts & Glory|Hades|A Land of Myths and Legends, and the Elysian Fields trial opened|Unlocks Hades
+Go down the spiral stairs in the trial and talk to Hades.
+Push the cart of vases, follow Hades to the right and hit the wheel with the Royal Net to move the bridge.
+Cross to the bridge with a lever. Break the rocks in front of the next wheel and hit it to open the gates.
+Push the cart again and go through the second gate to Hades.
+Use your fishing rod on the sandy vortex to pull up the bridge.
+Hit the wheel once to turn the bridge to the rocks and a chest, and again to reach the platform.
+Climb the stairs, pull both bridge levers and hit the upright wheel, so the second bridge is out of the way.
+Push the cart to deliver the vases.
+Interact with the source of the corruption.
+Place Hades's house and pay for it at the Scrooge McDuck sign.
+Talk to Hades.
+# A New Enchantment|Merlin|Merlin at friendship level 2|180 Friendship
+Bring Merlin 10 Dream Shard. You get them by digging, clearing Night Thorns and feeding critters.
+Craft a Dreamlight at a crafting station and return to him.
+Bring him 4 Dandelion, 4 White Daisy, 6 Apple and 6 Banana.
+Follow him to the mushrooms in the Peaceful Meadow, near the entrance to the Glade of Trust, and talk to him.
+Water the mushroom patch there, then talk to Merlin.
+# A Lesson in Frustration|Merlin|Merlin at friendship level 4, and Dazzle Beach open|
+Ask Merlin what is wrong and when he last ate.
+Cook any meal with 2 stars or more, such as a Fish Sandwich or Vegetable Soup.
+Bring it to him.
+# Crystal Mystery|Merlin|Merlin at friendship level 6, and the Forest of Valor|540 Friendship
+Explore the Forest of Valor with Merlin.
+Find the mysterious shard on the south edge of the forest, near the Dark Grove portal, and bring it to him.
+Bring him 5 Night Shard. You get them by digging and clearing Night Thorns.
+Craft a Purified Night Shard with 5 Night Shard and 1 Dream Shard, and show it to him.
+Give a Purified Night Shard to any villager as a gift.
+# A Dark Experiment|Merlin|Merlin at friendship level 8, and the Glade of Trust|720 Friendship; watering can upgrade that removes small mushroom patches
+Forage 10 Mushroom in the Glade of Trust.
+Mine 5 Emerald in the Forest of Valor or the Glade of Trust.
+Craft 3 Purified Night Shard.
+Give everything to Merlin.
+Water 3 small mushroom patches to remove them. Most are in the Peaceful Meadow and the Glade of Trust.
+Return to Merlin.
+# The Final Trial|Merlin|Merlin at friendship level 10, and WALL-E|900 Friendship; watering can upgrade that removes large mushroom patches; Merlin's Marvelous Wizard Hat
+Craft 5 Purified Night Shard. That takes 25 Night Shard and 5 Dream Shard.
+Give them to WALL-E to crush, then talk to Merlin.
+Collect Falling Water from the waterfall in the Glade of Trust.
+Plant and water the Ice Tear Seed Merlin gives you, and harvest the Ice Heart.
+Gather 15 Mushroom.
+Craft the Royal Watering Can Upgrading Ointment and give it to Merlin.
+Remove a large mushroom patch with the watering can, then talk to Merlin.
+# The Golden Doorknob|Merlin|A Golden Doorknob, on the ground in the east of the Peaceful Meadow|500 Friendship; unlocks Mirabel
+Bring the doorknob to Merlin and ask about it.
+Have 2 daily discussions with different villagers.
+Give favorite gifts to 2 different villagers.
+Take pictures with 3 different villagers, then return to Merlin.
+Bring him 500 Dreamlight.
+Place the Mini-Casita in the Valley.
+Talk to Mirabel and welcome her.
+# Secrets & Schemes|Merlin|Merlin's Notes, just south of the small northern pool in the Glade of Trust|10 Friendship; 200 Dreamlight
+Bring the notes to Merlin.
+Wait until the next day.
+Listen to Ursula and Mother Gothel in the Glade of Trust.
+Confront Ursula, then tell Merlin.
+# Something Comes A'Knocking|Merlin|Miracles Take Time, and a Matryoshka Doll from the ground|500 Friendship; unlocks Jack Skellington
+Collect the 4 Matryoshka Dolls that appear around the Valley: Big, Medium, Small and Tiny.
+Place each one in Jack Skellington's tree.
+Talk to Jack.
+Place his house and pay for it at the Scrooge McDuck sign, then talk to him.
+# Village Project: Timeless Treasures|Merlin|Near the end of The Sands in the Hourglass. Starts by itself|1,000 Friendship; 500 Mist; Timebending Table
+Talk to Merlin about the Hourglass.
+Place the Timebending Table anywhere on Eternity Isle.
+Use the Hourglass to find materials and craft any furniture at the table.
+Return to Merlin.
+# Village Project: Timeless Trash|Merlin|Village Project: Timeless Treasures|1,000 Friendship; 1,000 Mist
+Talk to Merlin about the junk on Eternity Isle.
+At the Timebending Table, craft and use three potions: Small Rubble Shovel, Small Glass Stalagmite Pickaxe and Small Evil Plant Watering Can.
+Return to Merlin.
+# Village Project: Timeless Tools|Merlin|Village Project: Timeless Trash, and the Hourglass upgraded|1,000 Friendship; 2,000 Mist
+Talk to Merlin about the Hourglass's new power.
+At the Timebending Table, craft and use five potions: Large Swirling Sands Hourglass, Large Copper Rocks Pickaxe, Large Rubble Shovel, Large Glass Stalagmite Pickaxe and Large Evil Plant Watering Can.
+Return to Merlin.
+# A Creepy Crawly Mystery|Merlin|Pumbaa at friendship level 10, Timon at level 9, Down to Earth, and The Timon Talk. Starts when you pick up a Night Mite|
+Bring the Night Mites to Merlin.
+Ask Pumbaa and Timon to help catch them.
+Meet everyone in Merlin's library and talk to him.
+Make a plan with Pumbaa, then with Timon.
+# The Infestation Finale|Merlin|The Infestation Part 3|
+Meet Merlin in his library with 32 Night Mites, 14 Mega Night Mites and the Night Mite Queen in your inventory.
+Give him the queen.
+Place the Neutralized Night Mite Buffet anywhere in the Valley.
+Celebrate with everyone.
+# A Tangled Web|Merlin|Any one of A Raccoon's Return, A Real Godly Mess or Stitching Memories|
+Talk to Merlin about the clue.
+Find the new door in the Dream Castle, left of the entrance, and photograph it.
+Return to Merlin.
+# The Magic of Friendship!|Merlin||
+Talk to Merlin.
+Ask a villager at level 7 or higher to collect an item for you, and get it from them the next day.
+Ask Merlin what is next.
+Reach friendship level 10 with any villager.
+Fill the Best Friend Glow bar with a level 10 villager by giving a favorite gift or having a daily discussion, then spend time with them while it glows.
+Talk to Merlin in the Valley.
+# It's Good to Be Home!|WALL-E||90 Friendship
+Talk to Goofy to introduce WALL-E and watch them talk.
+Talk to WALL-E.
+Feed one animal a food it likes.
+Pick 3 kinds of flower with WALL-E, then talk to him.
+# Village Project: The Garden|WALL-E|WALL-E at friendship level 2, and Dazzle Beach open|180 Friendship; WALL-E's Garden
+Follow WALL-E and talk to him.
+Gather 5 Sugarcane Seed and 5 Wheat Seed for the garden.
+# The Compressed Garbage Incident|WALL-E|WALL-E at friendship level 4|350 Friendship
+Follow WALL-E and talk to him.
+Remove the cubes of compressed garbage he left around the Valley. One hides a strange machine.
+Bring the machine to WALL-E.
+# The Broken Memory|WALL-E|WALL-E at friendship level 6, the Forest of Valor open, and WALL-E's memory found|530 Friendship
+Talk to WALL-E.
+Search his house for an Electronic Component, bring it to him, follow him and talk again.
+Find another one in the WALL-E Realm and bring it to him.
+Craft 12 Tinkering Parts, then repair the F02937 M3 N07 machine.
+Bring it to WALL-E.
+# A Friendly Exchange|WALL-E|WALL-E at friendship level 8, Ariel, and WALL-E's memory found|720 Friendship
+Talk to WALL-E, ask Ariel about the memory, then talk to WALL-E again.
+Find the bowling pin, the light bulb and the toy train Ariel mentions, and bring them to WALL-E.
+Watch WALL-E and Ariel exchange gifts, then talk to WALL-E.
+# The Astronomy Club|WALL-E|WALL-E at friendship level 10, Prince Eric, Buzz Lightyear, Frosted Heights, and Memory 7|810 Friendship; WALL-E Companion Pack
+Talk to WALL-E, listen to him invite Merlin, and talk to him again.
+Gather 9 Black Passion Lily and 12 Softwood.
+Craft 3 Ink Vial, 3 Paper, then 3 Astronomy Club Invitations. Bring them to WALL-E.
+Craft 6 Tinkering Parts and gather 4 Iron Ingot, 2 Gold Ingot and 5 Glass.
+Craft the new telescope and tell WALL-E.
+Place it where you like and join the Astronomy Club.
+Talk to WALL-E.
+# Goodness Level Check|Stitch|Stitch at friendship level 2, and a Vandalized Sign from the Peaceful Meadow|
+Show the sign with the strange drawing to Donald, then talk to Stitch.
+Gather 15 Hardwood, 15 Softwood and the 3 Vandalized Signs near the entrances to the Meadow.
+Give Stitch 5 Hardwood, 5 Softwood and a sign.
+Craft 2 Donald Signs and show them to Stitch.
+Place all 3 signs, with the one Stitch made, in the Peaceful Meadow.
+Talk to Stitch, listen to him apologize to Donald, and talk to him again.
+# Very Sleepy Stitch|Stitch|Stitch at friendship level 4, Remy, the Glade of Trust, and the Coffee Cup beside WALL-E's Garden|530 Friendship; Coffee Beans
+Bring the Coffee Cup to WALL-E, then talk to Stitch.
+Bring the dried-out coffee sapling to WALL-E.
+Gather 25 Pebbles, 25 Clay and a sack, then talk to WALL-E.
+Craft the Coffee Sapling, plant it in the Glade of Trust and look after it.
+Pick the Coffee Beans and return to Stitch.
+Bring 3 Coffee Bean to Remy.
+Make Coffee at a cooking station and bring it to Stitch.
+# Stitch's Hobby|Stitch|Stitch at friendship level 7, Ariel, and the Sunlit Plateau|
+Gather the broken television, 9 Tinkering Parts, 3 Gold Ingot and 3 Glass.
+Repair the television and bring it to Stitch in his house.
+Wear a sporty top, sporty pants and sporty shoes, then talk to him.
+Meet him in the Mystical Cave on Dazzle Beach and follow him to the bottom.
+Meet him in Ursula's house and talk to Ursula.
+Leave with Stitch and talk to him.
+Listen to Ariel and Stitch, then talk to Stitch.
+# Making Music|Stitch|Stitch at friendship level 10, and one day after Stitch's Hobby|1,850 Friendship; Stitch's Little Red Ship
+Ask Scrooge for musical equipment.
+Gather 20 Hardwood, 10 Glass, 10 Fabric and 9 Tinkering Parts.
+Craft the photo backdrop and bring it to Scrooge. Talk to Stitch.
+Bring Stitch to the third floor of the Dream Castle and take 3 pictures of him against the backdrop.
+Talk to Scrooge, then wait until the next day.
+Talk to Stitch, then to Scrooge.
+Place the sound equipment on Dazzle Beach and join the party.
+Talk to Stitch.
+# Stitching Memories|Stitch|Stitch unlocked, and his letter about the portal read|Unlocks Lilo
+Talk to the mysterious portal in Stitch's house, then to Merlin.
+Cook Lilo and Stitch's Pizza with Wheat, Tomato, Cheese, Stitch's Best-Ever Pineapple and any fruit. Bring it to Stitch.
+Run or glide along Dazzle Beach to the cursed cave, the west beach, Skull Rock island, the stairs and bridge, and the south tip.
+Talk to Stitch.
+Craft Scrump and bring it to the portal.
+Talk to Lilo, explore the memory she shares and talk about it.
+Welcome Lilo, greet the other villagers with her, then talk to Stitch.
+# Faith, Trust, and Pixel Dust|Vanellope|The Haunting of Dreamlight Valley|Unlocks Vanellope
+Submit a DreamSnaps photo that meets the week's required tag.
+Talk to Vanellope in the Dream Castle.
+Place her house and pay for it at the Scrooge McDuck sign.
+Welcome Vanellope.
+# Extreme Biome Makeover|Vanellope|Vanellope at friendship level 2, WALL-E, and Dazzle Beach open|180 Friendship
+Plant 10 Candy Cane Seeds, water them, and harvest them after a minute. Bring the sprouts to Vanellope.
+Decorate near her house with 50 Deluxe Sugar Cookie Pavement, 5 Candy Cane Trees and 5 Giant Lollipops, then talk to her.
+Cook 1 Sugar Kart Tail, 1 Sugar Kart Seat and 4 Sugar Kart Wheels, and bring them to her.
+Take 3 Electronic Chips and 2 Spare Batteries from WALL-E's house.
+Get Super Sticky Frosting from Remy.
+Bring everything to Vanellope.
+# Press Start|Vanellope|Vanellope at friendship level 4, Nala, and Mirabel|360 Friendship
+Mine 3 gems, catch 5 fish, plant 30 crops and harvest 30 crops or fruit.
+Talk to Vanellope, then go into Scrooge's Store while she hides.
+Follow the candy trail in the Vitalys Mines on the Sunlit Plateau to find her. Nala, Mickey and Mirabel give hints.
+Talk to her, race her to the mine's exit and talk again.
+Catch 3 fish within 3 minutes of leaving the mine.
+Return to Vanellope.
+# Boss Up|Vanellope|Vanellope at friendship level 7, and Frosted Heights open|1,760 Friendship
+Prepare the potions Vanellope asks for. The wiki doesn't list them.
+Face Ursula in the first boss fight.
+Find the Pixel Sword in the Forest of Valor.
+Make a scent trap for Scar and enter his cave.
+Follow the objectives in the game to the end. The wiki's list for this quest is incomplete.
+# Questination Unknown|Vanellope|Vanellope at friendship level 10, Buzz Lightyear, Olaf, and Stitch|1,260 Friendship; Vanellope's Adventure Chest; Sugar Rush Racer
+Talk to Vanellope in her house.
+Dress in an elegant and futuristic costume, then return to her.
+Go to Chez Remy and duel Anna, the wizard. Return to Vanellope.
+Find Olaf at the bottom of the Mystical Cave on Dazzle Beach. Return to Vanellope.
+Equip the Pixel Sword & Shield, make 3 Raspberry Boba Tea, and find Chockany's Monster Bestiary in Arendelle Castle.
+Enter the Vitalys Mines and confront Stitch, the Mastermind.
+Break the doors, defeat the monsters and slay the dragon.
+Talk to Princess Lightyear and leave the mines.
+Meet Vanellope in her house and give her the keys.
+Open the secret chest from your inventory, then talk to her.
+# A Holiday Treat for Vanellope|Jack Skellington|Jack at friendship level 7, and The Holiday Poll|875 Friendship
+Ask Remy for advice.
+Cook 1 Candy Skull with 1 Dreamlight Fruit, 1 Vanilla and 2 Sugarcane.
+Bring it to Jack.
+# Valley Visits!|Vanellope|Faith, Trust, and Pixel Dust, then a wait of 15 minutes|Valley Visit Station, for multiplayer
+Talk to Vanellope.
+Place the Valley Visit Station outside.
+Talk to the station to open a connection.
+# Vanellope: The Next Level|Vanellope|During Ask Daisy|1,000 Friendship
+Gather 10 Fabric, 3 Gold Ingot and 10 Red Bromeliad, and bring them to Minnie.
+Bring the Dress to Impress to Vanellope.
+Return to Daisy.
 `;
