@@ -46,7 +46,7 @@
   // A tickable row whose steps stay closed until opened, so nothing is spoiled.
   // Turns the name of another quest inside a step into a link to that quest's own page.
   const questUrl = q => "#/quest/" + encodeURIComponent(q.id);
-  const places = new Set(["Teapot Falls", "Mount Olympus"]); // also names of places, so linked only when a step says to finish them
+  const places = new Set(["Teapot Falls", "Mount Olympus", "Meatballs"]); // also names of places or dishes, so linked only when a step says to finish them
   const linkable = DC.questLists.flatMap(l => l.items).concat(DC.events.flatMap(e => e.items.filter(i => i.walk.who))).sort((a, b) => b.name.length - a.name.length);
   function withLinks(text, self, isStep) {
     const held = [];
@@ -100,7 +100,19 @@
     };
     document.getElementById("q").oninput = e => { filters.text = e.target.value; draw(); };
     document.getElementById("missing").onchange = e => { filters.missing = e.target.checked; draw(); };
-    main.ondone = () => { document.getElementById("total").innerHTML = bar(count(items)); };
+    const total = () => { document.getElementById("total").innerHTML = bar(count(items)); };
+    main.ondone = (id, on) => {
+      total();
+      if (!on || !filters.missing) return;
+      // Take out just this row, so open steps, closed areas and the scroll position stay as they are.
+      const boxes = [...list.querySelectorAll("[data-id]")], at = boxes.findIndex(b => b.dataset.id === id), li = boxes[at].closest(".rows > li"), group = li.closest("#list > details");
+      li.remove();
+      const left = group.querySelectorAll(".rows > li").length;
+      if (left) group.querySelector("summary .count").textContent = left; else group.remove();
+      if (!list.children.length) draw();
+      (boxes[at + 1] || boxes[at - 1] || document.getElementById("missing")).focus({ preventScroll: true });
+      say(`${items.find(i => i.id === id).name} marked as done and hidden.`, () => { delete state.done[id]; save(); if (list.isConnected) { total(); draw(); } });
+    };
     draw();
   }
   const cards = (list, path) => `<ul class="cards">${list.filter(c => c.items.some(owned)).map(c => `<li><a href="#/${path}/${c.id}">${DC.sectionIcons[c.id] ? icon(DC.sectionIcons[c.id]) : ""}<b>${esc(c.title)}</b>${bar(count(c.items))}</a></li>`).join("")}</ul>`;
@@ -285,7 +297,7 @@
       <li>Critter hours: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3231918177">Steam critter guide</a>, <a href="https://www.destructoid.com/disney-dreamlight-valley-critter-schedule/">Destructoid</a> and <a href="https://www.phoenixuprising.net/ddlv-critters-companions-guide/">Phoenix Uprising</a></li>
       <li>Recipes: <a href="https://www.videogameschronicle.com/guide/disney-dreamlight-valley-guide-recipe-list/">VGC</a> and Destructoid's lists for <a href="https://www.destructoid.com/all-disney-dreamlight-valley-wishblossom-ranch-recipes/">Wishblossom</a>, <a href="https://www.destructoid.com/all-disney-dreamlight-valley-honeyglow-woods-recipes/">Honeyglow Woods</a> and <a href="https://www.destructoid.com/all-disney-dreamlight-valley-the-keepsake-sea-recipes/">Keepsake Sea</a></li>
       <li>Crafting: <a href="https://www.mydreamlightvalley.com/en/crafting/furniture">My Dreamlight Valley</a>, <a href="https://segmentnext.com/disney-dreamlight-valley-crafting">SegmentNext</a>, <a href="https://gamerant.com/disney-dreamlight-valley-ddv-all-storybook-vale-crafting-recipes-materials/">Game Rant</a> and <a href="https://www.destructoid.com/all-the-keepsake-sea-crafting-recipes-in-disney-dreamlight-valley/">Destructoid</a>. Where they differ from the wiki, we use the wiki's amounts</li>
-      <li>Steps for some quests: <a href="https://www.destructoid.com/">Destructoid</a>, <a href="https://www.dexerto.com/wikis/disney-dreamlight-valley/">Dexerto</a>, <a href="https://www.theclick.gg/">The Click</a> and <a href="https://www.gameskinny.com/">GameSkinny</a></li>
+      <li>Steps for some quests: <a href="https://www.destructoid.com/">Destructoid</a>, <a href="https://www.dexerto.com/wikis/disney-dreamlight-valley/">Dexerto</a>, <a href="https://www.theclick.gg/">The Click</a>, <a href="https://www.gameskinny.com/">GameSkinny</a>, <a href="https://progameguides.com/">Pro Game Guides</a>, <a href="https://itemlevel.net/">Item Level</a>, <a href="https://gamerant.com/">Game Rant</a>, <a href="https://dotesports.com/">Dot Esports</a>, <a href="https://twinfinite.net/">Twinfinite</a> and <a href="https://www.videogameschronicle.com/">VGC</a></li>
       <li>Resets and daily tasks: <a href="https://www.thegamer.com/disney-dreamlight-valley-daily-reset-respawn-times-schedule-guide/">TheGamer</a> and <a href="https://gamerant.com/disney-dreamlight-valley-what-do-each-every-day/">Game Rant</a></li>
       <li>Flowers: <a href="https://www.destructoid.com/all-flowers-and-where-to-find-them-in-disney-dreamlight-valley/">Destructoid</a>. Villager unlocks: <a href="https://gamesradar.com/disney-dreamlight-valley-characters-how-to-get">GamesRadar</a>. Salvaging: <a href="https://www.theclick.gg/?p=117851">The Click</a></li></ul>
       <h2>Still to be added</h2><ul class="prose">

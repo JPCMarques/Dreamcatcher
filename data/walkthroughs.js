@@ -802,7 +802,7 @@ Craft the Rope and Pulley Repair Kit and use it on the rope and pulley.
 Talk to Cruella.
 Put the Mod Saddle on your Wishblossom Horse, then talk to Cruella twice.
 # The Skunk Rebellion|Cruella|The De Vil Crash|Crystal Key
-Craft a house for the skunks. The recipe shows the materials.
+Craft the Elegant Skunk House with 10 Beady Soil, 5 Black Silk Flower, 3 Red Silk Flower and 2 Jasper.
 Place it in Glamour Gulch.
 Find the cave near the east border of Glamour Gulch. A flag with a fashionable skunk's face marks it.
 # Crystal Caverns: Glamour Gulch|Tinker Bell|The Skunk Rebellion|Unlocks Khan
@@ -1900,14 +1900,15 @@ Place it on the wall of the Ice Cavern and return to Elsa.
 Follow Elsa to the ice statues in the Ice Cavern.
 Talk to Anna and take the Green Crest from her house.
 Place it on the wall of the Ice Cavern and return to Elsa.
-Place the items the game asks for on the pedestals. The wiki text doesn't name them.
+Bring 1 Arendellian Pickled Herring, 1 White Passion Lily, 1 Carrot and 1 Gold Ingot, and place each on its own pedestal.
+The ice melts. Open the blue chest behind it and show Elsa the gown.
 # Leaving The Woods Behind|Kristoff|Kristoff unlocked, and Burying the Eel for the Coconuts|330 Friendship
 Take the Burned Logs from Kristoff's old campfire in the Forest of Valor.
 Grind them into Ashes at a crafting station.
 Boil the Ashes at a cooking station to make Lye, and bring it to Kristoff.
 Talk to Maui.
-Gather the soap ingredients and show Kristoff the Coconuts.
-Craft Carrot Soap and bring it to him.
+Gather 12 Carrot and 20 Coconut, and show Kristoff the Coconuts.
+Craft Carrot Soap with them and bring it to him.
 # Frozen Memories|Kristoff|Kristoff at friendship level 3, Elsa, and Lost Loves and Missing Memories|670 Friendship
 Talk to Elsa.
 Gather 6 Aquamarine and 3 Swamp Water, and bring them to her.
@@ -2223,8 +2224,10 @@ Listen to Buzz and Scar, then return to Buzz.
 # The Definition of a Hero|Buzz Lightyear|Buzz at friendship level 10, Moana, Remy, and progress with Scrooge|
 Watch Buzz apologize to Ursula, then talk to him.
 Gather 3 Iron Ingot, 3 Fabric and 3 Blue Ink, and craft 3 Space Ranger Badges.
-Bring them to the villagers in your objectives, then talk to Buzz.
-Craft the items for the Star Command Academy's opening and place them around Buzz's RV. The game lists them.
+Bring them to Remy, Moana and Scar, then talk to Buzz.
+Craft 20 Asphalt with 20 Sand, 20 Pebbles and 20 Coal Ore.
+Craft a Blue and Silver Balloon Arch with 10 Iron Ingot, 20 Blue Falling Penstemon, 20 Blue Star Lily and 20 Blue Marsh Milkweed.
+Place the asphalt and the arch around Buzz's RV.
 Return to Buzz and place the Space Ranger Buffet near his RV.
 Start the opening. The Space Ranger Uniform is optional.
 Return to Buzz.
@@ -2275,9 +2278,10 @@ Find the 4 Alien Toys: under the sand on Dazzle Beach, frozen in ice near a wate
 Give them to Woody.
 # The Illumination|Woody|Woody at friendship level 10, Ariel, Moana, and progress with Mother Gothel|1,790 Friendship
 Look at the toy chest in the Carousel, pick up the Old Ruler's lost diary page and talk to Woody.
-Get a childhood item from each villager in your objectives, and bring them to Woody.
-Gather the materials for the Blanket Fort and craft it. The game lists them.
-Place the fort when you are ready for the slumber party. Playful clothes are optional.
+Get a Conch from Moana, a Tiny Troll Figure from Kristoff and a Music Box from Ariel, and bring them to Woody.
+Craft the Blanket Fort with 40 Softwood, 5 Cotton, 4 Fabric, 4 Rope and 5 Glass.
+Place the fort when you are ready for the slumber party, and take the photo. Playful clothes are optional.
+Talk to Woody and choose a magic phrase.
 # Fire Alarm|The Fairy Godmother|The Fairy Godmother at friendship level 2|260 Friendship; watering can upgrade that removes green fires
 Listen to the Fairy Godmother and Merlin, then talk to her.
 Gather 3 Tourmaline, 15 Snowballs, 5 Dream Shard, 5 Purple Impatiens and 1 Empty Vial.
@@ -2398,7 +2402,7 @@ Wait for a clear night, after sunset, and bring the food to the Beast.
 Set up the table.
 # Be Our Friend|The Beast|The Beast at friendship level 4, WALL-E, and Kristoff|810 Friendship
 Take 3 books from Merlin's library and bring them to Belle.
-Ask the villagers in your objectives about meeting the Beast, then return to him and hang out with him.
+Ask Mirabel and WALL-E about meeting the Beast, then return to him and hang out with him.
 For Mirabel: show the Beast how to craft what she needs, talk to him, take him to her and check on him.
 For WALL-E: plant and harvest 10 crops with the Beast, talk to him, take him to WALL-E and check on him.
 Ask Kristoff about his fishing contest, then talk to the Beast.
@@ -2426,4 +2430,208 @@ Find the loose pages scattered around the Bind.
 Talk to the Beast about them.
 Find the rest of the book, starting with the shelves in the Library of Lore.
 Bring the mended book to the Beast.
+# A New Directive|EVE|Directive: Danger!, EVE at friendship level 2, and WALL-E|260 Friendship
+Feed 2 monkeys and return to EVE.
+Follow EVE and talk to her.
+Go to Ancient's Landing and find a way to open the door there.
+Follow EVE through the gate and talk to her, then leave the secret garden.
+Use your Hourglass in the Swirling Sands around Ancient's Landing to find a BnL Picnic Blanket and a BnL Trashcan Planter.
+Gather 3 Orange, 3 Yellow and 3 White Bird of Paradise, 3 Red Luminescent Flower and 2 Jade.
+Bring everything to EVE and listen to her and WALL-E.
+Take 3 pictures of EVE and WALL-E, then talk to EVE.
+# Center of Attention|Gaston|Gaston at friendship level 2|440 Friendship; Gaston's Stall
+Meet Gaston in his lodge in the Wastes and talk to him.
+Dig up 5 sand piles in the lodge, then interact with the ruined portrait. Talk to Gaston.
+Find the gems he wants and bring them to Scrooge. Scrooge gives you a crate of furniture.
+Gather 15 Copper, 10 Oasis Glass and 15 Tropical Wood, and get Gaston's Antler Chair.
+Bring it all to Gaston, with the crate, and meet him by the lodge in the Glittering Dunes.
+Pay for the lodge at the Scrooge McDuck sign, go in and talk to Gaston.
+Look at the Freezer of Infinite Meat blueprints in your inventory.
+Search the Wild Tangle with the Hourglass for the freezer's fragments: the lower Grasslands, the upper Grasslands and the Grove.
+Build the freezer at a Timebending Table and bring it to Gaston.
+Reopen his stall in the desert at the Scrooge McDuck sign and return to him.
+Cook 4 meals with meat, each with 2 stars or more. Bring them to Gaston in the lodge.
+Talk to the guests in the lodge, then to Gaston.
+# The Housewarming|Rapunzel|Rapunzel at friendship level 2, and the Promenade in the Wild Tangle|440 Friendship; Rapunzel's Tower
+Follow Rapunzel to her tower and talk to her.
+Gather the repair materials she lists, bring them to her and repair the tower's door. Talk to her.
+Find four things with your Hourglass: a wall clock near the Docks, a cast-iron pan near the Oasis, a handheld lantern near the Grasslands and a purple cushion near the Promenade.
+Talk to Rapunzel and look at her painting in your inventory.
+Put her four treasures back in the places the painting shows, then talk to her.
+Craft a Tropical Companion Home with 10 Bamboo, 15 Tropical Wood, 1 Spinel and 3 Green Glass-Like Flower.
+Place it in the jungle and return to Rapunzel.
+# Oswald's Many Dimensions|Oswald||
+Put on Oswald's Fedora, a black top and white pants, then talk to Oswald. The wardrobe has color filters.
+Bring him 8 black or white flowers.
+Follow him. If you fall behind, look for his icon on the map.
+Break the floating "The End" card with your pickaxe.
+Craft Oswald's Pencil with 15 Tropical Wood, 1 Amber and 10 Coal Ore. Equip it in your wardrobe and talk to Oswald.
+Place his house.
+Order the 3D Glasses from Scrooge, in the clothing list, and put them on.
+Interact with Oswald's house while you wear them.
+# Down to Earth|Pumbaa|Pumbaa at friendship level 7, Buzz Lightyear, WALL-E, Prince Eric, and Tiana|
+Talk to Pumbaa about the meteor shower.
+Place Merlin's Spare Telescope in the Valley and use it. It looks best between 6 PM and 6 AM.
+Pick up the memory that appears and show Pumbaa.
+Go to the place in the memory and look for a Meteorite Fragment. Another memory appears there.
+Do the same with the second and third memories.
+Talk to Pumbaa, gather the materials he lists and repair the meteorite.
+Celebrate with the Astronomy Club, listen to Pumbaa and Timon, then talk to Pumbaa.
+# The Timon Talk|Timon|Timon at friendship level 7, and Fine Arts for Warthogs|2,200 Friendship; 4 Timon Billboards
+Take a picture of Timon.
+Gather 24 Softwood, 4 Gold Ingot and 24 Glass. Craft 4 Timon Billboards and place them.
+Talk to Simba, then meet Timon at Pride Rock and talk to him.
+Return to Pride Rock for his talk, then speak to him.
+Get Unfortunate-Fish Bones from the cursed cave, and fish Clay-Soaked Salt out of the river on the Sunlit Plateau.
+Collect the ingredients in the secret chamber in Frosted Heights.
+Gather 1 Chili Pepper, 1 Milk, 1 Cucumber, 1 Lettuce and 2 Tomato, and cook the two dishes.
+Bring the Glowing Purple Salad to Anna and the Unfortunate-Fish Soup to Elsa. Return to Timon.
+Catch 2 Fireflies in the Lion King Realm, bring them to Moana and return to Timon.
+Talk to Donald and look at the treasure map in your inventory.
+Find all the treasure before Scrooge does. The map is under Memories in your Collection.
+Talk to Donald, then to Timon.
+# The Infestation Part 3|Timon|Timon at friendship level 10, Pumbaa, and The Infestation Part 2|
+Remove 5 Night Mite nests.
+Catch 10 loose Night Mites.
+Finish The Infestation Finale with Merlin. This quest can't be handed in before that.
+Meet Timon at the top of the Dark Castle.
+# A Real Godly Mess|Phil|Thunderstruck, in the Hercules Realm|Unlocks Hercules and Phil
+Use your new powers to move through the temple and find all 6 Mosaic Morsels.
+Meet Phil and Hercules at the mosaic and complete the puzzle.
+Talk to Phil on the temple beach and return to the Valley.
+Place Hercules's house and pay for it at the Scrooge McDuck sign.
+Welcome Hercules and talk to him.
+Cook any 5-star meal and bring it to Phil at the temple.
+Find the clue about the Dreamlight Thread near the mosaic, then look inside the clean temple.
+Return to Phil at the entrance and go back to the Valley with him through the portal.
+Welcome Phil.
+# A Raccoon's Return|Pocahontas|Pocahontas at friendship level 10, and Remy|Meeko as a companion; Tan Embroidered Jacket; Embroidered Jeans; Embroidered Mukluks; Beaded Earrings; Moontide Glow Waves
+Place 4 Moontide Glow Lampposts and 1 Moontide Glow Banner on Dazzle Beach, then talk to Pocahontas.
+Photograph the paw prints in the cursed cave and talk to her.
+Bring her 5 Glass, 5 Fiber, 5 White Impatiens and 5 Glowing Algae. The algae come from fishing or digging on Dazzle Beach.
+Bring a Moontide Glow Necklace each to Cinderella, Mike Wazowski and WALL-E.
+Talk to Pocahontas in the cursed cave.
+Put on the necklace and black clothes, and follow the paw prints on Dazzle Beach.
+Talk to Pocahontas, then to Merlin.
+Craft Raccoon Bait with 3 Gooseberry, 3 Raspberry, 3 Blueberry, 5 Fiber and 5 Dream Shard, and bring it to Pocahontas.
+Follow her to the dock on Dazzle Beach and talk to her.
+Read the Realmweaver's Note in your inventory, then talk to her.
+# Ask Daisy|Daisy|Daisy at friendship level 7|2,200 Friendship; Daisy's Advice Box
+Gather 15 Hardwood, 3 Iron Ingot and 5 Amethyst. Craft the Advice Box and bring it to Daisy.
+Talk to Minnie.
+Photograph the giant willow tree in the Glade of Trust, the Pillar of Friendship, and any statue in the Mystical Cave. Return to Minnie.
+Check the Advice Box near Daisy's House, pick up the letters from the ground and bring them to Daisy.
+Finish Vanellope: The Next Level and Kristoff: A Romantic in the Making.
+Check the box again and bring Daisy the extra letter.
+In the Glade of Trust, place 1 outdoor seat, 1 outdoor table and 3 casual decorations.
+Talk to Mother Gothel, then to Daisy.
+# Training Games|Mulan|Mulan at friendship level 10|3,080 Friendship; Imperial Silk Ensemble
+Talk to Mother Gothel.
+Gather 3 Fabric, 4 Blue Star Lily, 4 Red Bromeliad and 8 Dry Wood.
+Craft the Mini Flags, bring them to the Fairy Godmother and return to Mulan.
+Win the flags: finish Training Games: The Shapeshifter, Training Games: The Lioness and Training Games: The Space Ranger.
+Return to Mulan, then meet her in the Mystical Cave on Dazzle Beach.
+Go to the very bottom of the cave and listen to Mulan and Mother Gothel. Talk to Mulan.
+Take a picture of your winning team, then talk to Mulan.
+# Vote for Cogsworth!|Cogsworth|Cogsworth at friendship level 10, Buzz Lightyear, Jack Skellington, Mushu, and progress with Aladdin|Clockwork Coat; Elegant Butler Trousers
+Gather 25 Softwood, 20 Hardwood, 3 Black Passion Lily, 10 Purple Impatiens and 3 Gold Ingot.
+Craft 5 Election Signs and 1 Ballot Box.
+Place the signs in the Valley and bring the box to Cogsworth.
+Talk to the villagers who want to run, marked in the game, then return to Cogsworth.
+Help each one with their campaign. Scar's is Scar's Campaign: A Suspicious Stew.
+Check in with Cogsworth, go into the Dream Castle and talk to him to start the speeches.
+Place the celebration table in the Valley and celebrate the new mayor.
+Talk to everyone who took part, then to Cogsworth.
+# Villager of the Month|Sulley|Sulley at friendship level 4|Villager of the Month Award
+Talk to the villagers in the contest: Ursula, Mike and Donald.
+Finish their quests: Villager of the Month: Ursula, Villager of the Month: Mike and Villager of the Month: Donald.
+Return to Sulley, then talk to Mike and to Sulley again.
+Place the award stand in the Valley and join the ceremony.
+Return to Sulley.
+# Welcoming Elsa|Elsa|An Icy Invitation. Starts by itself|Unlocks Elsa
+Go to the Frozen Realm and talk to Elsa.
+Return to the Valley, welcome her and talk to her there.
+# Leaving Wonderland|Alice|Teeny, Tiny Problems. Starts by itself in the Alice in Wonderland Realm|Unlocks Alice
+Talk to Alice in the Queen of Hearts' garden.
+Put the red paint in your watering can and paint the roses on the 5 trees.
+Clean up 7 broken plates and fill 7 burrow holes with your shovel. Talk to Alice.
+Meet her in the forest where you first arrived, and listen to her and the Cheshire Cat near his tree.
+Light the right pair of glowing mushrooms. Try purple and blue first, then pink and blue. The wiki gives both.
+Talk to Alice, then water the tiny door with the Contrary Perfume in your watering can.
+Tell Alice it is time to go, and go through the door to the Valley.
+Place Alice's House and pay for it. Welcome her and ask about the Cheshire Cat.
+Return to the realm, talk to the Cheshire Cat in his tree and follow his paw prints when he vanishes.
+Go back to the Valley and follow the paw prints in the Dream Castle.
+Talk to Alice.
+# A Guide to Better Castle-Keeping|Cogsworth|Belle, Book, and Candle. Starts by itself|Unlocks Cogsworth and Lumiere
+Talk to Cogsworth.
+Get the Fine Cutlery from the garden cellar and put it on the table near the piano. Talk to Lumiere.
+Find the ingredients around the castle, cook the Charcuterie Board and put it on the same table. Talk to Cogsworth.
+Break the garden statues for 8 Castle Softwood, 3 Rainbow Rose Bouquets and 3 Castle Detritus.
+Craft the Rose Garlands at the garden's crafting station and place them in the hall near the windows. Tell Cogsworth.
+Put on the Masquerade Mask and take a picture with Cogsworth and Lumiere in front of the garlands.
+Listen to them, then ask what is next.
+Return to the Valley with Lumiere and welcome him.
+Talk to the Beast in his castle and bring his letter to Cogsworth.
+Return to the Valley with Cogsworth and welcome him.
+Go into the Beast's Castle and talk to Cogsworth.
+# Wild, Wild Wishes|Jasmine|Jasmine at friendship level 10, Mike Wazowski, Belle, and progress with Mulan and the Fairy Godmother|The Secret Journal; Desert Bloom outfit; 2 The Enchanted Flower
+Talk to Donald in his house. Collect the 15 Stinky Fish there and give them to him.
+Talk to Anna in her house. Collect the 8 chocolate meals there and bring them to her.
+Eat 11 chocolate meals in her house and talk to her.
+Talk to Mike, then meet him in Scrooge's Store.
+Listen to him with Mulan, then with Belle. Talk to Mike, then to Jasmine.
+Decorate a room in your house with 3 pieces of furniture you love, or cook 2 of your favorite meals. Any will do.
+Talk to Jasmine, put on 3 pieces of an outfit you love and return to her.
+Listen to Jasmine and Mike, then talk to Jasmine.
+# The Fractured Glass|Alice|Alice at friendship level 7|1,320 Friendship
+Talk to Scrooge, Mother Gothel and Olaf.
+Search Alice's House for clues and talk to Happy Alice.
+Cook Banana Ice Cream, Chocolate Ice Cream and Vanilla Ice Cream. Place them in front of the teapot in Alice's House.
+Ask Sad Alice whether she liked them.
+Talk to Scrooge in his store, clear every pile of broken merchandise and talk to him again.
+Ask Merlin about the kaleidoscope.
+Gather 3 blue, 4 red and 6 yellow flowers.
+In Alice's House, listen to Sad Alice with Scrooge and with Olaf, and to Happy Alice with Mother Gothel.
+Give the flowers to Sad Alice and listen to both Alices.
+Talk to Alice.
+# A Dream Come True|Cinderella|Cinderella at friendship level 7, Aladdin, Mushu, and Mickey|Coat of Companionship
+Talk to the Fairy Godmother in her house, pick up the instant photos there and talk about them.
+Meet her in Cinderella's House and talk to her.
+With Mushu, get 12 Gold Nugget.
+With Mickey, pick 6 White Impatiens and 4 White Passion Lily.
+With Aladdin, mine 2 Amethyst, 2 Aquamarine, 2 Diamond and 2 Emerald.
+Show Cinderella the Mysterious Fabric Scrap and the White Buttons.
+Craft the Coat of Companionship, put it on and talk to Cinderella.
+Take a picture with her while you wear it, then talk to her.
+# A Curious Dish|Lady|Life's a (Meat)Ball. Starts when you fish a Shiny Tomato from a pond in the Peaceful Meadow, after 8 AM|Pluto's Collar; Saucery Extract and its recipe; a memory shard
+Bring the Shiny Tomato to Lady.
+Ask a chef or a wizard about the tomatoes, such as Remy or Merlin.
+Fish up 6 more Shiny Tomatoes in the Peaceful Meadow, the Glade of Trust and the Forest of Valor. Bring them to Lady.
+Cook Memorable Spaghetti and Meatballs with Rolling Spaghetti, Magical Meatballs and Shiny Tomato Sauce.
+Give it to Lady in Lady and Tramp's House.
+Look at the memory that appears, pick up Pluto's License and show it to Lady.
+Join it to the Well-Worn Dog Collar at a crafting station.
+Show Lady Pluto's Collar.
+# A Forgotten Name|The Forgotten|Poetic License, then a wait of about 20 minutes, and Ariel|Unlocks the Forgotten
+Talk to the Forgotten and go to Skull Rock with them.
+Talk to them there.
+Welcome the Forgotten to the Valley.
+# Create a Bear|Sadness|Sadness at friendship level 10, and Dream a Little Dream|1,850 Friendship; "In Your Feelings" Overalls
+Find three Memory Fragments: outside your house, in the Dream Castle and in the Inside Out Realm.
+In the Inside Out Realm, put them in the console and press the button on the right.
+Use the left, middle and right parts of the console to arrange the memory. Pick up the lost diary page and return to Sadness.
+Gather 5 Diamond, 5 Emerald, 5 Tourmaline, 50 Cotton, 50 Fiber, 30 Dream Shard, 10 Yellow Nasturtium and 10 Purple Impatiens.
+Craft the sewing machine, the bear framework and the New Comfort Bear.
+Place the bear in the Valley and meet Sadness beside it.
+Place 5 blue and yellow pieces of furniture around it and talk to Joy.
+Place the fireworks near the bear and celebrate.
+Talk to Sadness and Joy.
+# On the Trail of Minnie's Memory|Minnie Mouse|Minnie at friendship level 4|
+Talk to Minnie, then to Mickey, who gives you the Dreamlight Magnifier.
+Go back to where Minnie was and interact with the Sparkling Fishing Pole. You don't need to use the magnifier. Talk to Minnie.
+Interact with the Sparkling Hat on Dazzle Beach and talk to Minnie.
+Interact with the large Sparkling Package in the Forest of Valor.
+Lead Minnie to Mickey and wait while they talk.
+Talk to Mickey, then to Minnie.
 `;
