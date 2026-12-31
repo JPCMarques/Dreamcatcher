@@ -42,12 +42,13 @@
   const iconOf = i => icon(i.icon || i.name);
   const row = (i, meta, tag) => `<li><label><input type="checkbox" data-id="${esc(i.id)}"${isDone(i) ? " checked" : ""}>${iconOf(i)}<span><b>${esc(i.name)}</b>${tag ? ` <em class="tag">${tag}</em>` : ""}${meta ? `<small>${meta}</small>` : ""}</span></label></li>`;
   const foods = Object.fromEntries(DC.species.map(s => [s[0], s[3]]));
+  const foodOf = i => DC.critterFoods[i.name] || foods[i.group];
   function meta(i) {
     const parts = [];
     if (i.stars) parts.push("★".repeat(i.stars) + " " + i.group);
     if (i.detail) parts.push(i.detail);
     if (i.week) parts.push(DC.describeSchedule(i.week));
-    if (foods[i.group]) parts.push("Favorite: " + foods[i.group]);
+    if (foodOf(i)) parts.push("Favorite: " + foodOf(i));
     if (i.note) parts.push(i.note);
     return parts.map(esc).join("<br>");
   }
@@ -76,6 +77,20 @@
   }
   const cards = (list, path) => `<ul class="cards">${list.filter(c => c.items.some(owned)).map(c => `<li><a href="#/${path}/${c.id}">${DC.sectionIcons[c.id] ? icon(DC.sectionIcons[c.id]) : ""}<b>${esc(c.title)}</b>${bar(count(c.items))}</a></li>`).join("")}</ul>`;
 
+  // Totals for everything not ticked yet. Worked out from the saved ticks on every visit, so it is always current.
+  let totalsOpen = false;
+  function collectPage() {
+    const recipes = DC.collections.filter(c => c.id === "meals" || c.id === "crafting").flatMap(c => c.items).filter(i => owned(i) && !isDone(i));
+    const m = DC.materials(recipes);
+    main.innerHTML = `<h1>Collectibles</h1>
+      <details id="totals"${totalsOpen ? " open" : ""}><summary><h2>Materials you still need</h2> <span class="count">${m.kinds} kinds</span></summary>
+      ${m.kinds ? `<p class="note">Enough to make every meal and crafting recipe you haven't ticked, once each. Totals drop as you tick them off. Items you craft first are counted as they are, not broken down.${m.unknown ? ` ${m.unknown} recipe${m.unknown === 1 ? " isn't" : "s aren't"} counted because we don't have the materials yet.` : ""}</p>
+      ${m.groups.map(([title, list]) => `<h3>${title}</h3><ul class="totals">${list.map(x => `<li>${icon(x.name)}<span>${esc(x.name[0].toUpperCase() + x.name.slice(1))}</span><b>${x.amount.toLocaleString("en-US")}</b></li>`).join("")}</ul>`).join("")}` : `<p class="empty">You've ticked every meal and crafting recipe we have materials for.</p>`}</details>
+      ${cards(DC.collections, "collect")}`;
+    const box = document.getElementById("totals");
+    box.ontoggle = () => { totalsOpen = box.open; };
+  }
+
   // ---- Available now ----
   const DAY = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
   const clock = d => d.getHours() === 0 ? "midnight" : d.getHours() === 12 && !d.getMinutes() ? "noon" : d.toLocaleTimeString("en-US", { hour: "numeric", minute: d.getMinutes() ? "2-digit" : undefined });
@@ -84,14 +99,14 @@
     const ref = d.getHours() === 0 ? new Date(d - 1) : d;
     return clock(d) + (ref.toDateString() === now.toDateString() ? "" : " on " + DAY[ref.getDay()]);
   }
-  let materialsOpen = false;
-  function materialsList() {
-    const recipes = DC.collections.filter(c => c.id === "meals" || c.id === "crafting").flatMap(c => c.items).filter(i => owned(i) && !isDone(i));
-    const m = DC.materials(recipes);
-    if (!recipes.length) return "";
-    return `<details id="materials"${materialsOpen ? " open" : ""}><summary><h2>Materials you still need</h2> <span class="count">${m.kinds} kinds</span></summary>
-      <p class="note">Enough to make every meal and crafting recipe you haven't ticked, once each. Items you craft first are counted as they are, not broken down.${m.unknown ? ` ${m.unknown} recipes aren't counted because we don't have their materials yet.` : ""}</p>
-      ${m.groups.map(([title, list]) => `<h3>${title}</h3><ul class="mats">${list.map(x => `<li>${icon(x.name)}<span>${esc(x.name[0].toUpperCase() + x.name.slice(1))}</span><b>${x.amount.toLocaleString("en-US")}</b></li>`).join("")}</ul>`).join("")}</details>`;
+  let materialsOpen = true;
+  function materialsList(active) {
+    const critters = active.filter(i => foodOf(i) && !isDone(i)), byFood = new Map();
+    if (!active.some(foodOf)) return "";
+    critters.forEach(i => byFood.set(foodOf(i), (byFood.get(foodOf(i)) || []).concat(i.name)));
+    return `<details id="materials"${materialsOpen ? " open" : ""}><summary><h2>Materials needed</h2> <span class="count">${byFood.size}</span></summary>
+      ${byFood.size ? `<p class="note">Favorite foods of the critters out now that you haven't collected. Only one feeding per species counts each day.</p>
+      <ul class="mats">${[...byFood].map(([food, names]) => `<li>${icon(food.split(" or ")[0])}<span><b>${esc(food)}</b><small>${names.map(esc).join(", ")}</small></span></li>`).join("")}</ul>` : `<p class="empty">You've collected every critter that's out now.</p>`}</details>`;
   }
   const weather = i => /\brain/.test(i.note || "");
   function nowPage() {
@@ -100,7 +115,7 @@
     const always = DC.timed.filter(i => !weather(i) && DC.isAlways(i.week) && wanted(i));
     const rain = DC.collections.flatMap(c => c.items).filter(i => weather(i) && !/event/.test(i.note) && wanted(i));
     const open = pool.filter(i => DC.isOpen(i.week, now)), next = DC.nextCycle(pool, now);
-    const info = (i, extra) => [extra, i.detail, foods[i.group] && "Favorite: " + foods[i.group], i.note].filter(Boolean).map(esc).join("<br>");
+    const info = (i, extra) => [extra, i.detail, foodOf(i) && "Favorite: " + foodOf(i), i.note].filter(Boolean).map(esc).join("<br>");
     const until = i => { const d = DC.closesAt(i, now); return d ? "Until " + when(d, now) : ""; };
     const soon = (a, b) => DC.closesAt(a, now) - DC.closesAt(b, now);
     const openIds = new Set(open.map(i => i.id));
@@ -108,7 +123,7 @@
     const leaving = next ? open.filter(i => !next.items.includes(i)) : [];
     const none = pool.length ? "No limited-time collectibles are out right now." : "You've collected everything that keeps a schedule.";
     main.innerHTML = `<h1>Available now</h1><p class="lead">${DAY[now.getDay()]}, ${clock(now)} your time.${next ? ` Next change at ${when(next.at, now)}.` : ""}</p>
-      ${materialsList()}
+      ${materialsList(DC.timed.filter(i => !weather(i) && owned(i) && DC.isOpen(i.week, now)))}
       <div class="tools"><label class="check"><input type="checkbox" id="hide"${state.hideCollected ? " checked" : ""}> Hide ones I've collected</label></div>
       <section id="open"><h2>Out right now <span class="count">${open.length}</span></h2><p class="note">These keep a schedule. Critters also need to be fed, usually over several days.</p>
       ${open.length ? `<ul class="rows">${open.sort(soon).map(i => row(i, info(i, until(i)))).join("")}</ul>` : `<p class="empty">${none}</p>`}</section>
@@ -230,7 +245,7 @@
     if (page === "now") nowPage();
     else if (page === "tasks") tasksPage();
     else if (page === "collect" && col) listPage(col.title, col.note, col.items, `<a class="back" href="#/collect">All collectibles</a>`);
-    else if (page === "collect") main.innerHTML = `<h1>Collectibles</h1>${cards(DC.collections, "collect")}`;
+    else if (page === "collect") collectPage();
     else if (page === "quests" && quest) listPage(quest.title, "", quest.items, `<a class="back" href="#/quests">All quests</a>`);
     else if (page === "quests") main.innerHTML = `<h1>Quests</h1>${cards(DC.questLists, "quests")}`;
     else if (page === "guides" && guide) guidePage(guide);

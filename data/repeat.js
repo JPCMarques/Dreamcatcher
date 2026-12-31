@@ -44,3 +44,8 @@ DC.species = [
  ["Hedgehogs","hw","Honeyglow Woods","Pufflebud Pods or Golden Honey"],
  ["Toucans","ks","Shipwreck Shores","Lychee"],["Meringuins","ks","Candy Cove","Candy Pebbles"],["Axolotls","ks","Kingdom of Oublié","Pink Coral"]
 ];
+// Critters whose favorite differs from the rest of their species.
+DC.critterFoods = {
+ "Red Sunbird": "Blue or red flowers", "Golden Sunbird": "Orange or yellow flowers", "Emerald Sunbird": "Green or yellow flowers",
+ "Turquoise Sunbird": "Green or pink flowers", "Orchid Sunbird": "Pink or purple flowers"
+};
