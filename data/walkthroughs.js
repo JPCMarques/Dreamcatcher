@@ -1456,11 +1456,16 @@ Talk to her, race her to the mine's exit and talk again.
 Catch 3 fish within 3 minutes of leaving the mine.
 Return to Vanellope.
 # Boss Up|Vanellope|Vanellope at friendship level 7, and Frosted Heights open|1,760 Friendship
-Prepare the potions Vanellope asks for. The wiki doesn't list them.
-Face Ursula in the first boss fight.
-Find the Pixel Sword in the Forest of Valor.
-Make a scent trap for Scar and enter his cave.
-Follow the objectives in the game to the end. The wiki's list for this quest is incomplete.
+Talk to Vanellope.
+Make 3 Boba Teas as healing potions: Raspberry, Mint and Coconut. Each needs 1 Sugarcane, 1 Milk and 1 of its flavor.
+Return to her, go into Ursula's house for the first boss fight, and talk to Vanellope again.
+Dig up the pixel sword at the south end of the Forest of Valor and pick up the bag it drops.
+Equip the Pixel Sword & Shield from your wardrobe. It is a back accessory.
+Follow Vanellope to Mother Gothel, listen to them, then talk to Vanellope.
+Craft Scar's Lure with 1 Kingfish, 3 Herring, 30 Softwood and 30 Fiber.
+Place it outside Scar's cave on the Sunlit Plateau and talk to Vanellope.
+Enter the cave and defeat Scar by talking to him.
+Talk to Vanellope, pick up the sparkling candy loot and show her the map you find.
 # Questination Unknown|Vanellope|Vanellope at friendship level 10, Buzz Lightyear, Olaf, and Stitch|1,260 Friendship; Vanellope's Adventure Chest; Sugar Rush Racer
 Talk to Vanellope in her house.
 Dress in an elegant and futuristic costume, then return to her.
@@ -1772,4 +1777,100 @@ Ask Remy about his passions, Moana about excitement and Ursula about anger.
 Find where the Stone Slab fits in the Mystical Cave and place it.
 Pick up the Mystical Crystal.
 Meet Ariel at her house.
+# Captain of the Dead|Captain Jack Sparrow|The Four Guardians|
+Ask Ursula, in her human form, how to cross the gate to the Infernal Fortress.
+Catch 5 Floating Skulls for her dye: 2 in Barnacle Bay and 3 in Peddler's Post. If they stop appearing, go in and out of a house, or save and reload.
+Gather 3 Electric Eel Kelp underwater, 3 Torn Net by fishing in open water on Shipwreck Shores, and 2 Yellow Skull Snapdragon from Shipwreck Shores.
+Craft the Tattered Phantom Cloak with them and Ursula's Floating Skull Dye.
+Put the cloak on in your wardrobe and cross the gate north of Peddler's Post.
+Knock on the fortress door.
+Cook Kraken's Catch and Sea Biscuit. Between them they use Mini-Kraken, Dreamlight Avocado, any protein, any fruit, Anchovy, Rice and Sweet Heart of Palm.
+Bring both meals to the Skeleton Captain at the door.
+Take the secret passage behind the door with the giant skull, on the east side of the fortress.
+Enter the whirlpool near the fortress's Secret Beach and finish Sunken Echo: First Aid Kit.
+Return to the Skeleton Captain at the door.
+# Poor Unfortunate Prince||A Deal with Ursula, and Ursula at friendship level 10|260 Friendship; unlocks Prince Eric
+Find Prince Eric and bring him to Ariel.
+Ask Merlin for help.
+Place Prince Eric's Castle and pay for it at the Scrooge McDuck sign.
+Find Eric's flute in the castle and bring it to Ariel.
+Welcome Eric and talk to him.
+Cook a Gazpacho, a Vegetarian Stew and a Berry Salad, and bring them to him.
+Watch Ariel and Eric meet again, then talk to Eric.
+# Part of His World|Prince Eric|Eric at friendship level 3, Remy, and Maui|Ariel's human form
+Talk to Maui.
+Gather the ingredients he names and craft the Shapeshifting Enchantment.
+Return to Eric, take the Fish Gut Oil from him and bring it to Remy.
+Gather 4 Garlic, 4 Onion, 1 Lancetfish and 1 Crab, and bring them to Remy.
+Use the Nautilus Bait from your inventory to put it on your fishing rod.
+Fish for a Nautilus at Dazzle Beach, where the river meets the sea.
+Return to Eric, then bring the Nautilus Pendant to Ariel.
+Talk to Eric.
+# Back on the Waves|Prince Eric|Part of His World, Eric at friendship level 7, and WALL-E|1,320 Friendship; Eric's Blueprint Table
+Get the sea maps from Scrooge and bring them to Eric.
+Bring the Broken Compass to WALL-E.
+Gather 4 Iron Ingot, 6 Tinkering Parts and 8 Crystal, and craft the Dreamlight Magnet.
+Bring it to WALL-E.
+Bring the Sailor's Compass to Eric, and meet him in his house.
+# The Mystical Crystal|Prince Eric|Eric at friendship level 10|1,850 Friendship; Diving Helmet; Eric's Miniature Boat
+Talk to Merlin with the Strange Artifact and the Sailor's Compass in your inventory.
+Gather 5 Purified Night Shard and 10 Crystal. Crystals come from rock spots in the Forgotten Lands.
+Bring them to Merlin, then take the Mystical Compass to Eric.
+Gather 5 Fabric, 5 Iron Ingot, 5 Glass and 5 Gold Ingot. Kristoff's Stall can sell all four.
+Bring them to Eric.
+# Lair Sweet Lair|Ursula|Progress with Merlin|180 Friendship; Shrimp; Bream
+Place Ursula's house in the water at Dazzle Beach and pay 8,000 Star Coins at the Scrooge McDuck sign.
+Talk to Ursula.
+Collect 3 Paper: on the table in Mickey's House, beside the couch in Goofy's House and on the desk in the Dreamlight Library.
+Bring them to Ursula.
+Gather 6 Dream Shard, and craft 2 Purple Pigment and 1 Empty Vial.
+Craft the Magical Scroll and Ink Kit and bring it to Ursula.
+# Magic Moments|Ursula|Ursula at friendship level 4, progress with Mother Gothel and Remy, and the Glade of Trust|360 Friendship
+Ask Mother Gothel about the curse.
+Cook 1 sushi and 1 Lobster Roll, and bring them to her.
+Bring the Corrupted Flower to Ursula.
+# The Ritual|Ursula|Ursula at friendship level 7, Moana, and the Sunlit Plateau|900 Friendship
+Get a seashell from Moana.
+Gather 5 Aquamarine, 6 Squid and 1 Empty Vial.
+Craft the Enchantment Potion and bring it to Ursula.
+Place the Enchanted Flower near the entrance to the Mystical Cave on Dazzle Beach.
+Watch the spell, then tell Ursula what happened.
+# A Deal with Ursula|Ursula|Ursula at friendship level 10, progress with Ariel, the Forgotten Lands, the Sunlit Plateau, the Glade of Trust, and Frosted Heights|1,260 Friendship; Sea Witch's Gown
+Look at the ruins in the Forgotten Lands and take the Dark Crystal from the pedestal.
+Bring it to Ursula.
+Find the 4 remaining crystals around the Valley.
+Place them on the pedestals in the ruins.
+Pick up the Magical Crystal that appears and bring it to Ursula.
+# Villager of the Month: Ursula|Ursula|During Sulley's Villager of the Month|
+Gather 6 Seaweed, 3 Purple Hydrangea, 6 Purple Rising Penstemon and 3 Empty Vial.
+Craft 3 Perfume of the Sea Enchantment and show them to Ursula.
+Bring one each to Merlin, Mike Wazowski and Goofy.
+Return to Ursula.
+# An Icy Invitation|Anna||180 Friendship; shovel upgrade that removes tree stumps
+Follow Anna to the bridge in the Forest of Valor and talk to her about the stumps.
+Find the right book in Anna's House and bring it to her.
+Gather 10 Softwood, 4 Hardwood and 6 Iron Ingot.
+Craft the Shovel Blade and use it from your inventory.
+Remove the 3 stumps that block the wooden bridge, then tell Anna.
+Go to the Ice Cavern with Anna, take a picture of it and show it to her.
+Bring Anna's Letter to Elsa in the Frozen Realm.
+Tell Anna the good news.
+# Lost Loves and Missing Memories|Anna|Anna at friendship level 4, Kristoff, progress with Mother Gothel, and the Sunlit Plateau|530 Friendship
+Listen to Anna and Kristoff, then talk to Anna.
+Find Kristoff's climbing gear near the cliffs on Dazzle Beach and bring it to Anna.
+Gather 8 Hardwood, 5 Fabric, 3 Rope and 3 Iron Ingot.
+Repair the gear at a crafting station and bring it to Anna.
+Listen as she gives it to Kristoff, and watch how she reacts.
+# The Enchanted Ring|Anna|Anna at friendship level 7, Frozen Memories, and the Glade of Trust|1,320 Friendship
+Talk to Merlin, then get the engagement ring from Anna.
+Gather 10 Dream Shard.
+Gather 3 Red Mushrooms from the giant willow tree in the Glade of Trust.
+Enchant the ring at a crafting station and bring it to Anna.
+Watch Anna show it to Kristoff, then talk to her.
+# Do You Wanna Build a Snowman?|Anna|Anna at friendship level 10, progress with Elsa and Remy, the Sunlit Plateau, and Frosted Heights|1,850 Friendship; "Fall's Bounty" Gown
+Get a Birthday Cake and a book of portraits, and bring them to Elsa.
+Talk to Anna.
+Gather 40 Snowballs, 12 Pebbles, 8 Fabric, 8 Dry Wood and 4 Carrot, then talk to Anna.
+Craft the Snow Family and place it in the Forest of Valor.
+Join the party.
 `;
