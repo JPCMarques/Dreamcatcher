@@ -101,12 +101,11 @@
   }
   let materialsOpen = true;
   function materialsList(active) {
-    const critters = active.filter(i => foodOf(i) && !isDone(i)), byFood = new Map();
+    const needed = [...new Set(active.filter(i => foodOf(i) && !isDone(i)).map(foodOf))];
     if (!active.some(foodOf)) return "";
-    critters.forEach(i => byFood.set(foodOf(i), (byFood.get(foodOf(i)) || []).concat(i.name)));
-    return `<details id="materials"${materialsOpen ? " open" : ""}><summary><h2>Materials needed</h2> <span class="count">${byFood.size}</span></summary>
-      ${byFood.size ? `<p class="note">Favorite foods of the critters out now that you haven't collected. Only one feeding per species counts each day.</p>
-      <ul class="mats">${[...byFood].map(([food, names]) => `<li>${icon(food.split(" or ")[0])}<span><b>${esc(food)}</b><small>${names.map(esc).join(", ")}</small></span></li>`).join("")}</ul>` : `<p class="empty">You've collected every critter that's out now.</p>`}</details>`;
+    return `<details id="materials"${materialsOpen ? " open" : ""}><summary><h2>Materials needed</h2> <span class="count">${needed.length}</span></summary>
+      ${needed.length ? `<p class="note">Favorite foods of the uncollected critters below.</p>
+      <ul class="mats">${needed.map(food => `<li>${icon(food.split(" or ")[0])}${esc(food)}</li>`).join("")}</ul>` : `<p class="empty">You've collected every critter that's out now.</p>`}</details>`;
   }
   const weather = i => /\brain/.test(i.note || "");
   function nowPage() {
@@ -115,7 +114,7 @@
     const always = DC.timed.filter(i => !weather(i) && DC.isAlways(i.week) && wanted(i));
     const rain = DC.collections.flatMap(c => c.items).filter(i => weather(i) && !/event/.test(i.note) && wanted(i));
     const open = pool.filter(i => DC.isOpen(i.week, now)), next = DC.nextCycle(pool, now);
-    const info = (i, extra) => [extra, i.detail, foodOf(i) && "Favorite: " + foodOf(i), i.note].filter(Boolean).map(esc).join("<br>");
+    const info = (i, extra) => [extra, i.detail, foodOf(i) && "Eats " + foodOf(i), i.note].filter(Boolean).map(esc).join(" · ");
     const until = i => { const d = DC.closesAt(i, now); return d ? "Until " + when(d, now) : ""; };
     const soon = (a, b) => DC.closesAt(a, now) - DC.closesAt(b, now);
     const openIds = new Set(open.map(i => i.id));
@@ -126,12 +125,12 @@
       ${materialsList(DC.timed.filter(i => !weather(i) && owned(i) && DC.isOpen(i.week, now)))}
       <div class="tools"><label class="check"><input type="checkbox" id="hide"${state.hideCollected ? " checked" : ""}> Hide ones I've collected</label></div>
       <section id="open"><h2>Out right now <span class="count">${open.length}</span></h2><p class="note">These keep a schedule. Critters also need to be fed, usually over several days.</p>
-      ${open.length ? `<ul class="rows">${open.sort(soon).map(i => row(i, info(i, until(i)))).join("")}</ul>` : `<p class="empty">${none}</p>`}</section>
+      ${open.length ? `<ul class="rows compact">${open.sort(soon).map(i => row(i, info(i, until(i)))).join("")}</ul>` : `<p class="empty">${none}</p>`}</section>
       ${next ? `<section id="next"><h2>Next cycle, ${when(next.at, now)} <span class="count">${nextRows.length}</span></h2>
       ${leaving.length ? `<p class="note">Leaving: ${leaving.map(i => esc(i.name)).join(", ")}</p>` : ""}
-      ${nextRows.length ? `<ul class="rows">${nextRows.map(i => row(i, info(i, DC.describeSchedule(i.week)), openIds.has(i.id) ? "" : "New")).join("")}</ul>` : `<p class="empty">Nothing with a schedule will be out.</p>`}</section>` : ""}
-      ${rain.length ? `<details id="rain"><summary><h2>Depends on the weather</h2> <span class="count">${rain.length}</span></summary><ul class="rows">${rain.map(i => row(i, info(i))).join("")}</ul></details>` : ""}
-      ${always.length ? `<details id="always"><summary><h2>Out at any time</h2> <span class="count">${always.length}</span></summary><ul class="rows">${always.map(i => row(i, info(i))).join("")}</ul></details>` : ""}`;
+      ${nextRows.length ? `<ul class="rows compact">${nextRows.map(i => row(i, info(i, DC.describeSchedule(i.week)), openIds.has(i.id) ? "" : "New")).join("")}</ul>` : `<p class="empty">Nothing with a schedule will be out.</p>`}</section>` : ""}
+      ${rain.length ? `<details id="rain"><summary><h2>Depends on the weather</h2> <span class="count">${rain.length}</span></summary><ul class="rows compact">${rain.map(i => row(i, info(i))).join("")}</ul></details>` : ""}
+      ${always.length ? `<details id="always"><summary><h2>Out at any time</h2> <span class="count">${always.length}</span></summary><ul class="rows compact">${always.map(i => row(i, info(i))).join("")}</ul></details>` : ""}`;
     const mats = document.getElementById("materials");
     if (mats) mats.ontoggle = () => { materialsOpen = mats.open; };
     document.getElementById("hide").onchange = e => { state.hideCollected = e.target.checked; save(); nowPage(); document.getElementById("hide").focus(); };
