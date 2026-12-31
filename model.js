@@ -101,6 +101,9 @@
     else for (const n of Array.isArray(which) ? which : Array.from({ length: which }, (x, k) => k + 1))
       memories.push(item("memories", (short ? "Memory" : label) + " " + n, area || (short && Object.keys(DC.memoryAreas).find(a => DC.memoryAreas[a].includes(n))) || "dv", short ? DC.memoryNotes[n] : "", { group, icon: label + " " + n }));
   }
+  // Notes in DC.extraWhere are "text" or "heading|text". For companions and memories the text also shows in the list.
+  const extra = name => { const v = DC.extraWhere[name], bar = v.indexOf("|"); return bar < 0 ? ["Find it", v] : [v.slice(0, bar), v.slice(bar + 1)]; };
+  for (const i of companions.concat(memories)) if (DC.extraWhere[i.name]) i.detail = extra(i.name)[1] || extra(i.name)[0];
   const puzzles = lines(DC.puzzles).map(l => { const [group, area, n, how] = l.split("|"); return item("puzzles", n, area, how, { group }); });
 
   const byDetail = (cat, area, table, more) => Object.entries(table).flatMap(([how, names]) => names.split("; ").map(n => item(cat, n, area, how, more)));
@@ -260,7 +263,7 @@
     for (const c of DC.collections) for (const i of c.items) {
       const f = entry(i.name, KIND[c.id], i.icon);
       f.items.push(i);
-      if (DC.extraWhere[i.name]) way(f, "Find it", DC.extraWhere[i.name], { area: i.area }); else place(f, i, c.id);
+      if (DC.extraWhere[i.name]) { const [how, text] = extra(i.name); way(f, how, text, { area: i.area }); } else place(f, i, c.id);
     }
     // Quest and event rewards. "2 Carrot Seed; Gray Jean Overalls" gives two things.
     const CURRENCY = /^(Friendship|Dreamlight|Star Coins|Mist|Storybook Magic|Moonstones)\b/;
