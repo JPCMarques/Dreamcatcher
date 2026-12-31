@@ -115,6 +115,34 @@
     { id: "snippets", title: "Snippets", items: grouped("snippets", DC.snippets).map(i => Object.assign(i, { icon: i.name + " Snippet" })) },
     { id: "mounts", title: "Mounts", items: grouped("mounts", DC.mounts) }
   ];
+  // The same items nested as in the game's Collection menu.
+  const listOf = id => DC.collections.find(c => c.id === id).items;
+  const split = (items, groups, rest) => {
+    const at = new Map(), out = new Map(Object.keys(groups).map(t => [t, []]));
+    for (const [title, names] of Object.entries(groups)) for (const n of names.split("; ")) at.set(n, title);
+    for (const i of items) { const t = at.get(i.name) || rest(i); if (!out.has(t)) out.set(t, []); out.get(t).push(i); }
+    return [...out].map(([title, items]) => ({ title, items })).filter(g => g.items.length);
+  };
+  const ordered = (titles, items, of) => split(items, Object.fromEntries(titles.map(t => [t, ""])), of);
+  const HOW = [[/fishing/i, "Fishing"], [/underwater/i, "Underwater"], [/salvaging/i, "Salvaging"], [/digging|sparkling holes/i, "Digging"], [/mining/i, "Mining"]];
+  const MINED = /^(Silver Ore|Grassy Ore)$/;
+  const PAVING = /\b(Fence|Road|Path|Pathway|Trolley Tracks)\b|^Ancient Tile/;
+  const menu = [
+    ["characters", "Characters", ordered([], listOf("characters"), i => i.group).sort((a, b) => a.title.localeCompare(b.title))],
+    ["adventure", "Adventure Companions", split(listOf("companions").filter(i => DC.adventureCompanions.split("; ").includes(i.name)), {}, () => "Adventure Companions")],
+    ["companions", "Companions", split(listOf("companions").filter(i => !DC.adventureCompanions.split("; ").includes(i.name)).concat(critters), { "Notable Companions": DC.notableCompanions }, () => "Companions")],
+    ["meals", "Cooking Recipes", ordered(["Appetizers", "Entrées", "Desserts"], meals, i => i.group === "Other" ? "Course not known yet" : i.group + "s")],
+    ["ingredients", "Ingredients", split(listOf("ingredients").concat(fish.filter(i => i.name !== "Balloon Fish")), DC.ingredientGroups, () => "Fish")],
+    ["crafting", "Crafting Recipes", split(crafting, DC.craftingGroups, i => PAVING.test(i.name) ? "Fences & Paving" : "Furniture")],
+    ["materials", "Materials", ordered(["Foraging", "Fishing", "Mining", "Gems", "Digging", "Underwater", "Salvaging"], listOf("foraging").concat(gems, fish.filter(i => i.name === "Balloon Fish")), i => i.id.startsWith("gems:") ? "Gems" : i.id.startsWith("fish:") ? "Fishing" : MINED.test(i.name) ? "Mining" : (HOW.find(h => h[0].test(i.detail)) || [0, "Foraging"])[1])],
+    ["timebending", "Timebending", ordered(["Timebending Parts", "Timebending Gifts", "Timebending Fragments"], listOf("timebending"), i => /^Gift/.test(i.detail) ? "Timebending Gifts" : /^Fragment/.test(i.detail) ? "Timebending Fragments" : "Timebending Parts")],
+    ["snippets", "Snippets", split(listOf("snippets"), {}, () => "Snippets")],
+    ["mounts", "Mounts", split(listOf("mounts"), {}, () => "Mounts")],
+    ["memories", "Memories", ordered([], memories, i => i.group)]
+  ];
+  DC.menu = menu.map(([id, title, groups]) => ({ id, title, groups, items: groups.flatMap(g => g.items), note: (DC.collections.find(c => c.id === id) || {}).note }));
+  DC.menu.find(c => c.id === "companions").note = "Includes wild critters, with their times in your local time.";
+  DC.findList = id => DC.menu.find(c => c.id === id) || DC.collections.find(c => c.id === id);
   // Adds up what it takes to make each given recipe once. Amounts are written "2 × Butter" in meals and "5 Clay" in crafting.
   const UNKNOWN = ["Materials to be added", "Recipe to be added"];
   const MATERIAL_GROUPS = [["ingredients", "Ingredients"], ["foraging", "Foraging and materials"], ["fish", "Fish"], ["gems", "Gems"], ["snippets", "Snippets"], ["timebending", "Timebending finds"], ["meals", "Meals"], ["crafting", "Items you craft first"]];

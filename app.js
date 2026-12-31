@@ -84,16 +84,30 @@
   const compactBox = () => `<label class="check"><input type="checkbox" id="compact"${state.compact ? " checked" : ""}> Compact</label>`;
   const showCompact = () => main.classList.toggle("tiles", state.compact);
   const filters = { text: "", missing: false };
-  function listPage(title, note, items, back) {
-    const c = count(items), byGroup = title.includes("quests");
+  const openGroups = new Set(); // which groups were left open, while the page stays loaded
+  function listPage(title, note, items, back, groups) {
+    const c = count(items), byGroup = title.includes("quests"), nested = !!groups && groups.length > 1;
     main.innerHTML = `${back}<h1>${esc(title)}</h1><p class="total" id="total">${bar(c)}</p>${note ? `<p class="note">${esc(note)}</p>` : ""}
       <div class="tools"><label>Search <input type="search" id="q" value="${esc(filters.text)}" autocomplete="off"></label>
-      <label class="check"><input type="checkbox" id="missing"${filters.missing ? " checked" : ""}> Only show missing</label>${byGroup ? "" : `<label class="check"><input type="checkbox" id="byarea"${state.byArea ? " checked" : ""}> Group by area</label>` + compactBox()}</div>${byGroup ? "" : `<p class="note tilenote">Turn off Compact to see each item's details.</p>`}<div id="list"></div>`;
+      <label class="check"><input type="checkbox" id="missing"${filters.missing ? " checked" : ""}> Only show missing</label>${byGroup ? "" : `<label class="check"><input type="checkbox" id="byarea"${state.byArea ? " checked" : ""}> Group by area</label>` + compactBox()}${nested ? `<button type="button" id="openall">Open all groups</button>` : ""}</div>${byGroup ? "" : `<p class="note tilenote">Turn off Compact to see each item's details.</p>`}<div id="list"></div>`;
     const list = document.getElementById("list");
+    const tile = i => row(i, [i.area === "dv" || state.byArea || meta(i).includes(esc(DC.areas[i.area])) ? "" : esc(DC.areas[i.area]), meta(i)].filter(Boolean).join("<br>"));
+    const rowsOf = list => `<ul class="rows fit">${list.map(tile).join("")}</ul>`;
+    const sets = (groups || []).map(g => new Set(g.items));
+    const tally = g => { const n = count(g.items); return `${n.done} / ${n.all}`; };
+    // The game's groups, closed until opened. A search opens every group that has a match.
+    const drawNested = (shown, searching) => {
+      list.innerHTML = groups.map((g, k) => [g, k, shown.filter(i => sets[k].has(i))]).filter(x => x[2].length).map(([g, k, mine]) =>
+        `<details class="nest" data-g="${k}"${searching || openGroups.has(title + k) ? " open" : ""}><summary><h2>${esc(g.title)}</h2> <span class="count">${tally(g)}</span></summary>${state.byArea ? allAreas.map(a => [a, mine.filter(i => i.area === a)]).filter(x => x[1].length).map(([a, l]) => `<section><h3>${esc(DC.areas[a])}</h3>${rowsOf(l)}</section>`).join("") : rowsOf(mine)}</details>`).join("")
+        || `<p class="empty">${items.some(owned) ? "Nothing matches. Clear the search or show collected items." : `This belongs to an area you've hidden. <a href="#/settings">Change your areas</a>`}</p>`;
+      label();
+    };
+    const label = () => { const b = document.getElementById("openall"), all = [...list.querySelectorAll(".nest")]; if (b) { b.textContent = all.length && all.every(d => d.open) ? "Close all groups" : "Open all groups"; b.disabled = !all.length; } };
     const draw = () => {
       const words = filters.text.toLowerCase().split(/\s+/).filter(Boolean);
       const shown = items.filter(i => owned(i) && !(filters.missing && isDone(i)) && words.every(w => (i.name + " " + i.detail + " " + (i.group || "")).toLowerCase().includes(w)));
       if (!byGroup) shown.sort((a, b) => az.compare(sortName(a), sortName(b)));
+      if (nested) return drawNested(shown, words.length);
       const flat = !byGroup && !state.byArea; // one A to Z list, with the area named on items from paid areas
       const groups = new Map();
       shown.forEach(i => { const k = byGroup ? i.group : i.area; groups.set(k, (groups.get(k) || []).concat(i)); });
@@ -105,17 +119,25 @@
     const total = () => { document.getElementById("total").innerHTML = bar(count(items)); };
     const byArea = document.getElementById("byarea");
     if (byArea) byArea.onchange = e => { state.byArea = e.target.checked; save(); draw(); };
+    if (nested) {
+      document.getElementById("openall").onclick = e => { const open = e.target.textContent.startsWith("Open"); list.querySelectorAll(".nest").forEach(d => { d.open = open; }); };
+      list.addEventListener("toggle", e => { const k = e.target.dataset.g; if (k === undefined) return; if (!filters.text) openGroups[e.target.open ? "add" : "delete"](title + k); label(); }, true);
+    }
     main.ondone = (id, on) => {
       total();
+      if (nested) { const k = sets.findIndex(x => [...x].some(i => i.id === id)); list.querySelector(`[data-g="${k}"] summary .count`).textContent = tally(groups[k]); }
       if (!on || !filters.missing) return;
       // Take out just this row, so open steps, closed areas and the scroll position stay as they are.
       const boxes = [...list.querySelectorAll("[data-id]")], at = boxes.findIndex(b => b.dataset.id === id), li = boxes[at].closest(".rows > li"), group = li.closest("#list > details");
+      const area = li.closest("section");
       li.remove();
+      if (area && !area.querySelector("[data-id]")) area.remove();
       const left = group && group.querySelectorAll(".rows > li").length;
       if (!group) { if (!list.querySelector("[data-id]")) draw(); }
-      else if (left) group.querySelector("summary .count").textContent = left; else group.remove();
+      else if (left) { if (!nested) group.querySelector("summary .count").textContent = left; } else group.remove();
       if (!list.children.length) draw();
-      (boxes[at + 1] || boxes[at - 1] || document.getElementById("missing")).focus({ preventScroll: true });
+      const next = [boxes[at + 1], boxes[at - 1]].find(b => b && b.checkVisibility());
+      (next || document.getElementById("missing")).focus({ preventScroll: true });
       say(`${items.find(i => i.id === id).name} marked as done and hidden.`, () => { delete state.done[id]; save(); if (list.isConnected) { total(); draw(); } });
     };
     draw();
@@ -131,7 +153,7 @@
       <details id="totals"${totalsOpen ? " open" : ""}><summary><h2>Materials you still need</h2> <span class="count">${m.kinds} kinds</span></summary>
       ${m.kinds ? `<p class="note">Enough to make every meal and crafting recipe you haven't ticked, once each. Totals drop as you tick them off. Items you craft first are counted as they are, not broken down.${m.unknown ? ` ${m.unknown} recipe${m.unknown === 1 ? " isn't" : "s aren't"} counted because we don't have the materials yet.` : ""}</p>
       ${m.groups.map(([title, list]) => `<h3>${title}</h3><ul class="totals">${list.map(x => `<li>${icon(x.name)}<span>${esc(x.name[0].toUpperCase() + x.name.slice(1))}</span><b>${x.amount.toLocaleString("en-US")}</b></li>`).join("")}</ul>`).join("")}` : `<p class="empty">You've ticked every meal and crafting recipe we have materials for.</p>`}</details>
-      ${cards(DC.collections, "collect")}`;
+      ${cards(DC.menu, "collect")}`;
     const box = document.getElementById("totals");
     box.ontoggle = () => { totalsOpen = box.open; };
   }
@@ -326,7 +348,7 @@
 
   // ---- Guides ----
   function guidePage(g) {
-    const names = g.collect.map(id => DC.collections.find(c => c.id === id));
+    const names = g.collect.map(DC.findList);
     main.innerHTML = `<a class="back" href="#/guides">All guides</a><h1>${esc(g.title)}</h1>
       ${g.area !== "dv" ? `<p class="note">Needs ${esc(DC.areas[g.area])}.</p>` : ""}
       <h2>How it works</h2><ul class="prose">${g.how.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
@@ -391,7 +413,7 @@
     main.innerHTML = `<h1>Your Dreamlight Valley checklist</h1><p class="total">${bar(count(every))}</p>
       <p class="lead"><a href="#/now">${open.length} limited-time collectible${open.length === 1 ? "" : "s"} you're missing ${open.length === 1 ? "is" : "are"} out now</a></p>
       ${on.length ? `<p class="lead"><a href="#/events">${on.length} event${on.length === 1 ? " is" : "s are"} on now. Next to end: ${on.filter(e => +e.closes === +on[0].closes).map(e => esc(e.title)).join(" and ")}, ${["today", "tomorrow"][daysLeft(on[0], now)] || day(lastDay(on[0]))}</a></p>` : ""}
-      <h2>Collectibles</h2>${cards(DC.collections, "collect")}<h2>Quests</h2>${cards(DC.questLists, "quests")}
+      <h2>Collectibles</h2>${cards(DC.menu, "collect")}<h2>Quests</h2>${cards(DC.questLists, "quests")}
       <p class="note">Don't own every expansion? <a href="#/settings">Hide the areas you don't have</a></p>`;
   }
 
@@ -400,10 +422,10 @@
     const [page = "", id] = location.hash.replace(/^#\/?/, "").split("/");
     main.ondone = null;
     showCompact();
-    const col = DC.collections.find(c => c.id === id), quest = DC.questLists.find(c => c.id === id), guide = DC.guides.find(g => g.id === id), event = DC.events.find(e => e.id === id);
+    const col = DC.findList(id), quest = DC.questLists.find(c => c.id === id), guide = DC.guides.find(g => g.id === id), event = DC.events.find(e => e.id === id);
     if (page === "now") nowPage();
     else if (page === "tasks") tasksPage();
-    else if (page === "collect" && col) listPage(col.title, col.note, col.items, `<a class="back" href="#/collect">All collectibles</a>`);
+    else if (page === "collect" && col) listPage(col.title, col.note, col.items, `<a class="back" href="#/collect">All collectibles</a>`, col.groups);
     else if (page === "collect") collectPage();
     else if (page === "where") wherePage(id);
     else if (page === "quests" && quest) listPage(quest.title, "", quest.items, `<a class="back" href="#/quests">All quests</a>`);
