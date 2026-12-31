@@ -2442,7 +2442,7 @@ Take 3 pictures of EVE and WALL-E, then talk to EVE.
 # Center of Attention|Gaston|Gaston at friendship level 2|440 Friendship; Gaston's Stall
 Meet Gaston in his lodge in the Wastes and talk to him.
 Dig up 5 sand piles in the lodge, then interact with the ruined portrait. Talk to Gaston.
-Find the gems he wants and bring them to Scrooge. Scrooge gives you a crate of furniture.
+Find the Alexandrite, Spinel and Jade he wants and bring them to Scrooge. The guide we found doesn't give the amounts. Scrooge gives you a crate of furniture.
 Gather 15 Copper, 10 Oasis Glass and 15 Tropical Wood, and get Gaston's Antler Chair.
 Bring it all to Gaston, with the crate, and meet him by the lodge in the Glittering Dunes.
 Pay for the lodge at the Scrooge McDuck sign, go in and talk to Gaston.
@@ -2678,7 +2678,7 @@ For Olaf, craft the blank book from 4 Fabric, 6 Dark Wood and 12 Fiber. It is un
 For Scar, plant and harvest these in the Forgotten Lands, because only those count: 12 Zucchini, 8 Potato, 6 Bell Pepper and 6 Tomato. Bring them to Jack.
 For Vanellope, ask Remy for his food coloring. Cook a Candy Skull from the coloring, 1 Dreamlight Fruit, 1 Vanilla and 2 Sugarcane, and bring it to Jack.
 # Dreamlight Day|Jack Skellington|Jack at friendship level 10|2,200 Friendship; Oogie Boogie T-Shirt, Dreamlight Day Banner, 8 Oogie Boogie Signs, a Motif Bag, Jack's Chalkboard, Jack's Santa Suit
-Decorate the Forgotten Lands, Sunlit Plateau or Peaceful Meadow with the banner, 5 orange pieces of furniture, 5 black pieces, 4 lights and 3 quirky pieces. The wiki has no list of what counts. In the furniture menu you can filter by color, and lamps and lanterns are lights.
+Decorate the Forgotten Lands, Sunlit Plateau or Peaceful Meadow with the banner, 5 orange pieces of furniture, 5 black pieces, 4 lights and 3 quirky pieces. The wiki has no list of what counts. Check the tags on each piece in the furniture menu.
 Take a picture of the banner and talk to Jack.
 Talk to Vanellope at her house and remove 8 Candy Skulls.
 Talk to Scar, go into his house and remove 6 Vegetable Antelope.
@@ -2720,7 +2720,7 @@ Follow EVE without leaving Eternity Isle, then talk to her.
 Put out 15 fires. Talk to EVE, then to Stitch.
 Find 3 Socks with the Royal Hourglass and bring them to Stitch.
 Bring EVE 10 Dream Shard and 5 Red Pitcher Plant.
-Place 3 cute rugs, 6 cute chairs and 4 cute decorations on Eternity Isle. The wiki has no list of what counts, so look for the "cute" style in the furniture menu's filters.
+Place 3 cute rugs, 6 cute chairs and 4 cute decorations on Eternity Isle. The wiki has no list of what counts, so check the tags on each piece in the furniture menu.
 Return to EVE and place the Firework Launcher.
 Wait for night if you like, set off the fireworks, then talk to EVE.
 # EVE's Challenge|EVE|Starts during Oswald's level 7 quest, A Cockamamie Contest|1,000 Friendship
@@ -2818,4 +2818,372 @@ Pick up the Night Thorn Sprout and bring it to Jack.
 # A Sticky Situation|Olaf|A Lost Book and Ursula's Transformation Bundle, bought with 4,000 Moonstones, according to the one guide we found. It can start while you break sea debris on Dazzle Beach|10 Sturdy Chairs
 Talk to Olaf. He is learning to use crafting stations and has a secret project.
 Keep talking to him. He used the 100 sticks you gave him in A Lost Book to make 10 Sturdy Chairs, and gives them to you.
+# Village Project: A Mountain Man's Stall|Kristoff||Kristoff's Stall
+Gather Softwood, Hardwood, Stone and Iron Ingot. You need a lot of Hardwood. The guides we found don't give the amounts, so check the quest in your game.
+Talk to Kristoff, then craft Kristoff's Stall at a crafting station. It is under Furniture.
+Place the stall in the Valley and talk to Kristoff.
+# What's Bad for the Business|Scrooge McDuck|Scrooge at friendship level 6, some progress with Merlin and Ursula, and Dazzle Beach|410 Friendship; leads to The Treasure Hunt
+Ask Ursula for a Catfish. She wants a White & Red Hydrangea for it.
+Pick a White & Red Hydrangea on Dazzle Beach, the only place it grows. If you only see other colors, pick those and come back when new flowers have grown.
+Trade it to Ursula and bring the Catfish to Scrooge.
+Go with Scrooge to Ursula, listen to them argue, then talk to Scrooge.
+# A Forgotten Combination|Scrooge McDuck|Scrooge at friendship level 4|320 Friendship; 500 Star Coins
+Ask Goofy about his favorite day. It is May 25.
+Count the ponds in the Peaceful Meadow. There are 3.
+Ask Merlin how many telescopes a wizard needs. The answer is 1.
+Return to Scrooge. The combination is 25-05-3-1.
+# We Are Eternally Grateful!|Buzz Lightyear|A little over two days after Collect 'Em All: Attic Mode|Space Ranger Supply Kit (5 Red Algae, 5 Onyx, 10 Dry Wood, 5 Rich Soil); 4 Alien Toys
+Talk to Buzz.
+Make an Alien Habitat by placing 10 playful, 3 red and 2 purple pieces of furniture and the 4 Alien Toys. The wiki has no list of what counts, so check the tags on each piece in the furniture menu.
+Take a picture of the habitat and return to Buzz.
+# The Magic in Everything|The Forgotten|Starts by itself about 25 minutes after Odds & Ends...|3 Minnie's Gingerbread Cookies
+Talk to the Forgotten in the Dark Castle.
+Take pictures of a Yellow Nasturtium in the Forgotten Lands, a Classic Raven, and the giant skull off Dazzle Beach. Show them to the Forgotten.
+Decorate a room in your house with 2 calm, 2 elegant, 3 black and 3 purple pieces of furniture, 2 seats and 1 piece of art. The wiki has no list of what counts, so check the tags on each piece in the furniture menu.
+Take a picture of the room and return to the Forgotten.
+# No One Heroes Like Gaston|Gaston|Gaston at friendship level 7, and some progress with Scrooge|2,200 Friendship
+Get Gaston a red top, black pants, brown shoes and any gloves. If you have none, Scrooge can order a Red Polo Shirt, Black Pants and Brown Lace-Up Boots.
+Gather 5 Piles of Cobra Eggs in the Glittering Dunes and 2 Piranha.
+Bring the dangerous breakfast to Gaston, then follow the choice he gives you: drink 3 Workout Shakes, or serve him egg cartons and a raw Piranha.
+Gather 20 Coconut, 2 Brass Ingot, 30 Tropical Wood, 30 Stone and 20 Fiber, and craft Gaston's Coconut Gym.
+Order a Queen of the Sea Mirror from Scrooge and place it near the entrance docks in Ancient's Landing.
+Invite Maui to train and meet both of them at the gym.
+Talk to Gaston near the gym, take 3 pictures of him and show them to him.
+Bring the picture of you and a fit Gaston to the person the quest names, then return to Gaston.
+# Dreamlight Valley's Next Top LeFou|Gaston|Gaston at friendship level 10|1,850 Friendship; Gaston's Portrait
+Talk to Stitch, Donald, Olaf, Minnie and Vanellope about being his sidekick.
+Talk to Gaston, then to Stitch, and hang out with Stitch.
+Cook these while Stitch watches: Hard-Boiled Eggs (Egg), Scrambled Egg (Egg, Cheese), Omelet (Egg, Cheese, Milk), Coffee (Coffee Bean) and Coconut Cake (Coconut, Sugarcane, Wheat, Egg). Give Stitch one of each.
+Talk to Olaf and hang out with him. On Eternity Isle, clear 3 Small Glass Stalagmites, 5 Small Swirling Sands and 5 Small Copper Rocks, and pick 5 flowers. Bring him the flowers.
+Complete 3 Dreamlight Duties, then talk to Gaston.
+Gather 30 Tropical Wood, 5 Copper, 5 Plastic Scrap, 5 Blue Glass-Like Flower and 5 Blue Luminescent Flower.
+Craft the Gastonian Appreciation Stage and place it to start the party.
+Take a picture of the contestants as the party ends.
+Return to Gaston and pick Stitch or Olaf as the winner. Congratulate them, then return to Gaston.
+# Gaston's Challenge|Gaston|Starts during Oswald's level 7 quest, A Cockamamie Contest|1,000 Friendship
+Talk to Gaston.
+Break 3 Copper Rocks and 3 Glass Stalagmites around Eternity Isle.
+See how Oswald did, and fill in the 4 holes he left in the Glittering Dunes.
+Return to Gaston to see who won.
+# I've Got a Dreamlight|Rapunzel|Rapunzel at friendship level 4, and some progress with Remy, Goofy and Gaston|530 Friendship
+Talk to Remy.
+Cook Ruby Masoor Dal from Tomato, Chili Pepper and Ruby Lentils. Bring it to Remy, then share it with Rapunzel.
+Gather 10 Softwood, 10 Plastic Scrap, 2 Scorpion and 3 Piranha, and bring them to Rapunzel in her tower.
+Meet Gaston in the tower. Take two pictures of him with the creature, then talk to him and listen to them both.
+Follow Rapunzel to the wishing pool in Ancient's Landing.
+Throw the Ancient Coin in the water and make a wish.
+# Glowing Up|Rapunzel|Rapunzel at friendship level 7|2,200 Friendship
+Talk to Mother Gothel and look at the Old Isle Map in your inventory.
+Use the map and your Royal Hourglass to find 4 Sundrop Petals on Eternity Isle.
+Bring them to someone skilled with magic. The wiki doesn't name them, so follow the marker in your game.
+Gather 5 Dream Shard, 3 Evergem and 8 Skeleton Fish, and craft an Eternal Sundrop Charm.
+Bring it to Rapunzel, watch her face Mother Gothel, then talk to Rapunzel.
+Make a campsite in the jungle with 1 Cozy Fire Pit, 2 purple seats, 4 decorative lights and 3 rustic decorations. The wiki has no list of what counts, so check the tags on each piece in the furniture menu.
+# Rapunzel's Challenge|Rapunzel|Starts during Oswald's level 7 quest, A Cockamamie Contest|1,000 Friendship
+Talk to Rapunzel.
+Cook Blueberry Pie (Blueberry, Wheat, Butter), Barbecued Pretty Pink Starfish (Pretty Pink Starfish, Paprika) and Ruby Masoor Dal (Tomato, Chili Pepper, Ruby Lentils). Remy can give advice.
+See what Oswald cooked.
+Bring the three meals to Rapunzel.
+# Germs Abound|Mike Wazowski|Mike at friendship level 2, some progress with Scrooge, and Dazzle Beach|
+Order the Safety Goggles from Scrooge, put them on and talk to Mike.
+Collect the Suspicious Fridge Gunk in Mickey's House, the Desiccated Fishing Bait in Goofy's House and the Ancient Crumbs in Merlin's library. Bring them to Mike.
+Use the Monstrous De-Pollinator Solution on your Watering Can.
+Water 10 flowers and pick 10 flowers around the Valley. Bring the 10 flowers to Mike.
+Follow the snotty trail on Dazzle Beach to Mike's Contact Lens and return it. Cleaning the puddles with your Watering Can is optional.
+Gather 15 Fabric, 23 Rope and 25 Softwood, and craft the Rozian Mask.
+Put on the mask and a red top, then talk to Mike.
+# Monstrously Good Taste|Mike Wazowski|Mike at friendship level 4, and the Sunlit Plateau|
+Get a special fish from Remy.
+Plant the Spoiled Carp on Dazzle Beach. Check it after 15 minutes, wait another 15 minutes, then pick up the Rotten Carp.
+Bring it to Mike.
+Gather 5 Empty Vial and 7 Rich Soil, and craft the Monstrous Cologne.
+Give a sample to Scrooge, then share it with two other villagers. Return to Mike.
+Go to Scar's Cave and collect the ingredients Mike suggests for his recipe.
+Cook the Gourmet Rot Dog and show it to Remy, who gives you a cooked meal. The wiki doesn't list the ingredients, so check the quest in your game.
+Show it to Mike and watch him share it with Sulley. Talk to Mike.
+# A Comedic Proposition|Mike Wazowski|Mike at friendship level 7|
+Talk to WALL-E, the Fairy Godmother and Vanellope, then tell Mike what they said.
+Talk to Sulley.
+In the Monsters, Inc. Realm, gather 10 Laugh Canisters, a Whoopee Cushion and a Rubber Chicken. Bring them to Vanellope, then talk to Mike.
+Gather 15 Brick, 10 Fiber, 7 Iron Ingot and 10 more Laugh Canisters, and craft the Comedic Meet and Greet Decor.
+Show it to Mike and place it in the Valley.
+Start the comedy night, then talk to Mike.
+# Monster Movie Night|Sulley|Sulley at friendship level 2, and some progress with Merlin and Mike|Big Scream TV
+Talk to Scrooge about the rental tapes.
+Ask Ursula, Mickey and Goofy about the tape. Mickey knows where it is.
+Find the Videotape in the Mystical Cave on Dazzle Beach and bring it to Sulley.
+Gather 50 Fiber, 20 Softwood and 10 Glass. Craft the Big Scream TV and bring it to Sulley.
+Talk to Mike about the snack mix.
+Put on a blue casual top, blue casual pants and the "Scarer Sulley" Slippers, then return to Sulley.
+Place the TV in the Valley and enjoy the movie. Talk to Sulley.
+# The Power of Knowledge|Sulley|Sulley at friendship level 7, Vanellope and WALL-E unlocked, the Frosted Heights and the Sunlit Plateau|
+Gather 10 Lemon and 2 Iron Ingot, craft a Lemon Clock and bring it to Sulley.
+Listen to Sulley and Vanellope, then talk to Sulley.
+Find the Frightcade Game in the Monsters, Inc. Realm and bring it to Sulley, who gives it back.
+Gather 6 Gold Ingot and 5 Purified Night Shard. Craft the Dreamlight Magic Arcade Game with them and the Frightcade Game, and bring it to Sulley.
+Place the arcade in the Valley and switch it on.
+Return to Sulley, listen to him and Vanellope, then talk to him.
+# The Scavenger Hunt|Sulley|Sulley at friendship level 10, Stitch, Olaf and Vanellope unlocked, and some progress with Scar|Clay Statue of Sulley, Blue Faux-Fur Monster Jacket
+Invite Stitch, Olaf and Vanellope. Donald is optional.
+Go to Sulley's House and listen to the rules.
+Talk to Olaf in the Dream Castle. Find the Third Clue near the golden wizard and bring it to him.
+Talk to Stitch in the Vitalys Mine, under the waterfall on the Sunlit Plateau. Fish the Fifth Clue out of the underground pool and bring it to him.
+Talk to Vanellope at Chez Remy.
+Cook the Final Clue with 1 Lemon to read it. Bring it to Vanellope, then to Sulley.
+Gather 25 purple flowers, 15 Blueberry and 2 Hard-Boiled Eggs (cooked from Egg), and bring them to Stitch.
+Place Sulley's statue in the Valley, go to the unveiling and return to Sulley.
+# Trouble in Paradise|Daisy|You Have Mail!, Daisy at friendship level 2, some progress with Kristoff and Remy, and Dazzle Beach|440 Friendship
+Talk to Remy, then bring Daisy the Mochas in her house.
+Clean up her house with your tools: 4 stains and 3 broken flower pots. Talk to Daisy, then to Donald.
+Bring Donald 5 Dream Shard, 25 Hardwood, 6 Tinkering Parts and 4 Iron Ingot.
+Return to Daisy. Grow and harvest the carrots she asks for and bring them to her.
+Talk to Donald and watch him give Daisy her present.
+Talk to Daisy.
+# Dots & Daisies|Daisy|Daisy at friendship level 4, Mirabel and Anna unlocked, and some progress with Mickey and Merlin|530 Friendship
+Gather 30 Fiber, 30 Softwood, 3 Blue Hydrangea and 5 Red Falling Penstemon, and ask Mirabel for a sewing machine. Bring it all to Minnie.
+Talk to Scrooge, then return to Daisy.
+Put on the Shirt by "Dots & Daisies" and take 3 pictures. Return to Daisy.
+Place 4 playful pieces of furniture on Dazzle Beach. The wiki has no list of what counts, so check the tags on each piece in the furniture menu.
+Put on the shirt, sunglasses and casual shoes, and take 3 pictures on Dazzle Beach. Return to Daisy.
+Meet Daisy and Minnie by the fountain at the Dream Castle.
+Put on the shirt, a purple accessory and elegant shoes, and take 3 pictures in front of the studio background. Return to Daisy.
+Wear something by Dots & Daisies and give Business Cards to Ursula, Anna and Remy.
+Return to Daisy, listen to her and Scrooge, then talk to Daisy.
+# The Glittered Gala|Daisy|Daisy at friendship level 10, and Stitch unlocked|1,850 Friendship; "Dots & Daisies" Dress
+Get the Gala Banquet from Remy and bring it to Daisy.
+Put on a Shirt by "Dots & Daisies" and 3 elegant items.
+Go into the Dream Castle, talk to the guests, then to Daisy.
+Take a picture with everyone and talk to Daisy about the glitter.
+Ask Vanellope and Kristoff what they saw, return to Daisy, then talk to Scrooge.
+Follow the glitter on Dazzle Beach into the Cursed Cave. Find the clue there and bring it to Daisy.
+Talk to Stitch, then to Daisy.
+Go to the Cursed Cave with Daisy and listen to Vanellope and Stitch. Talk to Daisy.
+# An Alarming Development|Oswald|Oswald at friendship level 4, Stitch and Olaf unlocked, the Oasis, the Borderlands, the Grove and the Lagoon|530 Friendship
+Gather 35 Mechanical Parts, 15 Bronze Ingot, 50 Plastic Scrap and 10 Zinc. Craft the Oswaldian Alarm Clocks and bring them to Oswald.
+Wait about 10 minutes and talk to Oswald.
+Catch 7 runaway clocks: near the Docks, the Oasis, the Promenade, the Plains, the Borderlands, the Grasslands and the Lagoon. Bring them to Oswald.
+Find the last 3: fish in the gold pool at the Docks, break the rock in the southeast of the Lagoon, and dig under the umbrella in the Borderlands. Bring them to Oswald.
+Go to Oswald's House, listen to Olaf's bedtime story and talk to Oswald.
+Gather 40 Coal Ore, 28 Pearl and 4 Oswaldian Garlic, and craft 4 Oswald's Black (and White) Coffee.
+Give one each to Merlin, Rapunzel, Gaston and Scrooge, then talk to Oswald.
+Prepare a picnic with the Cartoon Parasol, 2 white, 2 black and 2 quirky pieces of furniture and 2 seats. The wiki has no list of what counts, so check the tags on each piece in the furniture menu.
+Take a picture to start the picnic, then talk to Oswald.
+# A Cockamamie Contest|Oswald|Oswald at friendship level 7, and Gaston, Rapunzel and EVE unlocked|1,320 Friendship
+Cook 1 Tandoori Chicken from Poultry, Chili Pepper, Cumin and Paprika, and gather 5 more Chili Pepper.
+Bring them to Oswald in his house and take a picture of him there.
+Put out the 4 fires with your Watering Can and talk to Oswald.
+Finish Rapunzel's Challenge, EVE's Challenge and Gaston's Challenge.
+Talk to Oswald and follow him to the start of the race.
+Run through the eight checkpoints in the Wild Tangle and the Glittering Dunes. The race ends at the bottom of the Cave of Wonders.
+Talk to Oswald there.
+# Erratic Transportation|Oswald|Oswald at friendship level 10|3,080 Friendship; Oswaldian Zoot Suit
+Find the Vintage Trolley Conductor Hat around Ancient's Landing with the Royal Hourglass. Show it to Oswald and put it on.
+Gather 10 Ancient Belts, 120 Plastic Scrap, 8 Bones, 10 Zinc, 50 Copper and 80 Tropical Wood.
+Craft 10 Trolley Tracks and the trolley. Place the tracks and bring the trolley to Oswald.
+Place Oswald's Trolley where everyone can see it, hold the opening and talk to Oswald.
+Gather 5 Octopus and 1 Tropical Wood, get 5 blank posters from Rapunzel, and bring them to Oswald.
+Put up the posters near EVE's House, Scrooge's Store, Gaston's House and Rapunzel's House, and next to the Cave of Wonders. Return to Oswald.
+Take a picture of the trolley flying over the water near Ancient's Landing.
+Talk to Oswald. Gather 5 Bones, 2 Electric Power and 1 Brass Ingot, cook the plan, eat it and talk to EVE.
+Craft the Landing Strip and place it in Ancient's Landing near the Docks. Talk to Oswald when the trolley comes back.
+# The Lesser Evil|Oswald|The Now and Then|1,000 Friendship; unlocks Jafar
+Pick up a 2D object on Eternity Isle to start, then talk to Oswald.
+Collect three: the Geometrically Impaired Cactus in the Plains, the Tree in the Grasslands and the Statue at the Docks.
+Bring them to Merlin.
+Find 3 of Jafar's research notes in the laboratory in his palace and bring them to Merlin.
+Place Jafar's Lamp in the arms of the Statue of Time in the Cave of Wonders.
+Use your Royal Hourglass on the lamp to free Jafar, then talk to him.
+# A Daily Regime|Mulan|Mulan at friendship level 2, Mirabel, Mushu and Goofy unlocked, some progress with Scrooge and Remy, and Dazzle Beach|260 Friendship; Floral Tea Set
+Gather 2 Carrot, 2 Cheese, 2 Wheat and 4 Tomato, and cook 2 Vegetarian Pizza. Bring one to Mulan.
+Mine 3 Topaz, 4 Aquamarine, 6 Garnet and 6 Peridot, then talk to Mulan.
+In the Mulan Realm, find the crates of Oolong, Chrysanthemum and Jasmine Tea, and bring all three to Mulan.
+Place Mulan's Tea Stall in the Valley and open it. Talk to Mulan.
+Make Oolong Tea, Chrysanthemum Tea, Jasmine Tea and Biscuits, and bring them to Mulan.
+Invite Scrooge, Merlin and Mirabel to Mulan's House.
+Go to the tea tasting. Give Scrooge the Jasmine Tea, Merlin the Chrysanthemum Tea and Mirabel the Oolong Tea.
+Talk to Mulan.
+# The Shadow Play|Mulan|Mulan at friendship level 4, Mushu unlocked, some progress with Mickey, and the Glade of Trust|530 Friendship; Shadow Theater
+Talk to Mulan.
+Gather 2 Tinkering Parts, 5 Rope, 6 Hardwood and 12 Softwood.
+Ask Minnie to make the shadow puppets, then bring the materials to Mulan.
+Talk to Mushu, then to Merlin.
+Gather 4 Dream Shard, 12 Coal Ore and Shiny Garnet, and craft the Empty Draconic Garnet. The wiki doesn't say how many Shiny Garnet, so check the quest in your game.
+Bring it to Mushu, who fills it with fire, then bring it to Mulan.
+Place the Shadow Theater in the Valley. Night is nicest, but any time works.
+Watch the show and talk to Mulan.
+# A Reminder in Stone|Mushu|Mushu at friendship level 2, Dazzle Beach and the Peaceful Meadow|260 Friendship
+Catch three Lucky Bugs in the Mulan Realm: one in the Southern Field, one in the Training Camp and one in the Eastern Forest. Bring them to Mushu.
+Equip the Incense Lantern and walk through the Plaza, the Peaceful Meadow and Dazzle Beach. Don't glide, because that blows it out.
+Talk to Mushu.
+Gather 25 Softwood and 40 Stone, craft the Great Stone Dragon Statue and place it in any biome. Talk to Mushu.
+Bring Mushu 10 red flowers, 5 Garnet, 5 Aquamarine and 5 Topaz.
+Put a Garnet on the statue and talk to Mushu.
+Break the flint rocks on Dazzle Beach with your Pickaxe for 3 Flint, and bring them to Mushu.
+Light the torches left and right of the statue, then talk to Mushu.
+# The M.U.S.H.U. Program|Mushu|Mushu at friendship level 4, the Beast, Stitch, Daisy and Mulan unlocked, some progress with Remy, and the Forest of Valor|530 Friendship
+Talk to the Beast, then to Mushu.
+Get Quality Ink from Belle and Specialty Paper from Mulan, and bring them to Mushu.
+Open your Ink Blot Test in your inventory and talk to Mushu about it.
+Place the Beast's Test near his castle, listen to them, then talk to Mushu.
+Place 4 Old Furniture near the castle, talk to the Beast and break 2 of them with him. Talk to him, then to Mushu.
+Get Mushu's Mannequin from Daisy, a Beast Drawing from Stitch and the Beast's Old Attire from the Beauty and the Beast Realm.
+Craft a Beastly Mannequin and place it near the Beast's castle. Watch Mushu and the Beast talk, then talk to Mushu.
+Read the Wonton Soup Recipe in your inventory. Cook 2 Wonton Soup from 2 Egg, 2 Shrimp, 2 Wheat and 2 Onion.
+Bring one to the Beast and one to Mushu, then talk to Mushu about the program.
+# The Guardian Party|Mushu|Mushu at friendship level 7, Simba and Mirabel unlocked, some progress with Scar, and the Sunlit Plateau|2,200 Friendship; 2 Modular Dragon Heads, 3 Modular Dragon Bodies, 2 Modular Dragon Tails
+Talk to Mushu and meet him in the Vitalys Mine.
+Bring invitations to the Beast, Mulan, Simba and Mirabel, then return to Mushu.
+Craft two complete Modular Dragon Decorations, each with a head, a tail and as many middle parts as you like. The wiki doesn't list the materials here, so check your crafting station.
+Place them in the Valley, for example at the entrance to the mine.
+Talk to Mushu in the mine and hit the gong with your Pickaxe.
+Talk to Mushu, then finish The Red Pouch Hunt, Cooking Sesame Balls and Mushu's Piñata Extravaganza.
+Talk to Mushu about the party.
+# Back from the Bayou|Tiana|A Taste for Literature, and Tiana at friendship level 2|260 Friendship; unlocks Tiana's Palace and Tiana's Meal Stall
+Place Tiana's Palace in the Valley and talk to Tiana inside.
+Gather 15 Glass, 5 Brick, 10 Hardwood and 25 Softwood. Craft Tiana's Meal Stall and place it near her palace.
+Buy the first meal and talk to Tiana.
+Invite Mother Gothel and Moana, then talk to Tiana in the palace.
+Gather 30 Softwood, 24 Hardwood, 18 Fiber and 9 Green Rising Penstemon. Craft 3 Bistro Tables and 6 Bistro Chairs.
+Place them on the terrace with 2 elegant decorations. The wiki has no list of what counts, so check the tags on each piece in the furniture menu.
+Talk to Tiana in the palace and place the Inauguration Ribbon near the stall.
+Talk to Remy, Moana and Mother Gothel, then to Tiana.
+# Little Louis's Big Break|Tiana|Tiana at friendship level 4|530 Friendship
+Follow Tiana to the Glade of Trust and talk to her.
+Ask Mother Gothel in the giant willow about Little Louis.
+Gather 10 Okra Seed, 10 Rice Seed, 10 Spinach Seed and 48 White Picket Fence.
+Plant the 30 seeds in the Glade of Trust and place 17 of the fences around them.
+Talk to Mother Gothel, then open the cage with the key she gives you. Tell Tiana.
+Gather 15 Hardwood, 5 Blue Marsh Milkweed, 1 Orange & Red Marsh Milkweed, 10 Clay and 1 Emerald.
+Craft a Bayou Companion Home, place it in the Glade of Trust and tell Tiana.
+# Villagers on Parade|Tiana|Tiana at friendship level 10, Daisy, Stitch and Minnie unlocked, and some progress with Mickey and Anna|1,850 Friendship; Green Flapper Dress, Green Flapper Dress with Boa, Antique Lace-Up Boots, Green Pearled Heels, Vintage Trousers, Green Vintage Waistcoat, Frog Plushy, Layered Pearls
+Ask Daisy about a mask.
+Gather 10 Gold Ingot, 15 Yellow Daisy, 15 Purple Marsh Milkweed and 15 Green Passion Lily. Craft the New Orleans Parade Arch and bring it to Tiana.
+Follow Tiana to the start of the parade and talk to her.
+Put on the Parade Festival Mask and 3 quirky or bold pieces of clothing, and place the arch near Skull Rock.
+Follow Tiana and collect 5 Parade Throws, then 10 in the Plaza and 15 in the Peaceful Meadow.
+Follow her back to the start and give her the 15 Parade Throws.
+Place the Mardi Gras Dinner Party Table on the island at Skull Rock.
+Enjoy the party and talk to Tiana.
+# The Optics of a Second Chance|Jafar|Jafar at friendship level 2, and some progress with EVE|440 Friendship; Prism & Pedestal
+Find the Polished Mirror and 2 Photonic Levers in the Cave of Wonders, and 3 Power Cables in EVE's House. Bring them to Jafar.
+Gather the gems he asks for on Eternity Isle and craft the Dimensional Prism. The wiki doesn't list the gems, so check the quest in your game.
+Talk to Jafar in his laboratory in the palace.
+Connect the cables from the Power Coil to the door and open the chamber with the door lever.
+Place the prism on the pedestal, put the Geometrically Impaired Objects in the slots and close the door.
+Use the power lever near the mirror. Open the chamber and pick up the repaired objects.
+Show them to Jafar, then place each in the biome it came from.
+Return to Jafar.
+# The Alchemical Revolution|Jafar|Jafar at friendship level 4, The Scientific Method, and Ursula and the Fairy Godmother unlocked|530 Friendship
+Bring 3 Iron Ore to EVE.
+Talk to Jafar in his laboratory. Turn the Iron Dust into Alchemical Gold at the Alchemy Table and give it to him.
+Talk to Ursula, Jack Skellington and the Fairy Godmother.
+Fish the Ancient Sand-Polished Stone out of quicksand in the Borderlands, grow the Mini Holiday Tree from Jack's Holiday Seeds, and catch the Book of Fairy Magic flying around Ancient's Landing.
+Bring all three to Jafar in the laboratory.
+Mix any 3 Minor Essences from the resource table to make the Major Essences of Will, Wonder and Wishes. The wiki doesn't list the mixes, so try different ones.
+Show them to Jafar and use them at the Alchemy Table. Show him the Mysterious Stone you get.
+Give villagers 5 of their favorite gifts, complete 5 Dreamlight Duties, and search the middle wishing well in Ancient's Landing.
+Show the Emotive Essences to Jafar.
+# The Serpent's Gift|Jafar|Jafar at friendship level 7|790 Friendship
+Place Jafar's Imagination Generators in the Lagoon, the Borderlands and the Docks, and near Oswald's House.
+Wait 10 minutes and talk to Oswald.
+Cook a Poutine and bring it to Oswald.
+Talk to Gaston, Scrooge, Rapunzel and EVE.
+Look around Rapunzel's Tower, Gaston's Lodge and Scrooge's Store.
+Listen to Rapunzel and Scrooge outside the store, then talk to Gaston.
+Search the Ancient Ruins for Jafar's secret machine.
+Talk to Jafar. Use your Watering Can on the 3 power sources, then break the 3 machines with your Pickaxe while he is distracted.
+Talk to Oswald, then to Jafar.
+# The Trial of Eternity|Jafar|Jafar at friendship level 10, and Remy unlocked|
+Gather 20 Tropical Wood, 10 Brass Ingot, 10 Plastic Scrap, 6 Bamboo and 2 Fiber. Craft 2 Attorney Stands and 2 Bamboo Benches.
+Bring them to Gaston in the Ancient Ruins, then talk to Oswald.
+Dress as a judge. Scrooge can order the Commodore's Powdered Wig, but it is optional.
+Return to the Ancient Ruins to start the trial.
+Listen to Gaston and to the debate, let Oswald take the stand, and stay near the judge's chair.
+Find good memories of Jafar with the Royal Hourglass. The wiki doesn't list the places, so follow the markers in your game.
+Return to the judge's chair and tell Jafar your judgment.
+# Something's Off|Pumbaa|Pumbaa at friendship level 2|440 Friendship
+Ask Daisy and Elsa why they left Chez Remy, then ask Remy what Pumbaa orders.
+Cook Roasted Asparagus, Onion Puffs and Minnie's Gingerbread Cookies with the recipes Remy gives you. Bring them to Pumbaa.
+Gather 8 Soil, 10 Sand, 12 Dry Wood and 15 Stone. Craft a Luxury Mud Bath, place it in the Valley and tell Pumbaa.
+Talk to Sulley, the Beast and Minnie. Find the toothpaste in Sulley's home and the Spare Toothbrush in the Beast's castle, and pick 3 Mint in Frosted Heights.
+Bring everything to Pumbaa.
+Meet Pumbaa at Chez Remy, listen to him and Timon, then talk to him.
+# Old Enemies|Timon|Timon at friendship level 2, Vanellope unlocked, and some progress with Ursula, Remy, Simba and Scar|440 Friendship
+Place 10 Savanna Wooden Fences, 3 Wide Jungle Plants, 3 Short Jungle Plants and 3 Small Palm Trees at Pride Rock.
+Talk to Timon, wait 15 minutes and talk to him again.
+Talk to Scar and Vanellope. Clear the trap in Scar's Cave with your tools and return to Timon.
+Talk to Pumbaa.
+Gather 12 Softwood, 3 Glass and 1 Gold Ingot, and craft a Board Game.
+Cook 2 Dream Ice Cream, or 3 to match the wiki's list. Each takes 1 Dreamlight Fruit, 1 Milk and 1 Slush Ice.
+Bring Timon the Board Game and 2 Dream Ice Cream.
+Place the Board Game in the Valley and take a picture of Timon and Pumbaa with it. Return to Timon.
+# Curious About Critters|Timon|Timon at friendship level 4|
+Fish up the parts of the recording device in the Forest of Valor. Craft the Recording Device and bring it to Timon.
+Take pictures of five wild critters: an urban creature, a colorful reptile, a furry omnivore, a dark critter and a talking dragon. The wiki doesn't name them. Raccoons, turtles or crocodiles, ravens and Mushu are our guesses.
+Talk to Timon and take pictures of the homes of the fiercest villagers.
+Go to Ursula's cave and see what Scar and Ursula are up to. Leave the cave and talk to Timon.
+Look for clues about Scar, Ursula and Mother Gothel, and show Timon the diary pages.
+Go into the Vitalys Mine, take a picture of Scar and Mother Gothel together and listen to them.
+Tell the Forgotten, then return to Timon.
+Give Scrooge 1,000 Star Coins for the Giant Projector Screen and place it in the Valley.
+Take a picture of everyone around the screen. Listen to Timon and Scar, then talk to Timon.
+# The Infestation Part 1|Timon|Starts by itself after A Creepy Crawly Mystery, with Timon at friendship level 9|
+Follow Timon in the Plaza and look at the Night Mite Nest.
+Catch 3 Night Mites around the Plaza and return to Timon.
+Ask the Forgotten how to clear the nest.
+Gather 3 Gold Nugget, 5 Fabric and 30 Fiber, and craft the Night Mite Wings.
+Brew a Dreamlight Boost Tonic from 3 Night Mushroom, 1 Ginger and 1 Sugarcane at a cooking station, and drink it. The mushrooms are in the Secret Chamber in Frosted Heights.
+Return to Timon. Put on the wings with something black and something purple.
+Clear the nest in the Plaza and return to Timon.
+# Drawings?|Timon|A hidden quest that never shows in your quest list. You need to have met Timon|Jungle Crafting Station
+Take a close picture of all 7 drawings of Simba in The Lion King Realm. The next steps say where they are.
+In the oasis: on the wall straight ahead as you enter, by a large log.
+In the mushroom tunnel: on the right wall, just inside.
+By the river: on a rock around the corner to the left as you leave the tunnel, and to the left of a tree after the rock bridge.
+By the waterfall: on the right wall by the pond and hammock, behind a large rock in the clearing to the left, and on a rock to the right as you cross the rock bridge.
+Return to Timon. If he has nothing new to say, take the pictures again.
+# The Big Worry|Sadness|Sadness at friendship level 7, Imagination Land, the Beast and Elsa unlocked, and Frosted Heights|1,320 Friendship
+Talk to Sadness and offer to help.
+Invite Elsa, WALL-E, the Beast, Remy and Mickey, then talk to Sadness.
+Cook 4 Gooseberry Boba Tea and 4 Margherita Pizza.
+Bring them to Sadness with 12 Fabric, 16 Softwood, 8 Black Passion Lily, 4 Purple Boba Tea and 4 Tissue Boxes.
+Meet Sadness at the headquarters and start the session. Pick up the Big Worry that appears.
+Talk to Sadness, then plant the Big Worry. Water it, let it grow and harvest it.
+Show Sadness the Plush Bear Buttons.
+Water 12 sad rain clouds in the eastern biomes and talk to Sadness.
+# The Spaghetti Incident|Lady|Lady invited to the Valley. Starts when you go into the Dream Castle|Memory 69, Uncooked Spaghetti Wall
+Catch 4 Rolling Spaghetti in the Dream Castle and show them to Lady.
+Put on the Substitute Snout and follow the scent on Dazzle Beach. Catch 3 Rolling Spaghetti there and show them to Lady.
+Catch the 3 in the Mystical Cave.
+Give all the spaghetti to Lady at the cave's entrance.
+Pick up the memory that appears there and return to Lady.
+# Clan DunBroch's Rules of the Hunt|Merida|Merida at friendship level 2, and the Bind|440 Friendship
+Follow Merida and talk to her.
+Use the Shovel Potion from your inventory and clear 6 Mossy Logs in the Bind. Return to Merida.
+Use the Bind Slow Trap Recipe from your inventory.
+Craft a Basic Fall Leaves Slow Trap from 1 Opal, 1 Sorcerer Hat Hermit Crab, 5 Pine Cone, 10 Moss and 500 Storybook Magic. Place it in the Bind and return to Merida.
+Catch 10 Snippets in the Bind that the trap has slowed down, and return to Merida.
+Talk to the Lorekeeper, choose "Reorder Tales" and put any tale in order. You may need more Snippets first.
+Return to Merida. Place 1 Storybook Frame in your house and talk to her again.
+# Archery and Archrivals|Merida|Merida at friendship level 4, Flynn unlocked, and the Wild Woods|880 Friendship
+Talk to Flynn. Take down 5 wanted posters near his house and bring them to Merida.
+Gather 2 Persimmon and 2 Sour Berries, and go into Merida's cottage for the meal.
+Place the 5 Archery Contest Signs around the Bind.
+Gather 20 Petrified Wood, 4 Blue Tale Cone Flower, 6 Yellow Tale Cone Flower and 16 Wheat. Craft 2 Archery Targets and bring one to Merida.
+Meet Merida at the Fairy Tale Trial in the Wild Woods and tell Flynn to start.
+Take a picture of Flynn next to the target. Talk to him, then to Merida.
+Look at the targets, show Flynn the magnet you find and talk to Merida.
+Get Merida's Trick Shot Arrow from the target and show it to Flynn.
+Listen to them both and talk to Merida.
+# Change Your Fate|Merida|Merida at friendship level 7, and Hades, Mulan, Moana and Mirabel unlocked|2,200 Friendship
+Look around Merida's cottage for clues and pick up the memory.
+Talk to Merida, then to her best friend, the warrior with a bo staff. That is Mulan.
+Find the clue under the wing of the flying horse statue. Take a picture and show it to Merida in Storybook Vale.
+Follow Merida to the giant horse statue in Mythopia and talk to her.
+Look at the bag that fell near the horse statues, pick up the memory there and talk to Merida.
+Find the place where the Wolf drinks spilled tea, and pick up the clue by the river. Talk to Merida.
+Look at the globe in the Library of Lore and pick up the clue beside it.
+Go to the place in Merida's memory, in the Bind. Show her the note you find.
+Talk to Hades and search his house for the Clan DunBroch Family Treasure.
+Give it to Merida.
 `;
