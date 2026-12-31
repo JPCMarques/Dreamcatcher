@@ -2634,4 +2634,185 @@ Interact with the Sparkling Hat on Dazzle Beach and talk to Minnie.
 Interact with the large Sparkling Package in the Forest of Valor.
 Lead Minnie to Mickey and wait while they talk.
 Talk to Mickey, then to Minnie.
+# Acts of Care|The Forgotten|Starts by itself about 25 minutes after The Magic in Everything|2,000 Star Coins
+Check on the Forgotten.
+Bring them 3 White & Pink Falling Penstemon (Plaza), 2 Black Passion Lily (Frosted Heights) and 2 Red Daisy (Peaceful Meadow).
+Watch them give the flowers to Mickey, then check in with them again.
+Harvest 1 fresh Tomato and catch 1 fresh Shrimp.
+Harvest 1 more vegetable, and fish 2 more kinds of seafood.
+Cook a fresh Bouillabaisse and bring it to Goofy.
+Return to the Forgotten.
+# Poetic License|The Forgotten|Starts by itself about 25 minutes after Acts of Care|Even More Miraculous Pickaxe Polish
+Check on the Forgotten and offer to help with their poem.
+Get a line from Scar by telling him he owes them for the Night Thorns.
+Get a line from Mother Gothel by telling her that what she did was not okay.
+Get a line from Ursula.
+Return to the Forgotten and finish the poem.
+Gather 5 Iron Ingot, 10 Fabric, 2 Black Passion Lily and 2 Amethyst for the Forgotten's Poetry Corner, then return with them.
+Place the Poetry Corner in the Forgotten Lands and enjoy the reading.
+Talk to the Forgotten.
+# Continue?|The Forgotten|The Forgotten and Peter Pan unlocked, and The Music's on the Walls. Look at the glowing Arcade Machine on the bridge in front of the Dream Castle to start|Unlocks Ralph
+Talk to the Forgotten.
+Look at the Glitchy Arcade Machine in Scrooge's Store and remove the glitchy cables.
+Gather 3 Glitching Root Beer and 3 Glitching Pie in the store. Listen to the machine and give it the 6 snacks.
+Talk to the Forgotten.
+Search the Valley for the machine. The wiki puts it in the Dreamscape, another guide in the Forgotten Lands.
+Hit the bricks 3 times with your Pickaxe, collect the Glitchy Bricks and return them to the machine.
+Talk to the Forgotten.
+Go to Vanellope's House and talk to Vanellope. Bop the machine, then talk to her again.
+Take a selfie with Vanellope and Ralph.
+Bake a "My Hero" Cookie from 1 Cocoa Bean, 1 Wheat, 1 Butter and 1 Vanilla, and bring it to Vanellope.
+Pick up the Arcade Token and put it in the Fix-It Felix Jr. machine.
+Place Ralph's House and pay 10,000 Star Coins at the Scrooge sign.
+Welcome Ralph and talk to him.
+# The Pumpkin King Returns|Jack Skellington|Jack at friendship level 2, and some progress with Remy|880 Friendship
+Talk to Olaf, then cook Chocolate Ice Cream (Cocoa Bean, Sugarcane, Milk and Slush Ice) and bring it to him. Talk to Jack.
+Talk to Ursula and tidy up her potions. Bring her the Amethyst, White Passion Lily, Red Nasturtium and Gooseberry she asks for. The guides we found don't give the amounts, so check the quest in your game.
+Find Jack with the villagers he is visiting and listen to them, then talk to him.
+Gather 31 Pumpkin and 10 Dark Wood, and craft his throne. It is under Furniture at a crafting station.
+Place the throne and take a picture of it with Jack in it.
+Talk to Jack.
+# The Holiday Poll|Jack Skellington|Jack at friendship level 7, and The Scientific Method|
+Ask Vanellope, Olaf, Scar and Minnie about their holidays, then return to Jack. He gives you three treats to prepare.
+For Olaf, craft the blank book from 4 Fabric, 6 Dark Wood and 12 Fiber. It is under Functional Items. Bring it to Jack.
+For Scar, plant and harvest these in the Forgotten Lands, because only those count: 12 Zucchini, 8 Potato, 6 Bell Pepper and 6 Tomato. Bring them to Jack.
+For Vanellope, ask Remy for his food coloring. Cook a Candy Skull from the coloring, 1 Dreamlight Fruit, 1 Vanilla and 2 Sugarcane, and bring it to Jack.
+# Dreamlight Day|Jack Skellington|Jack at friendship level 10|2,200 Friendship; Oogie Boogie T-Shirt, Dreamlight Day Banner, 8 Oogie Boogie Signs, a Motif Bag, Jack's Chalkboard, Jack's Santa Suit
+Decorate the Forgotten Lands, Sunlit Plateau or Peaceful Meadow with the banner, 5 orange pieces of furniture, 5 black pieces, 4 lights and 3 quirky pieces. The wiki has no list of what counts. In the furniture menu you can filter by color, and lamps and lanterns are lights.
+Take a picture of the banner and talk to Jack.
+Talk to Vanellope at her house and remove 8 Candy Skulls.
+Talk to Scar, go into his house and remove 6 Vegetable Antelope.
+Talk to Olaf. Find the cursed books with your camera and remove them: near the dock on Dazzle Beach, by the bridge in Frosted Heights and at Olaf's House.
+Find Minnie in her house.
+Put on the Oogie Boogie T-Shirt and place the 8 signs, one in each biome.
+Talk to Jack.
+# The Woven Bridge|Jack Skellington|Odds & Ends..., the Healing House, and Jack and Vanellope unlocked. Starts with Jack's letter when you go into Anna's castle|Unlocks Sally
+Remove 3 webs in Anna's castle and pick up 6 Spiderwebs. Talk to Jack.
+Clean other villagers' houses until you have 22 Spiderwebs. Mirabel's House has 3, Vanellope's 5 and Remy's 3.
+Bring them to Jack.
+Craft the Arachnid Rejuvenation Potion from 1 Empty Vial, 1 Blueberry Pie, 4 Red Bell Flower, 4 Night Shard, 6 Cotton and 8 Mushroom.
+Put the potion in the cauldron in Jack's House.
+Talk to Sally, watch the reunion and talk to Jack.
+# Directive: Danger!|EVE|Starts after The Flying Metal Nuisance|1,000 Friendship; 250 Mist
+Take pictures of these at the Docks: the giant lantern tree near the well by your house, the small wooden boat at the end of the dock, the giant statue face in the tunnel to the Courtyard, and the sunken doorway between two waterfalls in the west.
+Return to EVE.
+Go on with the main story until the bridge between the Glittering Dunes and the Wild Tangle is repaired.
+Take pictures of these: Rapunzel, the misplaced boat high up in the west of the Grove, a Purple or Green Fly Trap, Gaston, a snake critter in the Glittering Dunes, and a sand waterfall by Gaston's camp or in the northwest of the Borderlands.
+Return to EVE.
+# Lasers & Crafts|EVE|EVE at friendship level 4, and Mirabel unlocked|880 Friendship
+Go to EVE's secret garden and water the 5 fires.
+Talk to EVE, then to Mirabel, then to EVE again.
+Find 2 Ancient Gemstones with the Royal Hourglass around Ancient's Landing and bring them to EVE.
+Follow EVE. Clear up 6 fires and 2 craters with your tools, and pick up the 2 Melted Ancient Gemstones.
+Talk to EVE. Craft the Stone Canvas from 5 Plastic Scrap, 1 Quartz and the 2 Melted Ancient Gemstones.
+Bring it to EVE, follow her and talk to her.
+# Directive: Plant|EVE|EVE at friendship level 7, and the Glittering Dunes|2,200 Friendship; Dreamlight Cobra Lily
+Talk to EVE in her house.
+Find 3 Ancient Gears with the Royal Hourglass, craft 3 Mechanical Parts and gather 10 Copper.
+Craft the Scanner Accessory at a crafting station and give it to EVE in her house.
+Inspect the Dreamlight Cobra Lily and return to EVE.
+Cook Gourmet Grubs and give them to EVE. The wiki's quest page doesn't give the recipe, so check it in the quest or cooking menu.
+# When Things Go Boom|EVE|EVE at friendship level 10, Stitch unlocked, the Lagoon and the Borderlands|1,850 Friendship; Retro-tastic Jacket, Retro-tastic Minidress
+Talk to Stitch, then to EVE.
+Collect the Dreamlight Cobra Lily Extract from the lily in EVE's House.
+Cook Experimental Fireworks from the extract, Cactus Powder, Cinnamon and Electric Eel, and bring them to EVE.
+Follow EVE without leaving Eternity Isle, then talk to her.
+Put out 15 fires. Talk to EVE, then to Stitch.
+Find 3 Socks with the Royal Hourglass and bring them to Stitch.
+Bring EVE 10 Dream Shard and 5 Red Pitcher Plant.
+Place 3 cute rugs, 6 cute chairs and 4 cute decorations on Eternity Isle. The wiki has no list of what counts, so look for the "cute" style in the furniture menu's filters.
+Return to EVE and place the Firework Launcher.
+Wait for night if you like, set off the fireworks, then talk to EVE.
+# EVE's Challenge|EVE|Starts during Oswald's level 7 quest, A Cockamamie Contest|1,000 Friendship
+Talk to EVE.
+Gather 5 Evergem, 5 Bumblestone and 5 Spinel.
+Talk to Oswald to see the gems he brought.
+Have the 15 gems and 4 Coal Ore with you, then show EVE the result.
+# Gaston the... Hero?|Gaston|Gaston at friendship level 4, WALL·E, Maui and Kristoff unlocked, the Oasis and the Grove|530 Friendship; Golden Eel, Golden Piranha and Golden Prisma Shrimp trophies
+Catch 1 Electric Eel, Piranha or Prisma Shrimp in the Wild Tangle and show it to Gaston.
+Find the Compass Fragments with the Royal Hourglass near the water at the Docks, the Oasis and the Grove.
+Put the compass back together at the Timebending Table. Look at it in your inventory, then talk to Gaston.
+Dig up the sparkling spots: at the Docks next to EVE's Ship, on the Grove side of the bridge from the Grasslands, and in the Wastes before the Cave of Wonders.
+Show Gaston the Mysterious Light Bulb, Brush and Climbing Pick.
+Return the Brush to Merlin, the Light Bulb to EVE and the Climbing Pick to Scrooge.
+Return to Gaston.
+# Villager of the Month: Mike|Mike Wazowski|Sulley at friendship level 4, and Villager of the Month started|
+Talk to Mike.
+Grow and harvest 2 Carrot, 2 Corn and 2 Bell Pepper, and bring them to Mike.
+Talk to Remy and find 2 Fresh Compost around Chez Remy.
+Cook 2 Hodgepodge à la Monstropolis. Each takes Bell Pepper, Carrot, Corn and Fresh Compost.
+Bring them to Mike.
+# Fine Arts for Warthogs|Pumbaa|Pumbaa at friendship level 4|530 Friendship; recipe for the Display Pillar
+Ask Rapunzel about pottery, or Minnie if you don't have Eternity Isle.
+Gather 2 Tinkering Parts, 5 White Marsh Milkweed, 7 Red Bell Flower, 8 Clay and 8 Hardwood.
+Craft 4 Pottery Wheels and bring them to Pumbaa.
+Invite Timon, Simba and Nala.
+Go inside Pride Rock and talk to Pumbaa. Help the three with their pottery, then look at Pumbaa's.
+Talk to Scrooge. Trade him 1 Orange & Red Marsh Milkweed, 3 White Bell Flower, 3 White & Red Hydrangea, 3 Citrine and 4 Emerald for display pillars.
+Talk to Pumbaa and place the 4 potteries and 4 Display Pillars.
+Follow Pumbaa and talk to him.
+# The Infestation Part 2|Pumbaa|The Infestation Part 1. To hand it in you also need The Infestation Part 3 and The Infestation Finale|
+Clear 6 Night Mite Nests and 12 Mega Night Mites in the Peaceful Meadow, the Glade of Trust and on Dazzle Beach.
+Talk to Pumbaa, then to Timon.
+In Prince Eric's Castle, catch 3 Night Mites, then 3 more. Talk to Pumbaa.
+Clear the villagers' homes, then talk to Pumbaa and Timon.
+At Jack Skellington's House, ask Jack, then clear a covered nest and 3 Night Mites. Talk to Pumbaa.
+Go on with The Infestation Part 3 for Timon.
+Look back on it all with Pumbaa.
+# Dream a Little Dream|Joy|Joy at friendship level 10, The Big Worry, the Forgotten and Belle unlocked, and some progress with Scar, the Fairy Godmother and Olaf|1,850 Friendship; Joyful Retro Outfit, Joyful Retro Hat
+Talk to Sadness.
+In the Inside Out Realm, gather the Dream Camera, the Pot of Green Paint, the Dream Documentation and 2 Spotlights.
+Bring the Dream Documentation to Belle, then return to Joy.
+Craft the Camera Lens Filter from 1 each of Topaz, Amethyst, Emerald, Garnet, Ruby, Sapphire and Tourmaline.
+In the Secret Chamber in Frosted Heights, place the camera, the paint and the 2 spotlights.
+Talk to Joy, put the filter on the camera and talk to Sadness.
+Ask the Forgotten to star in the film. Go back to the set and talk to the Forgotten, then to Joy.
+Clean up 6 pieces of glass, craft 3 Light Bulbs and give them to Joy.
+Set the lighting: yellow and joyful at the start, blue and sad in the middle, purple and angry at the end.
+Pick up the Yellow Plush Bear Yarn and talk to Joy.
+# Life's a (Meat)Ball|Lady|The Spaghetti Incident. Starts when you go into Lady and Tramp's House|
+Talk to Lady and clear the giant meatballs with your Shovel.
+Bring the Magical Meatballs to Lady in Ursula's House.
+Then bring them to her in Mickey's House. Breaking the meatballs there gives you a memory.
+Return to Lady.
+# Teeny, Tiny Problems|Alice|Starts by itself after The Queen's Maze|
+Talk to Alice on the tea table.
+Return to the forest. A springy mushroom makes a shortcut.
+Find the Cheshire Cat in the tree.
+Fish up the Jar of Heart Candies at the realm's entrance.
+Talk to the matriarch of the Singing Flowers and water the flowers 3 times. Pick up the Bags of Discontented Seeds.
+Put on something blue by the mushroom and pick up the Blue Mushroom. Any blue clothing in your wardrobe should do; the wiki has no list.
+Answer the Pencil Bird's quiz: 6, a white rabbit, an unbirthday, 17 and 5. The wiki also gives 20 for the fourth answer, so try that if 17 is wrong.
+Craft the Contrary Perfume, return to Alice and use it by the tea table to shrink.
+Take a picture of the table setup.
+To grow again, reach the squeeze bulb on the perfume bottle and touch the puddles.
+Find the Playing Cards, the Lost Marbles and the Lovely Dice. Place them on the table and shrink again.
+Find the 4 Cage Keys and give them to Alice.
+# Belle, Book, and Candle|Lumiere|Starts by itself after A Growing Mystery|
+Talk to Lumiere.
+Put things back in their places: the Antique Globe in the library, the 2 Lion Statues upstairs and the Standing Candelabra near the stairs.
+Collect the Domestic Manual Page 3 and the Second Enigmatic Key. Show Lumiere by the grand staircase.
+Search the West Wing for the Damaged Domestic Manual and show it to him.
+Leave the realm and talk to the Beast at his home.
+Use Superglue on the manual and its pages at a crafting station.
+Show Lumiere and put the manual on the stand.
+Pick up the Third Enigmatic Key and ask Lumiere about it.
+Pick up the bag with the Masquerade Mask, and the invitation. Check in with Lumiere.
+# Thunderstruck|Hercules|Reach the temple in the Hercules Realm|
+Solve the Zeus crest by using the far left lever 3 times, the middle lever 2 times and the far right lever once. Take the item in its center and talk to Hercules.
+Dig up 6 Hephaestus Coal with your Shovel. There are 2 in each pile: two piles by the fire pit from the training course, and one behind the crafting station near the crest.
+Mine 10 Orichalcum Ore, 2 from each dark grey and orange rock: by the crafting station, at the cliff edge by the right lever and in the dark woods.
+Mine 10 Greek Marble Fragments from the broken columns, about 3 each: on the cliff where you met Hercules and in the woods above it.
+Craft the Golden Bracers at the crafting station near the crest and place them on the Zeus Pedestal.
+Leave by the sparkling exit behind Phil. Ask Scrooge, Goofy and Merlin for a joke, then return to Hercules and pick your favorite.
+Pick up the Golden Bracers and equip them.
+Break the two rocks in front of the temple gate and then its lock with the charged Pickaxe.
+Go into the temple and talk to Phil and Hercules.
+# The Scientific Method|Jack Skellington|Jack at friendship level 4, and some progress with Simba|1,320 Friendship
+Find Jack in the Vitalys Mine.
+Craft the Scientific Kit from 12 Softwood, 8 Coal Ore, 4 Empty Vial, 3 Fabric and 3 Iron Ingot, and bring it to Jack.
+Bring him 6 Night Shard.
+Talk to Merlin and look at the four sparkling potions in his house. Take the yellow Day's Leaf Potion.
+Place it on the Giant Night Thorn in the Vitalys Mine and talk to Jack.
+Pick up the Night Thorn Sprout and bring it to Jack.
 `;
