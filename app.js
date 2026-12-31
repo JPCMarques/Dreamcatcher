@@ -4,7 +4,7 @@
 
   // ---- Saved progress ----
   const allAreas = Object.keys(DC.areas);
-  const blank = () => ({ done: {}, tasks: {}, areas: allAreas.slice(), hideCollected: false, compact: false });
+  const blank = () => ({ done: {}, tasks: {}, areas: allAreas.slice(), hideCollected: false, compact: false, byArea: false });
   // Accepts only the shapes we write, so a damaged or foreign backup can't break the page.
   function clean(raw) {
     const s = blank();
@@ -14,6 +14,7 @@
     if (Array.isArray(raw.areas)) s.areas = allAreas.filter(a => a === "dv" || raw.areas.includes(a));
     s.hideCollected = !!raw.hideCollected;
     s.compact = !!raw.compact;
+    s.byArea = !!raw.byArea;
     return s;
   }
   let state = blank(), saveFailed = false;
@@ -87,28 +88,32 @@
     const c = count(items), byGroup = title.includes("quests");
     main.innerHTML = `${back}<h1>${esc(title)}</h1><p class="total" id="total">${bar(c)}</p>${note ? `<p class="note">${esc(note)}</p>` : ""}
       <div class="tools"><label>Search <input type="search" id="q" value="${esc(filters.text)}" autocomplete="off"></label>
-      <label class="check"><input type="checkbox" id="missing"${filters.missing ? " checked" : ""}> Only show missing</label>${byGroup ? "" : compactBox()}</div>${byGroup ? "" : `<p class="note tilenote">Turn off Compact to see each item's details.</p>`}<div id="list"></div>`;
+      <label class="check"><input type="checkbox" id="missing"${filters.missing ? " checked" : ""}> Only show missing</label>${byGroup ? "" : `<label class="check"><input type="checkbox" id="byarea"${state.byArea ? " checked" : ""}> Group by area</label>` + compactBox()}</div>${byGroup ? "" : `<p class="note tilenote">Turn off Compact to see each item's details.</p>`}<div id="list"></div>`;
     const list = document.getElementById("list");
     const draw = () => {
       const words = filters.text.toLowerCase().split(/\s+/).filter(Boolean);
       const shown = items.filter(i => owned(i) && !(filters.missing && isDone(i)) && words.every(w => (i.name + " " + i.detail + " " + (i.group || "")).toLowerCase().includes(w)));
       if (!byGroup) shown.sort((a, b) => az.compare(sortName(a), sortName(b)));
+      const flat = !byGroup && !state.byArea; // one A to Z list, with the area named on items from paid areas
       const groups = new Map();
       shown.forEach(i => { const k = byGroup ? i.group : i.area; groups.set(k, (groups.get(k) || []).concat(i)); });
-      list.innerHTML = [...groups].sort((a, b) => byGroup ? 0 : allAreas.indexOf(a[0]) - allAreas.indexOf(b[0])).map(([k, g]) => `<details open><summary>${byGroup ? icon(k) : ""}<h2>${esc(byGroup ? k : DC.areas[k])}</h2> <span class="count">${g.length}</span></summary><ul class="rows${byGroup ? "" : " fit"}">${g.map(i => byGroup ? walkRow(i, "") : row(i, meta(i))).join("")}</ul></details>`).join("")
+      list.innerHTML = flat && shown.length ? `<ul class="rows fit">${shown.map(i => row(i, [i.area === "dv" || meta(i).includes(esc(DC.areas[i.area])) ? "" : esc(DC.areas[i.area]), meta(i)].filter(Boolean).join("<br>"))).join("")}</ul>` : [...groups].sort((a, b) => byGroup ? 0 : allAreas.indexOf(a[0]) - allAreas.indexOf(b[0])).map(([k, g]) => `<details open><summary>${byGroup ? icon(k) : ""}<h2>${esc(byGroup ? k : DC.areas[k])}</h2> <span class="count">${g.length}</span></summary><ul class="rows${byGroup ? "" : " fit"}">${g.map(i => byGroup ? walkRow(i, "") : row(i, meta(i))).join("")}</ul></details>`).join("")
         || `<p class="empty">${items.some(owned) ? "Nothing matches. Clear the search or show collected items." : `This belongs to an area you've hidden. <a href="#/settings">Change your areas</a>`}</p>`;
     };
     document.getElementById("q").oninput = e => { filters.text = e.target.value; draw(); };
     document.getElementById("missing").onchange = e => { filters.missing = e.target.checked; draw(); };
     const total = () => { document.getElementById("total").innerHTML = bar(count(items)); };
+    const byArea = document.getElementById("byarea");
+    if (byArea) byArea.onchange = e => { state.byArea = e.target.checked; save(); draw(); };
     main.ondone = (id, on) => {
       total();
       if (!on || !filters.missing) return;
       // Take out just this row, so open steps, closed areas and the scroll position stay as they are.
       const boxes = [...list.querySelectorAll("[data-id]")], at = boxes.findIndex(b => b.dataset.id === id), li = boxes[at].closest(".rows > li"), group = li.closest("#list > details");
       li.remove();
-      const left = group.querySelectorAll(".rows > li").length;
-      if (left) group.querySelector("summary .count").textContent = left; else group.remove();
+      const left = group && group.querySelectorAll(".rows > li").length;
+      if (!group) { if (!list.querySelector("[data-id]")) draw(); }
+      else if (left) group.querySelector("summary .count").textContent = left; else group.remove();
       if (!list.children.length) draw();
       (boxes[at + 1] || boxes[at - 1] || document.getElementById("missing")).focus({ preventScroll: true });
       say(`${items.find(i => i.id === id).name} marked as done and hidden.`, () => { delete state.done[id]; save(); if (list.isConnected) { total(); draw(); } });
