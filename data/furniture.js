@@ -17,18 +17,18 @@ Comfy Daisy Couch|Scrooge's Store or Catalog: 360 Star Coins
 Corner Counter|Scrooge's Store or Catalog: 1,320 Star Coins
 Counter|Scrooge's Store or Catalog: 1,320 Star Coins
 Cozy Armchair|Scrooge's Store or Catalog: 1,200 Star Coins
-Cozy Fireplace|Friendship reward. We don't know which villager and level yet
+Cozy Fireplace|Friendship reward: Goofy, level 5
 Crowned Mickey Mouse Plant|Scrooge's Store or Catalog: 1,125 Star Coins
-Cute Bow Bed|Friendship reward. We don't know which villager and level yet
+Cute Bow Bed|Friendship reward: Minnie Mouse, level 8
 Cute Nightstand|Scrooge's Store or Catalog: 1,320 Star Coins
 Cute Window|Scrooge's Store or Catalog: 1,574 Star Coins
 Daisy Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Daisy figure|ei
 Daisy Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Daisy figure|ei
 Daisy Heart Frame|Scrooge's Store or Catalog: 4,000 Star Coins
 Daisy Register|Scrooge's Store or Catalog: 3,200 Star Coins
-Daisy Salon Chair|Friendship reward. We don't know which villager and level yet
+Daisy Salon Chair|Friendship reward: Daisy, level 5
 Daisy Store Counter|Scrooge's Store or Catalog: 1,320 Star Coins
-Daisy Vanity Mirror|Friendship reward. We don't know which villager and level yet
+Daisy Vanity Mirror|Friendship reward: Daisy, level 8
 Daisy's Advice Box|Quest: Ask Daisy
 Daisy's Blooming Wardrobe|Scrooge's Store or Catalog: 480 Star Coins
 Daisy's Wallpaper|Scrooge's Store or Catalog: 600 Star Coins
@@ -39,9 +39,9 @@ Donald Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock
 Donald Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Donald figure|ei
 Dustbin|Scrooge's Store or Catalog: 360 Star Coins
 Enchanted Broom|Scrooge's Store or Catalog: 3,000 Star Coins
-Enchanting Bed|Friendship reward. We don't know which villager and level yet
+Enchanting Bed|Friendship reward: Mickey Mouse, level 8
 Enchanting Fountain|Quest: The Secret Door
-Garb Mannequin|Friendship reward. We don't know which villager and level yet
+Garb Mannequin|Friendship reward: Mickey Mouse, level 5
 Goofy Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Goofy figure|ei
 Goofy Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Goofy figure|ei
 Light Wood Vintage Chest|Scrooge's Store or Catalog: 3,200 Star Coins
@@ -49,7 +49,7 @@ Lilac Footstool|Scrooge's Store or Catalog: 480 Star Coins
 Magnet Mania Fridge|Scrooge's Store or Catalog: 3,680 Star Coins
 Mickey Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Mickey figure|ei
 Mickey Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Mickey figure|ei
-Mickey Mouse Dresser|Friendship reward. We don't know which villager and level yet
+Mickey Mouse Dresser|Friendship reward: Goofy, level 8
 Mickey Mouse Mirror|Scrooge's Store or Catalog: 1,500 Star Coins
 Mickey Mouse Painting|Scrooge's Store or Catalog: 10,000 Star Coins
 Mickey Mouse Photo Holder|Scrooge's Store or Catalog: 1,500 Star Coins
@@ -57,7 +57,7 @@ Mickey Mouse Photo in Small Frame|Scrooge's Store or Catalog: 450 Star Coins
 Mickey Mouse Synergy Wallpaper|Scrooge's Store or Catalog: 1,500 Star Coins
 Mickey Mouse Wall Clock|Scrooge's Store or Catalog: 1,500 Star Coins
 Mickey Mouse Wall Sconce|Scrooge's Store or Catalog: 450 Star Coins
-Mickey Mouse's Gloves Wardrobe|Friendship reward. We don't know which villager and level yet
+Mickey Mouse's Gloves Wardrobe|Friendship reward: Scrooge McDuck, level 5
 Mickey Mouse's Photo Frame|Scrooge's Store or Catalog: 450 Star Coins
 Mickey Mouse's Rounded Photo Frame|Scrooge's Store or Catalog: 450 Star Coins
 Mickey's Steamboat|Quest: The Now and Then|ei
@@ -66,7 +66,7 @@ Minnie Figurine — Purple Base|Scramblecoin reward: rank up until you unlock th
 Modern Mickey Mouse Gray Tiles|Scrooge's Store or Catalog: 750 Star Coins
 Pink Hairdryer|Scrooge's Store or Catalog: 2,400 Star Coins
 Pluto's Doghouse|Scrooge's Store or Catalog: 8,000 Star Coins
-Polka Dot Armchair|Friendship reward. We don't know which villager and level yet
+Polka Dot Armchair|Friendship reward: Minnie Mouse, level 5
 Purple Framed Rug|Scrooge's Store or Catalog: 600 Star Coins
 Purple Oval Rug|Scrooge's Store or Catalog: 600 Star Coins
 Purple Swivel Chair|Scrooge's Store or Catalog: 360 Star Coins
@@ -84,7 +84,7 @@ Scrooge Figurine — Celestial Base|Scramblecoin reward: rank up until you unloc
 Scrooge Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Scrooge figure|ei
 Scrooge McDuck Wall Sign|Quest: Scrooge McDuck's Grand Re-opening
 Scrooge McDuck's Spare Safe|Quest: The Treasure Hunt Part 2
-Silly Bedside Table|Friendship reward. We don't know which villager and level yet
+Silly Bedside Table|Friendship reward: Scrooge McDuck, level 2
 Simple Fridge|Scrooge's Store or Catalog: 1,380 Star Coins
 Sink|Quest: Foodception
 Small Bedside Lamp|Scrooge's Store or Catalog: 450 Star Coins
@@ -145,7 +145,7 @@ Minnie's Christmas Tree|Event item. We don't know which event yet
 Minnie's Floral Gazebo|Event item. We don't know which event yet
 `,
 "The Sword in the Stone":`
-Bag of Tricks|Friendship reward. We don't know which villager and level yet
+Bag of Tricks|Friendship reward: Merlin, level 2
 Big Pile of Books|Scrooge's Store or Catalog: 6,400 Star Coins
 Book Pile|Scrooge's Store or Catalog: 1,125 Star Coins
 Book Piles|Scrooge's Store or Catalog: 3,200 Star Coins
@@ -159,8 +159,8 @@ Merlin Figurine — Purple Base|Scramblecoin reward: rank up until you unlock th
 Mortar 'n' Pestle|Scrooge's Store or Catalog: 360 Star Coins
 Open Book|Scrooge's Store or Catalog: 1,500 Star Coins
 Pale Blue Starry Night Wallpaper|Scrooge's Store or Catalog: 10,000 Star Coins
-Phial Holder|Friendship reward. We don't know which villager and level yet
-Potion Cupboard|Friendship reward. We don't know which villager and level yet
+Phial Holder|Friendship reward: Merlin, level 5
+Potion Cupboard|Friendship reward: Merlin, level 8
 Purple Starry Night Wallpaper
 Round-Bottomed Flask and Holder|Scrooge's Store or Catalog: 900 Star Coins
 Small Book Pile|Scrooge's Store or Catalog: 450 Star Coins
@@ -309,15 +309,15 @@ Hovercouch|Scrooge's Store or Catalog: 6,500 Star Coins
 Hypersleeper|Scrooge's Store or Catalog: 4,600 Star Coins
 Industrial Ceiling Lights|Scrooge's Store or Catalog: 1,500 Star Coins
 Jar Lamp|Scrooge's Store or Catalog: 1,125 Star Coins
-Large Cooler|Friendship reward. We don't know which villager and level yet
+Large Cooler|Friendship reward: WALL-E, level 2
 Leisure Banner|Scrooge's Store or Catalog: 1,500 Star Coins
 Lido Deck Table|Scrooge's Store or Catalog: 1,320 Star Coins
 Locker Counter|Scrooge's Store or Catalog: 3,520 Star Coins
 Meal in a Cup|Scrooge's Store or Catalog: 3,000 Star Coins
 Pale Axiom Starliner|Scrooge's Store or Catalog: 750 Star Coins
 Pallet Bed|Scrooge's Store or Catalog: 9,200 Star Coins
-Retro Future Coffee Table|Friendship reward. We don't know which villager and level yet|ei
-Retro Future Plant Shelves|Friendship reward. We don't know which villager and level yet|ei
+Retro Future Coffee Table|Friendship reward: EVE, level 2|ei
+Retro Future Plant Shelves|Friendship reward: EVE, level 5|ei
 Rusted Bench|Scrooge's Store or Catalog: 480 Star Coins
 Rusted Cubic Shelves|Scrooge's Store or Catalog: 1,875 Star Coins
 Rusted Steel|Scrooge's Store or Catalog: 750 Star Coins
@@ -333,7 +333,7 @@ Tractor Island|Scrooge's Store or Catalog: 7,040 Star Coins
 Transportation Table|Lorekeeper Tale: put WALL-E in order|sv
 Vacant Bike Dock|Scrooge's Store or Catalog: 1,125 Star Coins
 Valise Chair|Scrooge's Store or Catalog: 3,200 Star Coins
-Vintage Advertising Posters|Friendship reward. We don't know which villager and level yet
+Vintage Advertising Posters|Friendship reward: WALL-E, level 8
 WALL-E Billboard|Scrooge's Store or Catalog: 10,000 Star Coins
 WALL-E Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the WALL-E figure|ei
 WALL-E Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the WALL-E figure|ei
@@ -341,7 +341,7 @@ Weather Panel|Scrooge's Store or Catalog: 1,500 Star Coins
 Wild Coffee Table|Scrooge's Store or Catalog: 8,000 Star Coins
 Wood Plank Seat|Scrooge's Store or Catalog: 1,200 Star Coins
 Wooden Sink|Scrooge's Store or Catalog: 3,200 Star Coins
-Yellow Bike|Friendship reward. We don't know which villager and level yet
+Yellow Bike|Friendship reward: WALL-E, level 5
 `,
 "Dreamlight Valley":`
 Dreamlight Memory Quilt|Scrooge's Store or Catalog: 4,000 Star Coins
@@ -370,8 +370,8 @@ Circular Rocky Pool|Scrooge's Store or Catalog: 24,000 Star Coins
 Coconut Beverage|Scrooge's Store or Catalog: 1,125 Star Coins
 Coconut Garland Gate|Scrooge's Store or Catalog: 8,000 Star Coins
 Coconut Setting|Scrooge's Store or Catalog: 1,125 Star Coins
-Conch Shell|Friendship reward. We don't know which villager and level yet
-Cooking Fire Pit|Friendship reward. We don't know which villager and level yet
+Conch Shell|Friendship reward: Moana, level 8
+Cooking Fire Pit|Friendship reward: Moana, level 5
 Coral, Shells and Rock Pillar|Scrooge's Store or Catalog: 8,000 Star Coins
 Corkscrew Anemone|Scrooge's Store or Catalog: 4,000 Star Coins
 Dark Painted-Earth Wallpaper
@@ -383,9 +383,9 @@ Giant Clam|Scrooge's Store or Catalog: 10,000 Star Coins
 Handwoven Palm Basket|Scrooge's Store or Catalog: 1,125 Star Coins
 Hanging Wicker Light|Scrooge's Store or Catalog: 4,000 Star Coins
 Heat Vent|Scrooge's Store or Catalog: 4,000 Star Coins
-Island Drawings|Friendship reward. We don't know which villager and level yet
+Island Drawings|Friendship reward: Maui, level 5
 Light Painted-Earth Wallpaper|Scrooge's Store or Catalog: 1,500 Star Coins
-Maui's #1 Fan|Friendship reward. We don't know which villager and level yet
+Maui's #1 Fan|Friendship reward: Maui, level 10
 Medium Fern Coral|Scrooge's Store or Catalog: 4,000 Star Coins
 Moana Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Moana figure|ei
 Moana Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Moana figure|ei
@@ -402,7 +402,7 @@ Stone Sink|Scrooge's Store or Catalog: 6,400 Star Coins
 Tall Torch|Scrooge's Store or Catalog: 3,000 Star Coins
 Te Kā Tapestry
 Three-Panel Windows|Scrooge's Store or Catalog: 5,040 Star Coins
-Tropical Fruit Bowl|Friendship reward. We don't know which villager and level yet
+Tropical Fruit Bowl|Friendship reward: Maui, level 8
 Tropical Leaf Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins
 Tropical Lounge Chair|Scrooge's Store or Catalog: 3,200 Star Coins
 Wicker Bar Stool|Scrooge's Store or Catalog: 2,400 Star Coins
@@ -420,7 +420,7 @@ Chez Remy Window|Scrooge's Store or Catalog: 1,260 Star Coins
 Counter Trolley|Scrooge's Store or Catalog: 1,320 Star Coins
 Cushioned Dining Chair|Scrooge's Store or Catalog: 1,200 Star Coins
 Fridge Covered in Notes|Scrooge's Store or Catalog: 3,680 Star Coins
-Fruits Poster|Friendship reward. We don't know which villager and level yet
+Fruits Poster|Friendship reward: Remy, level 5
 Herbes de Provence|Scrooge's Store or Catalog: 4,000 Star Coins
 Hot Plate|Scrooge's Store or Catalog: 3,680 Star Coins
 Kitchen Shelf|Scrooge's Store or Catalog: 3,200 Star Coins
@@ -432,7 +432,7 @@ Ornate Parisian Chair
 Ornate Parisian Statue
 Ornate Parisian Table
 Oval Window|Scrooge's Store or Catalog: 504 Star Coins
-Oven and Hood|Friendship reward. We don't know which villager and level yet
+Oven and Hood|Friendship reward: Remy, level 2
 Pan Hanger|Scrooge's Store or Catalog: 4,000 Star Coins
 Parisian Chair
 Parisian Cooktop|Scrooge's Store or Catalog: 3,680 Star Coins
@@ -472,10 +472,10 @@ Cushioned Seat|Scrooge's Store or Catalog: 3,200 Star Coins
 Date-Night Exterior Table|Quest: The Beast with No Bite
 Decorative Shield|Scrooge's Store or Catalog: 1,500 Star Coins
 Elegant Armchair|Scrooge's Store or Catalog: 1,200 Star Coins
-Elegant Castle Chaise Longue|Friendship reward. We don't know which villager and level yet
-Elegant Castle Mirror|Friendship reward. We don't know which villager and level yet
+Elegant Castle Chaise Longue|Friendship reward: Lumiere, level 2
+Elegant Castle Mirror|Friendship reward: Cogsworth, level 2
 Elegant Nightstand|Scrooge's Store or Catalog: 3,520 Star Coins
-Elegant Staircase|Friendship reward. We don't know which villager and level yet
+Elegant Staircase|Friendship reward: Lumiere, level 8
 Enchanted Castle Candelabra
 Enchanted Castle Oil Lamp|Scrooge's Store or Catalog: 3,000 Star Coins
 Enchanted Castle Standing Candelabra
@@ -484,8 +484,8 @@ Fancy Dining Chair|Scrooge's Store or Catalog: 3,200 Star Coins
 Gaston Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Gaston figure|ei
 Gaston Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Gaston figure|ei
 Gaston's Antler Chair|Scrooge's Store or Catalog: 16,000 Star Coins|ei
-Gaston's Archery Stand|Friendship reward. We don't know which villager and level yet|ei
-Gaston's Portrait|Friendship reward. We don't know which villager and level yet|ei
+Gaston's Archery Stand|Friendship reward: Gaston, level 2|ei
+Gaston's Portrait|Friendship reward: Gaston, level 10|ei
 Globe|Scrooge's Store or Catalog: 8,000 Star Coins
 Golden Bathtub|Scrooge's Store or Catalog: 6,400 Star Coins
 Golden Bed|Scrooge's Store or Catalog: 23,000 Star Coins
@@ -496,7 +496,7 @@ Golden Serving Cloche|Scrooge's Store or Catalog: 6,400 Star Coins
 Golden Vanity|Scrooge's Store or Catalog: 17,600 Star Coins
 Grand Bookshelf|Scrooge's Store or Catalog: 1,200 Star Coins
 Grand Double Doors|Scrooge's Store or Catalog: 3,359 Star Coins
-Grand Reading Nook|Friendship reward. We don't know which villager and level yet
+Grand Reading Nook|Friendship reward: Belle, level 8
 Green and Bronze Angelic Harp|Scrooge's Store or Catalog: 8,000 Star Coins
 Large Coffee Table|Scrooge's Store or Catalog: 3,520 Star Coins
 LeFou Coconut Bust|Quest: Diamond in the Rough|ei
@@ -512,21 +512,21 @@ Picnic Blanket|Scrooge's Store or Catalog: 10,000 Star Coins
 Pink French Castle Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins
 Quill and Ink|Scrooge's Store or Catalog: 3,000 Star Coins
 Red and Gold Angelic Harp|Scrooge's Store or Catalog: 8,000 Star Coins
-Rococo Craftsmen's Desk|Friendship reward. We don't know which villager and level yet
+Rococo Craftsmen's Desk|Friendship reward: Cogsworth, level 8
 Room Divider|Scrooge's Store or Catalog: 8,000 Star Coins
 Rose Four-Poster Bed|Scrooge's Store or Catalog: 9,200 Star Coins
 Round Resort Table
 Row of Books|Scrooge's Store or Catalog: 1,500 Star Coins
 Rustic Water Pump|Scrooge's Store or Catalog: 3,200 Star Coins
-Silver Platter Set|Friendship reward. We don't know which villager and level yet
+Silver Platter Set|Friendship reward: Belle, level 2
 Soft Green French Castle Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins
 Stained Glass Lamp|Scrooge's Store or Catalog: 6,000 Star Coins
 Stained Glass Window|Scrooge's Store or Catalog: 16,800 Star Coins
 Tall Arched Window|Scrooge's Store or Catalog: 3,359 Star Coins
 Tall Golden Vase|Scrooge's Store or Catalog: 8,000 Star Coins
 Tea Trolley|Scrooge's Store or Catalog: 200 Star Coins
-The Beast's Enchanted Rose|Friendship reward. We don't know which villager and level yet
-The Beast's Floral Pillar|Friendship reward. We don't know which villager and level yet
+The Beast's Enchanted Rose|Friendship reward: The Beast, level 8
+The Beast's Floral Pillar|Friendship reward: The Beast, level 2
 Tiered Fountain|Scrooge's Store or Catalog: 10,000 Star Coins
 Topiary Square|Scrooge's Store or Catalog: 12,000 Star Coins
 Tufted Sofa|Scrooge's Store or Catalog: 4,000 Star Coins
@@ -580,7 +580,7 @@ Drink Cabinet|Scrooge's Store or Catalog: 3,200 Star Coins
 Exec Desk|Scrooge's Store or Catalog: 8,800 Star Coins
 Fancy Desk Chair|Scrooge's Store or Catalog: 3,200 Star Coins
 Fix-It Felix Jr. Arcade Cabinet||hw
-Fix-It Felix Station||hw
+Fix-It Felix Station|Friendship reward: Wreck-It Ralph, level 8|hw
 Food Stall Counter|Scrooge's Store or Catalog: 20,000 Star Coins
 Freestanding Fireplace|Scrooge's Store or Catalog: 8,000 Star Coins
 Game Machine|Scrooge's Store or Catalog: 16,000 Star Coins
@@ -603,7 +603,7 @@ Pink Sweet Tooth Rug|Scrooge's Store or Catalog: 1,200 Star Coins
 Pixel Panel Wallpaper
 Pixel Panels
 Pixel Table Lamp||hw
-Pixel Tree||hw
+Pixel Tree|Friendship reward: Wreck-It Ralph, level 2|hw
 Pixelated Door||hw
 Pixelated Light Fixture||hw
 Pixelated Square Chair||hw
@@ -617,16 +617,16 @@ Single Pixel Standing Lamp||hw
 Strawberry and Chocolate Candy Tiles|Scrooge's Store or Catalog: 2,000 Star Coins
 Strawberry and Chocolate Sprinkle
 Strawberry Candy Tiles|Scrooge's Store or Catalog: 2,000 Star Coins
-Sugar Rush Arcade Cabinet|Friendship reward. We don't know which villager and level yet
+Sugar Rush Arcade Cabinet|Friendship reward: Vanellope, level 8
 Sugar Rush Plushie Shelf|Scrooge's Store or Catalog: 6,400 Star Coins
 Tall Pixelated Window||hw
 Turquoise Sweet Tooth Rug|Scrooge's Store or Catalog: 1,200 Star Coins
 Vanellope Portraits|Scrooge's Store or Catalog: 3,200 Star Coins
-Vanellope's Sugar Rush Racer|Friendship reward. We don't know which villager and level yet
+Vanellope's Sugar Rush Racer|Friendship reward: Vanellope, level 10
 Virtual Desktop|Scrooge's Store or Catalog: 6,400 Star Coins
 Winner's Gamer Chair|Scrooge's Store or Catalog: 4,800 Star Coins
 Wreck-It Ralph Cake Topper||hw
-Wreck-It Ralph Party Cake||hw
+Wreck-It Ralph Party Cake|Friendship reward: Wreck-It Ralph, level 5|hw
 Fun Bun Plushie|Star Path reward: Pop City (July to September 2026)|hw
 `,
 "Cinderella":`
@@ -639,16 +639,16 @@ Cinderella Figurine — Purple Base|Scramblecoin reward: rank up until you unloc
 Circular Rustic Window Frame|Scrooge's Store or Catalog: 3,359 Star Coins
 Craft Desk|Scrooge's Store or Catalog: 7,040 Star Coins
 Craft Pin Board|Scrooge's Store or Catalog: 3,200 Star Coins
-Enchanted Cage Lanterns|Friendship reward. We don't know which villager and level yet
-Enchanted Garden Chair|Friendship reward. We don't know which villager and level yet
-Enchanted Stone Bench|Friendship reward. We don't know which villager and level yet
+Enchanted Cage Lanterns|Friendship reward: The Fairy Godmother, level 8
+Enchanted Garden Chair|Friendship reward: Cinderella, level 5
+Enchanted Stone Bench|Friendship reward: The Fairy Godmother, level 5
 Enchanting Nightstand|Scrooge's Store or Catalog: 3,520 Star Coins
 Fabric Shelf|Scrooge's Store or Catalog: 6,400 Star Coins
-Glass Shoe|Friendship reward. We don't know which villager and level yet
+Glass Shoe|Quest: The Friendship Ball
 Glass Slipper Bed|Scrooge's Store or Catalog: 23,000 Star Coins
 Green Marble French Manor|Scrooge's Store or Catalog: 2,000 Star Coins
 Green Pumpkin Leaf Rug|Scrooge's Store or Catalog: 1,875 Star Coins
-Helping Wing Banner|Friendship reward. We don't know which villager and level yet
+Helping Wing Banner|Friendship reward: Cinderella, level 8
 Large Pumpkin Collection|Scrooge's Store or Catalog: 4,000 Star Coins
 Mannequin|Scrooge's Store or Catalog: 6,000 Star Coins
 Marble Coffee Table|Scrooge's Store or Catalog: 3,520 Star Coins
@@ -662,7 +662,7 @@ Painted Wardrobe|Scrooge's Store or Catalog: 6,400 Star Coins
 Pearly Grand Piano|Scrooge's Store or Catalog: 20,000 Star Coins
 Pearly Piano Bench|Scrooge's Store or Catalog: 3,200 Star Coins
 Pumpkin Carriage|Quest: A Magical Moment
-Pumpkin Carriage Planter|Friendship reward. We don't know which villager and level yet
+Pumpkin Carriage Planter|Friendship reward: The Fairy Godmother, level 2
 Pumpkin Lamp|Scrooge's Store or Catalog: 3,000 Star Coins
 Pumpkin Ottoman|Scrooge's Store or Catalog: 4,800 Star Coins
 Pumpkin Print Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins
@@ -682,7 +682,7 @@ Tufted Armchair|Scrooge's Store or Catalog: 3,200 Star Coins
 Tufted Chaise|Scrooge's Store or Catalog: 4,000 Star Coins
 Tufted Couch|Scrooge's Store or Catalog: 4,000 Star Coins
 Velvet Carpet|Scrooge's Store or Catalog: 4,000 Star Coins
-Velvet Curtain Doorway|Friendship reward. We don't know which villager and level yet
+Velvet Curtain Doorway|Friendship reward: Cinderella, level 2
 Vine Flower Lamp|Scrooge's Store or Catalog: 3,200 Star Coins
 Vintage Green Wallpaper|Lorekeeper Tale: put Cinderella in order|sv
 Yellow Pumpkin Leaf Rug|Scrooge's Store or Catalog: 1,875 Star Coins
@@ -709,8 +709,8 @@ Royal Piano Bench|Founder's Pack: Ultimate edition
 Throne|Premium Shop or a past Star Path (costs Moonstones)
 `,
 "The Lion King":`
-Artisan Firefly Lamppost|Friendship reward. We don't know which villager and level yet
-Artisan Jungle Chair|Friendship reward. We don't know which villager and level yet
+Artisan Firefly Lamppost|Friendship reward: Timon, level 8
+Artisan Jungle Chair|Friendship reward: Timon, level 5
 Board Game|Scrooge's Store or Catalog: 4,000 Star Coins
 Branch Partition|Scrooge's Store or Catalog: 6,400 Star Coins
 Carved Wood Bed|Scrooge's Store or Catalog: 23,000 Star Coins
@@ -719,30 +719,30 @@ Carved Wood Table|Scrooge's Store or Catalog: 8,800 Star Coins
 Carved Wooden Side Table|Scrooge's Store or Catalog: 3,520 Star Coins
 Carved Wooden Sofa|Scrooge's Store or Catalog: 8,000 Star Coins
 Clay Vase|Scrooge's Store or Catalog: 3,000 Star Coins
-Cozy Tree Bed|Friendship reward. We don't know which villager and level yet
+Cozy Tree Bed|Friendship reward: Pumbaa, level 8
 Cub-Emblazoned Dresser|Scrooge's Store or Catalog: 6,400 Star Coins
 Fallen Log Perch|Scrooge's Store or Catalog: 4,000 Star Coins
 Floral Mirror|Scrooge's Store or Catalog: 8,000 Star Coins
 Giant Leaf Chair|Lorekeeper Tale: put The Lion King in order|sv
 Giraffe Lamp|Scrooge's Store or Catalog: 6,400 Star Coins
-Jungle Butterfly Fountain|Friendship reward. We don't know which villager and level yet
+Jungle Butterfly Fountain|Friendship reward: Pumbaa, level 2
 Jungle Crafting Station|Scrooge's Store or Catalog: 1,200 Star Coins
 Jungle Vines|Scrooge's Store or Catalog: 1,079 Star Coins
 Leaf Pile Rug|Scrooge's Store or Catalog: 600 Star Coins
 Leafy Beanbag
 Leafy Low Bed|Scrooge's Store or Catalog: 4,600 Star Coins
-Lion Cub Living Door|Friendship reward. We don't know which villager and level yet
+Lion Cub Living Door|Friendship reward: Simba, level 8
 Lion Cub Night Light|Scrooge's Store or Catalog: 3,000 Star Coins
-Lion Wall Sculpture|Friendship reward. We don't know which villager and level yet
-Lioness Living Partition|Friendship reward. We don't know which villager and level yet
-Lioness Wooden Mask|Friendship reward. We don't know which villager and level yet
+Lion Wall Sculpture|Friendship reward: Scar, level 5
+Lioness Living Partition|Friendship reward: Nala, level 8
+Lioness Wooden Mask|Friendship reward: Nala, level 2
 Lion-Patterned Rug|Scrooge's Store or Catalog: 2,250 Star Coins
 Makeshift Hammock|Scrooge's Store or Catalog: 4,000 Star Coins
 Nala Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Nala figure|ei
 Nala Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Nala figure|ei
 Nala's Waterfall|Quest: Here and There and Back Again
 Nightstand|Scrooge's Store or Catalog: 3,520 Star Coins
-Paw Print Rock Slab|Friendship reward. We don't know which villager and level yet
+Paw Print Rock Slab|Friendship reward: Scar, level 8
 Pile of Leaves|Scrooge's Store or Catalog: 4,000 Star Coins
 Pink Toadstools|Scrooge's Store or Catalog: 600 Star Coins
 Pumbaa Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Pumbaa figure|ei
@@ -757,14 +757,14 @@ Scar's Lounging Rock|Scrooge's Store or Catalog: 4,600 Star Coins
 Simba Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Simba figure|ei
 Simba Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Simba figure|ei
 Simba's "Circle of Life" Window|Quest: The Dreamlight Grove
-Tropical Ceiling Vines|Friendship reward. We don't know which villager and level yet
+Tropical Ceiling Vines|Friendship reward: Simba, level 2
 Trunk Column|Scrooge's Store or Catalog: 6,400 Star Coins
 Vine Wall|Scrooge's Store or Catalog: 5,760 Star Coins
 Volcanic Stove|Quest: The Making of a Monarch
 Watchful Hyena Cave|Scrooge's Store or Catalog: 12,000 Star Coins
 Waterfall|Scrooge's Store or Catalog: 8,000 Star Coins
 Watering Hole|Scrooge's Store or Catalog: 20,000 Star Coins
-Wildebeest Remains|Friendship reward. We don't know which villager and level yet
+Wildebeest Remains|Friendship reward: Scar, level 2
 Art Deco Simba Poster|Premium Shop: in a bundle for 1,200 Moonstones
 Decorative Simba Banner|Premium Shop: in a bundle for 1,500 Moonstones
 `,
@@ -776,20 +776,20 @@ Blue Underwater Landscape Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins
 Bubble Lights|Scrooge's Store or Catalog: 1,500 Star Coins
 Coral Hanger|Scrooge's Store or Catalog: 8,000 Star Coins
 Coral Jewelry Stand|Scrooge's Store or Catalog: 3,000 Star Coins
-Coral Reef Lounge|Friendship reward. We don't know which villager and level yet
+Coral Reef Lounge|Friendship reward: Ariel, level 8
 Eric's Miniature Boat|Quest: The Mystical Crystal
 Lagoon Dresser|Scrooge's Store or Catalog: 6,400 Star Coins
-Lagoon Mirror|Friendship reward. We don't know which villager and level yet
+Lagoon Mirror|Friendship reward: Ariel, level 2
 Lagoon Vanity|Scrooge's Store or Catalog: 7,040 Star Coins
 Maelstrom Armchair|Scrooge's Store or Catalog: 6,400 Star Coins
 Mirror and Mosaic Sink|Scrooge's Store or Catalog: 6,400 Star Coins
-Nautilus Bedside Lamp|Friendship reward. We don't know which villager and level yet
+Nautilus Bedside Lamp|Friendship reward: Ursula, level 5
 Ocean Decor|Scrooge's Store or Catalog: 1,125 Star Coins
 Octopus Carpet|Scrooge's Store or Catalog: 10,000 Star Coins
 Octopus Table|Scrooge's Store or Catalog: 520 Star Coins
 Ornamental Kelp|Scrooge's Store or Catalog: 8,000 Star Coins
 Pink Grand Dining Hall Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins
-Poor Unfortunate Bookcase|Friendship reward. We don't know which villager and level yet
+Poor Unfortunate Bookcase|Friendship reward: Ursula, level 8
 Porthole|Scrooge's Store or Catalog: 6,719 Star Coins
 Purple Underwater Landscape Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins
 Queen of the Sea Mirror|Scrooge's Store or Catalog: 8,000 Star Coins
@@ -858,7 +858,7 @@ Anna Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the 
 Anna's Picnic Set|Scrooge's Store or Catalog: 10,000 Star Coins
 Arendelle Hallway Wall|Scrooge's Store or Catalog: 4,000 Star Coins
 Arendelle Library Wall|Scrooge's Store or Catalog: 4,000 Star Coins
-Banner|Friendship reward. We don't know which villager and level yet
+Banner|Friendship reward: Anna, level 8
 Birch L-shaped Bench|Scrooge's Store or Catalog: 4,800 Star Coins
 Birch Toiletry Basket|Scrooge's Store or Catalog: 1,500 Star Coins
 Birch Tub|Scrooge's Store or Catalog: 20,000 Star Coins
@@ -877,7 +877,7 @@ Elemental Stone — Fire
 Elemental Stone — Water
 Elsa Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Elsa figure|ei
 Elsa Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Elsa figure|ei
-Four-Poster Bed|Friendship reward. We don't know which villager and level yet
+Four-Poster Bed|Friendship reward: Anna, level 5
 Frost Chandelier|Scrooge's Store or Catalog: 6,400 Star Coins
 Frozen Portal|Scrooge's Store or Catalog: 6,719 Star Coins
 Gallant Painting|Scrooge's Store or Catalog: 3,200 Star Coins
@@ -886,7 +886,7 @@ Grandfather Clock|Scrooge's Store or Catalog: 6,400 Star Coins
 Green Window to the Mountains|Scrooge's Store or Catalog: 20,999 Star Coins
 Ice Castle Vertical Tapestry|Scrooge's Store or Catalog: 3,200 Star Coins
 Ice Glazed Couch|Scrooge's Store or Catalog: 8,000 Star Coins
-Ice Throne|Friendship reward. We don't know which villager and level yet
+Ice Throne|Friendship reward: Elsa, level 8
 Icicle Dining Table|Scrooge's Store or Catalog: 4,400 Star Coins
 Icy Fountain|Scrooge's Store or Catalog: 10,000 Star Coins
 Icy Window|Scrooge's Store or Catalog: 3,359 Star Coins
@@ -900,23 +900,23 @@ Norwegian Spruce L-shaped Bench|Scrooge's Store or Catalog: 4,800 Star Coins
 Norwegian Spruce Robe Hanger|Scrooge's Store or Catalog: 6,400 Star Coins
 Norwegian Spruce Robe Shelf|Scrooge's Store or Catalog: 6,400 Star Coins
 Norwegian Spruce Toiletry Basket|Scrooge's Store or Catalog: 1,500 Star Coins
-Norwegian Spruce Tub|Friendship reward. We don't know which villager and level yet
+Norwegian Spruce Tub|Friendship reward: Kristoff, level 8
 Norwegian Spruce Water Bucket|Scrooge's Store or Catalog: 450 Star Coins
 Norwegian Spruce Window to the Mountains|Scrooge's Store or Catalog: 20,999 Star Coins
 Olaf Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Olaf figure|ei
 Olaf Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Olaf figure|ei
 Ornate Couch
 Ornate Dining Chair|Scrooge's Store or Catalog: 2,400 Star Coins
-Painted Double Door|Friendship reward. We don't know which villager and level yet
+Painted Double Door|Friendship reward: Anna, level 2
 Permafrost Cloud|Quest: Olaf Presents..."Dreamlight Valley"
 Pillar|Scrooge's Store or Catalog: 3,359 Star Coins
 Purple Icy Castle Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins
 Royal Bookshelf with Bell|Scrooge's Store or Catalog: 6,400 Star Coins
 Royal Bookshelf with Greenery|Scrooge's Store or Catalog: 6,400 Star Coins
 Sandman|Crafting station
-Snow Globe|Friendship reward. We don't know which villager and level yet
+Snow Globe|Friendship reward: Olaf, level 2
 Snowflake Bed|Scrooge's Store or Catalog: 9,200 Star Coins
-Snowgies Plushie|Friendship reward. We don't know which villager and level yet
+Snowgies Plushie|Friendship reward: Olaf, level 5
 Square Coffee Table|Scrooge's Store or Catalog: 3,520 Star Coins
 Swing Painting|Scrooge's Store or Catalog: 4,000 Star Coins
 Triangular Stained Glass Window|Scrooge's Store or Catalog: 8,400 Star Coins
@@ -958,7 +958,7 @@ Day & Night Paintings|Scrooge's Store or Catalog: 1,500 Star Coins
 Easel|Scrooge's Store or Catalog: 2,720 Star Coins
 Flynn Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Flynn figure|ei
 Flynn Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Flynn figure|ei
-Flynn's Door|Friendship reward. We don't know which villager and level yet|sv
+Flynn's Door|Friendship reward: Flynn Rider, level 2|sv
 Glass-Door Bookcase|Scrooge's Store or Catalog: 6,400 Star Coins
 Guitar|Scrooge's Store or Catalog: 2,400 Star Coins
 Hanging Chair|Scrooge's Store or Catalog: 6,400 Star Coins
@@ -981,12 +981,12 @@ Rapunzel's Art Class Banner|Scrooge's Store or Catalog: 750 Star Coins|ei
 Rustic Chandelier|Scrooge's Store or Catalog: 3,200 Star Coins
 Shining Mirror|Scrooge's Store or Catalog: 8,000 Star Coins
 Simple Stool|Scrooge's Store or Catalog: 2,400 Star Coins
-Snuggly Duckling Counter|Friendship reward. We don't know which villager and level yet|sv
+Snuggly Duckling Counter|Friendship reward: Flynn Rider, level 8|sv
 Spray-Painted Window|Scrooge's Store or Catalog: 4,200 Star Coins
-Sundrop Cloche|Friendship reward. We don't know which villager and level yet|ei
-Sundrop Rug|Friendship reward. We don't know which villager and level yet|ei
+Sundrop Cloche|Friendship reward: Rapunzel, level 2|ei
+Sundrop Rug|Friendship reward: Rapunzel, level 5|ei
 Sunny Hoop-Canopy Bed|Scrooge's Store or Catalog: 4,600 Star Coins
-Tower Fireplace|Friendship reward. We don't know which villager and level yet|ei
+Tower Fireplace|Friendship reward: Rapunzel, level 8|ei
 Tufted Bench|Scrooge's Store or Catalog: 3,200 Star Coins
 Vivid Dresser|Scrooge's Store or Catalog: 6,400 Star Coins
 Wooden Couch|Scrooge's Store or Catalog: 3,200 Star Coins
@@ -1028,7 +1028,7 @@ Industrial Metal Cart|Scrooge's Store or Catalog: 1,200 Star Coins
 Industrial Tree Lamp|Scrooge's Store or Catalog: 4,000 Star Coins
 Laugh Canister|Scrooge's Store or Catalog: 12,000 Star Coins|ei
 Laugh Canister Rack|Scrooge's Store or Catalog: 6,400 Star Coins
-Laugh Floor Chair|Friendship reward. We don't know which villager and level yet
+Laugh Floor Chair|Friendship reward: Mike Wazowski, level 2
 Leather Couch|Scrooge's Store or Catalog: 8,000 Star Coins
 Lemon Clock|Scrooge's Store or Catalog: 480 Star Coins
 Little Mikey Plush Toy|Scrooge's Store or Catalog: 3,000 Star Coins
@@ -1037,7 +1037,7 @@ M.I. Corkboard|Scrooge's Store or Catalog: 1,200 Star Coins
 M.I. Electrical Panel|Scrooge's Store or Catalog: 6,400 Star Coins
 M.I. Filing Cabinet|Scrooge's Store or Catalog: 1,200 Star Coins
 M.I. Laugh Floor Bench|Scrooge's Store or Catalog: 2,400 Star Coins
-M.I. Logo Rug|Friendship reward. We don't know which villager and level yet
+M.I. Logo Rug|Friendship reward: Sulley, level 2
 M.I. Open Cabinet|Scrooge's Store or Catalog: 1,200 Star Coins
 M.I. Water Cooler|Scrooge's Store or Catalog: 1,200 Star Coins
 Mike Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Mike figure|ei
@@ -1045,9 +1045,9 @@ Mike Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the 
 Mike's Short Seat|Scrooge's Store or Catalog: 3,200 Star Coins
 Mike's Snotty Tissues — what a... generous gift?
 Monster Mug Rack
-Monster Pop Art Poster|Friendship reward. We don't know which villager and level yet
+Monster Pop Art Poster|Friendship reward: Sulley, level 5
 Monsters, Inc. Computer
-Monsters, Inc. Phone|Friendship reward. We don't know which villager and level yet
+Monsters, Inc. Phone|Friendship reward: Mike Wazowski, level 8
 Old Bath|Scrooge's Store or Catalog: 8,000 Star Coins
 Old Funky Sink|Scrooge's Store or Catalog: 6,400 Star Coins
 Pile of Socks|Scrooge's Store or Catalog: 480 Star Coins
@@ -1083,11 +1083,11 @@ Purple Stitched Monster Plushie|Star Path reward: Lovely Monsters (February to A
 Short Side Table|Premium Shop: in a bundle for 2,000 Moonstones
 `,
 "Toy Story":`
-"Hats Off" Lamp|Friendship reward. We don't know which villager and level yet
+"Hats Off" Lamp|Friendship reward: Woody, level 8
 "Show Your Strength" Test
 Alien Guessing Booth|Scrooge's Store or Catalog: 6,400 Star Coins
 Alien Toy
-Arched Window to Deep Space|Friendship reward. We don't know which villager and level yet
+Arched Window to Deep Space|Friendship reward: Buzz Lightyear, level 8
 Blanket Fort|Scrooge's Store or Catalog: 10,000 Star Coins
 Chest Coffee Table|Scrooge's Store or Catalog: 3,520 Star Coins
 Cloudy Island|Scrooge's Store or Catalog: 3,520 Star Coins
@@ -1103,7 +1103,7 @@ Half-Cup Chair|Scrooge's Store or Catalog: 4,800 Star Coins
 Hydrangea Bundle|Scrooge's Store or Catalog: 8,000 Star Coins
 Infinity and Beyond Wallpaper|Scrooge's Store or Catalog: 1,500 Star Coins
 Photo Booth|Scrooge's Store or Catalog: 6,400 Star Coins
-Pixar Ball|Friendship reward. We don't know which villager and level yet
+Pixar Ball|Friendship reward: Buzz Lightyear, level 5
 Playroom Nightstand|Scrooge's Store or Catalog: 480 Star Coins
 Popcorn Machine|Scrooge's Store or Catalog: 7,360 Star Coins
 Red and White Striped Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins
@@ -1117,7 +1117,7 @@ Starry Chair|Scrooge's Store or Catalog: 3,200 Star Coins
 Starry Stool|Scrooge's Store or Catalog: 2,400 Star Coins
 Star-Shaped Neon Decoration|Scrooge's Store or Catalog: 4,000 Star Coins
 Step-Up Stool|Scrooge's Store or Catalog: 2,400 Star Coins
-Writer Blocks Column|Friendship reward. We don't know which villager and level yet
+Writer Blocks Column|Friendship reward: Woody, level 5
 "Wanderer" Bunk Bed|Premium Shop: in a bundle for 1,500 Moonstones
 "Wanderer" Ceiling Light|Premium Shop: in a bundle for 1,500 Moonstones
 "Wanderer" Combination Cupboard|Premium Shop: in a bundle for 1,500 Moonstones
@@ -1162,7 +1162,7 @@ Blue Galactic Federation Mothership Containment Wall|Scrooge's Store or Catalog:
 Blue Parasol & Red Towel|Scrooge's Store or Catalog: 5,000 Star Coins
 Blue Striped Beach Chair|Scrooge's Store or Catalog: 1,200 Star Coins
 Blue-Painted Tin Wall|Scrooge's Store or Catalog: 1,500 Star Coins
-City Model|Friendship reward. We don't know which villager and level yet
+City Model|Friendship reward: Stitch, level 8
 Classic Blue Hammock|Scrooge's Store or Catalog: 4,000 Star Coins
 Classic Green Hammock|Scrooge's Store or Catalog: 4,000 Star Coins
 Classic Orange Hammock|Scrooge's Store or Catalog: 4,000 Star Coins
@@ -1193,7 +1193,7 @@ Light Blue Ice Cream Stand|Scrooge's Store or Catalog: 6,400 Star Coins
 Lightning Strike Wagon|Scrooge's Store or Catalog: 1,320 Star Coins
 Lilo's Bunk Bed|Lorekeeper Tale: put Lilo & Stitch in order|sv
 Lilo's Dance Class Curtain Wall|Scrooge's Store or Catalog: 1,500 Star Coins
-Lilo's Record Player
+Lilo's Record Player|Friendship reward: Lilo, level 5
 Lit Galactic Federation Mothership Hallway Wall|Scrooge's Store or Catalog: 10,000 Star Coins
 Minimalist Surfboards|Scrooge's Store or Catalog: 4,000 Star Coins
 Palm Trees and Blue Hammock|Scrooge's Store or Catalog: 6,000 Star Coins
@@ -1205,15 +1205,15 @@ Red Alert Galactic Federation Mothership Hallway Wall|Scrooge's Store or Catalog
 Red Beach Chair|Scrooge's Store or Catalog: 1,200 Star Coins
 Red Ice Cream Stand|Scrooge's Store or Catalog: 6,400 Star Coins
 Red Striped Beach Chair|Scrooge's Store or Catalog: 1,200 Star Coins
-Scrump Doll
-Space Adventure Ride
+Scrump Doll|Friendship reward: Lilo, level 2
+Space Adventure Ride|Friendship reward: Lilo, level 8
 Stitch Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Stitch figure|ei
 Stitch Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Stitch figure|ei
 Stitch's Little Red Ship|Quest: Making Music
 Stitch's Television|Crafting station
 Sunset Parasol & Green Towel|Scrooge's Store or Catalog: 5,000 Star Coins
 Two-Headed Torch|Scrooge's Store or Catalog: 1,125 Star Coins
-Ugly Duckling Book|Friendship reward. We don't know which villager and level yet
+Ugly Duckling Book|Friendship reward: Stitch, level 2
 Unlit Galactic Federation Mothership Hallway Wall|Scrooge's Store or Catalog: 10,000 Star Coins
 Washer|Scrooge's Store or Catalog: 1,380 Star Coins
 White Wood Fruit Stand|Scrooge's Store or Catalog: 16,000 Star Coins
@@ -1249,12 +1249,12 @@ Driftwood Oar||ks
 Driftwood Porthole||ks
 Driftwood Sofa||ks
 Driftwood Stool||ks
-Fossilized Sea Creature Display||ks
+Fossilized Sea Creature Display|Friendship reward: Captain Jack Sparrow, level 5|ks
 Frond Driftwood Barrel||ks
 Jack Sparrow Fountain|Crafting station|ks
 Jaunty Pirate Inn|Crafting station|ks
 Jelly Bean Path|Crafting station|ks
-Pirate Den Counter||ks
+Pirate Den Counter|Friendship reward: Captain Jack Sparrow, level 8|ks
 Pirate Pennants||ks
 Ship Mast Lamppost|Crafting station|ks
 Ship's Hold Pantry|Crafting station|ks
@@ -1316,8 +1316,8 @@ Agrabah Open Window|Scrooge's Store or Catalog: 3,200 Star Coins
 Agrabah Palace Pouf|Scrooge's Store or Catalog: 360 Star Coins
 Agrabah Palace Wallpaper|Scrooge's Store or Catalog: 1,500 Star Coins
 Agrabah Wooden Stall Window|Scrooge's Store or Catalog: 4,000 Star Coins
-Desert Bloom Coffee Table|Friendship reward. We don't know which villager and level yet
-Elegant Chaise|Friendship reward. We don't know which villager and level yet
+Desert Bloom Coffee Table|Friendship reward: Aladdin, level 5
+Elegant Chaise|Friendship reward: Jasmine, level 5
 Golden Agrabah Mirror|Scrooge's Store or Catalog: 8,000 Star Coins
 Golden Ceiling Lamp
 Hanging Brasero|Scrooge's Store or Catalog: 8,000 Star Coins|ei
@@ -1329,16 +1329,16 @@ Large Heap of Riches|Crafting station|ei
 Marketplace Carpet Stall|Scrooge's Store or Catalog: 1,500 Star Coins
 Medium Heap of Riches|Crafting station|ei
 Orange Agrabah Rug|Scrooge's Store or Catalog: 1,500 Star Coins
-Ornate Blue Door|Friendship reward. We don't know which villager and level yet
+Ornate Blue Door|Friendship reward: Jasmine, level 2
 Ornate Wooden Agrabah Windows|Scrooge's Store or Catalog: 3,200 Star Coins
 Palm Planter|Scrooge's Store or Catalog: 1,875 Star Coins
-Pillar and Curtains|Friendship reward. We don't know which villager and level yet
+Pillar and Curtains|Friendship reward: Jasmine, level 8
 Prism & Pedestal|Scrooge's Store or Catalog: 3,000 Star Coins|ei
 Purple Agrabah Rug|Scrooge's Store or Catalog: 1,500 Star Coins
 Red Agrabah Rug|Scrooge's Store or Catalog: 1,500 Star Coins
-Red Nook Window|Friendship reward. We don't know which villager and level yet
+Red Nook Window|Friendship reward: Aladdin, level 8
 Rolled Rugs|Scrooge's Store or Catalog: 4,000 Star Coins
-Royal Vizier's Chair|Friendship reward. We don't know which villager and level yet|ei
+Royal Vizier's Chair|Friendship reward: Jafar, level 2|ei
 Sandcastle Door|Crafting station
 Sandcastle Tower|Crafting station
 Sandcastle Tower Corner|Crafting station
@@ -1347,7 +1347,7 @@ Sandcastle Wall|Crafting station
 Small Golden Brasero||ei
 Small Heap of Riches|Crafting station|ei
 Stack of Rugs|Scrooge's Store or Catalog: 4,000 Star Coins
-Tasseled Red Cushion|Friendship reward. We don't know which villager and level yet
+Tasseled Red Cushion|Friendship reward: Aladdin, level 2
 Torn Purple Drapery|Scrooge's Store or Catalog: 1,200 Star Coins
 Vizier's Alchemy Table|Friendship reward: Jafar, level 8|ei
 Vizier's Lab Machine|Scrooge's Store or Catalog: 8,000 Star Coins|ei
@@ -1378,9 +1378,9 @@ Artemis Pillar
 Bronze Grecian Brazier||ks
 Champion Flame
 Descending Grecian Stairs||ks
-Divine Grapes Basin||ks
+Divine Grapes Basin|Friendship reward: Megara, level 5|ks
 Divine Grapes Bath||ks
-Divine Grapes Bed||ks
+Divine Grapes Bed|Friendship reward: Megara, level 8|ks
 Divine Grapes Corner Pillar||ks
 Divine Grapes Pillar||ks
 Fountain of Thebes|Lorekeeper Tale: put Hercules in order|sv
@@ -1396,20 +1396,20 @@ Greek Hero Column
 Greek Stage
 Greek Warrior Column
 Hades Kiosk|Scrooge's Store or Catalog: 1,800 Star Coins|sv
-Herculean Wall Plates
-Hercules Statue
-Hercules Trophy Pedestal
+Herculean Wall Plates|Friendship reward: Hercules, level 2
+Hercules Statue|Friendship reward: Hercules, level 8
+Hercules Trophy Pedestal|Friendship reward: Hercules, level 5
 Hercules' Villa Column
 Hercules' Villa Tile
 Hercules' Villa Wallpaper
 Hermes Pillar
-Hero Training Targets
+Hero Training Targets|Friendship reward: Phil, level 2
 Lightning Generator|Scrooge's Store or Catalog: 4,000 Star Coins|sv
 Luxury Grecian Fireplace
 Luxury Grecian Spa
-Luxury Pegasus Fountain
+Luxury Pegasus Fountain|Friendship reward: Phil, level 5
 Marble Muse Statue
-Muse Mirror||ks
+Muse Mirror|Friendship reward: Megara, level 2|ks
 Mythic Brick Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins|sv
 Mythic Marble Wallpaper|Scrooge's Store or Catalog: 1,500 Star Coins|sv
 Mythic Muses Vase
@@ -1423,8 +1423,8 @@ Phil's Mosaic
 Rhodes Feet|Friendship reward: Phil, level 8
 Rising Grecian Stairs||ks
 Training Mannequin|Crafting station
-Underworld Throne|Friendship reward. We don't know which villager and level yet|sv
-Underworld Torch Stand|Friendship reward. We don't know which villager and level yet|sv
+Underworld Throne|Friendship reward: Hades, level 8|sv
+Underworld Torch Stand|Friendship reward: Hades, level 2|sv
 Weight Training Set
 Zeus Pillar
 Baby Pegasus House|Premium Shop or a past Star Path (costs Moonstones)|sv
@@ -1450,10 +1450,10 @@ Small Gold and Marble Pillar|Star Path reward: Godly Glamor (June to July 2026)
 `,
 "Sleeping Beauty":`
 Aurora's Baby Bassinet|Lorekeeper Tale: put The Story of Dreamlight Valley in order|sv
-Aurora's Princess Party Banner|Friendship reward. We don't know which villager and level yet|sv
-Black Gothic Chair|Friendship reward. We don't know which villager and level yet|sv
-Black Gothic Chandelier|Friendship reward. We don't know which villager and level yet|sv
-Black Gothic Desk|Friendship reward. We don't know which villager and level yet|sv
+Aurora's Princess Party Banner|Quest: The Princess Tour (you make it during the quest)|sv
+Black Gothic Chair|Friendship reward: Maleficent, level 5|sv
+Black Gothic Chandelier|Friendship reward: Maleficent, level 2|sv
+Black Gothic Desk|Friendship reward: Maleficent, level 8|sv
 Crimson Banquet Chair|Scrooge's Store or Catalog: 2,400 Star Coins|sv
 Elegant Red Banquet Table — Corner||sv
 Elegant Red Banquet Table — End||sv
@@ -1473,18 +1473,18 @@ Golden Frame Forest Painting|Scrooge's Store or Catalog: 4,000 Star Coins|sv
 Golden Frame Landscape Painting|Scrooge's Store or Catalog: 4,000 Star Coins|sv
 Golden Frame Princely Painting|Scrooge's Store or Catalog: 4,000 Star Coins|sv
 Golden Frame Princess Painting|Scrooge's Store or Catalog: 4,000 Star Coins|sv
-Lantern Tree Column|Friendship reward. We don't know which villager and level yet|sv
+Lantern Tree Column|Friendship reward: Aurora, level 2|sv
 Lantern Wall Brace|Scrooge's Store or Catalog: 720 Star Coins|sv
 Merryweather Stained Glass Window|Scrooge's Store or Catalog: 9,600 Star Coins|sv
 Painted Cottage — Downstairs||sv
-Painted Cottage — Upstairs|Friendship reward. We don't know which villager and level yet|sv
+Painted Cottage — Upstairs|Friendship reward: Aurora, level 8|sv
 Painted Cottage Chest — Large||sv
 Painted Cottage Chest — Medium||sv
 Painted Cottage Chest — Small||sv
 Painted Cottage Door|Scrooge's Store or Catalog: 3,359 Star Coins|sv
 Regal Golden Torch|Scrooge's Store or Catalog: 600 Star Coins|sv
 Romantic Painting|Scrooge's Store or Catalog: 1,500 Star Coins
-Rustic Brick Oven|Friendship reward. We don't know which villager and level yet|sv
+Rustic Brick Oven|Friendship reward: Aurora, level 5|sv
 Rustic Cottage Beam|Scrooge's Store or Catalog: 1,500 Star Coins|sv
 Rustic Cottage Bed|Scrooge's Store or Catalog: 4,600 Star Coins|sv
 Rustic Cottage I-Beam|Scrooge's Store or Catalog: 1,125 Star Coins|sv
@@ -1512,11 +1512,11 @@ Alpine Cupboard|Scrooge's Store or Catalog: 1,500 Star Coins|wm
 Alpine Double Cupboard|Scrooge's Store or Catalog: 1,500 Star Coins|wm
 Alpine End Cupboard|Scrooge's Store or Catalog: 1,500 Star Coins|wm
 Alpine Fleece Rug|Scrooge's Store or Catalog: 4,000 Star Coins|wm
-Alpine Grandfather Clock|Friendship reward. We don't know which villager and level yet|wm
+Alpine Grandfather Clock|Friendship reward: Snow White, level 2|wm
 Alpine Spice Rack|Scrooge's Store or Catalog: 1,500 Star Coins|wm
 Alpine Stone Walls|Scrooge's Store or Catalog: 1,500 Star Coins|wm
 Comfy Alpine Chair|Scrooge's Store or Catalog: 3,200 Star Coins|wm
-Comfy Alpine Sofa|Friendship reward. We don't know which villager and level yet|wm
+Comfy Alpine Sofa|Friendship reward: Snow White, level 8|wm
 Evil Queen's Lockbox|Lorekeeper Tale: put Snow White in order|sv
 Flowery Wishblossom Garden|Crafting station|wm
 Horse Plushie Friend|Crafting station|wm
@@ -1539,7 +1539,7 @@ Terror-rific Tree|Event: The Haunted Floating Festival
 "Encanto":`
 Blue and Red Faience Tiling|Scrooge's Store or Catalog: 2,000 Star Coins
 Casita Table|Scrooge's Store or Catalog: 528 Star Coins
-Ceremony Day Gift|Friendship reward. We don't know which villager and level yet
+Ceremony Day Gift|Friendship reward: Mirabel, level 5
 Clothing Basket|Scrooge's Store or Catalog: 600 Star Coins
 Floral Wall Sconce|Scrooge's Store or Catalog: 450 Star Coins
 Flower Faience Tiling|Scrooge's Store or Catalog: 2,000 Star Coins
@@ -1548,14 +1548,14 @@ Green Mariposas Baseboard Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins
 Hand-Painted Sewing Desk|Scrooge's Store or Catalog: 528 Star Coins
 Madrigal Family Door|Lorekeeper Tale: put Encanto in order|sv
 Madrigal Table|Quest: A Festival of Friendship
-Painted Board|Friendship reward. We don't know which villager and level yet
+Painted Board|Quest: Healing House
 Pink Floral Metallic Bed|Scrooge's Store or Catalog: 4,600 Star Coins
 Radiant Flower Tiling|Scrooge's Store or Catalog: 2,000 Star Coins
 Round Straw Rug|Scrooge's Store or Catalog: 4,000 Star Coins
 Rustic Wooden Crate|Scrooge's Store or Catalog: 600 Star Coins
 Stacked Casita Chairs|Scrooge's Store or Catalog: 6,400 Star Coins
 Vintage Wooden Dresser|Scrooge's Store or Catalog: 480 Star Coins
-Wooden Fabric Display|Friendship reward. We don't know which villager and level yet
+Wooden Fabric Display|Friendship reward: Mirabel, level 8
 Yellow Floral Chair|Quest: A Festival of Friendship
 Casita Archway|Premium Shop: in a bundle for 1,750 Moonstones
 Casita Wall|Premium Shop: in a bundle for 1,750 Moonstones
@@ -1576,13 +1576,13 @@ Bistro Table|Crafting station
 Blank Sandwich Board|Crafting station
 Elegant Red Chesterfield|Scrooge's Store or Catalog: 2,400 Star Coins
 Elegant Red Chesterfield Chair|Scrooge's Store or Catalog: 900 Star Coins
-Elegant Water Lily|Friendship reward. We don't know which villager and level yet
+Elegant Water Lily|Friendship reward: Tiana, level 5
 French Quarter Arched Door|Scrooge's Store or Catalog: 4,200 Star Coins
 Frog Plushie
 Frog Plushy|Scrooge's Store or Catalog: 1,125 Star Coins
 Inauguration Ribbon|Scrooge's Store or Catalog: 1,500 Star Coins
 Jazz Age Double Window|Scrooge's Store or Catalog: 3,200 Star Coins
-Jazz Age Kitchen Stove|Friendship reward. We don't know which villager and level yet
+Jazz Age Kitchen Stove|Friendship reward: Tiana, level 8
 Jazz Age Window|Scrooge's Store or Catalog: 3,200 Star Coins
 Lily Pad Wall Sconce|Scrooge's Store or Catalog: 3,000 Star Coins
 New Orleans Parade Arch|Crafting station
@@ -1624,26 +1624,26 @@ Dreamlight Day Banner|Quest: Dreamlight Day
 Furious Lair Entrance
 Ghost Well
 Halloween Town Clock|Lorekeeper Tale: put Tim Burton's The Nightmare Before Christmas in order|sv
-Howling Cat Statue|Friendship reward. We don't know which villager and level yet
+Howling Cat Statue|Friendship reward: Jack Skellington, level 2
 Jack Skellington's Chalkboard|Scrooge's Store or Catalog: 480 Star Coins
 Jack's Ghostly Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins
 Lucky Wheel
 Nightmare Lab Crafting Station
-Oogie Boogie Die
+Oogie Boogie Die|Friendship reward: Oogie Boogie, level 5
 Oogie Boogie's Delivery Chute
 Oogie Boogie's Lair Cowboy
 Oogie Boogie's Lair Door
-Oogie Boogie's Lair Pit
+Oogie Boogie's Lair Pit|Friendship reward: Oogie Boogie, level 8
 Oogie Boogie's Lair Skeletons
 Oogie Boogie's Lair Window
 Ramshackle Couch
 Skellington's Bookshelf|Scrooge's Store or Catalog: 6,400 Star Coins
 Skellington's Bookshelf — Large
-Skellington's Christmas Tree|Friendship reward. We don't know which villager and level yet
+Skellington's Christmas Tree|Friendship reward: Jack Skellington, level 8
 Skellington's Fireplace|Scrooge's Store or Catalog: 8,000 Star Coins
 Spiral Axe
-Spiral Hill Bed|Friendship reward. We don't know which villager and level yet
-Striped Snake Sconce
+Spiral Hill Bed|Friendship reward: Sally, level 8
+Striped Snake Sconce|Friendship reward: Oogie Boogie, level 2
 Zero's Bed
 Candy Cane Bunk Bed|Premium Shop: in a bundle for 1,750 Moonstones
 Candy Cane Rail|Premium Shop: in a bundle for 1,750 Moonstones
@@ -1691,20 +1691,20 @@ Oogie Boogie Dice Tree|Event item. We don't know which event yet
 `,
 "Brave":`
 Brave Bear Tapestry|Crafting station|sv
-Callanish Standing Stones|Friendship reward. We don't know which villager and level yet|sv
+Callanish Standing Stones|Friendship reward: Merida, level 8|sv
 Change of Fate Rug|Lorekeeper Tale: put Brave in order|sv
 Clan DunBroch Banner|Scrooge's Store or Catalog: 1,200 Star Coins|sv
 Clan DunBroch Family Treasure|Scrooge's Store or Catalog: 4,000 Star Coins|sv
 Clan McDuck Banner|Scrooge's Store or Catalog: 1,200 Star Coins|sv
-Merida's Fireplace|Friendship reward. We don't know which villager and level yet|sv
+Merida's Fireplace|Friendship reward: Merida, level 2|sv
 Ursine Monarch Throne|Scrooge's Store or Catalog: 2,400 Star Coins|ei
 Highland Will-o'—the-Wisps|Premium Shop or a past Star Path (costs Moonstones)
 `,
 "Pocahontas":`
 Arrow Making Bench|Scrooge's Store or Catalog: 1,500 Star Coins
 Beaded Wall Hanging|Scrooge's Store or Catalog: 6,000 Star Coins
-Carved Wood Canoe
-Chair of the Chieftain|Scrooge's Store or Catalog: 25,000 Star Coins
+Carved Wood Canoe|Friendship reward: Pocahontas, level 2
+Chair of the Chieftain|Friendship reward: Pocahontas, level 8
 Decorative Cradleboard
 Decorative Drum
 Drum Ornament|Scrooge's Store or Catalog: 8,000 Star Coins
@@ -1720,7 +1720,7 @@ Natural Wood Wall Shelf|Scrooge's Store or Catalog: 1,500 Star Coins
 Pug Treats Carousel|Premium Shop: in a bundle for 6,600 Moonstones
 Scenic Painting|Scrooge's Store or Catalog: 1,500 Star Coins
 Short Harvest Bowl|Scrooge's Store or Catalog: 4,000 Star Coins
-Storyteller's Fire|Scrooge's Store or Catalog: 20,000 Star Coins
+Storyteller's Fire|Friendship reward: Pocahontas, level 5
 Tall Harvest Bowl|Scrooge's Store or Catalog: 4,000 Star Coins
 Wooden Mortar and Pestle|Scrooge's Store or Catalog: 1,125 Star Coins
 Yehakin Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins
@@ -1733,14 +1733,14 @@ Swirling Forest Leaves|Premium Shop: in a bundle for 6,600 Moonstones
 Swirling Leaves|Premium Shop: in a bundle for 6,600 Moonstones
 `,
 "Lady and the Tramp":`
-Antique Fire Hydrant|Scrooge's Store or Catalog: 3,000 Star Coins
+Antique Fire Hydrant|Friendship reward: Tramp, level 2
 Brick Pizza Oven|Scrooge's Store or Catalog: 6,400 Star Coins
-Curtained Bay Window|Scrooge's Store or Catalog: 9,600 Star Coins
+Curtained Bay Window|Friendship reward: Lady, level 5
 Darling Golden Lamp|Scrooge's Store or Catalog: 2,040 Star Coins
 Darling Mirror|Scrooge's Store or Catalog: 4,000 Star Coins
 Darling Parlor Chair|Scrooge's Store or Catalog: 2,400 Star Coins
 Darling Side Table|Scrooge's Store or Catalog: 3,520 Star Coins
-Dogcatcher's Wagon|Scrooge's Store or Catalog: 12,000 Star Coins
+Dogcatcher's Wagon|Friendship reward: Tramp, level 8
 Edwardian Bookshelf|Scrooge's Store or Catalog: 3,200 Star Coins
 Edwardian Chair and Curtains Set|Scrooge's Store or Catalog: 10,000 Star Coins
 Edwardian Desk Lamp|Scrooge's Store or Catalog: 3,000 Star Coins
@@ -1749,12 +1749,12 @@ Edwardian Dog Bowl|Scrooge's Store or Catalog: 3,200 Star Coins
 Edwardian Dog Toy|Scrooge's Store or Catalog: 5,000 Star Coins
 Edwardian Green Sofa|Scrooge's Store or Catalog: 3,000 Star Coins
 Edwardian Grooming Station|Scrooge's Store or Catalog: 6,400 Star Coins
-Edwardian Marble Fireplace|Scrooge's Store or Catalog: 16,000 Star Coins
+Edwardian Marble Fireplace|Friendship reward: Lady, level 8
 Edwardian Plant Stand|Scrooge's Store or Catalog: 3,000 Star Coins
 Edwardian Stained Glass Door|Scrooge's Store or Catalog: 20,999 Star Coins
 Edwardian Stained Glass Window|Scrooge's Store or Catalog: 3,200 Star Coins
 Edwardian Wall Sconce|Scrooge's Store or Catalog: 2,400 Star Coins
-Edwardian Wallpaper
+Edwardian Wallpaper|Friendship reward: Lady, level 2
 Garbage Can|Scrooge's Store or Catalog: 600 Star Coins
 Giant Meatball|Crafting station
 Golden Lady and Tramp Statue|Scrooge's Store or Catalog: 8,000 Star Coins
@@ -1765,7 +1765,7 @@ Produce Crate and Basket|Scrooge's Store or Catalog: 8,000 Star Coins
 Saucery Extract|Crafting station
 Striped Gift Box|Lorekeeper Tale: put Lady and the Tramp in order|sv
 Tony's Restaurant Sign|Star Path reward: Paw-fect Romance (February to April 2026)
-Tramp Barrel Bed|Scrooge's Store or Catalog: 10,000 Star Coins
+Tramp Barrel Bed|Friendship reward: Tramp, level 5
 Uncooked Spaghetti Wall|Crafting station
 Zoo Fountain|Scrooge's Store or Catalog: 10,000 Star Coins
 Closed Edwardian House Gate|Premium Shop or a past Star Path (costs Moonstones)
@@ -1794,15 +1794,15 @@ Earthenware Jar|Scrooge's Store or Catalog: 600 Star Coins
 Elegant Geometric Doors|Scrooge's Store or Catalog: 630 Star Coins
 Elegant Geometric Windows|Scrooge's Store or Catalog: 3,200 Star Coins
 Elegant Mahogany Table
-Fa Family Wardrobe|Friendship reward. We don't know which villager and level yet
+Fa Family Wardrobe|Friendship reward: Mulan, level 2
 Floor Dining Set|Scrooge's Store or Catalog: 4,400 Star Coins
 Floral Tea Set|Scrooge's Store or Catalog: 450 Star Coins
 Garden Temple|Lorekeeper Tale: put Mulan in order|sv
 Golden Dragon Trophy|Scrooge's Store or Catalog: 450 Star Coins
-Guardian Incense Burner|Friendship reward. We don't know which villager and level yet
+Guardian Incense Burner|Friendship reward: Mushu, level 8
 Hand Fan|Scrooge's Store or Catalog: 600 Star Coins
 Haystack|Scrooge's Store or Catalog: 150 Star Coins
-Hexagonal Window|Friendship reward. We don't know which villager and level yet
+Hexagonal Window|Friendship reward: Mulan, level 8
 Large Wooden Tub
 Lavish Red Curtains|Scrooge's Store or Catalog: 1,875 Star Coins
 Magnolia Garden Bench|Scrooge's Store or Catalog: 12,000 Star Coins
@@ -1810,7 +1810,7 @@ Modular Dragon Body|Crafting station|ei
 Modular Dragon Head|Crafting station|ei
 Modular Dragon Tail|Crafting station
 Mulan's Memory Shelf|Scrooge's Store or Catalog: 480 Star Coins
-Red Dragon Firework|Friendship reward. We don't know which villager and level yet
+Red Dragon Firework|Friendship reward: Mushu, level 2
 Red Hanging Lantern|Scrooge's Store or Catalog: 4,000 Star Coins
 Red Panel Wallpaper|Scrooge's Store or Catalog: 4,000 Star Coins
 Sandbags|Scrooge's Store or Catalog: 600 Star Coins
@@ -1864,26 +1864,26 @@ Captain Hook's Throne||ks
 Captain's Cabin Windows||ks
 Child's Easel||ks
 Cutlass Display||ks
-Darling Play Tent|Friendship reward. We don't know which villager and level yet
+Darling Play Tent|Friendship reward: Peter Pan, level 5
 Darling Toy Display||ks
-Forest Pixie Cabinet|Scrooge's Store or Catalog: 6,400 Star Coins|wm
+Forest Pixie Cabinet|Friendship reward: Tinker Bell, level 2|wm
 Full-Rigged Rug||ks
 Green Hideout Rug|Scrooge's Store or Catalog: 750 Star Coins
 Happy Thoughts Chalk Art||ks
 Hopscotch Outline|Scrooge's Store or Catalog: 480 Star Coins
 Jolly Roger Flag|Lorekeeper Tale: put Peter Pan in order|sv
-Jolly Roger Windows||ks
+Jolly Roger Windows|Friendship reward: Captain Hook, level 8|ks
 Keel Beam||ks
 Model Sailboat||ks
 Nana's Doghouse|Scrooge's Store or Catalog: 4,000 Star Coins
 Nautical Knot||ks
 Nautical Wall Clock|Crafting station|ks
-Never Land Light||ks
+Never Land Light|Friendship reward: Wendy, level 2|ks
 Pan Flute|Scrooge's Store or Catalog: 1,125 Star Coins
-Peter Pan's Wanted Poster||ks
-Pirate Ship Painting||ks
+Peter Pan's Wanted Poster|Friendship reward: Captain Hook, level 5|ks
+Pirate Ship Painting|Friendship reward: Captain Hook, level 2|ks
 Piratical Coat Rack|Crafting station|ks
-Pixie Crafting Bench|Friendship reward. We don't know which villager and level yet|wm
+Pixie Crafting Bench|Friendship reward: Tinker Bell, level 8|wm
 Round Window|Scrooge's Store or Catalog: 3,200 Star Coins
 Sea Shanty Piano||ks
 Seafarer's Bookcase||ks
@@ -1891,14 +1891,14 @@ Seafarer's Mirror||ks
 Shaving Kit||ks
 Tree House Bunk Bed|Scrooge's Store or Catalog: 9,200 Star Coins
 Tree House Ladder|Scrooge's Store or Catalog: 3,200 Star Coins
-Tree House Ladder Door|Friendship reward. We don't know which villager and level yet
-Underground Hideout Alcove|Friendship reward. We don't know which villager and level yet
+Tree House Ladder Door|Friendship reward: Peter Pan, level 2
+Underground Hideout Alcove|Friendship reward: Peter Pan, level 8
 Victorian Dollhouse||ks
 Victorian School Desk||ks
-Wendy's Darling Dress-Up Tent||ks
+Wendy's Darling Dress-Up Tent|Friendship reward: Wendy, level 8|ks
 Wendy's Desk||ks
 Wood Plank Wall|Scrooge's Store or Catalog: 600 Star Coins
-Wooden Ship Toy Box||ks
+Wooden Ship Toy Box|Friendship reward: Wendy, level 5|ks
 Brilliant Rainbow|Star Path reward: Adventures in Never Land (June to July 2025)
 Cartography Drafting Desk|Star Path reward: Adventures in Never Land (June to July 2025)
 Hooked Lamp|Star Path reward: Adventures in Never Land (June to July 2025)
@@ -1935,10 +1935,10 @@ Deluxe Beverage Cabinet|Scrooge's Store or Catalog: 480 Star Coins|ei
 Elegant Dining Chair|Scrooge's Store or Catalog: 480 Star Coins|ei
 Elegant Piano Bench|Scrooge's Store or Catalog: 1,200 Star Coins|ei
 Elegant Round Dining Table|Scrooge's Store or Catalog: 528 Star Coins|ei
-Oswald Deco Door|Friendship reward. We don't know which villager and level yet|ei
+Oswald Deco Door|Friendship reward: Oswald, level 8|ei
 Oswald Figurine — Celestial Base|Scramblecoin reward: rank up until you unlock the Oswald figure|ei
 Oswald Figurine — Purple Base|Scramblecoin reward: rank up until you unlock the Oswald figure|ei
-Oswald's Car|Friendship reward. We don't know which villager and level yet|ei
+Oswald's Car|Friendship reward: Oswald, level 5|ei
 Oswaldian Alarm Clock|Scrooge's Store or Catalog: 3,200 Star Coins|ei
 Oswaldian Trolley|Scrooge's Store or Catalog: 600 Star Coins|ei
 Polished Chandelier|Scrooge's Store or Catalog: 1,200 Star Coins|ei
@@ -1955,19 +1955,19 @@ Bedside Honeypot||hw
 Blue & Brown Honeypots||hw
 Christopher Robin's Swing|Crafting station|hw
 Cozy Frilly-Topped Fireplace|Crafting station|hw
-Cozy Woodland Armchair||hw
-Cozy Woodland Lamp||hw
+Cozy Woodland Armchair|Friendship reward: Winnie the Pooh, level 2|hw
+Cozy Woodland Lamp|Friendship reward: Piglet, level 2|hw
 Dart Board|Scrooge's Store or Catalog: 1,500 Star Coins|wm
 Decorative Honeypots|Lorekeeper Tale: put Winnie the Pooh in order|sv
 Decorative Honeypots (2)
-Entwined Woodland Bed||hw
-Entwined Woodland Bench||hw
+Entwined Woodland Bed|Friendship reward: Eeyore, level 8|hw
+Entwined Woodland Bench|Friendship reward: Eeyore, level 5|hw
 Floating Umbrella|Crafting station|hw
 Flowery Cupboard|Crafting station|hw
 Honey Stash Shelf||hw
 Honeycomb Shelves|Crafting station|hw
-Honeyglow Cooking Station||hw
-Honeyglow Crafting Station||hw
+Honeyglow Cooking Station|Friendship reward: Winnie the Pooh, level 8|hw
+Honeyglow Crafting Station|Friendship reward: Piglet, level 8|hw
 Honeypot Lamp|Crafting station|hw
 Honeypot Pile||hw
 Picture of a Dear Friend||hw
@@ -1991,8 +1991,8 @@ Pooh's Thoughtful Spot|Quest: Chapter 2: About Thought, Fog, and Light|hw
 Purple Honeyglow Flower Pot|Crafting station|hw
 Red Honeyglow Flower Pot|Crafting station|hw
 Small Honeypot Pile||hw
-Springy Drafting Desk|Friendship reward. We don't know which villager and level yet|wm
-Springy Stool|Friendship reward. We don't know which villager and level yet|wm
+Springy Drafting Desk|Friendship reward: Tigger, level 2|wm
+Springy Stool|Friendship reward: Tigger, level 8|wm
 Stack of Party Hats|Scrooge's Store or Catalog: 900 Star Coins|wm
 Tigger Party Lanterns|Scrooge's Store or Catalog: 4,000 Star Coins|wm
 Tigger's Cozy Chair|Scrooge's Store or Catalog: 4,000 Star Coins|wm
@@ -2004,18 +2004,18 @@ Tigger-Printed Balloon|Scrooge's Store or Catalog: 1,500 Star Coins|wm
 Tigger-Printed Balloon Bouquet|Scrooge's Store or Catalog: 4,000 Star Coins|wm
 Tigger-Striped Rug|Scrooge's Store or Catalog: 4,000 Star Coins|wm
 Toy Barrel|Scrooge's Store or Catalog: 1,200 Star Coins|wm
-Treehouse Closet|Friendship reward. We don't know which villager and level yet|wm
-Wildflower Garden Box||hw
+Treehouse Closet|Friendship reward: Tigger, level 5|wm
+Wildflower Garden Box|Friendship reward: Eeyore, level 2|hw
 Wooden Floorboards||hw
 Wooden Wall Corner||hw
 Woodland Bird Feeder||hw
 Woodland Cottage Wallpaper||hw
 Woodland Cozy Playground|Crafting station|hw
 Woodland Hummock||hw
-Woodland Patchwork Bed||hw
+Woodland Patchwork Bed|Friendship reward: Winnie the Pooh, level 5|hw
 Woodland Path||hw
 Woodland Pots Fountain|Crafting station|hw
-Woodland Stone Fireplace||hw
+Woodland Stone Fireplace|Friendship reward: Piglet, level 5|hw
 Woodland Stump Shelves|Crafting station|hw
 Yellow Honeyglow Flower Pot|Crafting station|hw
 Beehive Lamps|Premium Shop: in a bundle for 2,000 Moonstones
@@ -2047,9 +2047,9 @@ De Vil Solarium|Crafting station|wm
 Drafting Table|Scrooge's Store or Catalog: 4,000 Star Coins|wm
 Fashion Designer Corkboard|Scrooge's Store or Catalog: 3,200 Star Coins|wm
 Fashion Designer Whiteboard|Scrooge's Store or Catalog: 3,200 Star Coins|wm
-Fashionista Design Table|Friendship reward. We don't know which villager and level yet|wm
+Fashionista Design Table|Friendship reward: Cruella De Vil, level 6|wm
 Modernist Ceiling Light|Scrooge's Store or Catalog: 2,720 Star Coins|wm
-Modernist Chair|Friendship reward. We don't know which villager and level yet|wm
+Modernist Chair|Friendship reward: Cruella De Vil, level 3|wm
 Modernist Fish-Eye Mirror|Scrooge's Store or Catalog: 3,200 Star Coins|wm
 Modernist Hat Stand|Scrooge's Store or Catalog: 4,000 Star Coins|wm
 Modernist Luggage Set|Scrooge's Store or Catalog: 4,000 Star Coins|wm
@@ -2063,7 +2063,7 @@ Stack of Mannequins|Scrooge's Store or Catalog: 5,000 Star Coins|wm
 Standing Cello|Lorekeeper Tale: put One Hundred and One Dalmatians in order|sv
 Vintage Drafting Desk|Scrooge's Store or Catalog: 4,400 Star Coins|wm
 Vintage Studio Light|Scrooge's Store or Catalog: 3,200 Star Coins|wm
-Walk-In Closet|Friendship reward. We don't know which villager and level yet|wm
+Walk-In Closet|Friendship reward: Cruella De Vil, level 9|wm
 Radcliffe Wedding Stained Glass Window|Star Path reward: Paw-fect Romance (February to April 2026)
 De Vil Rotary Phone|Star Path reward: Paw-fect Romance (February to April 2026)
 `,
@@ -2080,7 +2080,7 @@ Alpine Farmhouse Sink|Crafting station|wm
 Alpine Floral Arch|Crafting station|wm
 Alpine Flower Cart|Scrooge's Store or Catalog: 4,000 Star Coins|wm
 Alpine Water Tower|Quest: Water Tower of Terror|wm
-Amoozing Pattern|Friendship reward. We don't know which villager and level yet
+Amoozing Pattern|Friendship reward: Woody, level 2
 Anchor Moment Pillar|Scrooge's Store or Catalog: 1,500 Star Coins|sv
 Ancient Gear Corner Tile|Crafting station|ei
 Ancient Gear Tile|Crafting station|ei
@@ -2763,7 +2763,7 @@ Menorah Rug|Scrooge's Store or Catalog: 600 Star Coins
 Metallic Flagstone Tile|Crafting station|ei
 Mid-Tone Cork|Scrooge's Store or Catalog: 750 Star Coins
 Mighty Jungle Monochrome Wallpaper|Scrooge's Store or Catalog: 600 Star Coins
-Mighty Jungle Wallpaper|Friendship reward. We don't know which villager and level yet
+Mighty Jungle Wallpaper|Friendship reward: Nala, level 5
 Miniature Snow Castle|Scrooge's Store or Catalog: 4,000 Star Coins
 Mini-Saguaro in Black Pot|Scrooge's Store or Catalog: 450 Star Coins
 Mini-Saguaro in Red Pot|Scrooge's Store or Catalog: 450 Star Coins
@@ -2787,9 +2787,9 @@ Navy Blue Couch|Scrooge's Store or Catalog: 480 Star Coins
 Navy Blue Dining Chair|Scrooge's Store or Catalog: 480 Star Coins
 Navy Blue L Couch|Scrooge's Store or Catalog: 600 Star Coins
 Navy Terrazzo Wallpaper|Scrooge's Store or Catalog: 1,500 Star Coins
-Nefarious Chandelier|Friendship reward. We don't know which villager and level yet
-Nefarious Night Thorn Rug|Friendship reward. We don't know which villager and level yet
-Nefarious Table|Friendship reward. We don't know which villager and level yet
+Nefarious Chandelier|Friendship reward: The Forgotten, level 2
+Nefarious Night Thorn Rug|Friendship reward: The Forgotten, level 5
+Nefarious Table|Friendship reward: The Forgotten, level 8
 Neon Holly Accent|Star Path reward: Holiday Vacay (December 2026 to February 2027)
 Nestling Bed|Crafting station|wm
 Nightmarish Wall Sconce|Scrooge's Store or Catalog: 16,000 Star Coins
@@ -2818,7 +2818,7 @@ Orange Wicker Potted Palm|Star Path reward: The Oasis Retreat (February to April
 Ornate Curtain|Premium Shop: in a bundle for 1,750 Moonstones
 Outdoor Runway Lights|Crafting station|wm
 Outdoor Silver Fire Pit|Crafting station|wm
-Outer Space Wallpaper|Friendship reward. We don't know which villager and level yet
+Outer Space Wallpaper|Friendship reward: Buzz Lightyear, level 2
 Oval Black Coffee Table|Scrooge's Store or Catalog: 528 Star Coins
 Oval Black Desk|Scrooge's Store or Catalog: 528 Star Coins
 Oval Black Dining Table|Scrooge's Store or Catalog: 528 Star Coins
@@ -2927,7 +2927,7 @@ Purple Alpine Lamppost|Crafting station|wm
 Purple Birthday Candle Lamppost|Crafting station|wm
 Purple Bottle|Scrooge's Store or Catalog: 450 Star Coins
 Purple Cactus Pot|Crafting station|ei
-Purple Chaise and Anchor Pillow|Friendship reward. We don't know which villager and level yet
+Purple Chaise and Anchor Pillow|Friendship reward: Prince Eric, level 5
 Purple Chesterfield Bench|Scrooge's Store or Catalog: 480 Star Coins
 Purple Cobra Statue|Crafting station|ei
 Purple Footstool|Scrooge's Store or Catalog: 4,000 Star Coins
@@ -2975,6 +2975,7 @@ Red Top Corner Piece|Scrooge's Store or Catalog: 600 Star Coins
 Red Triple-Drawer Counter|Scrooge's Store or Catalog: 528 Star Coins
 Red Weave|Scrooge's Store or Catalog: 300 Star Coins
 Regal Accent Chair|Scrooge's Store or Catalog: 360 Star Coins
+Refreshment Chest|Friendship reward: Donald Duck, level 5
 Regal Coral Aquarium|Quest: The Pinky Promise|ks
 Regal Coral Aqueduct|Crafting station|ks
 Regal Coral Bridge|Crafting station|ks
@@ -3155,7 +3156,7 @@ Straw and Wood Dragon Dummy|Lorekeeper Tale: put Maleficent's Journey in order|s
 Strewn Doubloon Path|Crafting station|ks
 Striped Playroom Rug|Scrooge's Store or Catalog: 4,000 Star Coins
 Striped Show Curtain Wallpaper|Scrooge's Store or Catalog: 600 Star Coins
-Summer Gingham Picnic Set|Friendship reward. We don't know which villager and level yet
+Summer Gingham Picnic Set|Scrooge's Store or Catalog: 4,000 Star Coins
 Summer Picnic Table|Scrooge's Store or Catalog: 1,320 Star Coins
 Sunflower Hopscotch||hw
 Sunny Rustic Tiles|Scrooge's Store or Catalog: 300 Star Coins
@@ -3903,27 +3904,27 @@ Giant String Lights|Premium Shop: in a bundle for 2,000 Moonstones
 Snail Shell Horn|Premium Shop: in a bundle for 2,000 Moonstones
 `,
 "Alice in Wonderland":`
-"That Way" Direction Sign|Friendship reward. We don't know which villager and level yet
-"This Way" Direction Sign|Friendship reward. We don't know which villager and level yet
-"Wrong Way" Direction Sign|Friendship reward. We don't know which villager and level yet
-Absurd Cabinet|Friendship reward. We don't know which villager and level yet
+"That Way" Direction Sign|Probably the Alice in Wonderland Realm, like the rest of its set. We don't know the exact spot yet
+"This Way" Direction Sign|Probably the Alice in Wonderland Realm, like the rest of its set. We don't know the exact spot yet
+"Wrong Way" Direction Sign|Probably the Alice in Wonderland Realm, like the rest of its set. We don't know the exact spot yet
+Absurd Cabinet|Friendship reward: Cheshire Cat, level 8
 Alice Tea Party Table|Scrooge's Store or Catalog: 4,400 Star Coins
-Back Direction Sign|Friendship reward. We don't know which villager and level yet
+Back Direction Sign|Alice in Wonderland Realm: inside a glowing purple rock. Also Scrooge's Store at times
 Backwards Clock|Scrooge's Store or Catalog: 1,500 Star Coins
 Black Croquet Card|Scrooge's Store or Catalog: 4,000 Star Coins
 Bright Round Teapot|Scrooge's Store or Catalog: 5,000 Star Coins
-Cheshire Cat Wallpaper
-Croquet Start|Friendship reward. We don't know which villager and level yet
+Cheshire Cat Wallpaper|Friendship reward: Cheshire Cat, level 5
+Croquet Start|Alice in Wonderland Realm: green chest in the enclosed middle of the last maze area, before the Queen's garden. Also Scrooge's Store at times
 Curious Doors|Lorekeeper Tale: put Alice in Wonderland in order|sv
-Door Knob Door|Friendship reward. We don't know which villager and level yet
-Down Direction Sign|Friendship reward. We don't know which villager and level yet
-Dual Direction Sign|Friendship reward. We don't know which villager and level yet
+Door Knob Door|Friendship reward: Alice, level 5
+Down Direction Sign|Probably the Alice in Wonderland Realm, like the rest of its set. We don't know the exact spot yet
+Dual Direction Sign|Probably the Alice in Wonderland Realm, like the rest of its set. We don't know the exact spot yet
 Hatter Table and Lamp|Scrooge's Store or Catalog: 4,000 Star Coins
 Heart-Patterned Wallpaper|Scrooge's Store or Catalog: 1,500 Star Coins
-Large Blue Teacup|Friendship reward. We don't know which villager and level yet
-Large Cupcake|Friendship reward. We don't know which villager and level yet
-Large Pink Teacup|Friendship reward. We don't know which villager and level yet
-Large Yellow Teacup|Friendship reward. We don't know which villager and level yet
+Large Blue Teacup|Alice in Wonderland Realm: behind the Fantastical lock gate in the Queen's garden. Also Scrooge's Store at times
+Large Cupcake|Alice in Wonderland Realm: green chest on the tea table in the Queen's garden (shrink first). Also Scrooge's Store at times
+Large Pink Teacup|Probably the Alice in Wonderland Realm, like the rest of its set. We don't know the exact spot yet
+Large Yellow Teacup|Probably the Alice in Wonderland Realm, like the rest of its set. We don't know the exact spot yet
 Lily Pad|Scrooge's Store or Catalog: 1,079 Star Coins
 Lovely Dice|Scrooge's Store or Catalog: 1,320 Star Coins
 Mallet Bag
@@ -3931,21 +3932,21 @@ Memorable Blue Teapot|Scrooge's Store or Catalog: 5,000 Star Coins
 Modular Giant Playing Cards|Scrooge's Store or Catalog: 1,500 Star Coins
 Mome Rath Living Trail|Scrooge's Store or Catalog: 3,200 Star Coins
 Pink Cat Shelves|Scrooge's Store or Catalog: 8,000 Star Coins
-Queen's Tower|Friendship reward. We don't know which villager and level yet
+Queen's Tower|Alice in Wonderland Realm: green chest behind the shrinking hedge in the first part of the maze. Also Scrooge's Store at times
 Rabbit Wall Clock|Scrooge's Store or Catalog: 1,125 Star Coins
 Red and Black Key Clock|Scrooge's Store or Catalog: 4,000 Star Coins
 Red and Gold Wall Clock|Scrooge's Store or Catalog: 4,000 Star Coins
 Red Croquet Card|Scrooge's Store or Catalog: 4,000 Star Coins
 Red Rose Heart Tree|Scrooge's Store or Catalog: 4,000 Star Coins
-Royal Red Armchair|Friendship reward. We don't know which villager and level yet
-Surreal Cabinet|Friendship reward. We don't know which villager and level yet
+Royal Red Armchair|Friendship reward: Alice, level 8
+Surreal Cabinet|Friendship reward: Cheshire Cat, level 2
 Tall Blue Teapot|Scrooge's Store or Catalog: 5,000 Star Coins
 Teacup Desk Lamp|Scrooge's Store or Catalog: 1,125 Star Coins
 Teacup Lights|Scrooge's Store or Catalog: 1,500 Star Coins
-Up Direction Sign|Friendship reward. We don't know which villager and level yet
+Up Direction Sign|Probably the Alice in Wonderland Realm, like the rest of its set. We don't know the exact spot yet
 Warped Cabinets|Scrooge's Store or Catalog: 1,500 Star Coins
 White Rose Heart Tree|Scrooge's Store or Catalog: 4,000 Star Coins
-Wonderland Bed|Friendship reward. We don't know which villager and level yet
+Wonderland Bed|Friendship reward: Alice, level 2
 Bass Marigolds|Star Path reward: Garden of Whimsy (April to June 2025)
 Dinah Companion House|Premium Shop: in a bundle for 3,000 Moonstones
 Giant Trumpet Flowers|Star Path reward: Garden of Whimsy (April to June 2025)
@@ -3970,10 +3971,10 @@ Singing Pansy Flower|Star Path reward: Garden of Whimsy (April to June 2025)
 Twisting Rabbit Mirror|Event: Cheshire Cat Chaos
 `,
 "Atlantis":`
-Antique Submarine Model||ks
+Antique Submarine Model|Friendship reward: Milo, level 5|ks
 Cartographer's Crafting Station|Quest: A Kingdom Across the Sea|ks
 Cartography Chalkboard||ks
-Historian's Desk||ks
+Historian's Desk|Friendship reward: Milo, level 2|ks
 Submarine Alarm Light||ks
 Submarine Bunk Bed||ks
 Submarine Captain's Chair||ks
@@ -3993,7 +3994,7 @@ Submarine Pipe Valve||ks
 Submarine Pipe Vertical Valve||ks
 Submarine Porthole||ks
 Submarine Work Desk||ks
-Vintage Museum Projector||ks
+Vintage Museum Projector|Friendship reward: Milo, level 8|ks
 `,
 "Bambi":`
 Thumper Topiary|Star Path reward: Elements of Nature (April to June 2026)
@@ -4098,19 +4099,19 @@ Witchy Vanity Desk|Star Path reward: Witchful Thinking (October to December 2025
 Anti-Anxiety Armchair
 Anti-Anxiety Coffee Table
 Headquarters Alcove Lights|Scrooge's Store or Catalog: 1,500 Star Coins
-Headquarters Book Nook|Friendship reward. We don't know which villager and level yet
+Headquarters Book Nook|Friendship reward: Sadness, level 5
 Headquarters Bunk Beds|Scrooge's Store or Catalog: 12,000 Star Coins
 Headquarters Carpet|Scrooge's Store or Catalog: 750 Star Coins
 Headquarters Ceiling Fan|Scrooge's Store or Catalog: 8,000 Star Coins
-Headquarters Dials|Friendship reward. We don't know which villager and level yet
+Headquarters Dials|Friendship reward: Joy, level 2
 Headquarters Retro Couch|Scrooge's Store or Catalog: 4,000 Star Coins
 Headquarters Wallpaper|Scrooge's Store or Catalog: 1,500 Star Coins
-Headquarters Window|Friendship reward. We don't know which villager and level yet
+Headquarters Window|Friendship reward: Sadness, level 8
 Memory Orb Transport Cart
-Memory Transport Tube|Friendship reward. We don't know which villager and level yet
-Memory Viewer|Friendship reward. We don't know which villager and level yet
+Memory Transport Tube|Friendship reward: Joy, level 5
+Memory Viewer|Friendship reward: Joy, level 8
 Miniature Glowing Sun|Scrooge's Store or Catalog: 3,000 Star Coins
-Sense of Self Lamp|Friendship reward. We don't know which villager and level yet
+Sense of Self Lamp|Friendship reward: Sadness, level 2
 Bing Bong Candy Stand|Premium Shop or a past Star Path (costs Moonstones)
 Good Memories Jukebox|Star Path reward: Retro Roadtrip (August to September 2025)
 Green Decorative Memory|Premium Shop: in a bundle for 1,750 Moonstones
