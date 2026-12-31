@@ -20,6 +20,9 @@ DC.adventureCompanions = "Dory; Flounder; Sebastian";
 DC.craftingGroups = {
 "Refined Materials":"Brick; Coal Ore; Empty Vial; Fabric; Fiber; Four-Leaf Clover; Glass; Gold Ingot; Iron Ingot; Night Shard; Pixel Shard Duplicates; Rope; Seaweed; Soil; Tinkering Parts; V-EGG-etable Seed; Brass Ingot; Bronze Ingot; Electric Power; Mechanical Parts; Electric Kelp Linen; Restored Doubloons; Blue Bird Snippet; Blue Demon Snippet; Green Bird Snippet; Green Demon Snippet; Green Frog Snippet; Pink Demon Snippet; Pink Frog Snippet; Purple Frog Snippet; Red Bird Snippet; Red Demon Snippet; Shadowy Bird Snippet; Shadowy Demon Snippet; Shadowy Frog Snippet; Yellow Bird Snippet; Yellow Frog Snippet",
 "Enchantments":"Dreamlight; Even More Miraculous Fishing Bait; Even More Miraculous Growth Elixir; Even More Miraculous Pickaxe Polish; Even More Miraculous Shovel Varnish; Digging Training Manual; Fishing Training Manual; Foraging Training Manual; Gardening Training Manual; Mining Training Manual; Miracle Fishing Bait; Miracle Growth Elixir; Miracle Pickaxe Polish; Miracle Shovel Varnish; Pixelized Cooking Flame; Purified Night Shard; Superior Pixelized Cooking Flame; Timebending Training Manual; Snippet-Catching Training Manual; Honeyed Memory; Honeyglow Flower Elixir",
-"Fences & Paving":"Asphalt; Asphalt with Border; Black Metal Barrier; Deluxe Sugar Cookie Pavement; Sugar Cookie Pavement; Flowering Wood Fencing; Snowy Stones; Ancient Gear Corner Tile; Ancient Gear Tile",
+"Paving":"Asphalt; Asphalt with Border; Deluxe Sugar Cookie Pavement; Sugar Cookie Pavement; Snowy Stones; Ancient Gear Corner Tile; Ancient Gear Tile",
+"Fences":"Black Metal Barrier; Flowering Wood Fencing; Iron Spike and Brick Fence — Base",
 "Furniture":"Snowy Alpine Half Arch with Fence; Shiny Doubloon Path; Jelly Bean Path; Seashell Mosaic Path; Scattered Doubloon Path; Strewn Doubloon Path"
 };
+// In the game's menu, but with no list here yet.
+DC.notYet = ["Furniture Sets", "Clothing Sets", "Touch of Magic Motifs", "Puzzles"];

@@ -153,7 +153,8 @@
       <details id="totals"${totalsOpen ? " open" : ""}><summary><h2>Materials you still need</h2> <span class="count">${m.kinds} kinds</span></summary>
       ${m.kinds ? `<p class="note">Enough to make every meal and crafting recipe you haven't ticked, once each. Totals drop as you tick them off. Items you craft first are counted as they are, not broken down.${m.unknown ? ` ${m.unknown} recipe${m.unknown === 1 ? " isn't" : "s aren't"} counted because we don't have the materials yet.` : ""}</p>
       ${m.groups.map(([title, list]) => `<h3>${title}</h3><ul class="totals">${list.map(x => `<li>${icon(x.name)}<span>${esc(x.name[0].toUpperCase() + x.name.slice(1))}</span><b>${x.amount.toLocaleString("en-US")}</b></li>`).join("")}</ul>`).join("")}` : `<p class="empty">You've ticked every meal and crafting recipe we have materials for.</p>`}</details>
-      ${cards(DC.menu, "collect")}`;
+      ${cards(DC.menu, "collect")}
+      <p class="note">In the same order as the game's Collection menu. Still to be added: ${DC.notYet.join(", ").replace(/, ([^,]*)$/, " and $1")}. Wild critters also have <a href="#/collect/critters">a list of their own</a>.</p>`;
     const box = document.getElementById("totals");
     box.ontoggle = () => { totalsOpen = box.open; };
   }
@@ -283,7 +284,7 @@
   function materialLinks(text) {
     return `<ul class="mats">${text.replace(/ \((makes[^)]*)\)/g, ", ($1)").split(", ").map(part => {
       const m = part.match(/^([\d,]+) (?:× )?(.+)$/), name = m ? m[2] : part, f = finds().get(DC.slug(name));
-      return `<li>${icon(name)}${m ? m[1] + " " : ""}${f ? `<a href="${whereUrl(f)}">${esc(name)}</a>` : esc(name)}</li>`;
+      return `<li>${icon(name) || (f ? icon(f.icon) : "")}${m ? m[1] + " " : ""}${f ? `<a href="${whereUrl(f)}">${esc(name)}</a>` : esc(name)}</li>`;
     }).join("")}</ul>`;
   }
   function wayRow(w) {
@@ -303,7 +304,7 @@
       <ul id="found" role="listbox" aria-label="Matching items" hidden></ul></div><p class="note" id="matches" role="status"></p>
       ${f ? `<section class="answer"><div class="what">${icon(f.icon)}<div><h2>${esc(f.name)}</h2><p class="note">${esc(f.kinds.join(", "))}${f.items.some(isDone) ? " · Ticked in your checklist" : ""}</p></div></div>
       ${f.ways.length ? `<ul class="ways">${f.ways.map(wayRow).join("")}</ul>` : `<p class="empty">We don't know where this comes from yet. The wiki may have it.</p>`}
-      <p><a href="${wiki(encodeURIComponent((f.name === f.icon ? f.name : f.icon).replace(/ /g, "_")))}">More on the wiki</a></p></section>` : key ? `<p class="empty">There's no item at this address. Search for it above.</p>` : ""}`;
+      <p><a href="${wiki(encodeURIComponent(f.icon.replace(/ /g, "_")))}">More on the wiki</a></p></section>` : key ? `<p class="empty">There's no item at this address. Search for it above.</p>` : ""}`;
     const box = document.getElementById("find"), list = document.getElementById("found"), status = document.getElementById("matches");
     let shown = [], at = -1;
     const close = () => { list.hidden = true; at = -1; box.setAttribute("aria-expanded", "false"); box.removeAttribute("aria-activedescendant"); };
