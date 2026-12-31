@@ -10,6 +10,7 @@ Fiber|1 Seaweed (makes 5)
 Four-Leaf Clover|10 Three-Leaf Clover, 500 Dreamlight (Lucky You! event)
 Glass|5 Sand, 1 Coal Ore
 Gold Ingot|5 Gold Nugget, 1 Coal Ore
+Gold Nugget|Gold Shard
 Iron Ingot|5 Iron Ore, 1 Coal Ore
 Rope|8 Fiber
 Tinkering Parts|2 Iron Ingot (makes 3)

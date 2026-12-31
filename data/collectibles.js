@@ -287,7 +287,15 @@ ks|Shipwreck Shores, mining: Pumice Stone
 ks|Shipwreck Shores, digging: Shipwreck Parts
 ks|Underwater: Dark Pearl; Electric Eel Kelp; Mermaid's Purse
 ks|Salvaging: Ancient Artifact; Tarnished Doubloons; Treasure Map
-ks|Fishing: Bucket of Sweets; Gummiberry Juice; Mother of Pearl; Pink Coral; Sand Dollars; Torn Net`;
+ks|Fishing: Bucket of Sweets; Gummiberry Juice; Mother of Pearl; Pink Coral; Sand Dollars; Torn Net
+dv|Mining rocks in any biome, or crafted from Charcoal: Coal Ore
+dv|Fishing outside ripples: Seaweed
+dv|Fishing at Dazzle Beach, only during the Eggstravaganza event: Fishy Green Egg
+dv|Lucky You! event only: Four-Leaf Clover
+dv|Eggstravaganza event only: Egg-cellent Fruit; Purple Spring Egg; Spring V-EGG-etable; Wild Spring Egg
+dv|Bushes in the Plaza or Peaceful Meadow, only during the Summer Sizzle event: Blue Marshmallow; Pink Marshmallow
+dv|Reward for Remy's daily deliveries: Wrought Iron
+hw|Digging anywhere in Honeyglow Woods: Tree Resin`;
 
 DC.ingredients = `
 dv|Goofy's Stall, Peaceful Meadow: Carrot; Lettuce; Wheat
