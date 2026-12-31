@@ -203,7 +203,7 @@ Sour Snow Cones|D3|Lemon, Slush Ice, Sugarcane
 Spring Chocolate|D3|Spring V-EGG-etable, Cocoa Bean, Sugarcane (Eggstravaganza event)
 Spring Egg Bowl|D5|Egg-cellent Fruit, Wild Spring Egg, Spring V-EGG-etable, Sugarcane, Cocoa Bean (Eggstravaganza event)
 Spring Mimosa Eggs|D4|Egg-cellent Fruit, Wild Spring Egg, Spring V-EGG-etable, Basil (Eggstravaganza event)
-Stitchmas Chili Cookies||
+Stitchmas Chili Cookies|D5|Wheat, Coconut, Vanilla, Chili Pepper, Sugarcane (Stitchmas event)
 Sweet Slush|D2|any sweet, Slush Ice
 Tropical Pop|D4|any fruit, Coconut, Sugarcane, Slush Ice
 Vanilla Ice Cream|D4|Vanilla, Milk, Sugarcane, Slush Ice

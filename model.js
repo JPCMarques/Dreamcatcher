@@ -144,6 +144,20 @@
     { id: "friendship", title: "Friendship quests", items: grouped("quest", DC.quests.friendship, true) }
   ];
   const quests = DC.questLists.flatMap(q => q.items);
+  // Walkthrough text becomes `walk` on the quest it names.
+  for (const block of DC.walkthroughs.trim().split(/^# /m).slice(1)) {
+    const [head, ...steps] = block.trim().split("\n"), [name, who, needs, reward] = head.split("|");
+    const q = quests.find(x => x.name === name);
+    if (q) q.walk = { who, needs, reward, steps }; else console.warn("No quest named " + name);
+  }
+  for (const e of DC.events) {
+    const add = ([name, steps, reward, who, needs]) => Object.assign(item("event", e.title + " " + name, "dv"), { name, walk: { who, needs, reward, steps } });
+    e.items = (e.quests || []).map(add).concat((e.parts || []).map(add));
+    const [y, m, d] = e.end.split("-").map(Number);
+    e.closes = new Date(y, m - 1, d + 1);
+    const [y2, m2, d2] = e.start.split("-").map(Number);
+    e.opens = new Date(y2, m2 - 1, d2);
+  }
   DC.findQuest = name => quests.find(q => q.name === name);
   DC.timed = critters.concat(fish.filter(f => f.week));
 })();

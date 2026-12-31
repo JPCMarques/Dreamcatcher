@@ -313,7 +313,7 @@ dv|Bushes in the Plaza and Peaceful Meadow: Raspberry
 dv|Chez Remy pantry: Butter; Cheese; Egg; Milk; Peanut; Slush Ice
 dv|Mulan's Tea Stall: Chrysanthemum Tea Leaves; Jasmine Tea Leaves; Oolong Tea Leaves
 dv|Dazzle Beach: Clam; Oyster; Scallop
-dv|Eggstravaganza event only: Egg-cellent Fruit; Spring V-EGG-etable; Wild Spring Egg
+dv|Eggstravaganza event only: Egg-cellent Fruit; Purple Spring Egg; Spring V-EGG-etable; Wild Spring Egg
 ei|Goofy's Stall, Ancient's Landing: Celery; Cosmic Figs; Grapes
 ei|Goofy's Stall, Glittering Dunes: Beans; Broccoli; Flute Root; Melon
 ei|Goofy's Stall, Wild Tangle: Cabbage; Pineapple; Ruby Lentils

@@ -41,6 +41,15 @@
   const icon = name => { const f = DC.slug(name); return has.has(f) ? `<img class="icon" src="icons/${f}.webp" alt="" width="40" height="40" loading="lazy" decoding="async">` : ""; };
   const iconOf = i => icon(i.icon || i.name);
   const row = (i, meta, tag) => `<li><label><input type="checkbox" data-id="${esc(i.id)}"${isDone(i) ? " checked" : ""}>${iconOf(i)}<span><b>${esc(i.name)}</b>${tag ? ` <em class="tag">${tag}</em>` : ""}${meta ? `<small>${meta}</small>` : ""}</span></label></li>`;
+  const wiki = page => "https://dreamlightvalleywiki.com/" + page;
+  // A tickable row whose steps stay closed until opened, so nothing is spoiled.
+  const walkRow = (i, extra) => {
+    const w = i.walk;
+    if (!w) return row(i, extra);
+    const facts = [w.who && "Given by: " + w.who, w.needs && "Needs: " + w.needs, w.reward && "Reward: " + w.reward].filter(Boolean);
+    const body = `${facts.length ? `<ul class="facts">${facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}${w.steps.length ? `<ol>${w.steps.map(t => `<li>${esc(t)}</li>`).join("")}</ol>` : ""}`;
+    return row(i, extra).replace("<li>", `<li class="walk">`).replace(/<\/li>$/, `<details><summary>${w.steps.length ? "Steps" : "Reward"}<span class="sr"> for ${esc(i.name)}</span></summary>${body}</details></li>`);
+  };
   const foods = Object.fromEntries(DC.species.map(s => [s[0], s[3]]));
   const foodOf = i => DC.critterFoods[i.name] || foods[i.group];
   function meta(i) {
@@ -67,7 +76,7 @@
       const byGroup = title.includes("quests");
       const groups = new Map();
       shown.forEach(i => { const k = byGroup ? i.group : i.area; groups.set(k, (groups.get(k) || []).concat(i)); });
-      list.innerHTML = [...groups].map(([k, g]) => `<details open><summary>${byGroup ? icon(k) : ""}<h2>${esc(byGroup ? k : DC.areas[k])}</h2> <span class="count">${g.length}</span></summary><ul class="rows">${g.map(i => row(i, byGroup ? "" : meta(i))).join("")}</ul></details>`).join("")
+      list.innerHTML = [...groups].map(([k, g]) => `<details open><summary>${byGroup ? icon(k) : ""}<h2>${esc(byGroup ? k : DC.areas[k])}</h2> <span class="count">${g.length}</span></summary><ul class="rows">${g.map(i => byGroup ? walkRow(i, "") : row(i, meta(i))).join("")}</ul></details>`).join("")
         || `<p class="empty">${items.some(owned) ? "Nothing matches. Clear the search or show collected items." : `This belongs to an area you've hidden. <a href="#/settings">Change your areas</a>`}</p>`;
     };
     document.getElementById("q").oninput = e => { filters.text = e.target.value; draw(); };
@@ -167,15 +176,43 @@
       <section id="weekly"><h2>Every week</h2>${taskList("weekly", DC.weekly, now)}</section>`;
   }
 
+  // ---- Events ----
+  const day = (d, year) => d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: year ? "numeric" : undefined });
+  const lastDay = e => new Date(e.closes - 1);
+  const isOn = (e, now) => now >= e.opens && now < e.closes;
+  const daysLeft = (e, now) => Math.round((new Date(e.closes) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5) - 1;
+  function ends(e, now) {
+    const n = daysLeft(e, now);
+    return n === 0 ? "Ends today" : n === 1 ? "Ends tomorrow" : `Ends ${day(lastDay(e))}, ${n} days left`;
+  }
+  const eventsOn = now => DC.events.filter(e => isOn(e, now)).sort((a, b) => a.closes - b.closes);
+  const ran = e => `Ran ${day(e.opens)} to ${day(lastDay(e), true)}`;
+  function eventsPage() {
+    const now = new Date(), on = eventsOn(now), past = DC.events.filter(e => now >= e.closes).sort((a, b) => a.opens - b.opens);
+    const list = (events, text) => `<ul class="cards">${events.map(e => `<li><a href="#/events/${e.id}"><b>${esc(e.title)}</b><small>${esc(text(e))}</small>${bar(count(e.items))}</a></li>`).join("")}</ul>`;
+    main.innerHTML = `<h1>Events</h1><h2>On now</h2>${on.length ? list(on, e => ends(e, now)) : `<p class="empty">No events in this guide are running today.</p>`}
+      ${past.length ? `<h2>Earlier events</h2><p class="note">These dates have passed. Seasonal events may come back, but no return is confirmed. Use the guides to prepare.</p>${list(past, ran)}` : ""}`;
+  }
+  function eventPage(e) {
+    const now = new Date(), prose = a => `<ol class="prose">${a.map(t => `<li>${esc(t)}</li>`).join("")}</ol>`;
+    const duties = e.duties ? e.duties.split("; ").map(d => d.split("|")) : [];
+    main.innerHTML = `<a class="back" href="#/events">All events</a><h1>${esc(e.title)}</h1>
+      <p class="lead">${isOn(e, now) ? ends(e, now) : now < e.opens ? "Starts " + day(e.opens) : ran(e) + ". A return isn't confirmed."}</p><p class="total" id="total">${bar(count(e.items))}</p>
+      <p>${esc(e.intro)}</p><h2>How to take part</h2>${prose(e.how)}
+      <h2>${e.quests ? "Quests" : "Checklist"}</h2><ul class="rows">${e.items.map(i => walkRow(i, "")).join("")}</ul>
+      ${duties.length ? `<details><summary><h2>Duties</h2> <span class="count">${duties.length}</span></summary><p class="note">${esc(e.dutyNote)}</p><ol class="prose">${duties.map(([t, n]) => `<li>${esc(t)} <span class="count">${n} tokens</span></li>`).join("")}</ol></details>` : ""}
+      <p><a href="${wiki(e.link)}">More on the wiki</a></p>`;
+    main.ondone = () => { document.getElementById("total").innerHTML = bar(count(e.items)); };
+  }
+
   // ---- Guides ----
-  const wiki = page => "https://dreamlightvalleywiki.com/" + page;
   function guidePage(g) {
     const names = g.collect.map(id => DC.collections.find(c => c.id === id));
     main.innerHTML = `<a class="back" href="#/guides">All guides</a><h1>${esc(g.title)}</h1>
       ${g.area !== "dv" ? `<p class="note">Needs ${esc(DC.areas[g.area])}.</p>` : ""}
       <h2>How it works</h2><ul class="prose">${g.how.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
       <h2>Tips</h2><ul class="prose">${g.tips.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
-      <h2>Quests</h2><ul class="rows">${g.quests.filter(q => owned(DC.findQuest(q[0]))).map(([name, who, why]) => { const q = DC.findQuest(name); return row(q, esc(who) + "<br>" + esc(why)); }).join("")}</ul>
+      <h2>Quests</h2><ul class="rows">${g.quests.filter(q => owned(DC.findQuest(q[0]))).map(([name, who, why]) => { const q = DC.findQuest(name); return walkRow(q, esc(who) + "<br>" + esc(why)); }).join("")}</ul>
       ${g.upgrades ? `<p class="note">${esc(g.upgrades)}</p>` : ""}
       ${names.length ? `<h2>Checklists</h2>${cards(names, "collect")}` : ""}
       <p><a href="${wiki(g.link)}">More on the wiki</a></p>`;
@@ -208,6 +245,7 @@
   }
 
   function sourcesPage() {
+    const quests = DC.questLists.flatMap(q => q.items);
     main.innerHTML = `<h1>Sources and known gaps</h1>
       <p>Most data comes from the <a href="https://dreamlightvalleywiki.com/">Dreamlight Valley Wiki</a>, shared under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. We reformatted and shortened it, and the data on this site is shared under the same license.</p>
       <p>Item icons are the ones used on the wiki, resized. The artwork is from the game and belongs to Disney and Gameloft, so the license above does not cover it.</p>
@@ -223,15 +261,17 @@
       <li>Event memories, and journals other than the Old Ruler's</li>
       <li>Storybook Vale companions that aren't wild critters</li>
       <li>Exact spots for some expansion ingredients</li>
-      <li>Event quests, and full walkthroughs for villager quests</li></ul>
+      <li>Steps for most quests. ${quests.filter(q => q.walk).length} of ${quests.length} have them, and more are added in batches</li>
+      <li>The last Holiday Vacay duties, the summer events and the other Floating Festivals</li></ul>
       <h2>Where sources disagree</h2><p>A few critter schedules differ between guides, mostly in Storybook Vale and Wishblossom Mountains. Those critters carry a note. For the rarest base-game colors we use the six-hour windows given by two guides, although the wiki lists the whole day.</p>`;
   }
 
   function home() {
     const every = DC.collections.concat(DC.questLists).flatMap(c => c.items);
-    const now = new Date(), open = DC.timed.filter(i => owned(i) && !isDone(i) && !weather(i) && !DC.isAlways(i.week) && DC.isOpen(i.week, now));
+    const now = new Date(), on = eventsOn(now), open = DC.timed.filter(i => owned(i) && !isDone(i) && !weather(i) && !DC.isAlways(i.week) && DC.isOpen(i.week, now));
     main.innerHTML = `<h1>Your Dreamlight Valley checklist</h1><p class="total">${bar(count(every))}</p>
       <p class="lead"><a href="#/now">${open.length} limited-time collectible${open.length === 1 ? "" : "s"} you're missing ${open.length === 1 ? "is" : "are"} out now</a></p>
+      ${on.length ? `<p class="lead"><a href="#/events">${on.length} event${on.length === 1 ? " is" : "s are"} on now. Next to end: ${on.filter(e => +e.closes === +on[0].closes).map(e => esc(e.title)).join(" and ")}, ${["today", "tomorrow"][daysLeft(on[0], now)] || day(lastDay(on[0]))}</a></p>` : ""}
       <h2>Collectibles</h2>${cards(DC.collections, "collect")}<h2>Quests</h2>${cards(DC.questLists, "quests")}
       <p class="note">Don't own every expansion? <a href="#/settings">Hide the areas you don't have</a></p>`;
   }
@@ -240,13 +280,15 @@
   function render() {
     const [page = "", id] = location.hash.replace(/^#\/?/, "").split("/");
     main.ondone = null;
-    const col = DC.collections.find(c => c.id === id), quest = DC.questLists.find(c => c.id === id), guide = DC.guides.find(g => g.id === id);
+    const col = DC.collections.find(c => c.id === id), quest = DC.questLists.find(c => c.id === id), guide = DC.guides.find(g => g.id === id), event = DC.events.find(e => e.id === id);
     if (page === "now") nowPage();
     else if (page === "tasks") tasksPage();
     else if (page === "collect" && col) listPage(col.title, col.note, col.items, `<a class="back" href="#/collect">All collectibles</a>`);
     else if (page === "collect") collectPage();
     else if (page === "quests" && quest) listPage(quest.title, "", quest.items, `<a class="back" href="#/quests">All quests</a>`);
     else if (page === "quests") main.innerHTML = `<h1>Quests</h1>${cards(DC.questLists, "quests")}`;
+    else if (page === "events" && event) eventPage(event);
+    else if (page === "events") eventsPage();
     else if (page === "guides" && guide) guidePage(guide);
     else if (page === "guides") main.innerHTML = `<h1>Guides</h1><p class="lead">How each activity works, and the quests that unlock or upgrade it.</p><ul class="cards">${DC.guides.filter(owned).map(g => `<li><a href="#/guides/${g.id}"><b>${esc(g.title)}</b><small>${g.quests.filter(q => owned(DC.findQuest(q[0]))).length} quests</small></a></li>`).join("")}</ul>`;
     else if (page === "settings") settingsPage();
@@ -268,7 +310,7 @@
   let hourSeen = new Date().toDateString() + new Date().getHours();
   function tick() {
     const h = new Date().toDateString() + new Date().getHours();
-    if (h !== hourSeen) { hourSeen = h; if (/^#\/(now|tasks)/.test(location.hash) || location.hash.length < 3) render(); }
+    if (h !== hourSeen) { hourSeen = h; if (/^#\/(now|tasks|events$)/.test(location.hash) || location.hash.length < 3) render(); }
   }
   setInterval(tick, 20000);
   document.addEventListener("visibilitychange", () => { if (!document.hidden) tick(); });

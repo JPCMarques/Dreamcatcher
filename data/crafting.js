@@ -372,6 +372,14 @@ Round Gift Box|2 Festive Wrapping Paper, 1 White Daisy
 Square Gift Box|2 Festive Wrapping Paper, 1 White Daisy
 Tall Round Gift Box|2 Festive Wrapping Paper, 1 White Daisy
 Tall Square Gift Box|2 Festive Wrapping Paper, 1 White Daisy
+Egg Banner|5 Fishy Green Egg, 5 Purple Spring Egg, 5 Wild Spring Egg, 5 Egg-cellent Fruit, 5 Spring V-EGG-etable
+Egg-cellent Balloons|10 Purple Spring Egg, 5 Wild Spring Egg, 5 Egg-cellent Fruit, 5 Spring V-EGG-etable, 5 Rope
+Hanging Egg Chair|25 Purple Spring Egg, 20 Wild Spring Egg, 20 Egg-cellent Fruit, 20 Spring V-EGG-etable
+Over Easy Chair|5 Wild Spring Egg, 5 Egg-cellent Fruit
+Spring Egg Bounty|15 Wild Spring Egg, 15 Egg-cellent Fruit, 15 Spring V-EGG-etable, 50 Stone
+Pastel Egg Cooking Station|15 Fishy Green Egg, 5 Purple Spring Egg, 1 Onyx
+Christmas Town Conveyer|2 Festive Wrapping Paper, 1 Red Daisy, 1 Aquamarine, 1 Coal Ore
+Christmas Town Conveyer Platform|2 Festive Wrapping Paper, 1 Green Rising Penstemon, 1 Garnet, 1 Coal Ore
 Christmas Town Toy Chute|2 Festive Wrapping Paper, 1 White Daisy, 1 Peridot, 1 Coal Ore
 Naughty Gift|1 Festive Wrapping Paper, 1 Coal Ore
 Shiny Gift|1 Festive Wrapping Paper, 1 Shiny Emerald, 1 Shiny Ruby
@@ -861,7 +869,7 @@ Strewn Doubloon Path|1 Dark Pearl, 1 Ancient Artifact
 };
 // Craftable items whose materials are still to be added.
 DC.craftingNames = {
-dv: `Cinderella Popcorn Bucket; Disney Park Balloons; Dug Pupcorn Bucket; Egg Banner; Egg-cellent Balloons; Figment Popcorn Bucket; Floral Fae Picnic Blanket; Hanging Egg Chair; Icy Counter; Metallic Mickey Popcorn Bucket; Mickey Mouse Park Balloons; Mine Cart Popcorn Bucket`,
+dv: `Cinderella Popcorn Bucket; Disney Park Balloons; Dug Pupcorn Bucket; Figment Popcorn Bucket; Floral Fae Picnic Blanket; Icy Counter; Metallic Mickey Popcorn Bucket; Mickey Mouse Park Balloons; Mine Cart Popcorn Bucket`,
 ei: `Corner Zircon Tiles; Fireworks Mount; Zircon Tiles`,
 sv: `Broken Teacup`,
 wm: `Antique British Lamppost; Blooming Rock Garden; Giant Galosh Planter; Horse Plushie Friend; Outdoor Silver Fire Pit`,
