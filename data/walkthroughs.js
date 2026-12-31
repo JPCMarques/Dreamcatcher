@@ -3390,4 +3390,743 @@ Take a picture of Anna, Kristoff and Mike with their dishes.
 Eat all three dishes from the table by the counter and tell each of them what you think. Talk to Tiana.
 Choose a winner and talk to them. Place the Victory Sandwich Board near Tiana's Palace and Tiana's Meal Stall.
 Go to Tiana's Palace, listen to her and talk to her.
+# Yes, Your Lugubriousness|Hades|Hades at friendship level 4, Ursula, Mother Gothel, Vanellope and Flynn unlocked, the first friendship quests of Scrooge, Remy, Flynn and Ursula, the Fiery Plains and the Wild Woods|
+Talk to Hades, then to Remy.
+Gather 2 Salt Crystal (fish in the rivers of Everafter, outside the ripples), 2 Elysian Grain (Goofy's Stall in the Elysian Fields), 2 Olives (trees in Mythopia), 2 Ambrosia (Goofy's Stall in Storybook Vale) and 2 Stygian Mudskipper (gold ripples in Mythopia). Cook 2 Grecian Baked Fish.
+Talk to Hades, then go to Chez Remy and listen to Vanellope. Put out the seven blue fires with your Shovel.
+Put on something black, blue and professional. The guide we found has no list of what counts, so check the tags on each piece in your wardrobe.
+Find Flynn and watch Hades try to sell potions.
+Go to Ursula's house for his pay and read the note. Fish the Fire Suppression Potion out of the gold ripples off the coast of the Bind and give it to Hades.
+Ask Scrooge to let Hades run the store for a day.
+Put out the fire in the store with your Watering Can and listen to Hades and Scrooge.
+Return to Storybook Vale and talk to Hades.
+# Your Own Personal Hades|Hades|Hades at friendship level 7|
+Talk to Daisy in Hades' House. Gather any flower with Blue in its name, Magma from rocks in Mythopia and Common Club Rush from Everafter, and give them to her. The guide we found doesn't give the amounts, so check the quest in your game.
+Put on the Hades Merch Tee and talk to Hades.
+Take three selfies with him: in the Elysian Fields, the Fiery Plains and the Statue's Shadow.
+Check your mailbox for Daisy's letter with the materials for the stall. Gather them, craft the Hades Kiosk (under Furniture) and talk to Hades.
+Gather the ingredients the quest lists. They include Onion, Spinach and Garlic, and one that you fish in Everafter. Talk to Daisy.
+Place the Hades Kiosk and the Hades cooking station right next to Scrooge's store in Storybook Vale. Take the picture and listen to Hades.
+Cook Spanakopita (Spinach, Flyleaf Feta, Onion, Garlic, any spice) and Olympian Tapenade (Elysian Grain, Honeydew Melon, Olives, any spice). If you want to talk to Scrooge, do it before you talk to Hades, because that ends the quest.
+# Fine, I'll Do It Myself|Hades|Hades at friendship level 10, and Tiana, Prince Eric and Mirabel unlocked|
+Ask Tiana to cook for the party, then tell Hades.
+Plant the gems he gives you in Mythopia, water them and wait five minutes for them to grow into signs. Place the signs around Mythopia.
+Listen to Prince Eric and Mirabel audition. Hades decides to be the DJ himself.
+Craft a DJ Table from 15 Marble, 20 Magma and 10 Lightning Spice, all from Mythopia.
+Gather Blue Bird Snippets, Opal and Yellow Tale Cone Flower in the Bind for the invitations. The guide we found doesn't give the amounts, so check the quest in your game.
+Go to the palace at the top of Mount Olympus and take the portal to Hades' throne room. Talk to everyone, then to Hades.
+# Home is Where the Art Is|Rapunzel|Rapunzel at friendship level 10|
+Talk to Rapunzel and place her art class banner.
+Gather 4 Honeycomb Stone in the Borderlands, 6 Green Glass-Like Flower, 6 Red Luminescent Flower and 6 Pink Cactus Flower around Eternity Isle, and 8 Cosmic Figs from Goofy's Stall.
+Dig up 10 Amber with your Shovel on the Promenade, in the Grove, the Lagoon or the Grasslands.
+Bring everything to Rapunzel and go to her tower for the class.
+Talk to Rapunzel, to the other people in the class and to EVE. Talk to Rapunzel again for a canvas.
+Meet her inside your house and make your painting on the canvas.
+Place the painting in your house and talk to Rapunzel.
+# Preposterous Premonitions|Sally|Sally at friendship level 10, and Ursula unlocked|Web Lace Gloves, Black Rose Choker, Patchwork Elegance Shoes, Patchwork Gown
+Talk to Sally, then to Ursula.
+Pick up 5 Arcane Sprouts in the Forgotten Lands. They are pink and glow. Bring them to Sally at her house.
+Look at the memory that appears and talk to Sally.
+Go into the Cursed Cave in the corner of Dazzle Beach, pick up the framed picture of Mickey and bring it to Sally.
+Look for Mickey and Scrooge, then return to Sally.
+Go back to the Cursed Cave and talk to Ursula.
+Put Sally's potion in the cauldron in the cave.
+Talk to Mickey, Scrooge and Ursula.
+Meet Sally at Mickey's House.
+# The Art of Fun|Mulan|Mulan at friendship level 7|2,200 Friendship
+Bring Mulan 8 yellow, 8 blue and 8 red flowers. Any flower of the right color should do.
+Plant 3 Chili Pepper, 4 Sugarcane, 5 Onion, 6 Soya and 9 Rice. You don't need to wait for the harvest. Talk to Mulan.
+Talk to Mushu.
+Gather 2 Gold Ingot, 4 Dry Wood, 6 Hardwood and 15 Stone, and craft 3 Wooden Training Dummies. One guide says 4 Hardwood is enough. Bring the dummies to Mushu.
+Build a training area with the Tactical Table, a Pale Wood Fence, the 3 dummies and 6 pieces of outdoor furniture. The guides have no list of what counts, so check the tags on each piece in the furniture menu.
+Talk to Mulan.
+# A Very Scottish Celebration|Merida|Merida at friendship level 10, and Tiana unlocked|Tartan Celebration Outfit
+Talk to Scrooge about supplies for the banquet and gather what he lists. The guides we found don't give the items, so check the quest in your game.
+Place the Clan McDuck and Clan DunBroch banners in Storybook Vale, for example in the Bind. Bring Merida the supplies.
+Take the recipe Tiana sent you out of your mailbox. Cook 3 Salt-Baked Sea Wolf (Salt Crystal, Sea Wolf). Sea Wolf is in the blue ripples around the Bind, and Salt Crystal is in the rivers of Everafter, outside the ripples. Bring one to Merida.
+Place the banquet she gives you in Storybook Vale and take the picture. Talk to Scrooge first if you want to talk to both, then to Merida.
+Visit the Lorekeeper in the Library of Lore. Craft Merida's Fate Tapestry and give it to Merida.
+Follow Merida to the Library of Lore and talk to her.
+# Making Amends|Jafar|The Trial of Eternity|1,000 Friendship; Iago Statue
+Wait 1 hour, then talk to Jafar about his community service.
+Cook the meals he remembers from Agrabah and bring them to him: Falafel (Beans, Garlic, Cumin), Makrout (Wheat, Canola, Cinnamon, Dates) and Shish Taouk (Poultry, Rice, Lemon, Oregano, Garlic).
+Hang out with Jafar and feed a monkey, a cobra and a capybara on Eternity Isle. Talk to him.
+Ask the villagers the quest names, such as Oswald, EVE, Gaston and Rapunzel, what they think of him. Then ask Merlin.
+Decorate near his palace with red, black, bold, traditional or elegant furniture. The wiki has no list of what counts, so check the tags on each piece in the furniture menu.
+Place the Homage to Iago and take a picture of everyone.
+Talk to Jafar.
+# All That Glitters|Aladdin|Aladdin at friendship level 7, Ariel unlocked, and some progress with Belle|2,200 Friendship; Golden Tea Set
+Bring Aladdin 4 yellow and 6 purple flowers. Any flower of the right color should do. Listen to Jasmine.
+Take the boat at Dazzle Beach to Ariel's island and find the strange rock with a drawing of a pillar.
+Search the island for the 2 missing parts of the pillar. Some spots need your Shovel. Take a picture of the pillar.
+Ask Maui, Ariel and Rapunzel about it.
+Return to the island, talk to Jasmine and put the parts in the pillar.
+Turn the pieces so that the side facing you shows a seed at the bottom, a water drop in the middle and a flower at the top. Pick up the treasure.
+Bring it to Aladdin and talk to him.
+# A Sandy Competition|Jasmine|Jasmine at friendship level 4, The Enchanted Flower, Moana and Maui unlocked, some progress with Mother Gothel, and the Glade of Trust|Jasmine's Centerpiece; recipes for the Sandcastle Tower, Tower Wall, Tower Corner, Wall and Door
+Talk to Jasmine, then to Moana.
+Bring Moana 5 Softwood, 5 Fiber, 3 Sand and Aquamarine. The guides we found don't say how many Aquamarine, so check the quest in your game. She helps you make a Sea Sand Torch.
+Place the torch on Dazzle Beach and meet Jasmine there. Collect the Sea Sand Sparks.
+Talk to Maui, then to Jasmine about a sandcastle contest.
+Gather 50 Sand, 7 Seaweed and 14 Clay. Craft 4 sand towers, 3 sand walls and 1 sand door, under Furniture. Get the centerpiece from Jasmine.
+Build the sandcastle on Dazzle Beach.
+Talk to Jasmine and Maui, who gives you the Special Starfish.
+Craft the Beach Key, under Functional Items, with the starfish and the Sea Sand Sparks.
+Use it on the Secret Journal in Jasmine's house.
+# The Fortress of Saditude|Sadness|Sadness at friendship level 4, Mood Swings, and WALL-E unlocked|880 Friendship; Cozy Pillow Fort, Plush Bear Stuffing, Sadness's Pillow
+Talk to Sadness and offer to build her a fort.
+Gather the materials she lists and build it anywhere. The wiki doesn't list them, so check the quest in your game. Talk to Sadness.
+Ask WALL-E for a pillow. Take apart the cube in his house to get it out.
+Ask Goofy for a pillow. Fish it out of the water at Dazzle Beach and dry it.
+Talk to Sadness and add her own pillow to the fort.
+Show her the Plush Bear Stuffing that appears and talk to her.
+# The Haunting of Beast's Castle|Lumiere|The Beast and Belle unlocked. Starts with the letter "My Friends in the castle"|Leads to A Growing Mystery
+Go back to the Beauty and the Beast Realm and find Lumiere.
+In the hidden passage, gather 3 Castle Canola, 1 Castle Paper and 1 Castle Softwood.
+Cook the Fireplace Fuel from them and bring it to Lumiere.
+Talk to Lumiere and catch the Flying Painting. Hang it on the wall near the piano by the grand staircase.
+Pick up the Enigmatic Box and Domestic Manual Page 1, and tell Lumiere. The three keys for the box come in the next quests.
+Clean up the garden and talk to Lumiere, then go and see what the noise in the garden is.
+Break the statues and other things in the way until you reach the middle of the garden.
+Talk to Cogsworth, then to Lumiere.
+# Meatballs|Tramp|The Jailbreak, in the Lady and the Tramp Realm|Unlocks Tramp; Lady and Tramp's House, Well-Worn Dog Collar
+Talk to Tramp once the giant meatballs are gone.
+Find where the spaghetti storm comes from: the Well-Worn Dog Collar. Show it to Tramp. Your answers don't change the rewards.
+Place Lady and Tramp's House in the Valley and pay for it at the Scrooge McDuck sign.
+Talk to Tramp in the Valley.
+Go back to the realm and check on Lady.
+# Cat Tree Catastrophe|Alice|Chaos in the Kitchen, for Remy, and Fixing the Boat, for Moana|Unlocks the Cheshire Cat; Cheshire Cat's Tree
+Talk to Moana.
+Take a picture of the Cheshire Catfish on Moana's Boat.
+Fish on Dazzle Beach until you have 5 Cheshire Catfish, and bring them to Alice.
+Talk to the Cheshire Cat in Alice's House.
+Find the photo in Alice's bedroom that shows the Cheshire Cat's Mini Tree, and take a picture of it. Then pick up the Mini Tree.
+Talk to the Cheshire Cat and place his tree in the Valley.
+Talk to him at his tree.
+# Furniture Fluster|Cheshire Cat|Cheshire Cat at friendship level 2, WALL-E, Daisy, Aladdin, Vanellope and Mirabel unlocked, and some progress with Mother Gothel|260 Friendship
+Talk to Aladdin in his house and collect the 3 purple things there. Return to the Cheshire Cat.
+They belong to Daisy. In her house, put the Tulip Vase, the Purple Vanity and the Hair Dryer back in place, and collect the 3 rusted metal things that don't belong there. Talk to Daisy.
+They belong to WALL-E. Put the Rusted Bench, the Wooden Sink and the Metal Container back in place in his house and talk to him.
+Talk to the Cheshire Cat.
+Gather 10 Fiber, 25 Softwood, 3 Purple Rising Penstemon and 3 Green Rising Penstemon. Craft the Pretty Pillow, the Intricate Chest and the Agrabah Table.
+Place them in Aladdin's house and talk to him.
+Return to the Cheshire Cat.
+# It's All Nonsense!|Cheshire Cat|Cheshire Cat at friendship level 4, Tiana unlocked, some progress with Scar, and Frosted Heights|530 Friendship
+Gather 4 Wheat, 2 Cherry, 2 Garlic, 2 Egg, 2 Cocoa Bean, 2 Cheese, 2 Corn and any 2 fish.
+Cook 2 Garlic Chocolate Tart (Garlic, Cocoa Bean, Egg, Wheat, Cheese) and 2 Tea Sandwiches (Wheat, Corn, Cherry, any fish), and bring them to the Cheshire Cat.
+Gather 25 Coal Ore, 25 Snowball, 30 Raspberry and 10 Oregano, and craft the Cheshire Smile Balloon Arch.
+Place it and any 3 other things around the Cheshire Cat's tree.
+Put on 1 orange piece of clothing, 1 bold piece and any 3 others that clash. The wiki has no list of what counts, so check the tags on each piece in your wardrobe.
+Invite Remy, Daisy, Tiana and Scar, then return to the Cheshire Cat.
+Place the Nonsense Banquet Table next to his tree.
+Talk to the four guests, then to the Cheshire Cat.
+# The Uncrafting Station|Cheshire Cat|Cheshire Cat at friendship level 7|1,320 Friendship; Uncrafting Station
+Gather 15 Clay, 15 Soil and 5 Pink Houseleek. Craft three Wildly Jubilant Topiaries and show them to the Cheshire Cat.
+Place the 3 topiaries in the Valley, break them with your Pickaxe and return to him.
+Place 3 balloon arches, break them the same way and return to him.
+Find 20 Blue Spores in the forest of the Alice in Wonderland Realm and talk to him.
+Gather 28 Mushroom, 6 Purple Bell Flower, 4 Blue Passion Lily, 17 Glass and 35 Hardwood, and craft the Uncrafting Station.
+Place it in the Valley, take any piece of furniture apart with it and collect the result.
+Talk to the Cheshire Cat.
+# On a Wild Cheshire Chase|Cheshire Cat|Cheshire Cat at friendship level 10, Very Sleepy Stitch, and some progress with Mickey|1,850 Friendship; Cheshire Chest with the Cheshire Cat Jacket and Cheshire Cat Gloves
+Talk to the Cheshire Cat. Bring his note to Alice in her house, then eat it.
+Pick up the memory in Alice's House and go to the place it shows. Collect the White Rose and the Spoiled Milk that fall from the Milk Bush.
+Talk to Alice. Place the White Rose in the Queen's garden in the Alice in Wonderland Realm, where you painted the roses red.
+Pick up the Dried Sprout by the rose bush and step into the portal.
+Follow the paw prints in Mickey's Secret Room, leave and talk to the Cheshire Cat.
+The answer to his bean riddle is a Coffee Bean. Cook it with the things you found to make the Cheshire Cat Concoction, and bring it to him.
+Fish the Cheshire Chest out of the water in Frosted Heights and show it to the Cheshire Cat.
+Open the chest from your inventory.
+# Shadow Tag|Peter Pan|Peter Pan at friendship level 2, Minnie, Sally, Belle and the Beast unlocked, with Minnie's House and the Beast's Castle placed|260 Friendship
+Talk to Minnie.
+Look for Peter's shadow in Minnie's House, near the light. Talk to Peter Pan there.
+Craft 4 Shadow Spotlights from 15 Glass, 6 Iron Ingot and 2 Diamond.
+Get the Shadow Thread from Sally.
+Give it to Peter Pan in Belle and the Beast's Castle.
+Place the 4 spotlights in the castle and wait until they freeze the shadow.
+Listen while Kristoff sews it back on, then talk to Peter Pan.
+# A Real Hideout|Peter Pan|Peter Pan at friendship level 4, Remy and Sulley unlocked, the Forgotten Lands and Frosted Heights|530 Friendship
+Cook any entrée with 5 stars and bring it to Peter Pan. He doesn't like it. The Cooking Recipes list on this site has them all.
+Ask Sulley and Remy for advice.
+Cook a Peanut Butter Sandwich (Peanut, Wheat) and French Fries (Canola, Potato), and bring them to Peter Pan.
+Clear 6 piles of trash in Peter's house. Pick up the Old Swing there and bring it to him.
+Pick up Memory 54 in his house and talk to him about it.
+Find three hidden treasures around the Valley: the Telescope, the Hooked Lamp and the Bag of Treasures. The wiki doesn't say where they are.
+Put them in their places in Peter's house and talk to him.
+# The New Lost Boys|Peter Pan|Peter Pan at friendship level 7|1,320 Friendship
+Cook 3 Whimsical Pie (Dreamlight Fruit, Wheat, Butter), 3 Apple Pie (Apple, Wheat, Butter) and 3 Meringue Pie (Lemon, Wheat, Egg, Butter), and bring them to Peter Pan.
+Check on the Fairy Godmother in her house.
+Meet Peter Pan in Donald's Boat, listen to Donald and talk to Peter Pan.
+Clean 6 pie stains each in Donald's Boat, the Dreamlight Library and Scar's Cave with your Watering Can.
+Talk to Peter Pan.
+Craft 5 Lost Boys Audition Signs from 50 Softwood, 25 Dry Wood, 10 Green Passion Lily and 10 Red Passion Lily.
+Place the 5 signs in the Valley.
+Meet Peter Pan in his house for the auditions, then talk to him.
+# The Valley Pirates|Peter Pan|Peter Pan at friendship level 10, Prince Eric, Vanellope, WALL-E, Olaf and the Forgotten unlocked, and Frosted Heights|3,080 Friendship; Never Land Adventure Outfit
+Buy a Black and Red Top Hat in Scrooge's Store, put it on and talk to Peter Pan. A bold, quirky and traditional costume is optional.
+Find Prince Eric in a cave in Frosted Heights. Clear the 4 things in the way and ask him about the hideout.
+Bring 5 minerals (the wiki doesn't name them) and 10 Gold Nugget to the First Mate in the Dreamscape. It is the Fairy Godmother.
+Go to Skull Rock. Ariel, the guard, gives you the password.
+Find the treasure chest inside without being seen, then talk to Peter Pan.
+Challenge the Forgotten to a duel.
+Open the treasure chest from your inventory and place it in the Valley.
+Take a selfie with the Lost Boys and the Forgotten, then talk to Peter Pan.
+# The Corvid Companion|Maleficent|Maleficent unlocked, and some progress with Aurora and Hades|260 Friendship; Maleficent's Raven
+Gather Hippocampus, Flying Fish, Trumpet Snail, Brussels Sprout and Stygian Mudskipper, and cook a Chimera Skewer (Trumpet Snail, Hippocampus, Flying Fish, Brussels Sprout, any fish).
+Talk to the Lorekeeper. Solve the new floor puzzle to open the portal and go into the Unwritten Realms.
+Find a Magic Quill and ask about the raven.
+Find the three keys: one buried in the ground, one behind some Inkies and one near the filing cabinets.
+Use them on the room with three locks and take the Drawbridge Lever out of the chest.
+Lower the drawbridge near the Waiting Room.
+Lower the hanging cage and find the Birdcage Key to open it.
+Give the Chimera Skewer to the raven and talk to Maleficent.
+Craft the Luxury Corvid Perch from 15 Petrified Wood, 10 Marble, 15 Mud and 5 Sea Monster Tooth. Place it in Everafter near Maleficent's Castle.
+Talk to Maleficent.
+# Rekindling the Fire|Maleficent|Maleficent at friendship level 4, Daisy and Donald unlocked, and some progress with Hades|530 Friendship
+Clear 10 pieces of marble around Maleficent's Castle in Everafter and talk to her.
+Dig up a white feather at the largest pond near Teapot Falls. Show it to Donald, Daisy and Scrooge.
+Dig up Maleficent's Orb at the end of one of the curved staircases in the Bind and bring it to her.
+Bring a Bag of Gems to Flynn. Follow him to the trial, watch him and take a picture of his art.
+Clean up 5 pieces of his art.
+Talk to Hades and Flynn. In Hades' House, talk to Maleficent and Hades.
+Leave the house and talk to Maleficent.
+# Collateral Damage|Maleficent|Maleficent at friendship level 7, and Remy unlocked|2,200 Friendship
+Read Remy's letter in your mailbox and go to his house.
+Put out the 6 blue and green flames and talk to Remy, then to the Lorekeeper.
+Fish Cerberus's Chew Toy out of a pond on Mount Olympus. Gather the ingredients for the Feather Balm and cook it. The wiki doesn't list them, so check the quest in your game.
+Bring the toy to Hades and the Feather Balm to Maleficent.
+Meet them both in your house and talk to them, then leave.
+Ask Merida for advice.
+Craft a Bonfire Pit from 3 Gold Ingot, 10 Marble, 50 Stone and 15 Coal Ore.
+Go into Maleficent's Castle and listen to her and Hades, then talk to both.
+Place the Bonfire Pit in the Bind and bring them both to it.
+Talk to the Lorekeeper.
+# The Two Flames United|Maleficent|Collateral Damage and Dreams and Dark Designs. Starts by itself after the second one|3,080 Friendship; Dark Fairy Ensemble
+Read Scrooge's letter in your mailbox. Talk to Scrooge and the Magic Quill in his store.
+Talk to Remy and the Quill at Chez Remy. Cook Grecian Baked Fish (Stygian Mudskipper, Olives, Ambrosia, Salt Crystal, Elysian Grain) and bring it to the Quill.
+Talk to Goofy and the Quill at Goofy's House. Take a picture of the Quill and talk to it again.
+Talk to the Lorekeeper. Place the Dreamlight Bell Beacon in the Library of Lore, gather your friends and go through the portal.
+Talk to Aurora in the Unwritten Realms and face the Quills in the way.
+Find Hades and Maleficent and talk to them. Put out the 3 whirling flames with your Watering Can.
+Go through the portal they were guarding to the Heart of Stories and try the typewriter.
+Return to the Vale and talk to the Lorekeeper, Hades and Maleficent.
+# The Family Recipe|Aurora|Aurora at friendship level 2|440 Friendship
+Go to Merida's House. Listen to Merida and Flynn, then talk to Flynn.
+Gather 10 Petrified Wood, 10 Marble and 10 Posidonia.
+Return to Merida's House and listen to the argument.
+Craft 5 Fairy Cake Celebration Banners and place them in the Vale. Talk to Aurora.
+Gather 12 Shovel Bird Egg, 5 Porcini Mushroom and 5 Lightning Spice, and bring them to Aurora in her house.
+Ask Flynn about the seating, then talk to Aurora.
+Hang out with Aurora and gather 9 Spiral Strawberries together. Talk to her and stop hanging out.
+Go to Flynn, then into Flynn's House, where Aurora catches you both. Tell her the truth.
+Cook the new cake from 1 Milk, 1 Elysian Grain, 1 Spiral Strawberries and 1 Faerie Rye.
+Show the cake to Aurora and place it in the Vale.
+Listen to Flynn and Aurora at the party, then talk to Aurora.
+# The Princess Tour|Aurora|Aurora at friendship level 7, and Jasmine, Tiana and Mulan unlocked|2,200 Friendship
+Talk to Jasmine.
+Use the Aphrodite's Delight recipe from your inventory, cook the dish twice (Ambrosia, Golden Apple) and bring it to Aurora.
+Go to Aurora's cottage, listen to her sing to the critters and talk to her inside.
+Talk to Tiana. Take three photos: Jasmine's House, a waterfall in the Wild Woods and any critter from Mythopia.
+Meet Mulan and Merida in the Knight's Trial in the Fallen Fortress and talk to Merida.
+Break the 3 practice bricks with your Royal Pickaxe. Talk to Mulan, then to Aurora.
+Craft Aurora's Princess Party Banner from 10 Petrified Wood, 10 Marble, 5 Pine Cone, 2 Opal and 2 Star Sapphire.
+Place it in the Vale and talk to Aurora.
+# Dreams and Dark Designs|Aurora|The Princess Tour, for Aurora, and Collateral Damage, for Maleficent. Remy unlocked|1,850 Friendship; Dream Spinning Wheel
+Ask Flynn and Merida how they slept. Talk to Aurora, then to Hades in his house.
+Gather 4 Star Sapphire, 10 Volcanic Rock, 20 Petrified Wood and 1 Dream Threads. The threads are in the Sacred Spring in the Elysian Fields.
+Craft the Dream Spinner and bring it to Aurora.
+Talk to Remy. Cook 2 Warm Spiced Milk from 2 Milk, 2 Ambrosia and 2 Nutmeg in all, and bring them to Aurora in her house.
+Use the Dream Spinner and look at the dream image, Memory 56. Talk to Aurora about it.
+Go to the top of Mount Olympus, find the place from the image and touch the rift. Look at the new image.
+Tell the Lorekeeper and Aurora.
+Go to Maleficent's Castle and talk to Maleficent and Hades.
+# Capture the Sun|Joy|Joy at friendship level 2, and Donald, Vanellope, Scrooge and Sadness unlocked|440 Friendship; Plush Bear Head, Miniature Glowing Sun
+Talk to Joy and offer to help with the game.
+Scout three places with Joy and take a selfie with her at each: the fountain in the Plaza, the south of the Peaceful Meadow and the Dream Castle.
+Talk to Joy and choose the Dream Castle.
+Invite Merlin, Donald, Goofy and Vanellope, then talk to Joy.
+Craft a Flag Pole for each player and bring them to Joy. The wiki doesn't list the materials, so check the quest in your game.
+Put on something yellow and tell Joy you're ready. Any yellow piece should do.
+Meet the players at the Dream Castle and win the game.
+Talk to Joy about the prize, which turns out to be the Plush Bear Head.
+# Storm's A-Brewin'!|Sadness|Sadness at friendship level 2, Capture the Sun, Chez Remy and Scrooge's Store open, and the path to Dazzle Beach cleared|260 Friendship; Crying Eye Glasses, Plush Bear Body
+Take a picture of a rain cloud inside Chez Remy, Scrooge's Store or the Dream Castle.
+Talk to Joy about Sadness.
+Bring Sadness 10 blue flowers. Any blue flower should do.
+Gather 6 Fiber, 13 Softwood, 5 Night Shard and 5 Sand. Craft 3 Tissue Boxes and the Crying Eye Glasses.
+Put the glasses on and bring the Tissue Boxes to Sadness.
+Clear the clouds inside Chez Remy and talk to Remy.
+Clear the clouds inside Scrooge's Store and talk to Scrooge.
+Clear the clouds inside the Dream Castle and talk to Mickey.
+Check on Sadness. Then take a picture of a rain cloud in the Valley and talk to her again.
+Upgrade your Watering Can with Sadness's Tears.
+Water the 4 sad clouds in the Plaza and the Peaceful Meadow.
+Pick up the Plush Bear Body that appears and show it to Sadness.
+# Mood Swings|Joy|Joy at friendship level 4, Storm's A-Brewin'!, some progress with Donald, the Glade of Trust and the Forest of Valor|530 Friendship; Plush Bear Thread
+Check on Merlin, Vanellope, Donald and Goofy, then talk to Joy.
+In Donald's house, talk to him and break his couch, table and bookcase with your Pickaxe. Talk to him again.
+In the Dreamlight Library, clear 3 spiderwebs and put 4 potion bottles back on the shelves.
+Talk to Merlin.
+Talk to Vanellope. Cook the Joyful Meal the quest describes and bring it to her. The wiki doesn't give the recipe.
+Talk to Goofy and craft a Shiny New Fishing Rod from 10 Softwood, 4 Fiber, 2 Iron Ingot and Tinkering Parts. Give it to him.
+Fish with Goofy in the big pond in the Peaceful Meadow until you find the Plush Bear Thread.
+Show the thread to Merlin, then tell Joy.
+# Running Like Clockwork|Cogsworth|Cogsworth at friendship level 2, Vanellope, Moana and Stitch unlocked, some progress with Anna, the Forest of Valor and Frosted Heights|Harmonious Screen recipe, Tropical Lifeguard Chair
+Craft 6 Harmonious Screens from 25 Hardwood and 10 Green Passion Lily in all.
+Place the 6 screens around Vanellope's House and talk to Cogsworth.
+Remove the screens again. Talk to Vanellope, then to Cogsworth.
+Talk to Moana. Find the 6 broken pieces of a lifeguard chair in the sand and the water of Dazzle Beach.
+Craft the Tropical Lifeguard Chair from them and place it on Dazzle Beach. Talk to Moana.
+Try to talk to Cogsworth, then talk to Stitch.
+Catch Cogsworth's Gears, which fly around the Valley, and bring them to Cogsworth.
+# On Her Majesty's Festive Service|Cogsworth|Cogsworth at friendship level 4, some progress with Olaf and Remy, and the Sunlit Plateau|Icy Armchair and Icy Counter recipes, 4 Winter Carnival Banners, Icy Armchair, Frozen Hot Cocoa Counter
+Talk to Anna.
+Place a Winter Carnival Banner in four places: near Scrooge's Store, in the Glade of Trust, on Dazzle Beach and on the Sunlit Plateau.
+Gather 125 Snowball, 10 Dry Wood and 10 Crystal. Craft an Icy Armchair and a Snow Hut.
+Place both in Frosted Heights and talk to Cogsworth.
+Look for Olaf in Chez Remy and talk to him. Serve 3 customers there.
+Talk to Cogsworth.
+Place the Frozen Hot Cocoa Counter in Frosted Heights to start the carnival.
+Enjoy the carnival, then talk to Anna and Cogsworth.
+# The Circle of Friendship|Cogsworth|Cogsworth at friendship level 7, Timon and Pumbaa unlocked, and some progress with the Beast|2 Birthday Cake, Red Rose Vase
+Visit Timon and Pumbaa at Pride Rock, then talk to Cogsworth.
+Bring 5 Clay to Lumiere and 5 Mushroom to Cogsworth.
+Talk to Cogsworth in the Beast's Castle.
+Gather 15 Clay, 6 Red Rose, 5 Gold Ingot, 8 Blue Falling Penstemon, 5 Pink Bromeliad, 5 Red Bromeliad and 8 Jungle Bamboo, which is in The Lion King Realm.
+Craft the Red Rose Vase and the Leafy Hammock.
+Check on Cogsworth in the Beast's Castle and catch 3 Sneaky Bugs there. Give him the vase.
+Check on Lumiere at Pride Rock. Put out 8 fires there with your Watering Can and give him the hammock.
+Listen to Lumiere and Cogsworth, then talk to Cogsworth.
+Bring Cogsworth 2 Wheat, 2 Egg, 2 Milk and 2 Sugarcane.
+Put on 3 elegant pieces of clothing. The wiki has no list of what counts, so check the tags on each piece in your wardrobe.
+Go into the Beast's Castle and talk to Cogsworth.
+# At Your Service|Lumiere|Lumiere at friendship level 2, and some progress with Cogsworth and Tiana|1,000 Friendship; Romantic Arch recipe
+Go to Chez Remy with Lumiere and talk to Remy.
+In the Beauty and the Beast Realm, collect 1 French Bread in the back room, 3 French Spices in the garden and 3 French Recipe Books in the library. Clear 6 broken dishes.
+Meet Tiana and Lumiere in Tiana's Palace and talk to Lumiere in the kitchen.
+Gather 40 Stone, 25 Softwood, 6 Green Rising Penstemon and 3 Purple Hydrangea.
+Cook the French desserts the quest lists. It teaches you Crepe (Milk, Vanilla, Wheat, Egg), Pastry Cream and Fruits (3 any fruit, Sugarcane, Milk) and Soufflé (Cheese, Egg, Milk, Butter).
+Craft the Romantic Arch and place it in front of Tiana's Palace.
+Talk to Lumiere in the dining room of the palace.
+Clean up the palace: clear 6 broken dishes, pick up 3 floating pieces of cutlery and catch 3 flying items. Bring the haunted items to Lumiere.
+# Here, There, and Everywhere|Lumiere|Lumiere at friendship level 4, Jack Skellington and Minnie unlocked, and some progress with Mickey and the Fairy Godmother|
+Ask the villagers the quest names about Tiana's Palace.
+Talk to Jack Skellington.
+Bring him what the spell needs in Tiana's Palace: 1 Pumpkin Soup (any vegetable, Milk, Ginger, Pumpkin), 2 Shiny Ruby, 2 Shiny Sapphire, 10 Night Shard and 10 Purified Night Shard.
+Put on the Masquerade Mask to see the tracks. Clear 5 of them in the palace.
+Clear the burrow in Tiana's kitchen with the mask on.
+Follow the trail outside the palace.
+Talk to Lumiere.
+# Spirit Hunters|Lumiere|Lumiere at friendship level 7, and some progress with Elsa, Merlin and Joy|
+Meet Lumiere, Belle, Tiana and Cogsworth in the Beast's Castle and talk to each of them.
+Meet Cogsworth in the Mystical Cave on Dazzle Beach. Put on the Masquerade Mask, follow the paw prints and bring him the Frozen Red Passion Lily.
+Meet Tiana in Vitalys Mine on the Sunlit Plateau. Follow the paw prints with the mask on and bring her the Frozen Thorn.
+In Elsa's Ice Cavern in the Forest of Valor, use the mask to find the Frozen Book.
+Show all three clues to Lumiere.
+Go into the secret chamber in Frosted Heights. The mask shows more tracks there.
+Pick up the Clay Paw Print at the spirit's den and clear the 3 thorns. Talk to Lumiere about the symbols.
+Find the Book of Symbols in the library on the first floor of the Dark Castle and bring it to Belle.
+Gather 12 Dream Shard, 18 Here and There Debris, 20 Stone and 3 Crystal. Give them to Belle in the secret chamber with the Clay Paw Print.
+Turn the 3 crystals until they match the symbols on the floor.
+See what the spirit is, then talk to Lumiere.
+# Long Lost Loves|Lumiere|Lumiere at friendship level 10, and some progress with the Beast|Ruffled Stage Dress, Elegant Stage Necklace, Ruffled Stage Shoes
+Talk to Lumiere and the fox in the secret chamber in Frosted Heights.
+Pick up the fox's first memory and talk to Lumiere.
+Feed some critters. Any critters should do.
+Look at the memory in your Collection, go to the place it shows and pick up the next one. Talk to Lumiere.
+Give 3 villagers one of their favorite gifts of the day. You see them in the Characters menu.
+Find the next memory the same way and talk to Lumiere.
+Ask Merlin about a way back to the Dark Grove.
+Get Lumiere's Flame from Lumiere and 2 Red Rose from the Beast's greenhouse. Gather 12 Clay and 12 Dream Shard. Craft the Fox and Raccoon Sculpture.
+Find the dark symbols in the Forest of Valor, place the sculpture near them and go through the portal.
+In the Dark Grove, follow the light to the raccoon. Talk to Lumiere and give the raccoon the Clay Paw Print.
+Follow Lumiere and the raccoon to the exit. Talk to Lumiere at the portal.
+Take a group picture with everyone and talk to Lumiere.
+# Handle with Care|Snow White|Snow White unlocked, during Tales of a Broken Heart. Part of it needs Ghost Town|Snow White's Saddle, 4 Blooming Rock Gardens
+Follow Snow White to the entrance of Wishblossom Ranch. Do Ghost Town until the bridge is open.
+Gather 12 Dry Wood, 8 Rusty Hinge from digging, 10 Pebbles and 2 Pyrite. Repair the Careblossom Topiary and talk to Snow White.
+Gather 5 Pink Crocus, 4 Purple Crocus, 2 Yellow Crocus and 15 Reclaimed Barn Wood. Craft 4 Blooming Rock Gardens.
+Place them around the topiary and talk to Snow White.
+Put Snow White's Saddle on your horse, at the Stables or under Mounts in your inventory. Take a picture of the horse and talk to Snow White.
+In one day, feed your horse its three favorite meals of the day, brush it and pet it.
+Check the topiary at the entrance of the ranch.
+# Making Peace|Snow White|Snow White at friendship level 4, and Cruella unlocked|Horse Plushie Friend, Fairly Fashionable Cloak
+Bring Snow White's pie to Cruella, then talk to Snow White.
+Craft the Horse Plushie Friend from 3 Black Silk Flower, 10 Sequin Strand and 3 Measuring-Tape Snail.
+Place it near Cruella's house. Talk to Cruella, then to Snow White.
+Cook the Natural Cloak Dye from Beetroot, Scarlet Kale and Pincushion Peach, and bring it to Snow White.
+Bring the Fairly Fashionable Cloak to Cruella, who tears it apart.
+Gather 5 Pearly Barley, 5 Button Mushroom and 20 Pixie Dust, and repair the cloak at a crafting station. Talk to Snow White.
+Check the Careblossom Topiary at the entrance of Wishblossom Ranch.
+# The Copycat|Snow White|Snow White at friendship level 7, You're Really Wearing THAT?, for Cruella, and WALL-E, Olaf and Goofy unlocked|Copycat Horse Blanket
+Talk to Cruella in her house, leave and talk to Snow White.
+Talk to Olaf. Fish 5 Wire Coat Hanger outside the ripples in Glamour Gulch and bring them to him.
+Talk to WALL-E. Mine 10 Antique Clothes Iron in Glamour Gulch and bring them to him.
+Talk to Snow White, then meet her inside Cruella's house.
+Take a picture of one of the mannequins with a copied cloak.
+Leave the house and talk to Cruella, then to Snow White.
+Put the Copycat Horse Blanket on your horse and talk to Cruella.
+Check the Careblossom Topiary at the entrance of Wishblossom Ranch.
+# The Wishblossom Fair|Snow White|Snow White at friendship level 10, and Cruella, Mulan, Daisy and Tiana unlocked|Mountainous Adventure Wear, Flowery Wishblossom Garden recipe, Alpine Lampposts, 3 Wishblossom Fair Tables, Wishblossom Fair Trophy
+Bring an invitation each to Tiana, Daisy and Mulan, then talk to Snow White.
+Place 3 Wishblossom Fair Tables and 8 Alpine Lampposts on the ranch grounds.
+Put on 4 red, blue or white pieces of clothing and talk to Snow White.
+Do every activity at the fair and talk to Snow White.
+Go to the Careblossom Topiary at the entrance of the ranch. Talk to Snow White, Cruella and Tinker Bell.
+Water the topiary.
+Place the Wishblossom Fair Trophy close to it and take a picture with the guests.
+Talk to Snow White.
+# Stripes Are In This Season|Cruella|Cruella at friendship level 7, Tigger unlocked, and the path to Hunny Falls in Pixie Acres|Antique British Lamppost
+Put on a pink piece and an orange piece, as Cruella suggests. Talk to her, then to Ursula.
+Talk to Tigger. You can put on 1 orange, 1 black and 1 quirky piece for him, or skip his request and search on your own.
+Ask Donald, Snow White and Goofy for clues.
+Dig up Cruella's Fashion Sense near the waterfall in Hunny Falls and show it to Tigger.
+Talk to Cruella.
+Craft the Antique British Lamppost from 10 Pixie Dust, 10 Pyrite, 5 Jasper and 5 Fairy Sprinkles.
+Place it at Wishblossom Ranch and talk to Cruella.
+# Headdress to Impress|Cruella|Cruella at friendship level 10, and Sally and Mirabel unlocked|Black, White, and Chic All Over Hat; Black, White, and Chic All Over Jacket
+Talk to Daisy.
+Gather 5 Antique Clothes Iron, 5 White Crocus and 5 Red Silk Flower.
+Go into Snow White's House, listen to Cruella and Daisy and give Daisy the materials. Talk to Cruella.
+Craft the Fashion Show Runway from 5 Grassy Ore, 5 Old Braided Rope, 5 Wire Coat Hanger and 5 Rusty Hinge, and bring it to Cruella.
+Go into Snow White's House and talk to Sally.
+Fish the damaged hat out of the water in the Fortress. Bring it to Mirabel.
+Tell Cruella the contest goes on.
+Put on Cruella's Ornate Derby Hat or Sally's Nightmarish Witch Hat with 1 matching piece of clothing.
+Place the runway at Wishblossom Ranch and walk along it.
+Talk to Cruella.
+# A Honey of a Problem|Tigger|Tigger unlocked, during Fun! Fun! Fun!|Royal Bee Crown, Giant Beehive recipe
+Talk to Tigger in his house.
+In Hundred-Acre Fields, break the fallen beehive with a horse and find the 3 giant pink flowers.
+Gather 10 Honeycomb Stone, 4 Grassy Ore, 12 Giant Acorn, 6 Honey Coral, 12 Hardwood, 14 Clay, 4 Blue Lily of the Valley, 2 Purple Lily of the Valley and 3 Yellow Lily of the Valley.
+Craft 3 Giant Beehives, 2 Honeycomb Picnic Tables and 1 Fairy Harp.
+Put the beehives on the 3 giant pink flowers. Place the tables and the harp in Hundred-Acre Fields.
+Talk to Tigger in his house, then ask Snow White for advice.
+Gather 3 Goose Feathers and 2 Honey Coral by fishing, 2 Pyrite, 1 Red Silk Flower and 1 Fairy Sprinkles.
+Craft the Royal Bee Crown and cook the Honey Perfume.
+Put on the crown, 2 black pieces and 2 yellow pieces of clothing. Scrooge sells some.
+Use the Honey Perfume from your inventory. Go into Tigger's House to lure the bees out and talk to him.
+Catch the swarms in Sundae Shores: on the small beach, near the waterfall and near the path to Modish Marsh.
+Bring the bees to the 3 beehives in Hundred-Acre Fields and talk to Tigger.
+# Woozle Bamboozle|Tigger|Tigger at friendship level 7|
+Look at the four spots in Tigger's House. Talk to him and take a picture of the Woozle footprints.
+Ask Tinker Bell about them.
+Talk to Tigger in the Wishblossom Heart. Follow the tracks and break what is in the way with Khan.
+Find Tigger's Toy Barrel and show it to him.
+Find his other things in the Heart: the tail for "Pin the Tail on Maximus", the Basketball Net and the Bouncy Stool.
+Talk to Tigger. Put all four things back in his house.
+Talk to Tigger.
+# A Tiggerific Day|Tigger|Tigger at friendship level 10|Tiggerific Bucket Hat, "Only One" Tigger Jersey, Tigger-Striped Pants, "Welkum Family" Poster
+Talk to Snow White about Tigger.
+Cook the Tigger dishes the quest lists: Tigger Tails (Lollipop Fruit, Fairy Sprinkles), Friendly Bento (Tigger Fish, Scarlet Kale, Honey Coral, any vegetable) and Bread Bowl Pumpkin Soup (Tigger Fish, Fairy Kamut, Pumpkin, Milk).
+Put on the Tigger Tail, 3 orange pieces and 2 black pieces of clothing. Scrooge sells some. Talk to Tigger.
+Craft the Tiggerific Horse Blanket from 3 Goose Feathers, 1 Black Silk Flower, 1 Red Silk Flower and 1 Yellow Lily of the Valley. Put it on your horse.
+Ride to Tigger and talk to him from the saddle.
+Jump over 20 obstacles with Tigger. You can build a course from 20 fences.
+Talk to Tigger, then to Snow White in her house.
+Craft the Tiggerific Poster Billboard from 10 Reclaimed Barn Wood, 3 Antique Clothes Iron, 1 Black Silk Flower, 1 Red Silk Flower and 1 Yellow Lily of the Valley.
+Place it in Wishblossom Mountains and take a picture. Talk to Tigger.
+# Home Is Where the Heart Is|Tinker Bell|The Decay|Unlocks Tinker Bell as a villager; Tinker Bell's House
+Talk to Snow White, then to Merlin.
+Gather 10 Reclaimed Barn Wood, 3 Pincushion Peach, 5 Giant Acorn and 5 Copter Seeds. Craft 2 Floral Fairy Benches and 1 Floral Fairy Table.
+Place them near Snow White's House and meet Merlin there. He makes a tiny copy, and you keep the big ones.
+Bring the tiny furniture to Snow White. Talk to Tinker Bell.
+Talk to Tigger. Dig up the Bowling Set and the Board Game he buried in Pixie Flats and Sundae Shores.
+Bring both to Tinker Bell in the Wishblossom Heart.
+Take a picture of Tinker Bell there and talk to her.
+Place Tinker Bell's House in Pixie Acres.
+Talk to Tinker Bell.
+# Tink's Trinkets|Tinker Bell|Tinker Bell at friendship level 7, and Olaf, the Fairy Godmother, Buzz Lightyear and Stitch unlocked|
+Take Tigger's parcel out of your mailbox and bring the Trinket Box to Tinker Bell.
+Gather 2 Jasper, 5 Rusty Hinge, 5 Red Currants, 5 Antique Clothes Iron, 4 Fairy Kamut, 4 Fairy Sprinkles and 2 Pyrite.
+Repair the Star Command Laser Toy, the Carrot Peeler and the Golden Fabric Scissors at a crafting station.
+Bring the laser toy to Stitch, the carrot peeler to Olaf and the scissors to the Fairy Godmother.
+Talk to Tinker Bell.
+# Cinderella's Custom Creation|Cinderella|Cinderella at friendship level 2, Daisy, Minnie and Jasmine unlocked, some progress with Vanellope, Daisy's Boutique open, and the path to the Sunlit Plateau cleared|Cinderella's Room Divider
+Ask Daisy to help, then meet her and the others in the Boutique.
+Take pictures of a sunbird, a White & Red Hydrangea and a Citrine.
+Go to the Boutique and talk to Cinderella.
+Craft the Divider Base from 15 Softwood, 5 Gold Ingot and 2 Sapphire. Bring it to Cinderella in her house.
+Talk to Jasmine about the colors. She gives you Purple Pigment and Yellow Dye.
+Cook Purple Dye from Canola, Blueberry, Raspberry, Squid and the Purple Pigment.
+Bring both dyes to Daisy, who makes the fabrics.
+Get the ribbon from Minnie.
+Give the fabrics to Cinderella in her house and add the ribbon to the room divider.
+Take a group picture. Pick up the fabric scrap that appears and talk to Cinderella.
+# Critter Chaos|Cinderella|Cinderella at friendship level 4, and Alice and the Cheshire Cat unlocked|Cinderella's Tea Party, White Buttons
+Talk to Cinderella, then ask Alice about the stolen tools.
+Tell Cinderella about the raccoon and try to talk to it in her house. Ask Alice for advice.
+Cook a Whimsical Pie (Dreamlight Fruit, Wheat, Butter). The quest asks for Whimsical Berries as the fruit, with Sugarcane and Wheat, so check its list in your game.
+Give the pie to the raccoon and bring the hammer to Cinderella.
+Ask the Cheshire Cat about the rest.
+Fish Cinderella's Pencil out of the water in the Glade of Trust.
+Find her thread with the unusual turtle on Dazzle Beach. Bring both to Cinderella.
+Place the tea party on Dazzle Beach and have tea with Cinderella and Alice.
+Pick up the White Buttons that appear on the beach and talk to Cinderella.
+# The Friendship Ball|Cinderella|Cinderella at friendship level 10, A Dream Come True, and the Beast, Belle, Tiana, Moana, Maui, Mulan, Anna, Kristoff, Vanellope, Cogsworth, Lumiere and Jasmine unlocked|Silver Pumpkin Necklace, Pink Homespun Gown, Pink Homespun Gloves, Glass Bow Heels
+Talk to Lumiere, then to Jasmine.
+Get the decorations: pay Scrooge 8,000 Star Coins, or bring Jasmine 20 Stone, 15 Softwood, 15 Cotton, 5 Dark Wood, 5 Dry Wood, 4 Citrine, 4 Ruby and 4 Sapphire.
+Talk to Remy. Bring him 15 Apple, 10 Sugarcane, 8 Pumpkin, 7 Corn, 7 Bell Pepper, 7 Lettuce and 7 Cucumber.
+Talk to Belle, then to Cinderella in her house.
+Put on the Coat of Companionship, any shirt and any formal pants or skirt. The guides have no list of what counts as formal, so check the tags on each piece in your wardrobe.
+Go into the Dream Castle. Talk to Cinderella, then to Remy.
+Take a Dream Fizz from the punch table and drink it. Bring one each to Cinderella, Merlin and the Fairy Godmother.
+Take 3 selfies on the dance floor, just inside the entrance.
+Tell Cinderella you're ready to end the evening. Leave the castle and talk to her at the wishing well in the Plaza.
+# Canine Cuisine|Lady|Lady at friendship level 2, the Cheshire Cat unlocked, and some progress with Remy and Merlin|Edwardian Dog Bowl
+Go into Chez Remy with Lady, then talk to her outside.
+Follow her to the smell in the Peaceful Meadow.
+Dig up 3 Dog Dream Bones at the glowing spots in the Peaceful Meadow.
+Give 3 villagers one of their favorite gifts of the day. You see them in the Characters menu.
+Feed a rabbit in the Peaceful Meadow. Carrots are its favorite.
+Talk to Lady in Chez Remy.
+Gather Purple Fruit from the ground next to the Cheshire Cat's Tree, Wheat, Peanut and Egg. The wiki lists 1 Purple Fruit and 2 of each of the others. Cook the Doggy Donut and give it to Lady.
+Talk to Lady at the top of the stairs to Dazzle Beach. Follow the purple paw prints to the Cursed Cave and talk to the Cheshire Cat.
+Cook the Doggy Donut again, with Dog Kibble in place of the Purple Fruit.
+Place the Edwardian Dog Bowl near the Cheshire Cat's Tree and talk to him.
+# A Little Off the Top|Lady|Lady at friendship level 4, and Daisy unlocked|Edwardian Grooming Station
+Get the Thick-Fur Shampoo from a villager with fur. The wiki doesn't say which one.
+Gather 12 Hardwood, 3 Gold Ingot, 3 Fabric and 3 Glass. Craft the Pet Grooming Station and give it to Daisy.
+Collect grooming supplies from the villagers' houses the quest names. The wiki doesn't list them.
+Go into Daisy's House and talk to Lady.
+Clean up the 8 spots of soap with your Watering Can.
+Put the supplies on the grooming station and talk to Lady.
+Place the Edwardian Grooming Station in your house and talk to Lady.
+# Getting On Like Cats and Dogs|Lady|Lady at friendship level 7, and some progress with Nala, Scar and Anna|Lady Bejeweled Necklace
+Go to the Sunlit Plateau with Lady.
+Put on the Substitute Snout and follow Nala's scent to Vitalys Mine. Talk to Lady inside.
+Follow the scent through the mine. Stay out of the 6 spotlights and catch 5 Enchanted Squeaky Toys.
+Show the toys to Nala.
+Talk to Scar.
+Find 3 of Tramp's Favorite Bones. The riddles point to the waves and turtles of Dazzle Beach, the mud and crocodiles of the Glade of Trust, and the border of the Forest of Valor and Frosted Heights. The Substitute Snout shows Scar's scent.
+Give the bones to Tramp.
+Put on the Lady Bejeweled Necklace and take a selfie with Lady and Tramp in their house.
+# Not Your Average Squeaky Toy|Tramp|Tramp at friendship level 2, Buzz Lightyear, Woody, Mirabel and Vanellope unlocked, some progress with Lady, and the path to Dazzle Beach cleared|Edwardian Dog Toy, 50 Elegant White Fences, Elegant White Fence recipe
+Talk to Woody. In Buzz's RV, clean up 5 things and talk to Woody.
+Bring him 10 Sugarcane and 10 Wheat for the Plastic Filler.
+Talk to Mirabel, then to Tramp.
+Place 10 Elegant White Fences in the Valley and talk to Tramp.
+Pick up 4 Dog Toy Wheels in Lady and Tramp's House.
+Craft the Edwardian Dog Toy from the 4 wheels, 40 Stone, 30 Fiber and 2 Peridot.
+Place it in the Valley and take a picture of Tramp near it. Talk to Tramp.
+# Cleanliness Is Next to Dogliness|Tramp|Tramp at friendship level 4, and Mike Wazowski, Daisy and Minnie unlocked|Edwardian Dog Bath
+Talk to Lady in Lady and Tramp's House.
+Clean the 4 dirty spots with your Watering Can and pick up 4 Infused Rich Soil.
+Talk to Daisy in her house.
+Plant her 5 Fragrant Hydrangea Seeds and 5 Fragrant Purple Rising Penstemon Seeds, water them and wait 5 minutes. Bring her all 10 flowers.
+Buy the Edwardian Dog Bath from Scrooge. It is in his order menu, with the furniture for this quest. The guides give two different prices, 1,380 and 5,000 Star Coins.
+Bring it to Daisy in her house and put the Heavy-Duty Dog Shampoo in it.
+Cook the Eau-de-Chien-Soggy from 1 Clam, 1 Seaweed, 1 Infused Rich Soil and the Wet Fur Daisy gives you. Bring it to Mike.
+Talk to Tramp in Daisy's House.
+# Canine Archaeology|Tramp|Tramp at friendship level 10, Nala and Cogsworth unlocked, the Sunlit Plateau and the Forgotten Lands|1,790 Friendship; Tramp Button-Down and Trousers, Scruffy Cap, Tramp Shoes, Charming Tramp Goatee, Charming Tramp Moustache, Golden Lady and Tramp Statue
+Follow Tramp to the Sunlit Plateau. Put on the Substitute Snout to find the spot, dig up the first piece and talk to Tramp.
+Follow him to Dazzle Beach, fish the next piece out of the water and talk to him.
+Talk to Nala.
+Follow Tramp to the Forgotten Lands and chase away 3 ravens. Dig up the last piece with the help of the Substitute Snout.
+Put the statue together in Lady and Tramp's House and talk to Tramp.
+Get Metal Polish from Cogsworth and use it on the statue.
+Talk to Tramp.
+# Working Together|Pocahontas|Pocahontas at friendship level 4, Cogsworth and Stitch unlocked, and Frosted Heights|Imperfect Bouquet, Moontide Glow Stage
+Go to the Dream Castle and listen to Stitch and Cogsworth. Talk to Pocahontas.
+Take three pictures: the wishing well in the Plaza, a pond in the Peaceful Meadow and the bridge in Frosted Heights. Show them to Pocahontas.
+Bring her 5 Dandelion, 3 Black Passion Lily and 3 Green Rising Penstemon for the bouquet.
+Pick up the Stage Blueprint in the Beast's Castle. Craft the Stage Repair Kit from it, 10 Hardwood, 4 Iron Ingot and 3 Rope.
+Put on the Casual Top and the Casual Pants.
+Return to the Dream Castle, watch the practice and give the kit to Pocahontas.
+Place the Moontide Glow Stage on Dazzle Beach and celebrate there.
+Talk to Pocahontas.
+# A Little Algae Problem|Pocahontas|Pocahontas at friendship level 7, and Jasmine, Cinderella, Mike Wazowski and Mother Gothel unlocked|
+Talk to Jasmine, Cinderella and Mother Gothel.
+Go into Pocahontas's Yehakin and use the boating gear to reach Moontide Island. Talk to Pocahontas there.
+Clear 6 rocks on the island and talk to her.
+Dig up 5 Glowing Algae around the island and bring them to her.
+Gather 15 Softwood, 10 Hardwood, 6 Clay and 4 Glass, and pick up the Special Resin in the Yehakin. Bring everything to Jasmine.
+Talk to Pocahontas on the island. Break the rocks to reach the beast in the cave and talk to Mike.
+Follow Mike to the boat, get on and fish 5 more Glowing Algae around the island.
+Bring them to Pocahontas.
+Take a picture with Pocahontas, Jasmine, Cinderella and Mike on the island. Talk to Pocahontas.
+# Battle of the Coaches|Hercules|Hercules at friendship level 10, Ariel, Mushu, Pumbaa, Scar and Mulan unlocked, some progress with Mike Wazowski, and the Forest of Valor|3,080 Friendship; Azure Greek Helmet, Azure Greek Chestplate, Azure Riveted Battle Skirt, Azure Greek Cloak
+Talk to Phil in the house he shares with Hercules.
+Take a video of Scar in Scar's Cave.
+Talk to Pumbaa and bring him a Lobster Roll (Lobster, Wheat, Lemon, Butter, Garlic).
+Take the raft near Skull Rock to Ariel's island and find three Hydra-angeas. Bring them to Phil.
+Catch three Golden Apples, one each in the Peaceful Meadow, on Dazzle Beach and in the Forest of Valor. Bring them to Phil.
+In the Hercules Realm, find three of Zeus's jokes, marked by lightning bolts on the walls: near the entrance, near the start of the obstacle course and inside the temple.
+Put on three elegant, traditional or professional pieces of clothing and challenge Mike. A Rubber Chicken from Mike's House is optional. The wiki has no list of what counts, so check the tags on each piece in your wardrobe.
+Talk to Phil. Place the Champion Flame and celebrate, then talk to Hercules.
+# Satyrical Theater|Phil|Phil at friendship level 2|
+Bring Goofy 10 Stone, 10 Softwood, 5 Sand and 5 Seaweed.
+Talk to Remy. Cook a Greek Pizza from Tomato, Onion, Wheat, Cheese and any spice, and bring it to Phil in his house.
+Talk to Scrooge.
+Find two Drama Masks in the Hercules Realm. The Mask of Comedy is at the foot of the big stone pillar to the right of the entrance. The Mask of Tragedy is under the tree to the left of the pond with the big waterfall.
+Craft a Training Mannequin from 5 Hardwood, 3 Red Bell Flower and 3 Red Falling Penstemon, and talk to Phil.
+Touch the sparkles on the back wall of Phil's house to put up the mannequin and the masks.
+Bring an invitation each to Merlin, Mickey and Remy. Talk to Scrooge in Phil's house to start the play.
+Free Phil from the cage with your Pickaxe at the end and talk to him.
+# Sweet Sweet Retirement|Phil|Phil at friendship level 7, and Daisy, Vanellope, Stitch, Mike Wazowski and Donald unlocked|2,200 Friendship; Philoctean Gate, 4 NO COACHING Signs
+Go fishing with Phil: catch Shrimp on Dazzle Beach and Bream in the Peaceful Meadow. Talk to him.
+Bring him 15 Softwood, 10 Hardwood, 5 Pink Bromeliad and 2 Orange Marsh Milkweed at his house.
+Place the 4 NO COACHING Signs in the Valley and talk to Phil.
+Cook Greek Garum from Bream, Garlic, Oregano and Aegean Sea Salt, and add it to your Watering Can.
+Water the 4 Aroma Lilies near Phil's house. Listen to Phil and Mike, then talk to Phil.
+Craft the Philoctean Gate from 10 Gold Nugget, 10 Iron Ore, 5 Bricks, 5 Dry Wood and 2 Olympian Crystal.
+Place it in front of Phil's house, watch the villagers get stuck and talk to Phil.
+Cook a Bouillabaisse (2 any seafood, Shrimp, Tomato, any vegetable) and bring it to Phil in his house.
+# Coach's Commission|Phil|Phil at friendship level 10, the Fairy Godmother, Cogsworth, Lumiere, Belle and Mirabel unlocked, and the Forgotten Lands|1,850 Friendship; Sartorial Satyr Horns, Armbands, Outfit and Sandals. Phil's Mosaic arrives by mail
+Talk to Lumiere.
+Gather 6 Fabric, 4 Blue Hydrangea, 3 Red Bromeliad, 2 Pink Hydrangea, 1 Empty Vial and 1 Orange Houseleek. Craft the Mosaic Painting Kit and the Drop Cloth, and bring them to Lumiere.
+Talk to Belle.
+Go to Phil's house for the unveiling and talk to Phil. Then talk to Hercules.
+Take pictures of Scrooge, Goofy and Mike Wazowski. Show them to Phil, who may be in the Fairy Godmother's house.
+Return to Phil's house and unveil the mosaic.
+Talk to Phil.
+# Tails and Tribulations|Eeyore|Eeyore at friendship level 4, and Piglet and Stitch unlocked|Eeyore's Tail
+Go into the Everoak Tree from the Gloommeadow. Take a picture of the odd footprints and the pile of junk, and talk to Eeyore.
+Listen to Eeyore and Piglet. Clean up the 5 things around Eeyore's napping spot.
+Pick up the Blue Fur and bring it to Eeyore. Then ask Stitch about the tail.
+Find Pooh in his house with Stitch's sandwich. Cook any meal with Golden Honey, swap it for the sandwich and bring the sandwich to Stitch.
+Catch the hedgehog with the unusual color in the Gloommeadow.
+Give the Worn-Out Tail to Eeyore and ask Pooh for advice.
+Repair the tail at a crafting station with 10 Fiber, 5 Tree Resin, 2 Soft Limestone and 3 Sweet Jelly.
+Talk to Stitch. Bring the tail and the Alien Glue to Eeyore.
+Put on Eeyore's Tail. Run with Stitch in Drowsybloom Acre, then to the Gloommeadow.
+Talk to Eeyore.
+# The Shy Villagers Society|Eeyore|Eeyore at friendship level 7, and Alice and Sadness unlocked|"Do Not Disturb" Sign, Eeyore Purple Earmuffs, Honey Triffle and Honey Macarons recipes
+Talk to Eeyore in the Everoak Tree, then to Sadness.
+Play Pooh Sticks with them at the bridge in the Gloommeadow and talk to Eeyore.
+Gather 6 Hardwood, 2 Honey Agate, 16 Soil, 8 Oak Leaves and 4 Yellow & Orange Foxglove. Craft the "Do Not Disturb" Sign and 4 Comfy Pillows.
+Bring the pillows to Eeyore and place the sign near the entrance of the Everoak Tree in the Gloommeadow.
+Listen to Pooh and Alice, and to Eeyore and Sadness, inside the tree. Talk to Eeyore.
+Cook one Honey Triffle (Pufflebud Pods, Golden Honey, Tree Resin, Juniper Berry) and one Honey Macarons (Golden Honey, Sweet Jelly, any grain, Sweet Chestnut).
+Bring them to Sadness with 5 Rich Soil, 2 Purple Thistle and 10 Rope.
+Put on the purple earmuffs. Two pieces of casual clothing are optional.
+Listen to the meeting, check on Eeyore, take a picture and talk to him.
+# The Most Unexpected Friend|Piglet|Piglet unlocked, and Merlin, Ursula and Winnie the Pooh|Watering Can upgrade
+Take a picture of the dried-up flowers in Piglet's house and bring it to Merlin.
+Cook Honey-Glazed Plush Fish from Plush Fish, Golden Honey and any vegetable. Plush Fish is in the gold ripples of Honeyglow Woods. Bring it to Ursula.
+Talk to Pooh. Gather Driftwood by fishing outside the ripples, Purple, Red and White Thistle, and Sweet Jelly from blue ripples, all in Honeyglow Woods. The guide we found doesn't give the amounts, so check the quest in your game.
+Craft the Rustic Jacuzzi and talk to Piglet.
+Take a picture of the water in Drowsybloom Acre, the Gloommeadow and Braveheart Grove, and show them to Piglet.
+Place the jacuzzi in Honeyglow Woods with 2 rustic, 2 delicate and 2 wondrous pieces of furniture. The guide has no list of what counts, so check the tags on each piece in the furniture menu.
+Take a picture with the jacuzzi in it and bring it to Ursula.
+Use the upgrade on your Watering Can and water the 4 flower pots in Piglet's house.
+Talk to Piglet.
+# Collecting Little Wins|Piglet|Piglet at friendship level 7, Joy, Vanellope and the Beast unlocked, and Chapter 12: Old Plans, New Wind|3 Safety Pillows, Little Wins Leaderboard
+Talk to Joy.
+In Honeyglow Woods, clear 5 Small Twistroots, 5 Small Amber Brushwoods and 5 Corrupted Honey Swirls. Talk to Joy.
+Bring Golden Honey to the Beast.
+Talk to Vanellope about her race.
+Pick up the Safety Pillows in Pooh's or Piglet's house and bring them to Piglet.
+Place one each in Drowsybloom Acre, the Gloommeadow and Braveheart Grove.
+Talk to Piglet and put on the Heroic Helmet.
+Talk to him again and follow him to the start, near the entrance of Honeyglow Woods.
+Run with him through Drowsybloom Acre, the Gloommeadow and over the Pooh Sticks bridge to the Everoak Tree in Braveheart Grove.
+Talk to Vanellope and the others.
+Gather 8 Driftwood and 1 each of Purple & White, Rose & Cream, White & Pink and Yellow & Orange Foxglove. Craft the Little Wins Leaderboard.
+Place it in Honeyglow Woods and take a picture with everyone. Talk to Piglet.
+# Grown-up Things|Winnie the Pooh|Winnie the Pooh unlocked|Pooh's Little Honey Picture
+Put on elegant, black and professional clothing and talk to Pooh. The wiki has no list of what counts, so check the tags on each piece in your wardrobe.
+Clear the honey swirls in Drowsybloom Acre to find the Beach Toys and the Toy Car.
+Chase the Toy Butterfly there.
+Craft any Honeyglow Flower Pot.
+Place it in Drowsybloom Acre with 12 fences and 12 paths. Any kind should do. Talk to Pooh.
+Clear the honey swirl in Pooh's house to find another toy. Put the 4 toys on the shelves.
+Talk to Pooh about the thing under the bed. Use a stick of Driftwood to reach the chest and talk to him.
+Pick up the Toy Butterfly and bring it to Pooh. Follow it through Drowsybloom Acre and pick up the Butterfly Key.
+Open the chest in Pooh's house and look at what's inside in your inventory.
+Talk to Pooh.
+# The Backwards Day|Winnie the Pooh|Winnie the Pooh at friendship level 4, and Eeyore unlocked|
+Put on 2 calm and 2 delicate pieces of clothing and talk to Pooh. The wiki has no list of what counts, so check the tags on each piece in your wardrobe.
+Cook 2 Warm Milk & Honey (Milk, Golden Honey). In Pooh's house, give him one and drink the other. Talk to him.
+Craft a Honeyglow Flower Elixir from 3 Golden Honey and 1 Rich Soil. Use it and water 5 flowers to make them glow.
+Talk to Eeyore.
+Plant 3 Golden Pattypan Seeds and talk to Pooh.
+Place 5 Oak Leaves in Drowsybloom Acre and talk to Pooh.
+Fish a Plush Fish out of the gold ripples in Honeyglow Woods and show it to Pooh.
+Go into Pooh's house and say good morning.
+# The New Expedition|Winnie the Pooh|A Tiggerific Day, for Tigger, Eeyore's Lost and Found and Piglet the Caretaker|Toadstool Bouncy Castle
+Talk to Pooh, look around his house for the ghost and talk to him again.
+Cook 2 meals from Wishblossom Ranch and 2 from Honeyglow Woods, and bring them to Pooh. The Cooking Recipes list on this site shows them when you pick the area.
+Play Pooh Sticks at the bridge in the Gloommeadow and talk to Pooh.
+Fish the Orange Dye out of the river near the bridge and show it to Pooh.
+Follow Tigger to the castle in the field and talk to him.
+Follow Pooh there and dig up the Large Piece of Fabric.
+Show Pooh the Orange Dye, the Helium Tank and the fabric.
+Craft the Toadstool Bouncy Castle and place it in Honeyglow Woods.
+Celebrate with everyone and talk to Pooh.
+# Bad-Anon: Valley Chapter|Ralph|Ralph at friendship level 2, Stitch, Mother Gothel, Scar and Ursula unlocked, and Rebuild the Valley: Forgotten Lands, for Scrooge|Do-Gooder Trophy
+Talk to Ralph in his house, then to Scar.
+Plant 5 Charity Flowers on the Sunlit Plateau near Scar's Cave, water them and pick them.
+Bring them to Ursula.
+Dig up Ursula's Seaweed Sachet near the willow tree in the Glade of Trust.
+Cook the Community Brew from Garlic, Ginger, Vanilla, Mint and the Seaweed Sachet. Bring it to Ursula.
+Go to Ralph's house and look for clues about the missing trophy. You find Suspicious Blue Fur.
+Talk to Stitch, then to Mother Gothel.
+Go through the dark portal in the Plaza and put out 5 burning flowers to reach the trophy.
+Place the Do-Gooder Trophy in the Valley and take a picture of Ralph with it.
+Talk to Ralph.
+# Mini-game Mayhem|Ralph|Ralph at friendship level 4, Tiana, Alice, Sulley and Peter Pan unlocked, and Skull Rock open|2 Birthday Cake, Arcade Prize Counter pieces, 4 Scavenger Posts
+Pick up the contest cakes from Tiana and put them on the display in Ralph's house.
+Take a picture of the eating contest and talk to Ralph.
+Catch any fish for Ralph's fishing game.
+Listen to Vanellope and Ralph, then ask Peter Pan for an idea.
+Craft 4 Scavenger Hunt Ads from 6 Dark Wood, 5 Vitalys Crystal, 4 Glass, 2 Gold Ingot, Tinkering Parts and an Arcade Pixel.
+Place the 4 ads in the Valley and talk to Ralph.
+In Skull Rock, dig up three treasures: on the upper level near the pile of gold coins, at the top of the ramp to the right, and next to the dock by the entrance.
+Show them to Ralph at the top of Skull Rock.
+# Ralph Breaks the Valley|Ralph|Ralph at friendship level 10, and A Real Hideout, for Peter Pan|Fix-It Drafting Cap, Fix-It Patched Buttondown, Fix-It Tobi Trousers, Giant Decorative Cherry
+Go into Ralph's house and catch the cherries there.
+Pick up Memory 88 in the house and talk to Ralph about it.
+Craft the Fix-It Pickaxe Enchantment from 5 Dream Shard, 5 Night Shard and 3 Cheerful Cherries. Use it from your inventory.
+Go to Tiana's house as the memory shows, fix the glitches with your Pickaxe and pick up the next memory.
+Do the same in Alice's House.
+Fix the glitches in Peter Pan's Hideout and pick up the cherry there.
+Talk to Ralph and go back to his house.
+Put the cherries back in the book Coding Magically for N0v1ces.
+Talk to Ralph.
+# A Halloween Invasion|Oogie Boogie|The Peaceful Meadow, Scrooge's Store and Chez Remy open. An event quest that ended on November 11, 2026|Lock, Shock and Barrel Masks
+Talk to Scrooge in his store. Look at the Strange Mirror, go through it and talk to Oogie Boogie.
+Try the Lucky Wheel and talk to him.
+Follow him to Whack-a-Pumpkin, hit 10 targets with your Pickaxe and bring him 10 Fear Essence. Talk to him about the spin.
+Clear 3 bugs in Mickey's House and 4 in Goofy's House.
+Break 8 pumpkins in the Plaza and the Peaceful Meadow.
+Bring Oogie Boogie 16 Fear Essence.
+Spin the wheel again and open the chest.
+# The Oogie Boogie Contract|Oogie Boogie|A Halloween Invasion. An event quest that ended on November 11, 2026|Ghost Well, 5 U-Carve-It Pumpkins, Ghost Lantern
+Take the Lucky Wheel Ticket out of your mailbox, give it to Oogie Boogie, spin the wheel and talk to him.
+In his lair, take out the Ghost Lantern and put on the Lock, Shock or Barrel Mask. Run through the ghosties to catch 3.
+Place the 5 U-Carve-It Pumpkins, or 5 cute pieces of furniture, in the Valley.
+Let a ghostie out in Mickey's House, Merlin's Library and Chez Remy. Catch the one that gets away at Chez Remy and talk to Remy.
+Bring the ghosties back to Oogie Boogie.
+Cook Snake and Spider Stew from Mushy Banana, Oogie Boogie's Eggs and Super Salty Seaweed, all from his stall. Bring it to him.
+# The Ghost in the Portrait|Oogie Boogie|The Oogie Boogie Contract. An event quest that ended on November 11, 2026|Unlocks Zero; 5 Lucky Wheel Cogs
+Go through the mirror in Scrooge's Store. Look at the portrait beside the Lucky Wheel and pick up the memory in the lair.
+Take your ticket to Oogie Boogie, then talk to Scrooge.
+Put the Plain Gift Box near the right stairs on the first floor of the lair.
+Break the Lucky Wheel with your Pickaxe and pick up 5 Lucky Wheel Cogs.
+Pick up the Ghostly Paint Thinner, add it to your Watering Can and water the portrait. It doesn't work.
+Talk to Merlin.
+Find all the drawings of Zero in the lair and collect 5 Zero Essence.
+Craft the Real Ghostly Paint Thinner from them at the crafting station in the lair. Add it to your Watering Can and water the right portrait.
+Talk to Oogie Boogie.
+# Rescue Mission|Oogie Boogie|The Ghost in the Portrait. An event quest that ended on November 11, 2026|Decorative Oogie Boogie Bats
+Talk to Oogie Boogie in his lair.
+Find the five things that glow green: the podium at the bottom of the right stairs, the potion bottles on the counter in front of the vault, the polar bear on the couch at the bottom of the left stairs, the wall lantern on the pillar left of the clothing table and the plant on the wall behind the left stairs.
+Talk to Oogie Boogie, then to Merlin.
+Take Zero along as your companion. Talk to Oogie Boogie while Zero searches, and pick up the paper Zero finds.
+Fish a Lava Core and a Skeleton Fish out of the fire pit in the lair, get a Dandelion from Goofy and gather 10 Dream Shard.
+Craft two Extra-Strength Bug Sprays. Give one to Merlin and one to Scrooge.
+Talk to Oogie Boogie with both of them.
+# Let the Games Begin|Oogie Boogie|Rescue Mission. An event quest that ended on November 11, 2026|Lucky Wheel
+Craft the Genuinely Lucky Wheel. The wiki doesn't list the materials.
+Go through the mirror in Scrooge's Store and give it to Oogie Boogie.
+Win tiles in his games: the Genuinely Lucky Wheel, Hidden Smiles, fishing in the lava pond and Whack-a-Pumpkin.
+Put the 4 tiles in the tile game and solve it with your Shovel. The picture shows Jack Skellington on a blue background.
+Talk to Oogie Boogie and escape from the lair.
+# Oogie Boogie's Big Game|Oogie Boogie|Let the Games Begin. An event quest that ended on November 11, 2026|Unlocks Oogie Boogie as a villager; his Tree House
+Go through the mirror in Scrooge's Store and talk to Oogie Boogie on the second floor.
+Win his quiz. Red tiles are about the Valley, blue ones about a memory and green ones about him.
+Answers: Dandelions grow in the Plaza, 3 purple stars, his favorite stew is Snake and Spider Stew, his tongue is a snake, 3 ponds in the Peaceful Meadow, 10 eggs, his enemy is Jack Skellington, you see him on the moon, Scrooge wears a top hat, 1 potion on Merlin's desk. The last answer is Sandy Claws.
+Place Oogie's house in the Valley and pay at the Scrooge McDuck sign.
+Talk to Oogie Boogie in the Valley.
 `;
