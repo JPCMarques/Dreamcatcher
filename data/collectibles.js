@@ -318,6 +318,8 @@ dv|Bushes in the Plaza and Peaceful Meadow: Raspberry
 dv|Chez Remy pantry: Butter; Cheese; Egg; Milk; Peanut; Slush Ice
 dv|Mulan's Tea Stall: Chrysanthemum Tea Leaves; Jasmine Tea Leaves; Oolong Tea Leaves
 dv|Dazzle Beach: Clam; Oyster; Scallop
+dv|The Winter Floating Festival only, by the picnic blanket behind Arendelle Castle: Festive Cocoa Bean
+dv|Reward from the daily Valley Valentines quests only: Heart-Shaped Chocolates
 dv|Eggstravaganza event only: Egg-cellent Fruit; Purple Spring Egg; Spring V-EGG-etable; Wild Spring Egg
 ei|Goofy's Stall, Ancient's Landing: Celery; Cosmic Figs; Grapes; Yam
 ei|Goofy's Stall, Glittering Dunes: Beans; Broccoli; Flute Root; Melon

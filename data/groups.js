@@ -3,16 +3,15 @@ window.DC = window.DC || {};
 // Ingredients by type, in the game's order. Fish and other catches not named here go under Fish.
 DC.ingredientGroups = {
 "Vegetables":"Asparagus; Bamboo; Beans; Beetroot; Bell Pepper; Broccoli; Brussels Sprout; Cabbage; Candy Corn; Carrot; Cauliflower; Celery; Chili Pepper; Corn; Cucumber; Dreamlight Avocado; Eggplant; Flute Root; Golden Pattypan; Green Beans; Gummy Bean; Leek; Lettuce; Mermaid Gourd; Mushroom; Okra; Onion; Parsnip; Porcini Mushrooms; Potato; Pumpkin; Radicchio; Radish; Ring Squash; Ruby Lentils; Scarlet Kale; Seaweed; Spinach; Sweet Heart of Palm; Tomato; Turnip; Twilight Taro; Yam; Zucchini",
-"Fruit":"Almonds; Apple; Banana; Blueberry; Bonsai Starfruit; Cactoberries; Cape Gooseberry; Cherry; Coconut; Coffee Bean; Cosmic Figs; Dark Chocolate Coffee Beans; Dates; Dreamango; Dreamlight Fruit; Golden Apple; Gooseberry; Grapes; Honeydew Melon; Juniper Berry; Lemon; Lollipop Fruit; Lychee; Mapleberry; Melon; Nestling Pear; Persimmon; Pincushion Peach; Pineapple; Pomegranate; Pufflebud Pods; Raspberry; Red Currants; Rhubarb; Sea Grapes; Sour Berries; Spiral Strawberries; Strawberry; Sweet Chestnut",
-"Spices & Herbs":"Ambrosia; Basil; Black Pepper; Button Mushroom; Chrysanthemum Tea Leaves; Cinnamon; Cumin; Dill; Fairy Sprinkles; Garlic; Ginger; Jasmine Tea Leaves; Lightning Spice; Luminous Hibiscus; Magical Ivy; Majestea; Mint; Nutmeg; Oolong Tea Leaves; Oregano; Paprika; Salt Crystal; Truffle",
+"Fruit":"Almonds; Apple; Banana; Blueberry; Bonsai Starfruit; Cactoberries; Cape Gooseberry; Cherry; Cocoa Bean; Coconut; Coffee Bean; Cosmic Figs; Dark Chocolate Coffee Beans; Dates; Dreamango; Dreamlight Fruit; Festive Cocoa Bean; Golden Apple; Gooseberry; Grapes; Honeydew Melon; Juniper Berry; Lemon; Lollipop Fruit; Lychee; Mapleberry; Melon; Nestling Pear; Persimmon; Pincushion Peach; Pineapple; Pomegranate; Pufflebud Pods; Raspberry; Red Currants; Rhubarb; Sea Grapes; Sour Berries; Spiral Strawberries; Strawberry; Sweet Chestnut",
+"Spices & Herbs":"Ambrosia; Basil; Black Pepper; Button Mushroom; Chrysanthemum Tea Leaves; Cinnamon; Cumin; Dill; Garlic; Ginger; Jasmine Tea Leaves; Lightning Spice; Luminous Hibiscus; Magical Ivy; Majestea; Mint; Nutmeg; Oolong Tea Leaves; Oregano; Paprika; Salt Crystal; Truffle; Vanilla",
 "Grains":"Barley; Elysian Grain; Faerie Rye; Fairy Kamut; Oats; Pearly Barley; Rice; Sherbet Cane Straw; Wheat",
 "Fish":"",
-"Seafood":"Brilliant Blue Starfish; Clam; Crab; Festive Squid; Hippocampus; Lobster; Mussel; Octopus; Oyster; Pretty Pink Starfish; Prisma Shrimp; Scallop; Sea Snail; Shrimp; Sorcerer Hat Hermit Crab; Squid; Trumpet Snail",
-"Protein":"Acorn Snail; Butter; Canola; Cheese; Chia Seeds; Egg; Flyleaf Feta; Milk; Olives; Peanut; Plain Yogurt; Sand Worm; Scorpion; Shovel Bird Eggs; Soya; Tree Resin",
+"Seafood":"Acorn Snail; Brilliant Blue Starfish; Clam; Crab; Festive Squid; Hippocampus; Lobster; Measuring-Tape Snail; Mussel; Octopus; Oyster; Pretty Pink Starfish; Prisma Shrimp; Scallop; Sea Snail; Shrimp; Sorcerer Hat Hermit Crab; Squid; Trumpet Snail",
+"Protein":"Butter; Canola; Cheese; Chia Seeds; Egg; Egg-cellent Fruit; Fishy Green Egg; Flyleaf Feta; Milk; Olives; Peanut; Plain Yogurt; Purple Spring Egg; Sand Worm; Scorpion; Shovel Bird Eggs; Soya; Spring V-EGG-etable; Tree Resin; Wild Spring Egg",
 "Meat":"Pork; Poultry; Venison",
-"Sweet":"Agave; Cocoa Bean; Golden Honey; Honey Coral; Sugarcane; Sweet Jelly; Vanilla",
-"Frozen":"Slush Ice",
-"Event, not in the game's Collection":"Egg-cellent Fruit; Blue Marshmallow; Pink Marshmallow; Fishy Green Egg; Purple Spring Egg; Spring V-EGG-etable; Wild Spring Egg"
+"Sweet":"Agave; Blue Marshmallow; Fairy Sprinkles; Golden Honey; Heart-Shaped Chocolates; Honey Coral; Pink Marshmallow; Sugarcane; Sweet Jelly",
+"Frozen":"Slush Ice"
 };
 DC.notableCompanions = "Abigail the Goose; Amelia the Goose; Baby Pegasus; BB-8; Dinah; Fantasia Broomstick; Figaro; Heihei; Lucifer; Lucky; Magic Carpet; Maleficent's Raven; Max; Meeko; Mochi; Nana; Percy; Pluto; Pua; R2-D2; Rajah; The Footstool; Zero";
 DC.adventureCompanions = "Dory; Flounder; Sebastian";
