@@ -184,4 +184,340 @@ Return to Scar near his cave and talk to him.
 Confront Merlin.
 Return to the Fairy Godmother in the Dreamscape.
 Pick up the Forgotten's final memory, then talk to the Fairy Godmother.
+# What's Left Behind|The Fairy Godmother|Forgotten Memories: Nurturing. Starts by itself|1,000 Friendship; 5,000 Dreamlight
+Pick up the Orb of Remembrance.
+Talk to the Forgotten, then leave the Dreamscape.
+Tell the Fairy Godmother what happened.
+# Islands in the Sky|Merlin|What's Left Behind|300 Friendship; unlocks Floating Islands
+Talk to Merlin.
+Use a wishing well to travel to the floating Plaza island and talk to Merlin there.
+Place 5 pieces of furniture on the island.
+Move the Dreamlight Library to the island. It is under villager buildings in the Furniture menu.
+Return to Merlin.
+# The Forgotten Relics|Merlin|What's Left Behind, then a wait of about 24 hours|
+Talk to Merlin and follow him to Mickey's house.
+Search the house for the Forgotten Storybook and give it to Merlin.
+Find the Forgotten Blanket in the secret chamber in Frosted Heights.
+Find the Forgotten Drawing in Scar's lair.
+Find the Forgotten Beach Toys in the cursed cave on Dazzle Beach.
+Learn the story behind each one. The four quests below cover them.
+# Forgotten Relics: The Storybook|Mickey Mouse|The Forgotten Relics started, and the storybook shown to Merlin|
+Talk to Mickey.
+# Forgotten Relics: The Drawing|Scar|The Forgotten Relics started, Scar at friendship level 10, and the drawing from his cave|
+Ask Scar about the drawing.
+# Forgotten Relics: The Blanket|Olaf|The Forgotten Relics started, and the blanket from the secret chamber|
+Talk to Olaf.
+Ask Elsa about the blanket. If she is below friendship level 10, finish more of her quests first.
+# Forgotten Relics: Beach Toys|Ursula|The Forgotten Relics started|
+Talk to Ursula.
+Ask Moana about the beach toys. If you haven't unlocked her, open her Realm in the Dream Castle.
+# The Dark Castle|Merlin|The Forgotten Relics|
+Bring the storybook, blanket, drawing and beach toys to Merlin.
+Follow him to the Plaza, talk to him and go through the portal into the Dark Castle.
+Door 1: take a Cardboard Crown and Cardboard Wings from the clothing bags in the ground-floor wardrobes and wear both.
+Door 2: cook a Night Thorn Sprout Salad with Dark Castle Lettuce, Dreamlight Salt and Thorn Sprout from the table by the cooking station. Place it in the door, then talk to the door.
+Door 3: search for a clue about the missing door, then take a photo of the empty door space.
+Door 4: place the Dawn, Noon, Dusk and Night Torches in the slots around the circle to melt the ice. Fish the key out of the pool and unlock the door.
+Go through the last door and face the Forgotten.
+# The Remembered|Merlin|The Dark Castle|
+Walk toward the light and talk to the Forgotten near the sandbox.
+Focus your magic on the sandbox, then talk to the Forgotten.
+Do the same at the next three lights: the bed, the desk and the bookshelf.
+# Odds & Ends...|Merlin|The Remembered|1,000 Friendship; 10,000 Dreamlight
+Check in on the Forgotten.
+Return the Orb of Remembrance to the Pillar in the Forgotten Lands.
+Talk to Merlin.
+# Between a Skull Rock and a Hard Place|Merlin|The Dark Castle|500 Friendship
+Go to the Pillar of Unity on the Skull Rock island.
+In furniture mode, move the seven restored Pillars onto the spots with the same color and symbol.
+Start at the spot nearest the raft and go clockwise: Friendship, Trust, Nurturing, Remembrance, Love, Courage, Power.
+Talk to Merlin.
+# Rebuild the Valley: Forgotten Lands|Scrooge McDuck||500 Friendship
+Place any 10 pieces of furniture in the Forgotten Lands.
+Talk to Scrooge.
+# Slow and Steady|Tiana|Tiana unlocked|Slow Cooker and Gumbo recipes
+Talk to Tiana.
+Gather 6 Iron Ingot, 2 Tinkering Parts, 20 Hardwood and 2,500 Dreamlight.
+Craft a Slow Cooker and place it in the Valley.
+Cook 3 Gumbo in it. This takes a while.
+Collect the meals, then talk to Tiana.
+# The Memento|Merlin|One of the strange objects from these quests: Wild, Wild Wishes; The Fractured Glass; A Guide to Better Castle-Keeping; A Dream Come True; A Curious Dish|
+Talk to Merlin about the object you found.
+# Shadows on the Wall|The Forgotten|A Forgotten Name. Starts by itself|
+Enter Skull Rock with the Forgotten and talk to them.
+Explore Skull Rock, search it for clues, then talk to the Forgotten.
+Gather 3 Broken Lantern, 3 Gold Ingot, 9 Glass and 9 Vitalys Crystal.
+Catch 3 Pixie Dust Orbs, in the Forgotten Lands, the Forest of Valor and the Glade of Trust.
+Repair the 3 lanterns at a crafting station and place one on each rope winch in Skull Rock.
+Use all three lanterns together to trap the shadow in one spot, then try to talk to it.
+Shine a lantern on the gate so the shadow leads the way.
+Talk to the Jade Skulls. The answers are pirate ship, pixie and pan flute.
+Turn the wheel to open the wooden gate.
+# A Ship of Gold|The Forgotten|Shadows on the Wall. Starts by itself|
+Follow the shadow and the Forgotten deeper into Skull Rock and look for a way on.
+Talk to the Forgotten, follow the Pixie Dust Orb and gather 6 Pixie Dust.
+Follow the orb again, catch it, and gather 6 more Pixie Dust.
+Use the Pixie Dust to make something fly, and cross to the other side.
+Talk to the Forgotten across the ship.
+Turn the barrels until the symbols match: hook with clock, needle with shadow, pixie with bell. The Jade Skulls give clues.
+Take the captain's cabin key from the table beside the Forgotten and open the second gate.
+Search the captain's cabin for another rope winch.
+# The Music's on the Walls|The Forgotten|A Ship of Gold|Unlocks Peter Pan and his hideout
+Follow the Forgotten and the shadow, talk to the Forgotten, then follow the glowing musical note.
+Search Skull Rock for clues and pick up Memory 52.
+Open the captain's chest with its key, then show the Forgotten the pirate map (Memory 53) and Memory 52.
+Use the map and Memory 52, both in your Collection, to find the buried Pan Flute and 5 Glowing Musical Notes.
+Place the flute and the notes on the music stand in Skull Rock.
+Play the full score with the notes on the left and right of the music wall, then use the flute.
+Talk to the Forgotten, trap the shadow in one place, then set the left and right sides again.
+Use the flute again and talk to Peter Pan.
+Play hide-and-seek: find his hiding spot in the Valley. Other players give clues and his Pixie Dust leaves a trail.
+Enter the Dark Castle, follow the trail to Peter Pan and talk to him.
+Place his house in the Valley and pay for it at the Scrooge McDuck sign.
+Welcome Peter Pan, talk to him, then return to the Forgotten.
+# The Moose Hunt|Merlin|All the memento objects, from Create a Bear and Sadness, Jasmine, Alice, Cinderella and Lady's quests and A Guide to Better Castle-Keeping|Memento Display; unlocks Pluto
+Talk to Merlin.
+Gather 10 Vitalys Crystal, 15 Stone and the six objects: Special Plush Bear Sewing Machine, The Secret Journal, Kaleidoscope, Birthday Party Invitation, Nostalgic Instant Photos and Pluto's Collar. Check your storage for them.
+Meet Merlin in the Vitalys Mines and follow Mickey to the portal.
+Find Pluto and equip him as a companion. He is under Companions in the Wardrobe.
+Return to Merlin.
+Place the Memento Display Shelf anywhere in the Valley.
+Celebrate, then talk to Merlin.
+# Developed Decorating|Scrooge McDuck|Scrooge's Store reopened|Picnic Decor Preset; Floral Fae Picnic Blanket and its recipe
+Make a Decor Preset, then find it in the Furniture menu under Presets and select it.
+Talk to Scrooge about presets.
+Select the Picnic Decor Preset in the Furniture menu and place it.
+Finish its transparent pieces: interact with the preset and add the missing crafting materials.
+Talk to Scrooge.
+# On the Path of Stars|Merlin|Mickey Mouse, Goofy and Scrooge McDuck unlocked|Event Board; Astronomer's Journey Star Path
+Wait for Merlin to contact you, then place the Event Board near your house in furniture mode.
+Talk to Merlin.
+Open the Astronomer's Journey Star Path from the board and claim the finished duty in the Duties tab.
+Pick up your first reward in the Rewards tab, then talk to Merlin.
+Complete more duties and spend Star Tokens until the next page opens.
+Talk to Merlin, then wear clothing from the Star Path.
+Complete 3 routine duties.
+Pick up the Star Path rewards. Some need the Premium track.
+Talk to Merlin.
+# The Port of Many Worlds|Merlin|The Dream Castle, Making Cents of Things, Fishing Expedition and Scrooge McDuck's Grand Re-opening, plus an expansion|500 Friendship
+Talk to Merlin, then meet him in the Dream Castle.
+Follow him through the gate there.
+Talk to Merlin in the Stardust Port.
+# The Secrets of Eternity Isle|Jafar|A Rift in Time|Pickaxe upgrade
+Use the mysterious device in the corner of the Plaza to talk to Jafar.
+Finish The Port of Many Worlds if you haven't.
+In the Stardust Port, use the Ancient Vessel to travel to Eternity Isle.
+Talk to Jafar at the Hologram Station.
+Clear the Splinters of Fate on the way to the Ancient Gate, then talk to Jafar at the station beside it.
+Find the pieces of the Ancient Sphere in Ancient's Landing and repair it at a crafting station.
+Place the sphere next to the gate to open it.
+Meet Jafar at the Hologram Station by the broken bridge in the Courtyard.
+# The Flying Metal Nuisance|Jafar|The Secrets of Eternity Isle|250 Mist; Royal Hourglass; EVE
+Search Ancient's Landing for the flying nuisance. It is EVE.
+Talk to EVE, then to Jafar at a Hologram Station.
+Enter EVE's house, clear the piles of junk and pick up the paper. Return to Jafar.
+Find the place shown in Memory 25: a secret area behind the waterfall. Take both parts of the robot costume there.
+Wear the Robot Hat and Robot Costume and talk to EVE.
+Read the Best Fish Forever recipe in your inventory.
+Reopen Goofy's stall in Ancient's Landing (see Give Me a Sign).
+Gather 1 Robot Fish, 1 Cumin, 1 Celery and 1 Sea Snail from Ancient's Landing.
+Cook Best Fish Forever and bring it to EVE.
+Pick up the Royal Hourglass.
+Return to the broken bridge and talk to Jafar at the station.
+# The Sands in the Hourglass|Jafar|The Flying Metal Nuisance|500 Mist
+Take the passage right of the broken bridge. Use the Hourglass on the Swirling Sands to reach the Secluded Beach.
+Talk to Jafar at the Hologram Station.
+Use the Hourglass to find 2 Ancient Statue Fragments on the Secluded Beach and 3 Ancient Plate around Ancient's Landing.
+Return to Jafar, then open the repair instructions in your inventory.
+Craft the Statue's Arm at a Timebending Table and put it back in its socket.
+Go to the broken bridge, then return to Jafar.
+Gather 1,000 Mist with the Hourglass or Mist Duties and repair the bridge.
+# A Game of Coins|Mickey Mouse|A Rift in Time|500 Friendship; 200 Mist
+Wait for Mickey to have something to show you, then talk to him.
+Choose Scramblecoin when you talk to him and win one game.
+Talk to Mickey.
+# New Ventures (and Adventures)|Scrooge McDuck|The Condemned Building Sign, beside Scrooge's Store on Eternity Isle|500 Friendship; 1,000 Star Coins
+Give the sign to Scrooge and follow him.
+Mine 25 Copper and 15 Quartz from rocks around Ancient's Landing.
+Dig up 24 Pearl around Ancient's Landing.
+Bring them to Scrooge.
+Use the Scrooge McDuck sign to open the store, then talk to him.
+# Give Me a Sign|Goofy|Goofy's Stall Sign, on a crate in the Docks in Ancient's Landing|500 Friendship; 5 Grape Seed, 5 Celery Seed, 5 Yam Seed
+Bring the sign to Goofy, follow him to his stall and talk to him.
+Fish up 12 Plastic Scrap from water without ripples.
+Mine 25 Copper from rocks.
+Give both to Goofy.
+Use the Scrooge McDuck sign to open the stall, then talk to Goofy.
+# Ancient's Landing Fine Dining|Remy|Eternity Isle's menu, on the ground outside Chez Remy in Ancient's Landing|500 Friendship; Basil Berry Salad and Conch Ceviche recipes
+Give the menu to Remy, follow him to the restaurant and talk to him.
+Gather 6 fish from Ancient's Landing, 6 Cumin and 6 Strawberry.
+Bring them to Remy.
+Use the Scrooge McDuck sign to open the restaurant, then talk to Remy.
+# The Wanderer of the Dunes|Gaston|The Glittering Dunes open|
+Find Gaston in the Glittering Dunes. He is dehydrated.
+Bring him the food he asks for, then follow him to his camp and talk to him.
+Search the camp for clues to the vault key and show Gaston what you find.
+Spend 4,000 Mist to clear the way to the Wastes.
+Meet Gaston at his shipwreck in the Wastes.
+Search the Wastes for the vault key, then ask Gaston about the coconut LeFou you find.
+Use the Hourglass on the Plains to find the desert Scarab Piece.
+Talk to Jafar at a Hologram Station, then check on Gaston.
+# The Wild Tangle's Swarm|Gaston|The Wanderer of the Dunes, Rapunzel met, and the Grove open|500 Mist
+Leave Gaston alone for a while and meet Rapunzel in the Wild Tangle.
+Check on Gaston, then talk to Rapunzel.
+Find the swarm of insects in the Grove, photograph it and return to Rapunzel.
+Gather 4 Green Fly Trap, 4 Purple Fly Trap, 4 Red Pitcher Plant, 4 Yellow Pitcher Plant and 12 Tropical Wood.
+Craft 2 Carnivorous Floral Arrangements and place them near the infested pedestal in the Grove.
+Wait for the plants to eat the insects. Check on Gaston in the meantime.
+Pick up the Jungle Scarab Piece from the pedestal.
+Talk to Jafar at a Hologram Station, then read the restoration instructions in your inventory.
+Repair the piece at a Timebending Table with 3 Dream Shard and 1,000 Mist.
+Talk to Jafar at a Hologram Station.
+# Diamond in the Rough|Gaston|The Wild Tangle's Swarm|500 Mist; LeFou Coconut Bust
+Meet Gaston and join both Scarab Pieces from your inventory.
+Follow the scarab from Gaston's camp in the Glittering Dunes, then talk to Gaston.
+Enter the Cave of Wonders and talk to Jafar at the Hologram Station.
+Find a way past the magical gate. Jafar gives hints if you ask.
+Cross the next gate.
+Activate the first Light Interrupter, then the second.
+Go to the deepest part of the cave and take the Jewel of Time from the pedestal.
+Leave the cave and talk to Gaston.
+# The Ancient Door|Rapunzel|The Sands in the Hourglass|500 Mist
+Use the Hourglass on the gray floating rocks behind the waterfall in the Grasslands.
+Pick up the shining object that falls, then talk to Rapunzel.
+Break gray floating rocks around the Isle until you have 3 Sun Core Pieces.
+Rebuild the Sun Core at a crafting station.
+Use it on the Ancient Door behind the waterfall and go through with Rapunzel.
+Talk to Rapunzel.
+# The Sundial|Rapunzel|The Ancient Door|500 Mist
+Investigate the second Sun Core near the Sundial, then catch it on Sundial Island.
+Talk to Rapunzel.
+Find 10 Floating Sundial Gears around the Isle and show them to her.
+Investigate the Sundial and go to the Statue of Time with Rapunzel.
+Look around the statue for the missing Jewel of Time and read the diary page there (Memory 27).
+Return to Rapunzel.
+# The Tower|Rapunzel|The Sundial. Starts by itself|500 Mist; unlocks Rapunzel
+Follow Rapunzel and spend 1,500 Mist to open the Grove in the Wild Tangle.
+Meet her at her tower.
+Dig up 3 Vine Seeds on the Plains, near the Oasis, and return to the tower.
+Remove the 3 Swirling Sands around the tower and talk to Rapunzel.
+Plant the 3 seeds at the base of the tower, then use the Hourglass to grow the vines.
+Climb into the tower and talk to Rapunzel.
+Clear the Swirling Sands to reach Gothel's chest and open it with Rapunzel.
+Confront the Sands with her, talk to her, then help her banish them.
+Collect the Jewel of Time.
+Search the chest in the corner and give Rapunzel her paints.
+# Your Eternal Reward|Jafar|The Tower and Diamond in the Rough|500 Mist
+Bring the two Jewels of Time from the Wild Tangle and the Glittering Dunes, and talk to Jafar at a Hologram Station.
+Spend 4,000 Mist to open the Borderlands in the Glittering Dunes and reach the palace.
+Use the Hourglass on the time anomaly in front of the palace door.
+Talk to Jafar, then to Merlin.
+# The Sunken Ruins|Merlin|Your Eternal Reward; A New Directive; Center of Attention; The Housewarming|1,000 Friendship; 500 Mist
+Wait a while, then meet Merlin in his library.
+Use the Hourglass to find 3 Flickers in the Moana, Ratatouille or WALL-E Realms.
+Find 4 more in the Plaza and 4 at the docks in Ancient's Landing.
+Bring all the Flickers to Merlin.
+Go to Eternity Isle, follow Merlin into the Ancient Ruins and talk to him.
+Photograph the pedestal in the West Chamber, the computer terminal in the North Chamber and the musical notes in the East Chamber.
+Show Merlin the pictures.
+# Does Not Compute|EVE|The Sunken Ruins. Starts by itself|1,000 Friendship; 500 Mist
+Talk to EVE and open the treasure map in your inventory.
+Use your tools to find the Ancient Slate, Ancient Dictionary, Ancient Processor Blueprint, Ancient Processor Crystal and Ancient Power Sphere around Eternity Isle. The map in Memories helps.
+Use the Hourglass to gather 3 Ancient Gear, 3 Ancient Plate and 3 Ancient Magnet.
+Repair the Ancient Processor at a Timebending Table and bring it to EVE.
+In EVE's house, photograph the Retro Future Coffee Table, the Modern Wall Sconce and the Bubble Lights.
+Gather 10 Oasis Glass, 15 Plastic Scrap, 15 Copper, 3 Mechanical Parts and 2 Brass Ingot.
+Craft the Universal Adapter and bring it to EVE.
+# Hero Pose|Gaston|The Sunken Ruins. Starts by itself|1,000 Friendship; 500 Mist
+Talk to Gaston and read the Golden Omelet recipe in your inventory.
+Collect Golden Eggs, Gemstone Cheese, Aged Venison, Golden Milk and Golden Pepper in the Cave of Wonders.
+Cook the Golden Omelet and give it to Gaston.
+Gather 5 Bronze Ingot, 3 Jade, 1 Bumblestone, 1 Alexandrite, 1 Spinel and the paints from Rapunzel's tower.
+Craft the Shiny LeFou and give it to Gaston.
+# All the Right Notes|Rapunzel|The Sunken Ruins|1,000 Friendship
+Talk to Rapunzel.
+Pick up Mother Gothel's recipe in Rapunzel's tower, read it in your inventory, and return to Rapunzel.
+Dig up 2 of Mother Gothel's Purple Seeds in the Promenade.
+Plant and water them, wait 20 minutes and harvest the herbs.
+Gather the other ingredients in the recipe, then cook the soup and the tea.
+Bring both to Rapunzel.
+Let her rest for 5 minutes, then return.
+# A Bit of Help from Your Friends|Merlin|Does Not Compute, Hero Pose and All the Right Notes|1,000 Friendship; 500 Mist
+Return to the Ancient Ruins and talk to EVE, Gaston and Rapunzel inside.
+North Chamber: talk to EVE, find an Ancient Power Coil and place it to power the console. Step on the pressure plate behind the console and return to EVE.
+West Chamber: talk to Gaston, clear the 3 rubble piles around the large pedestals and return to him.
+Stand on the pressure plates on both sides of the room, place the Shiny LeFou on the smaller pedestal, and use the plates again.
+Stand on the other sidekick spot, behind Gaston.
+East Chamber: talk to Rapunzel and set the notes on the music wall as Memory 29 shows. Step on the plate next to the wall, then return to her.
+Step on the last plate near the trap door and go through it.
+# The Spark of Imagination|Oswald|A Bit of Help from Your Friends|500 Mist; unlocks Oswald
+Talk to the odd rabbit in the lower ruins.
+Find an item to repair the bridge lever, then repair it to reach the next platform.
+Follow Oswald and use what you find to turn the bridge with the Question Mark Wheel.
+Follow him again and repair the next platform the same way.
+Pick up the Spark of Imagination.
+Talk to Merlin, then return to Oswald.
+# The Monochrome Mystery|Merlin|The Spark of Imagination|2,000 Friendship; 500 Mist
+Leave the ruins and talk to the real Merlin.
+Check in with EVE, Gaston and Rapunzel.
+Photograph the black-and-white books in EVE's secret chamber at the Docks.
+Photograph the black-and-white crates near Gaston's shipwreck in the Wastes.
+Photograph the black-and-white boat high up in the middle of the Wild Tangle.
+Return to Merlin.
+# Mysterious Mickey|Merlin|The Monochrome Mystery; A New Directive; Center of Attention; Oswald's Many Dimensions; Remy; and the paths to the Promenade, the Grove and the Lagoon|500 Mist
+Talk to Merlin on Eternity Isle, then to Mickey, then to Merlin again.
+Follow Merlin to the secret entrance in the Promenade and talk to Oswald.
+Talk to Rapunzel, Gaston, EVE and Mickey about the rifts.
+Finish the four Use Your Imagination quests below to close them.
+Return to Merlin, follow him to the secret entrance and talk to him.
+# Use Your Imagination: Rapunzel|Rapunzel|Mysterious Mickey started|500 Friendship; 500 Mist
+Follow Rapunzel to the time rift near Sundial Island.
+Gather 25 Tropical Wood, 10 Bamboo and 3 Rope.
+Craft a Floating Lantern and bring it to her.
+Ask Mickey, Gaston, Oswald and EVE about their deepest wishes.
+Return to Rapunzel, follow her to the rift and talk to her.
+# Use Your Imagination: Gaston|Gaston|Mysterious Mickey started|500 Friendship; 500 Mist
+Follow Gaston to the time rift in his camp.
+Talk to Oswald, then return to Gaston.
+Follow Gaston to where he was shipwrecked and talk to him, then follow him to higher ground and talk again.
+Bring him 20 Softwood and 8 Glass for a ship in a bottle.
+Follow him to the rift in his camp and talk to him.
+# Use Your Imagination: Mickey|Mickey Mouse|Mysterious Mickey started|500 Friendship; 500 Mist
+Follow Mickey to the rift on the Secluded Beach.
+Gather 8 Brass Ingot and 8 Bronze Ingot.
+Craft the Hot Dog Cart and give it to Mickey.
+Cook 2 Hot Dogs with 2 each of Venison, Poultry, Pork, Wheat and Toon Sauce.
+Give them to Mickey.
+Follow him back to the rift and talk to him.
+# Use Your Imagination: EVE|EVE|Mysterious Mickey started|500 Friendship; 500 Mist
+Enter the Ancient Ruins at the Docks and follow EVE to the time rift.
+Talk to WALL-E, then bring the Film Projector to EVE.
+Photograph EVE and WALL-E together in the Ancient Ruins, in WALL-E's truck and in EVE's ship.
+Gather 8 Plastic Scrap and 3 Mechanical Parts.
+Craft the Film Reel and give it to EVE.
+Meet them at the rift in the ruins and talk to EVE.
+# The Palace of Time|Merlin|Mysterious Mickey|500 Mist
+Enter the palace through the trap door hidden in the Promenade.
+Cross the chasm and get through the door.
+Go further down the passage, deactivate the next door and go through.
+Find the key to the throne room gate (see Jafar's Laboratory).
+Enter the throne room and confront Jafar.
+Step into the time rift.
+# Jafar's Laboratory|Merlin|During The Palace of Time|500 Mist
+Go to the laboratory on the west side of the palace.
+Look for the clue about what the bird eats.
+Cook Bird Food with Ripe Carrot, Ripe Tomato, Rotten Fish and Rotten Clam. The Hourglass switches the time to change ripe and rotten.
+Give it to the raven.
+Put the Power Coil where it belongs and line up the light beam to open the door.
+Pick up Jafar's Key and unlock the throne room gate.
+# The Now and Then|Merlin|The Palace of Time|1,000 Mist; Mickey's Steamboat
+Explore Black and White Island and talk to Mickey.
+Bring him the film projector from the hilltop, beside him.
+Dig up Mickey's Hot Dog Roaster behind a large rock on the hilltop.
+Break the large rock on the beach for Rapunzel's Lantern.
+Fish the chest key out of a pool off the beach. Break the rock that blocks the beach cave and open the chest there for Gaston's Ship.
+Bring everything to Mickey.
+Confront Jafar in the throne room of the Agrabah Palace, then talk to Mickey.
+Pick up Jafar's Lamp and the Spark of Imagination.
+Talk to Merlin inside the palace, then meet him outside.
 `;
