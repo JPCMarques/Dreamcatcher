@@ -392,6 +392,9 @@ Dug Pupcorn Bucket|40 Green Button, 15 Blue Button, 20 Flower Button, 5 Purple B
 Figment Popcorn Bucket|40 Green Button, 20 Flower Button, 10 Red Button, 5 Purple Button
 Icy Counter|50 Snowball, 15 Crystal
 Metallic Mickey Popcorn Bucket|40 Green Button, 15 Blue Button, 20 Flower Button, 5 Purple Button
+Floral Fae Picnic Blanket|4 Rope, 2 Purple Falling Penstemon, 2 Dandelion, 2 Red Daisy
+Mickey Mouse Park Balloons|5 Rope, 1 Purple Rising Penstemon, 1 Dandelion, 1 Blue Hydrangea
+Mine Cart Popcorn Bucket|40 Green Button, 15 Blue Button, 10 Red Button, 5 Purple Button
 `,
 ei: `
 Brass Ingot|3 Copper, 2 Zinc, 1 Coal Ore
@@ -736,6 +739,7 @@ Antique British Lamppost|10 Pyrite, 10 Pixie Dust, 5 Jasper, 5 Fairy Sprinkles, 
 Blooming Rock Garden|15 Reclaimed Barn Wood, 5 Pink Crocus, 4 Purple Crocus, 2 Yellow Crocus (makes 4)
 Giant Galosh Planter|3 Balloon Fish, 1 Blue Lily of the Valley, 1 Yellow Lily of the Valley
 Horse Plushie Friend|10 Sequin Strands, 3 Black Silk Flower, 3 Measuring-Tape Snail
+Outdoor Silver Fire Pit|5 Pebbles, 3 Silver Ore, 2 Pyrite
 `,
 hw: `
 Honeyed Memory|6 Golden Honey
@@ -777,6 +781,8 @@ Christopher Robin's Swing|4 Driftwood, 6 Tree Resin, 4 Honey Agate, 8 Oak Leaves
 Little Wins Leaderboard|2 Driftwood, 1 Purple & White Foxglove, 1 Rose & Cream Foxglove, 2 White & Pink Foxglove, 1 Yellow & Orange Foxglove
 Rustic Jacuzzi|8 Driftwood, 2 Sweet Jelly, 3 Purple Thistle, 3 Red Thistle, 3 White Thistle
 Welcoming Signpost|5 Driftwood, 3 Tree Resin, 5 White & Pink Foxglove
+Floating Umbrella|4 Oak Leaves, 2 Tree Resin, 1 Driftwood
+Pooh & Friends Picnic Set|6 Oak Leaves, 2 Purple Thistle, 2 Red Thistle, 2 White Thistle, 2 Yellow Thistle
 `,
 ks: `
 Electric Kelp Linen|Electric Eel Kelp
@@ -885,8 +891,5 @@ Icy Mint Station|10 Candy Pebbles, 5 Electric Kelp Linen, 5 Bucket of Sweets, 3 
 };
 // Craftable items whose materials are still to be added.
 DC.craftingNames = {
-dv: `Floral Fae Picnic Blanket; Mickey Mouse Park Balloons; Mine Cart Popcorn Bucket`,
-sv: `Broken Teacup`,
-wm: `Outdoor Silver Fire Pit`,
-hw: `Floating Umbrella; Pooh & Friends Picnic Set`,
+sv: `Broken Teacup`
 };

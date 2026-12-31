@@ -508,7 +508,7 @@ Churros with Sweet Syrup|D3|Wheat, Butter, Gummy Bean
 Crepe Cone|D5|Sherbet Cane Straw, Mapleberry, Egg, any fruit, any grain
 Cute Cake Pops|D4|Sherbet Cane Straw, Butter, Milk, any grain
 Cute Sugar Cookies|D2|Sherbet Cane Straw, Butter
-Frosting Pudding||
+Frosting Pudding|D2|2 × Gummy Bean
 Ice Cream Sandwich|D3|Sherbet Cane Straw, Wheat, Cocoa Bean
 Mapleberry Mochi|D3|Rice, Mapleberry, Gummy Bean
 Mermaid Milkshake|D4|Milk, Pomegranate, any fruit, any sweet
