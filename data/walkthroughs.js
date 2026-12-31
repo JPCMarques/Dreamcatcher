@@ -4140,7 +4140,7 @@ Fish or swim through the ripples at the shipwreck west of Peddler's Post, near t
 # Mssng Lttrs|Milo|Milo at friendship level 7, Shellfish Behavior, for Captain Jack Sparrow, and A Piece of Cake|
 Plant and harvest 4 Super Hot Chili Pepper.
 Fish for 2 Ghostly Fish Remains off Barnacle Bay and Peddler's Post.
-Cook 2 Green Flame Compound and bring them to Milo.
+Cook 2 Green Flame Compound, each from 2 Green Ashes, 1 Ghostly Fish Remains and 2 Super Hot Chili Pepper, and bring them to Milo.
 Follow Milo over the bridge to Sharkfin Isle. Put out the green flame with your Watering Can.
 Talk to Captain Jack Sparrow about the hidden writing.
 Put Milo and Jack Skellington in your ship's crew.
@@ -4312,4 +4312,96 @@ Look for clues in Cinderella's House, take a picture of the suspicious bottles a
 Bring the Super Secret Invitations to any 3 of these: Tiana's Palace, Goofy's House, the Dreamlight Library, the Fairy Godmother's House and Cinderella's House. Talk to Lilo.
 Craft the 'Ohana Photo Board from 7 Hardwood, 7 Softwood and Lilo's Photo Collection.
 Place it in the Valley, celebrate next to it and talk to Lilo.
+# The Ungrateful Dead|Milo|Milo at friendship level 4, The Enchanted Ship, merfolk form and the Surge ability|Historian's Desk
+Talk to Milo, who wants to interview Bosun Barnaby.
+Talk to Barnaby, the floating skull, in Milo's house in Shipwreck Shores.
+Travel to Galleon Gulf, follow his green ashes until you find him again and ask about the keys.
+Go to the Grotto of Discovery and take the whirlpool at its southern tip to the Underwater Crossing.
+Use Surge to burst the bubbles with the Scarlet, Azure and Viridian Unfathomable Keys. The third is past a short cave passage.
+Talk to Barnaby in Galleon Gulf. Open the green-outlined doorway in the rock wall at the east end of the beach with the three keys and open the chest.
+Show Milo the Old Dynasty Sword, the Warrior Bust and Barnaby's hat.
+Find Barnaby again, ask about the suspicious spot and dig where he floats. Talk to him and give back his hat.
+Put the finds on the desk in Milo's house and talk to Milo.
+# The Grecian Urn|Hercules|Hercules at friendship level 2, Phil and Mirabel unlocked, Satyrical Theater, Chez Remy and Dazzle Beach|440 Friendship; Phil's Grecian Urn
+Talk to Hercules by the urn inside the Dream Castle.
+Pick up the 8 Grecian Urn Fragments around the castle.
+Talk to Mirabel about repairing it.
+Craft Conservator's Glue from 2 Egg, 2 Seaweed and 15 Soil. Talk to Hercules.
+Put on 3 rustic pieces of clothing. The wardrobe shows them under the Hercules quest icon.
+Bring the fragments and the glue to Hercules in his house.
+Put the urn together at the crafting station beside him, turning each piece into place, and talk to him.
+Bring Hercules one blue gem (Aquamarine, Blue Zircon, Pure Ice, Sapphire or Star Sapphire), one red (Garnet, Ruby or Spinel) and one yellow (Citrine or Topaz).
+Drag the three gemstone powders onto the urn, pick up the Restored Grecian Urn and bring it to Phil.
+Place the urn outdoors and talk to Hercules.
+# Aquatic Musings|Hercules|Hercules at friendship level 4, Ursula and Moana unlocked, and some progress with Merlin|880 Friendship; Marble Muse Statue
+Fish with Hercules near the Cursed Cave on Dazzle Beach and catch the Grayscale Trout in a gold ripple.
+Talk to Hercules about it, then to Moana.
+Cook the Divination Meal from the Grayscale Trout, Bell Pepper, Oregano, Butter and Lemon.
+Use the meal from your inventory and talk to Hercules.
+Go into the Mystical Cave, breaking the rocks with your Pickaxe, and watch Hercules face Ursula.
+Fish the thing Ursula drops out of the water there and ask Merlin about it.
+Craft the Sea Glass Mirror from 1 Sea Glass Fragment, 2 Garnet and 5 Glass, and give it to Hercules.
+Go into Ursula's cave with him and turn the mirror to reflect her blasts three times.
+Pick up the Light of the Muses and use it from your inventory to set it free.
+Talk to Ursula.
+# Portrait of a Lady|Lady|Lady at friendship level 10, and Canine Archaeology, for Tramp|
+Talk to Lady in her house.
+In the Lady and the Tramp Realm, find the Posh Chair (against the barrels in the alley behind the white fence), the Posh Curtain Stand (turn sharply right at the end of the alley) and the Posh Curtains (in the sparkling green trash can near the end of the alley). Keep the picture frame by the crafting station for later.
+Place the three posh things on the sparkling rug in front of the fireplace and talk to Lady.
+Ask Joy, Alice and Goofy about photo gear.
+Mine 4 Broken Photo Shoot Spotlights in Vitalys Mine, fish the Broken Antique Camera out of the river in the Glade of Trust and pick up the Antique Camera Lens in Mickey's secret room in the Dream Castle.
+Gather 5 Tinkering Parts, 3 Hardwood and 4 Glass. Craft the Antique Film Camera and the Photo Shoot Spotlight.
+Place them in front of the fireplace and talk to Lady.
+Outside, place the photo shoot from the Lady quest icon in furniture mode, take the picture and talk to Lady.
+Hang the Canine Family Portrait left of the fireplace and talk to Lady.
+# The Three Sisters Garden|Pocahontas|Pocahontas at friendship level 2, WALL-E unlocked, and Whispers in the Wind, for Moana|
+Gather 12 Soil, 10 Pebbles and 10 Softwood, craft the Garden Setup and bring it to Pocahontas in her Yehakin.
+Talk to WALL-E in his house.
+Bring Pocahontas 5 Seaweed and 2 Shrimp.
+Dig near the river in the Forest of Valor for 3 Three Sisters Seeds and bring them to her.
+Plant the 3 seeds, water them, wait 5 minutes and harvest.
+Cook 3 Succotash, each from one harvest, one Onion and one spice, and bring them to Pocahontas.
+Place the Powhatan Picnic in the Valley and talk to her.
+# And How Did That Make You Feel?|Tramp|Tramp at friendship level 7|
+Pick up the red flag on the Sunlit Plateau and the blue flag in the Forest of Valor. Talk to Tramp, then Joy.
+Fish Joy's Wet Blanket out of a pond in the Peaceful Meadow and give it back to Joy.
+Go into the Emotions' Headquarters and put Joy's Comfy Blanket and Sadness's Tissue Box in the middle of the room.
+Talk to Tramp.
+Touch the orb and put the mixed-up memory back in order. It is under Quest Puzzles in your Collection. Talk to Tramp.
+Craft the Zoo Fountain from 20 Stone, 20 Dry Wood and 5 Brick, and place it in the Valley.
+Play in the fountain with Tramp, Timon and Pumbaa, then talk to Tramp.
+# Medicinal Mortality|Hercules|Hercules at friendship level 7, Alice and Stitch unlocked, some progress with Scar, the Sunlit Plateau and the Forest of Valor|2,200 Friendship; Olympian Cloud Crib
+Talk to Alice in her house.
+Gather 15 Dry Wood, 5 Red Bell Flower and 3 Fabric.
+Follow Hercules as he mines Topaz and talk to him. Mine the Topaz for him where the Forest of Valor meets Frosted Heights.
+Meet him on the Sunlit Plateau. Craft the Olympian Cloud Crib and give it to Alice.
+Find the Medicinal Moss by the river in Vitalys Mine and talk to Hercules.
+Take a picture of the table where the jam jar was, near the map in the Dreamlight Library. Talk to Hercules, then Stitch.
+Gather the medicine ingredients and talk to Hercules.
+Catch the escaped divine power near the Peaceful Meadow and the Plaza.
+Meet Hercules at the big rock by the river in Vitalys Mine, give him his power and pick up the Medicinal Moss.
+Cook Fox Medicine from Medicinal Moss, Blueberry and Lemon, and give it to Alice.
+# Terribly Twitchy Tigger|Tigger|Tigger at friendship level 4, and some progress with Stitch and Tinker Bell|
+Follow Tigger to Tinker Bell, then to the pond in Pixie Flats.
+Clear 6 Huge Trash Piles in Pixie Flats with your horse.
+Plant 5 each of Pearly Barley, Dark Chocolate Coffee Bean, Lollipop Fruit and Fairy Kamut, and add fences.
+Follow Tigger to Modish Marsh and clear 6 Huge Trash Piles with your horse.
+Gather 15 Antique Clothes Iron, 10 Beady Soil, 6 Sequin Strands, 5 Red Silk Flower, 2 Jasper and 2 Glass.
+Craft 2 Gothic Patio Chairs, 2 Gothic Benches, 1 Gothic Patio Table and 1 Cast Iron Greyhound Sculpture, and decorate Modish Marsh with them.
+Talk to Cruella, then to Snow White.
+Gather 3 Fairy Kamut and 3 Fairy Sprinkles, cook 3 Fairy Bread and bring them to Snow White in her house.
+# Green Monster, Inc.|Ralph|Ralph at friendship level 7|Double Dance Arcade Machine
+Cook an Atomically Spicy Joyful Meal from Wheat, Raspberry, Blueberry, Banana and a Super Spicy Chili Pepper, and bring it to Ralph.
+Go to the Dreamscape through the tree house in the Forgotten Lands and listen to Vanellope and Sulley.
+Ask the Forgotten about it.
+Go into the Dark Castle through the portal in the Plaza, solve the puzzle orb and talk to Ralph there, then again in the Valley.
+Craft the Double Dance Arcade Machine from 20 Dry Wood, 15 Iron Ore, 10 Glass, a Diamond and an Arcade Pixel.
+Place it in the Valley, look at it and talk to Ralph.
+# The Honey Disaster|Winnie the Pooh|Winnie the Pooh at friendship level 10, and Scrooge, Piglet, Daisy and WALL-E unlocked|Silly Bear Hat, Blue Daisy Knee Socks, Yellow Daisy Ankle Boots, Silly Bear Pinafore
+Talk to WALL-E about his honey problem.
+Water the honey spills in Drowsybloom Acre, pick up the gold-dusted feather and the Watery Honey, and talk to Pooh.
+Do the same in Scrooge's store, then Piglet's house, then Daisy's house, talking to each owner afterwards.
+Craft a Bubble Party Sign and Honey Soap.
+Place the sign on the riverbank in Drowsybloom Acre, between the bridge and the way to the Gloommeadow, and add the soap to the river there.
+Have the bubble party and talk to Pooh.
 `;
