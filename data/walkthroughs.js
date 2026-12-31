@@ -4129,4 +4129,187 @@ Win his quiz. Red tiles are about the Valley, blue ones about a memory and green
 Answers: Dandelions grow in the Plaza, 3 purple stars, his favorite stew is Snake and Spider Stew, his tongue is a snake, 3 ponds in the Peaceful Meadow, 10 eggs, his enemy is Jack Skellington, you see him on the moon, Scrooge wears a top hat, 1 potion on Merlin's desk. The last answer is Sandy Claws.
 Place Oogie's house in the Valley and pay at the Scrooge McDuck sign.
 Talk to Oogie Boogie in the Valley.
+# Field Research|Milo|Milo unlocked, and The Four Guardians|Atlantean Lamp
+Talk to Milo about his grandfather's notebook.
+Dig around Barnacle Bay until you find a page with a fishing lure on it.
+Show the page to Milo, then to Goofy, who says the lure is his.
+Ask Dory about the notebook. Decorate underwater to jog her memory: place a Plateau, add underwater decorations and floating pieces, and change the height of one of them. Talk to Dory after each step.
+Follow Dory into the Doubloon Depths and pop the bubbles to pick up the notebook.
+Bring it to Milo.
+Fish or swim through the ripples at the shipwreck west of Peddler's Post, near the whirlpool, to get the artifact. Show it to Milo.
+# Mssng Lttrs|Milo|Milo at friendship level 7, Shellfish Behavior, for Captain Jack Sparrow, and A Piece of Cake|
+Plant and harvest 4 Super Hot Chili Pepper.
+Fish for 2 Ghostly Fish Remains off Barnacle Bay and Peddler's Post.
+Cook 2 Green Flame Compound and bring them to Milo.
+Follow Milo over the bridge to Sharkfin Isle. Put out the green flame with your Watering Can.
+Talk to Captain Jack Sparrow about the hidden writing.
+Put Milo and Jack Skellington in your ship's crew.
+Dock at Hideout Island, in the south of Barnacle Bay.
+Go into the stone fortress, clear the rocks and plants with your Pickaxe and talk to Milo at the wall with writing.
+Solve the puzzle by matching its symbols with those elsewhere on the island.
+Find the Atlantean Diagram behind the wall and talk to Milo.
+# The Curious Curator|Milo|Milo at friendship level 10, Moana unlocked, some progress with Wendy, and the Coral Depths|Expedition Glasses, Expedition Jacket, Expedition Gloves, Expedition Boots
+Put Milo in your ship's crew and dock at Quandary Island, south of the Kingdom of Oublié. Talk to Milo at the gate.
+Use your Shovel to spell ATLANTIS in the Atlantean letters.
+Go through the gate, talk to Milo and pick up the Ancient Throne and the Kingdom Display Shelf.
+Show your finds to Milo.
+Go with him to the entrance of the Mystical Cave on Dazzle Beach. With Milo, photograph the Atlantean statues, the big mask and the Atlantean cooking station, and show him the pictures.
+Go to the Coral Depths and follow Milo to the museum site.
+Decorate it with the Atlantean Throne, Display Shelf and Statue. The diagram and lamp are optional.
+Talk to Milo to greet the guests, then again to close the museum.
+# Bring Me That Horizon|Captain Jack Sparrow|Captain Jack Sparrow unlocked, and The Enchanted Ship|
+Use Pirate's Basics from your inventory to make a pirate flag with a motif, and change the flag or sail texture.
+Put on bold or traditional clothing and talk to Jack. The wiki has no list of what counts, so check the tags on each piece in your wardrobe.
+Recruit Milo, then put Milo and Jack in your ship's crew.
+Talk to Jack in the captain's cabin.
+Sail, salvage treasure at a ripple out at sea and talk to Jack in the cabin again.
+Salvage three wrecks near Hideout Island, steering carefully between the southern shipwrecks.
+Show the Seashell Trinket to Jack.
+# Not All Treasure Is Gold|Captain Jack Sparrow|Jack at friendship level 7, and Mssng Lttrs, for Milo|Jade Fire Ship's Lantern
+Put out the 5 green flames in Jack's house and talk to him.
+Gather 5 Jade Embers from the fires, 5 Sand Dollars, 3 Shipwreck Parts and 1 Restored Doubloons. Craft the Ship's Lantern.
+Hang it beside the Shell Map in Jack's house. Open the memory that appears and ask First Mate Marcus about the map.
+Put Jack in your ship's crew, sail to Toucan Island and dock.
+Walk with Jack along the edge of the island and meet him at the strange tiles.
+Solve the island puzzle with your Shovel. You can ask Marcus for advice.
+Dig up and open the Jade Pirate Treasure Chest.
+Read the note on the ground, Memory 95, and talk to Jack.
+# Them Crooked Pirates|Captain Jack Sparrow|Jack at friendship level 10|Red Sailor's Trophy Necklace, Sailing Sparrow Rings, Red Cavalier's Coat, Sailing Sparrow Shirt, Jack Sparrow's Compass
+Dig up 3 Old Clock Fragment on the beach of Galleon Gulf, and gather 5 Shipwreck Parts and 2 Ancient Artifact.
+Craft the Loudly Ticking Clock.
+Ask Megara where to find Jack.
+Investigate Captain Hook's ship and confront Jack in Hook's house, the Jolly Roger.
+Go to the Coral Depths in the Kingdom of Oublié and follow Jack.
+Remove 5 Dark Kelp to reach Jack's ship.
+Gather 3 Dark Ship's Timbers near the kelp, 3 Dark Ship's Mast around the ship, 3 Torn Net and 3 Shipwreck Parts from bubbles, and 1 Black Sails.
+Complete the blueprint of the wreck and talk to Jack at the ship.
+Meet him at Galleon Gulf and set his ship afloat there.
+Take a picture of Jack in front of it and talk to him.
+# The Statue's Secret|Megara|Megara unlocked, A Piece of Cake, and Dory unlocked|
+Bring Megara 3 Chocolate Neapolitan Oxalis and 2 Mint Neapolitan Oxalis.
+Talk to her in her house about the broken statue.
+Take a picture of the statue and show it to Milo.
+Dig up 2 pieces of the statue in Frosted Fjord, in Candy Cove.
+Put the Statue Arms on the statue and talk to Megara.
+Show the picture to Dory underwater and follow her through the Dessert Depths.
+Pull the Statue Trinket Box out of the debris and pick it up.
+Use it to fix the statue in Megara's house.
+Pick up the Mysterious Paper and bring it to Megara.
+# Oceans of Truth|Megara|Megara at friendship level 4, and Wendy unlocked|Magical Letters
+Go to Sweetwater Wharf in Candy Cove, near the Narwhal, and talk to Megara.
+Fish in Candy Cove for 2 Jellyfish and 3 Bucket of Sweets, and give them to the Narwhal.
+Catch the Magical Letters that fly away and talk to Megara, then to Captain Jack Sparrow.
+Sail to Stonecutter Island and dock.
+Turn the statues: the warrior toward the docks, the raven toward the muse, the muse toward the hint book, the dancer toward the warrior and the lion away from the group.
+Catch the letters on the island and talk to Megara.
+Salvage the last letters from the ripples near Donut Island.
+Bring all the letters to Megara's house and touch the memory to put the contract back together.
+Talk to Megara.
+# The Unbreakable Parchment|Megara|Megara at friendship level 7, and Hercules, Mushu and Mulan unlocked|Contract Cauldron
+In Megara's house, talk to Hercules about Wendy's contract.
+Pick up the 2 ripped pieces in the house. If the contract has repaired itself, bring it to Megara.
+Talk to Mulan, then again inside the house.
+Quickly put out Mushu's 6 fires and talk to Megara.
+Show the contract to Ursula.
+Gather the Contract Cauldron Blueprint, 10 Candy Pebbles, 4 Igloo Crab, 1 Shiny Crystalline Barnacle and 3 Pink Coral. The wiki doesn't say where the blueprint is.
+Craft the Contract Cauldron, bring it to Ursula and go into her lair.
+Talk to Captain Hook. Put the contract in the cauldron, pick it up, and do it again.
+Talk to Captain Hook.
+# Smeecoming Smee|Captain Hook|Captain Hook unlocked, and No Pirates Allowed|
+Cook a Kraken Tart (Mini-Kraken, Wheat, Lychee) and a Luminous Hibiscus Tea (Luminous Hibiscus), and bring them to Captain Hook.
+Talk to Merlin about facial hair, then bring the Shaving Kit to Hook in his house, the Jolly Roger.
+Clean up 5 shaving cream bubbles with your Watering Can and talk to Hook.
+Put on the Smee-Style Shirt and Beanie and talk to Hook.
+# The Calamitous Crew|Captain Hook|Captain Hook at friendship level 4, and Sulley, Mike Wazowski and Remy unlocked|Captain Hook's Portrait
+Meet the new crew in Hook's house and talk to him about training.
+Find the Training Ropes, Training Cooking Pot and Training Rhyme Book in the house, and put each on its matching crate.
+Talk to the recruits, then to Hook.
+Put Hook and Mike in your ship's crew and sail to Stonecutter Island, east of Candy Cove.
+Talk to Hook there and solve the island's puzzle.
+Pick up the Cursed Treasure and bring it to Hook.
+# The Treasure Trap|Captain Hook|Captain Hook at friendship level 7, and Oceans of Truth, for Megara|Captain Hook's Throne
+Sail with Hook to Quandary Island, southeast of the Kingdom of Oublié, and talk to him.
+Put the Cursed Treasure in the golden chest.
+Break the Candy Skull with your Pickaxe and pick up the 2 keys. Put one on top of each stone pillar.
+Talk to Hook.
+Place 3 of Hook's Cursed Treasure Placards in the Kingdom of Oublié.
+Go back to Quandary Island, talk to Hook and check the trap at the back of the island.
+Pick up the Suspicious Red Feather and talk to Hook.
+# Hook's Souvenirs|Captain Hook|Captain Hook at friendship level 10|Red Cavalier's Hat, Captain's Cravat with Ruby Pin, Red Cavalier's Breeches, Brown Cavalier's Boots
+Get the Crate of Pirate Merchandise from Hook's house.
+Bring Hook the Suspicious Red Feather.
+Pick up his crate in Peter Pan's Hideout and talk to Hook.
+Craft the Pirate Souvenir Cart from 5 Shipwreck Parts, 4 Torn Net, 3 Electric Eel Kelp and the Crate of Pirate Merchandise.
+Decorate with the cart and 20 Rope Fences.
+Talk to Hook about the grand opening.
+# Journal to Adventure|Wendy|Wendy unlocked, and Forging Friendships|Wendy's Desk
+Dig and fish around Galleon Gulf for 3 Lost Journal Pages and bring them to Wendy.
+Ask Captain Jack Sparrow about them.
+Read the Kraken Tart recipe in your inventory, cook one (Mini-Kraken, Wheat, Lychee) and bring it to Jack.
+Dock at Toucan Island and chase the toucans for 3 more pages. Bring them to Wendy.
+Talk to Megara in her house and touch the memory piece there to put the journal together.
+Talk to Wendy.
+# Picture Perfect|Wendy|Wendy at friendship level 4, and Olaf and Vanellope unlocked|Candy Clam
+Take pictures of the Candy Bridge, the Cake Waterfall and the Candy Skull in Candy Cove, and show them to Wendy.
+Clear 6 pieces of debris at Sweetwater Wharf and tell Olaf.
+Talk to Wendy in the Dessert Depths. Gather 3 Colorful Algae and bring them to her.
+Ask Vanellope about Candy Clams.
+Get a feather: the Spare Hat Feather in the Jolly Roger, or a Toucan Feather in the Infernal Fortress on Shipwreck Shores.
+Tickle the clam with it and pick up the Candy Pearl.
+Tell Wendy, take a picture of the clam and show Olaf the pearl.
+Craft Olaf's Phenomenarwhal Sculpture from the Candy Clam Pearl, 3 Rock Candy, 5 Iridescent Seashells and 3 Gummiberry Juice.
+Place it on Sweetwater Wharf, take a group picture and talk to Wendy.
+# A Villainous Twist|Wendy|Wendy at friendship level 7, and Peter Pan, Mother Gothel and Ariel unlocked|Colorful Rocking Horse
+In Hook's house, find the Adventure Journal, the Suspicious Vial and the Strange Note. Read the note.
+Talk to Wendy and bring her the journal and the vial.
+Gather the Colorful Fabric Scraps in Wendy's House, 10 Shipwreck Parts and 5 Torn Net from Shipwreck Shores and 3 Nougat Nugget around Candy Cove.
+Craft the Azure Rocking Horse and give it to Peter Pan.
+Ask Merlin or Tinker Bell what is in the vial.
+Put on the Warm Mittens, gather 2 Icebound Flowers in the Grand Garden of the Kingdom of Oublié and bring them to Wendy.
+Ask Ariel about golden starfish and follow her from the Underwater Crossing off Shipwreck Shores.
+Collect 3 Golden Starfish in the bubbles and bring them to Wendy.
+Cook the Magical Remedy and meet Wendy in Hook's house.
+Give the remedy to Peter Pan while Hook and Mother Gothel talk.
+Leave the house with Peter and catch up with Wendy.
+# Back to Page One|Wendy|Wendy at friendship level 10|Wendy's Adventure Journal, Friendship Tapestry, Silhouette Cameo Earrings, Summer Vintage Academy Bow, Dress and Shoes
+Take a picture of the Throne Room in the Kingdom of Oublié and talk to Wendy.
+Gather a Sparkly Dewdrop from the Forgotten Lagoon, a Mango Wrasse, Magical Ivy and a Mermaid Gourd. The wiki gives no amounts. Cook the Royal Herbicide.
+Add it to your Watering Can, remove 8 bushes in the Throne Room and talk to Wendy.
+Repair the broken wall with 5 Pink Coral, 10 Iridescent Seashells, 3 Green Bubble Blooms and 5 Gold Sand.
+Ask Wendy about the ripped tapestry, take another picture and show it to the Forgotten.
+Get the other half from the Forgotten, repair the tapestry and join the halves.
+Touch the memory shard in the Throne Room and talk to Wendy.
+# Operation: Good Neighbor|Lilo|Lilo at friendship level 2, Friends Aren't Food, Breaking the Ice, and Frosted Heights|
+Look at the Goodness Level Meter in Stitch's House and talk to Lilo.
+Gather 10 flowers, drop them in Scar's Cave, water them and show Scar.
+Bring Scar 8 Mint.
+Cook Hot Cocoa (Cocoa Bean, Sugarcane, Milk) and bring it to Elsa in her Ice Cavern. Talk to Lilo.
+Clean up 6 puddles in the cavern and talk to Elsa.
+Go back to Stitch's House, talk to Lilo and follow the green paint and sandy prints toward the Cursed Cave.
+Talk to Stitch. Dig up the meter on the little island near Skull Rock.
+Talk to Lilo.
+# A Fishy Forecast|Lilo|Lilo at friendship level 4, Moana unlocked, and some progress with Remy|
+Look for Pudge the fish along the shore of Dazzle Beach.
+Talk to Goofy and use his Fishing Scissors to free Pudge. Talk to Lilo.
+Cook a Peanut Butter Sandwich (Peanut, Wheat) and bring it to Pudge on Dazzle Beach.
+Talk to Moana, then carefully catch Pudge.
+Craft the Cozy Aquarium from 6 Hardwood, 6 Softwood, 6 Glass, 3 Sand and Pudge.
+Place it in the Valley or your house and talk to Lilo.
+# Everybody Dance!|Lilo|Lilo at friendship level 7, the Beast and Mirabel unlocked, and Very Sleepy Stitch|
+Talk to the Beast, Mirabel and Mickey, then to Lilo.
+Craft the Dance Pavilion from 8 Softwood, 8 Hardwood and 8 Palm Leaves and place it on Dazzle Beach.
+Join Lilo's first class and talk to her.
+Bring Coffee (Coffee Bean) to the Beast.
+Find the books from Anna's library in Anna's House and bring them to Mirabel.
+Bring eggs to Mickey.
+Craft the Decorated Dance Pavilion, place it on Dazzle Beach, join the second class and talk to Lilo.
+# 'Ohana Means EVERYONE|Lilo|Lilo at friendship level 10, Cinderella unlocked, and some progress with Tiana|Island Retro Shades, Island Sun Hat, Island Drape Shorts, Island Halter Top
+Put on the Spy Glasses.
+Look for clues in Tiana's Palace, take a picture of the suspicious boxes and tell Lilo.
+Find the Suspicious Documents in Goofy's House and bring them to Lilo.
+Listen to Merlin and the Fairy Godmother.
+Look for clues in Cinderella's House, take a picture of the suspicious bottles and tell Lilo.
+Bring the Super Secret Invitations to any 3 of these: Tiana's Palace, Goofy's House, the Dreamlight Library, the Fairy Godmother's House and Cinderella's House. Talk to Lilo.
+Craft the 'Ohana Photo Board from 7 Hardwood, 7 Softwood and Lilo's Photo Collection.
+Place it in the Valley, celebrate next to it and talk to Lilo.
 `;
