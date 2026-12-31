@@ -39,7 +39,7 @@
 
   // ---- Shared pieces ----
   const bar = c => `<progress max="${c.all || 1}" value="${c.done}" aria-label="${c.done} of ${c.all}"></progress><span class="count">${c.done} of ${c.all}</span>`;
-  const has = new Set(DC.icons.split(" "));
+  const has = new Set([DC.icons].concat(DC.moreIcons).join(" ").split(/\s+/));
   const icon = name => { const f = DC.slug(name); return has.has(f) ? `<img class="icon" src="icons/${f}.webp" alt="" width="40" height="40" loading="lazy" decoding="async">` : ""; };
   const iconOf = i => icon(i.icon || i.name);
   const row = (i, meta, tag) => `<li><label><input type="checkbox" data-id="${esc(i.id)}"${isDone(i) ? " checked" : ""}>${iconOf(i)}<span><b>${esc(i.name)}</b>${tag ? ` <em class="tag">${tag}</em>` : ""}${meta ? `<small>${meta}</small>` : ""}</span></label></li>`;
@@ -154,7 +154,7 @@
       ${m.kinds ? `<p class="note">Enough to make every meal and crafting recipe you haven't ticked, once each. Totals drop as you tick them off. Items you craft first are counted as they are, not broken down.${m.unknown ? ` ${m.unknown} recipe${m.unknown === 1 ? " isn't" : "s aren't"} counted because we don't have the materials yet.` : ""}</p>
       ${m.groups.map(([title, list]) => `<h3>${title}</h3><ul class="totals">${list.map(x => `<li>${icon(x.name)}<span>${esc(x.name[0].toUpperCase() + x.name.slice(1))}</span><b>${x.amount.toLocaleString("en-US")}</b></li>`).join("")}</ul>`).join("")}` : `<p class="empty">You've ticked every meal and crafting recipe we have materials for.</p>`}</details>
       ${cards(DC.menu, "collect")}
-      <p class="note">In the same order as the game's Collection menu. Still to be added: ${DC.notYet.join(", ").replace(/, ([^,]*)$/, " and $1")}. Wild critters also have <a href="#/collect/critters">a list of their own</a>.</p>`;
+      <p class="note">In the same order as the game's Collection menu.${DC.notYet.length ? ` Still to be added: ${DC.notYet.join(", ").replace(/, ([^,]*)$/, " and $1")}.` : ""} Wild critters also have <a href="#/collect/critters">a list of their own</a>.</p>`;
     const box = document.getElementById("totals");
     box.ontoggle = () => { totalsOpen = box.open; };
   }
@@ -399,7 +399,7 @@
       <li>Resets and daily tasks: <a href="https://www.thegamer.com/disney-dreamlight-valley-daily-reset-respawn-times-schedule-guide/">TheGamer</a> and <a href="https://gamerant.com/disney-dreamlight-valley-what-do-each-every-day/">Game Rant</a></li>
       <li>Flowers: <a href="https://www.destructoid.com/all-flowers-and-where-to-find-them-in-disney-dreamlight-valley/">Destructoid</a>. Villager unlocks: <a href="https://gamesradar.com/disney-dreamlight-valley-characters-how-to-get">GamesRadar</a>. Salvaging: <a href="https://www.theclick.gg/?p=117851">The Click</a></li></ul>
       <h2>Still to be added</h2><ul class="prose">
-      <li>Furniture and clothing</li>
+      ${DC.notYet.map(t => `<li>${t}</li>`).join("")}
       <li>Materials for a few crafting recipes, and possibly some event recipes</li>
       <li>${(n => `Where ${n[0]} things come from. For ${n[1]} more we only know part of it, such as the area or that it was an event reward`)([...finds().values()].reduce((n, f) => { if (!f.sure) n[f.ways.length ? 1 : 0]++; return n; }, [0, 0]))}</li>
       <li>Steps for most quests. ${quests.filter(q => q.walk).length} of ${quests.length} have them, and more are added in batches</li>

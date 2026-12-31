@@ -109,6 +109,15 @@
   const gear = byDetail("gear", "wm", DC.gear);
   const tales = lines(DC.tales).map(l => { const [n, quest, cost] = l.split("|"); return item("tales", n, "sv", cost.replace(/\d+/g, "$& ×"), { quest, cost }); });
 
+  // Furniture, clothing and motifs come grouped: { group: "name|source|area" lines }. The same name can't be ticked twice, so the first one counts.
+  const fromGroups = (cat, table) => {
+    const seen = new Set();
+    return Object.entries(table).flatMap(([group, text]) => text.trim() ? lines(text).map(l => { const [n, how, area] = l.trim().split("|"); return item(cat, n, area || "dv", how, { group }); }) : [])
+      .filter(i => !seen.has(i.id) && seen.add(i.id));
+  };
+  const BIG = [["furniture", "Furniture Sets", DC.furniture], ["clothing", "Clothing Sets", DC.clothing], ["motifs", "Touch of Magic Motifs", DC.motifs]].map(([id, title, table]) => ({ id, title, items: fromGroups(id, table) }));
+  DC.notYet = BIG.filter(c => !c.items.length).map(c => c.title);
+
   DC.collections = [
     { id: "characters", title: "Characters", items: characters },
     { id: "critters", title: "Critters", items: critters, note: "Times are your local time." },
@@ -127,7 +136,7 @@
     { id: "scramblecoin", title: "Scramblecoin", items: scramblecoin },
     { id: "puzzles", title: "Puzzles", items: puzzles, note: "A Haunted Festival Tale could only be solved during its event." },
     { id: "tales", title: "Lorekeeper Tales", items: tales, note: "Each tale lists the Snippets it takes to put in order." }
-  ];
+  ].concat(BIG.filter(c => c.items.length));
   // The same items nested as in the game's Collection menu.
   const listOf = id => DC.collections.find(c => c.id === id).items;
   const split = (items, groups, rest) => {
@@ -148,6 +157,7 @@
     ["ingredients", "Ingredients", split(listOf("ingredients").concat(fish.filter(i => i.name !== "Balloon Fish")), DC.ingredientGroups, () => "Fish")],
     ["crafting", "Crafting Recipes", split(crafting, DC.craftingGroups, i => /\bFence\b/.test(i.name) ? "Fences" : PAVING.test(i.name) ? "Paving" : "Furniture")],
     ["materials", "Materials", ordered(["Foraging", "Fishing", "Mining", "Underwater", "Digging", "Salvaging"], listOf("foraging").concat(gems, fish.filter(i => i.name === "Balloon Fish")), i => i.id.startsWith("gems:") ? "Mining" : i.id.startsWith("fish:") ? "Fishing" : MINED.test(i.name) ? "Mining" : (HOW.find(h => h[0].test(i.detail)) || [0, "Foraging"])[1])],
+    ...BIG.filter(c => c.items.length).map(c => [c.id, c.title, ordered([], c.items, i => i.group)]),
     ["memories", "Memories", ordered([], memories, i => i.group)],
     ["timebending", "Timebending", split(listOf("timebending"), {}, () => "Timebending")],
     ["scramblecoin", "Scramblecoin", split(scramblecoin, {}, () => "Scramblecoin")],
@@ -204,7 +214,7 @@
   }
   // ---- Where to get ----
   // One entry per name, with every way we know to get it. `sure` is false when we only know part of the answer.
-  const KIND = { characters: "Character", critters: "Critter", companions: "Companion", fish: "Fish", gems: "Gem", foraging: "Material", ingredients: "Ingredient", meals: "Meal", crafting: "Crafted item", memories: "Memory", timebending: "Timebending find", snippets: "Snippet", mounts: "Mount", gear: "Mount gear", scramblecoin: "Scramblecoin figure", tales: "Lorekeeper tale", puzzles: "Puzzle" };
+  const KIND = { characters: "Character", critters: "Critter", companions: "Companion", fish: "Fish", gems: "Gem", foraging: "Material", ingredients: "Ingredient", meals: "Meal", crafting: "Crafted item", memories: "Memory", timebending: "Timebending find", snippets: "Snippet", mounts: "Mount", gear: "Mount gear", scramblecoin: "Scramblecoin figure", tales: "Lorekeeper tale", puzzles: "Puzzle", furniture: "Furniture", clothing: "Clothing", motifs: "Motif" };
   const ACTIONS = [[/, flowers$/, "Pick the flower"], [/, digging$/, "Dig"], [/, mining$/, "Mine rocks"], [/, fishing$/, "Fish"], [/, on the ground$/, "Pick it up from the ground"]];
   DC.buildFinds = function () {
     const finds = new Map();
@@ -228,6 +238,7 @@
       else if (id === "timebending") way(f, "Timebending", "Use the Royal Hourglass on Eternity Isle. " + d, more);
       else if (id === "scramblecoin") way(f, "Scramblecoin figure", d, more);
       else if (id === "tales") way(f, "Lorekeeper tale", i.quest ? "Opened by " + i.quest + "." : "", Object.assign(more, { materials: i.cost }));
+      else if (id === "furniture" || id === "clothing" || id === "motifs") { if (d) way(f, "How to get it", d, more); }
       else if (id === "puzzles") { const m = d.match(/^(Quest|Event): (.*)/); way(f, "Solve it", m ? (m[1] === "Quest" ? "During the quest " : "At ") + m[2] : "In the Keepsake Sea. We don't know which quest yet.", Object.assign(more, { sure: !!m })); }
       else if (id === "gear") { if (/^Quest: /.test(d)) way(f, "Quest reward", d.slice(7), more); else way(f, "Mount gear", d, more); }
       else if (id === "mounts") { if (/premium/i.test(d)) way(f, d, "", more); }

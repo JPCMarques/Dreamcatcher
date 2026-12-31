@@ -24,5 +24,3 @@ DC.craftingGroups = {
 "Fences":"Black Metal Barrier; Flowering Wood Fencing; Iron Spike and Brick Fence — Base",
 "Furniture":"Snowy Alpine Half Arch with Fence; Shiny Doubloon Path; Jelly Bean Path; Seashell Mosaic Path; Scattered Doubloon Path; Strewn Doubloon Path"
 };
-// In the game's menu, but with no list here yet.
-DC.notYet = ["Furniture Sets", "Clothing Sets", "Touch of Magic Motifs"];
