@@ -43,12 +43,26 @@
   const row = (i, meta, tag) => `<li><label><input type="checkbox" data-id="${esc(i.id)}"${isDone(i) ? " checked" : ""}>${iconOf(i)}<span><b>${esc(i.name)}</b>${tag ? ` <em class="tag">${tag}</em>` : ""}${meta ? `<small>${meta}</small>` : ""}</span></label></li>`;
   const wiki = page => "https://dreamlightvalleywiki.com/" + page;
   // A tickable row whose steps stay closed until opened, so nothing is spoiled.
-  const walkRow = (i, extra) => {
+  // Turns the name of another quest inside a step into a link to that quest's own page.
+  const questUrl = q => "#/quest/" + encodeURIComponent(q.id);
+  const places = new Set(["Teapot Falls", "Mount Olympus"]); // also names of places, so linked only when a step says to finish them
+  const linkable = DC.questLists.flatMap(l => l.items).concat(DC.events.flatMap(e => e.items.filter(i => i.walk.who))).sort((a, b) => b.name.length - a.name.length);
+  function withLinks(text, self, isStep) {
+    const held = [];
+    let out = text;
+    for (const q of linkable) {
+      if (!out.includes(q.name) || q === self || (isStep && places.has(q.name) && !/^(Complete|Finish) /.test(text))) continue;
+      out = out.split(q.name).join(`\u0001${held.length}\u0002`);
+      held.push(`<a href="${questUrl(q)}">${esc(q.name)}</a>`);
+    }
+    return esc(out).replace(/\u0001(\d+)\u0002/g, (m, n) => held[n]);
+  }
+  const walkRow = (i, extra, open) => {
     const w = i.walk;
     if (!w) return row(i, extra);
     const facts = [w.who && "Given by: " + w.who, w.needs && "Needs: " + w.needs, w.reward && "Reward: " + w.reward].filter(Boolean);
-    const body = `${facts.length ? `<ul class="facts">${facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}${w.steps.length ? `<ol>${w.steps.map(t => `<li>${esc(t)}</li>`).join("")}</ol>` : ""}`;
-    return row(i, extra).replace("<li>", `<li class="walk">`).replace(/<\/li>$/, `<details><summary>${w.steps.length ? "Steps" : "Reward"}<span class="sr"> for ${esc(i.name)}</span></summary>${body}</details></li>`);
+    const body = `${facts.length ? `<ul class="facts">${facts.map(f => `<li>${withLinks(f, i)}</li>`).join("")}</ul>` : ""}${w.steps.length ? `<ol>${w.steps.map(t => `<li>${withLinks(t, i, true)}</li>`).join("")}</ol>` : ""}`;
+    return row(i, extra).replace("<li>", `<li class="walk">`).replace(/<\/li>$/, `<details${open ? " open" : ""}><summary>${w.steps.length ? "Steps" : "Reward"}<span class="sr"> for ${esc(i.name)}</span></summary>${body}</details></li>`);
   };
   const foods = Object.fromEntries(DC.species.map(s => [s[0], s[3]]));
   const foodOf = i => DC.critterFoods[i.name] || foods[i.group];
@@ -199,10 +213,20 @@
     main.innerHTML = `<a class="back" href="#/events">All events</a><h1>${esc(e.title)}</h1>
       <p class="lead">${isOn(e, now) ? ends(e, now) : now < e.opens ? "Starts " + day(e.opens) : ran(e) + ". A return isn't confirmed."}</p><p class="total" id="total">${bar(count(e.items))}</p>
       <p>${esc(e.intro)}</p><h2>How to take part</h2>${prose(e.how)}
-      <h2>${e.quests ? "Quests" : "Checklist"}</h2><ul class="rows">${e.items.map(i => walkRow(i, "")).join("")}</ul>
+      ${[["Quests", i => i.walk.who], ["Checklist", i => !i.walk.who]].map(([title, test]) => [title, e.items.filter(test)]).filter(x => x[1].length).map(([title, list]) => `<h2>${title}</h2><ul class="rows">${list.map(i => walkRow(i, "")).join("")}</ul>`).join("")}
       ${duties.length ? `<details><summary><h2>Duties</h2> <span class="count">${duties.length}</span></summary><p class="note">${esc(e.dutyNote)}</p><ol class="prose">${duties.map(([t, n]) => `<li>${esc(t)} <span class="count">${n} tokens</span></li>`).join("")}</ol></details>` : ""}
       <p><a href="${wiki(e.link)}">More on the wiki</a></p>`;
     main.ondone = () => { document.getElementById("total").innerHTML = bar(count(e.items)); };
+  }
+
+  // One quest on its own page, for links from other quests' steps.
+  function questPage(q) {
+    const e = DC.events.find(x => x.items.includes(q)), l = DC.questLists.find(x => x.items.includes(q));
+    main.innerHTML = `<a class="back" href="#/${e ? "events/" + e.id : "quests/" + l.id}">${esc(e ? e.title : l.title)}</a><h1>${esc(q.name)}</h1>
+      ${owned(q) ? "" : `<p class="note">Needs ${esc(DC.areas[q.area])}.</p>`}
+      <ul class="rows">${walkRow(q, e ? "" : esc(q.group), true)}</ul>
+      ${q.walk ? "" : `<p class="note">We haven't written the steps for this quest yet. The wiki has them.</p>`}
+      <p><a href="${wiki(encodeURIComponent(q.name.replace(/ /g, "_")))}">More on the wiki</a></p>`;
   }
 
   // ---- Guides ----
@@ -288,6 +312,7 @@
     else if (page === "collect") collectPage();
     else if (page === "quests" && quest) listPage(quest.title, "", quest.items, `<a class="back" href="#/quests">All quests</a>`);
     else if (page === "quests") main.innerHTML = `<h1>Quests</h1>${cards(DC.questLists, "quests")}`;
+    else if (page === "quest" && linkable.some(q => q.id === decodeURIComponent(id || ""))) questPage(linkable.find(q => q.id === decodeURIComponent(id)));
     else if (page === "events" && event) eventPage(event);
     else if (page === "events") eventsPage();
     else if (page === "guides" && guide) guidePage(guide);
@@ -295,7 +320,7 @@
     else if (page === "settings") settingsPage();
     else if (page === "sources") sourcesPage();
     else home();
-    document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#/" + page ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#/" + (page === "quest" ? "quests" : page) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     const h = main.querySelector("h1");
     document.title = (page ? h.textContent + " | " : "") + "Dreamcatcher";
   }
