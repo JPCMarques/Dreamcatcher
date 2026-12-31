@@ -434,6 +434,28 @@
       <h2>Where sources disagree</h2><p>A few critter schedules differ between guides, mostly in Storybook Vale and Wishblossom Mountains. Those critters carry a note. For the rarest base-game colors we use the six-hour windows given by two guides, although the wiki lists the whole day.</p>`;
   }
 
+  // "What should I go after?": one collectible you're missing, in an area you own, that we can say how to get.
+  // Premium, event and special-edition items are left out, since most can't be had on demand.
+  let goAfter = "", listsUsed;
+  const findOf = i => finds().get(DC.slug(i.name));
+  const canGoAfter = i => owned(i) && !i.special && !isDone(i) && findOf(i) && findOf(i).ways.some(w => w.sure);
+  function pickOne() {
+    const all = every().filter(i => canGoAfter(i) && i.id !== goAfter);
+    // A list first, then an item, so the thousands of furniture pieces don't crowd out everything else.
+    const lists = DC.menu.map(c => ({ title: c.title, items: c.items.filter(i => all.includes(i)) })).filter(c => c.items.length);
+    if (!lists.length) return;
+    const list = lists[Math.random() * lists.length | 0];
+    goAfter = list.items[Math.random() * list.items.length | 0].id; listsUsed = list.title;
+  }
+  function goAfterCard() {
+    const i = goAfter && every().find(x => x.id === goAfter), f = i && findOf(i);
+    const button = `<button type="button" id="go-after">${i ? "Give me another" : "Pick something for me to get"}</button>`;
+    if (!i) return `<section class="answer goafter"><h2>Something to go after</h2><p>${button}</p></section>`;
+    return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what">${iconOf(i)}<div><h3>${esc(i.name)}</h3><p class="note">${esc(listsUsed)}</p></div></div>
+      <ul class="ways">${f.ways.map(wayRow).join("")}</ul>
+      <p><label><input type="checkbox" data-id="${esc(i.id)}"${isDone(i) ? " checked" : ""}> Got it</label> · <a href="${whereUrl(f)}">Open in Where to get</a></p><p>${button}</p></section>`;
+  }
+
   function home() {
     filters.area = "";
     const regular = every().filter(i => !i.special).concat(DC.questLists.flatMap(c => c.items));
@@ -441,8 +463,15 @@
     main.innerHTML = `<h1>Your Dreamlight Valley checklist</h1><p class="total">${bar(count(regular))}</p>
       <p class="lead"><a href="#/now">${open.length} limited-time collectible${open.length === 1 ? "" : "s"} you're missing ${open.length === 1 ? "is" : "are"} out now</a></p>
       ${on.length ? `<p class="lead"><a href="#/events">${on.length} event${on.length === 1 ? " is" : "s are"} on now. Next to end: ${on.filter(e => +e.closes === +on[0].closes).map(e => esc(e.title)).join(" and ")}, ${["today", "tomorrow"][daysLeft(on[0], now)] || day(lastDay(on[0]))}</a></p>` : ""}
+      ${goAfterCard()}
       <h2>Collectibles</h2>${cards(DC.menu, "collect")}${specialCard()}<h2>Quests</h2>${cards(DC.questLists, "quests")}
       <p class="note">Don't own every expansion? <a href="#/settings">Hide the areas you don't have</a></p>`;
+    main.ondone = id => { home(); const box = main.querySelector(`[data-id="${CSS.escape(id)}"]`); if (box) box.focus(); };
+    document.getElementById("go-after").onclick = () => {
+      pickOne();
+      if (!goAfter || !canGoAfter(every().find(x => x.id === goAfter))) say("Nothing left to suggest in the areas you own.");
+      home(); document.getElementById("go-after").focus({ preventScroll: true });
+    };
   }
 
   // Ticks several items at once and offers to take back just those.
