@@ -895,25 +895,25 @@ Ballerina Dress
 Ballerina Shoes
 Ballerina Tiara
 Bare Feet
-Basic Asymmetrical Gown
+Basic Asymmetrical Gown|The Boutique, 1,000 Daisy Coins
 Basic Backpack
-Basic Bandana
+Basic Bandana|The Boutique, 100 Daisy Coins
 Basic Baseball Cap
-Basic Blazer
-Basic Chelsea Boots
-Basic Circle Scarf
+Basic Blazer|The Boutique, 300 Daisy Coins
+Basic Chelsea Boots|The Boutique, 100 Daisy Coins
+Basic Circle Scarf|The Boutique, 100 Daisy Coins
 Basic Cottage Dress
 Basic Cropped Cardigan
-Basic Dress Shoes
-Basic Fashion Jacket
+Basic Dress Shoes|The Boutique, 100 Daisy Coins
+Basic Fashion Jacket|The Boutique, 1,000 Daisy Coins
 Basic Fedora|The Boutique, 300 Daisy Coins
-Basic Headphones
+Basic Headphones|The Boutique, 300 Daisy Coins
 Basic Hoodie
-Basic Hoodie (2)
+Basic Hoodie (2)|The Boutique, 300 Daisy Coins
 Basic Horizontal Mermaid
 Basic Long-Sleeved Gown
 Basic Mickey Hat
-Basic Silk Gloves
+Basic Silk Gloves|The Boutique, 100 Daisy Coins
 Basic Spirit Jersey
 Basic Sweater
 Basic Sweetheart Strapless Gown
