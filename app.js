@@ -1,0 +1,245 @@
+(function () {
+  const DC = window.DC, KEY = "dreamcatcher.v1", main = document.getElementById("main"), toast = document.getElementById("toast");
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  // ---- Saved progress ----
+  const allAreas = Object.keys(DC.areas);
+  const blank = () => ({ done: {}, tasks: {}, areas: allAreas.slice(), hideCollected: false });
+  // Accepts only the shapes we write, so a damaged or foreign backup can't break the page.
+  function clean(raw) {
+    const s = blank();
+    if (!raw || typeof raw !== "object") return s;
+    for (const id of Object.keys(raw.done || {})) if (raw.done[id]) s.done[id] = 1;
+    for (const [id, t] of Object.entries(raw.tasks || {})) if (Number.isFinite(t)) s.tasks[id] = t;
+    if (Array.isArray(raw.areas)) s.areas = allAreas.filter(a => a === "dv" || raw.areas.includes(a));
+    s.hideCollected = !!raw.hideCollected;
+    return s;
+  }
+  let state = blank(), saveFailed = false;
+  try { state = clean(JSON.parse(localStorage.getItem(KEY))); } catch (e) { /* start fresh */ }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(state)); }
+    catch (e) { if (!saveFailed) { saveFailed = true; say("Your browser is blocking storage, so ticks will be lost when you close this page."); } }
+  }
+  window.addEventListener("storage", e => { if (e.key === KEY) { try { state = clean(JSON.parse(e.newValue)); render(); } catch (err) { /* ignore */ } } });
+
+  const owned = i => state.areas.includes(i.area);
+  const isDone = i => !!state.done[i.id];
+  const count = items => { const mine = items.filter(owned); return { done: mine.filter(isDone).length, all: mine.length }; };
+
+  let toastTimer;
+  function say(text, undo) {
+    clearTimeout(toastTimer);
+    toast.textContent = text;
+    if (undo) { const b = document.createElement("button"); b.textContent = "Undo"; b.onclick = () => { undo(); toast.textContent = ""; }; toast.append(b); }
+    toastTimer = setTimeout(() => { toast.textContent = ""; }, 8000);
+  }
+
+  // ---- Shared pieces ----
+  const bar = c => `<progress max="${c.all || 1}" value="${c.done}" aria-label="${c.done} of ${c.all}"></progress><span class="count">${c.done} of ${c.all}</span>`;
+  const row = (i, meta, tag) => `<li><label><input type="checkbox" data-id="${esc(i.id)}"${isDone(i) ? " checked" : ""}><span><b>${esc(i.name)}</b>${tag ? ` <em class="tag">${tag}</em>` : ""}${meta ? `<small>${meta}</small>` : ""}</span></label></li>`;
+  const foods = Object.fromEntries(DC.species.map(s => [s[0], s[3]]));
+  function meta(i) {
+    const parts = [];
+    if (i.stars) parts.push("★".repeat(i.stars) + " " + i.group);
+    if (i.detail) parts.push(i.detail);
+    if (i.week) parts.push(DC.describeSchedule(i.week));
+    if (foods[i.group]) parts.push("Favorite: " + foods[i.group]);
+    if (i.note) parts.push(i.note);
+    return parts.map(esc).join("<br>");
+  }
+
+  // ---- Checklist pages ----
+  const filters = { text: "", missing: false };
+  function listPage(title, note, items, back) {
+    const c = count(items);
+    main.innerHTML = `${back}<h1>${esc(title)}</h1><p class="total" id="total">${bar(c)}</p>${note ? `<p class="note">${esc(note)}</p>` : ""}
+      <div class="tools"><label>Search <input type="search" id="q" value="${esc(filters.text)}" autocomplete="off"></label>
+      <label class="check"><input type="checkbox" id="missing"${filters.missing ? " checked" : ""}> Only show missing</label></div><div id="list"></div>`;
+    const list = document.getElementById("list");
+    const draw = () => {
+      const words = filters.text.toLowerCase().split(/\s+/).filter(Boolean);
+      const shown = items.filter(i => owned(i) && !(filters.missing && isDone(i)) && words.every(w => (i.name + " " + i.detail + " " + (i.group || "")).toLowerCase().includes(w)));
+      const byGroup = title.includes("quests");
+      const groups = new Map();
+      shown.forEach(i => { const k = byGroup ? i.group : i.area; groups.set(k, (groups.get(k) || []).concat(i)); });
+      list.innerHTML = [...groups].map(([k, g]) => `<details open><summary><h2>${esc(byGroup ? k : DC.areas[k])}</h2> <span class="count">${g.length}</span></summary><ul class="rows">${g.map(i => row(i, byGroup ? "" : meta(i))).join("")}</ul></details>`).join("")
+        || `<p class="empty">${items.some(owned) ? "Nothing matches. Clear the search or show collected items." : `This belongs to an area you've hidden. <a href="#/settings">Change your areas</a>`}</p>`;
+    };
+    document.getElementById("q").oninput = e => { filters.text = e.target.value; draw(); };
+    document.getElementById("missing").onchange = e => { filters.missing = e.target.checked; draw(); };
+    main.ondone = () => { document.getElementById("total").innerHTML = bar(count(items)); };
+    draw();
+  }
+  const cards = (list, path) => `<ul class="cards">${list.filter(c => c.items.some(owned)).map(c => `<li><a href="#/${path}/${c.id}"><b>${esc(c.title)}</b>${bar(count(c.items))}</a></li>`).join("")}</ul>`;
+
+  // ---- Available now ----
+  const DAY = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  const clock = d => d.getHours() === 0 ? "midnight" : d.getHours() === 12 && !d.getMinutes() ? "noon" : d.toLocaleTimeString("en-US", { hour: "numeric", minute: d.getMinutes() ? "2-digit" : undefined });
+  function when(d, now) {
+    // Midnight belongs to the day that is ending, which is how people say it.
+    const ref = d.getHours() === 0 ? new Date(d - 1) : d;
+    return clock(d) + (ref.toDateString() === now.toDateString() ? "" : " on " + DAY[ref.getDay()]);
+  }
+  const weather = i => /\brain/.test(i.note || "");
+  function nowPage() {
+    const now = new Date(), wanted = i => owned(i) && !(state.hideCollected && isDone(i));
+    const pool = DC.timed.filter(i => !weather(i) && !DC.isAlways(i.week) && wanted(i));
+    const always = DC.timed.filter(i => !weather(i) && DC.isAlways(i.week) && wanted(i));
+    const rain = DC.collections.flatMap(c => c.items).filter(i => weather(i) && !/event/.test(i.note) && wanted(i));
+    const open = pool.filter(i => DC.isOpen(i.week, now)), next = DC.nextCycle(pool, now);
+    const info = (i, extra) => [extra, i.detail, foods[i.group] && "Favorite: " + foods[i.group], i.note].filter(Boolean).map(esc).join("<br>");
+    const until = i => { const d = DC.closesAt(i, now); return d ? "Until " + when(d, now) : ""; };
+    const soon = (a, b) => DC.closesAt(a, now) - DC.closesAt(b, now);
+    const openIds = new Set(open.map(i => i.id));
+    const nextRows = next ? next.items.slice().sort((a, b) => openIds.has(a.id) - openIds.has(b.id)) : [];
+    const leaving = next ? open.filter(i => !next.items.includes(i)) : [];
+    const none = pool.length ? "No limited-time collectibles are out right now." : "You've collected everything that keeps a schedule.";
+    main.innerHTML = `<h1>Available now</h1><p class="lead">${DAY[now.getDay()]}, ${clock(now)} your time.${next ? ` Next change at ${when(next.at, now)}.` : ""}</p>
+      <div class="tools"><label class="check"><input type="checkbox" id="hide"${state.hideCollected ? " checked" : ""}> Hide ones I've collected</label></div>
+      <section id="open"><h2>Out right now <span class="count">${open.length}</span></h2><p class="note">These keep a schedule. Critters also need to be fed, usually over several days.</p>
+      ${open.length ? `<ul class="rows">${open.sort(soon).map(i => row(i, info(i, until(i)))).join("")}</ul>` : `<p class="empty">${none}</p>`}</section>
+      ${next ? `<section id="next"><h2>Next cycle, ${when(next.at, now)} <span class="count">${nextRows.length}</span></h2>
+      ${leaving.length ? `<p class="note">Leaving: ${leaving.map(i => esc(i.name)).join(", ")}</p>` : ""}
+      ${nextRows.length ? `<ul class="rows">${nextRows.map(i => row(i, info(i, DC.describeSchedule(i.week)), openIds.has(i.id) ? "" : "New")).join("")}</ul>` : `<p class="empty">Nothing with a schedule will be out.</p>`}</section>` : ""}
+      ${rain.length ? `<details id="rain"><summary><h2>Depends on the weather</h2> <span class="count">${rain.length}</span></summary><ul class="rows">${rain.map(i => row(i, info(i))).join("")}</ul></details>` : ""}
+      ${always.length ? `<details id="always"><summary><h2>Out at any time</h2> <span class="count">${always.length}</span></summary><ul class="rows">${always.map(i => row(i, info(i))).join("")}</ul></details>` : ""}`;
+    document.getElementById("hide").onchange = e => { state.hideCollected = e.target.checked; save(); nowPage(); document.getElementById("hide").focus(); };
+    main.ondone = (id, on) => {
+      const expanded = [...main.querySelectorAll("details[open]")].map(d => d.id);
+      nowPage();
+      expanded.forEach(d => { const el = document.getElementById(d); if (el) el.open = true; });
+      const box = main.querySelector(`[data-id="${CSS.escape(id)}"]`);
+      if (box) box.focus();
+      else {
+        document.getElementById("hide").focus({ preventScroll: true });
+        const it = DC.timed.concat(rain).find(i => i.id === id);
+        if (on) say(`${it.name} collected and hidden.`, () => { delete state.done[id]; save(); nowPage(); });
+      }
+    };
+  }
+
+  // ---- Daily and weekly ----
+  const taskId = (kind, name) => kind + ":" + DC.slug(name);
+  function taskList(kind, tasks, now) {
+    const by = new Map();
+    tasks.filter(t => state.areas.includes(t[1])).forEach(t => by.set(t[0], (by.get(t[0]) || []).concat([t])));
+    return [...by].map(([reset, g]) => `<h3>${esc(DC.resets[reset])}</h3><ul class="rows">${g.map(([, , name, detail]) => {
+      const id = taskId(kind, name), on = state.tasks[id] >= DC.lastReset(reset, now);
+      return `<li><label><input type="checkbox" data-task="${id}"${on ? " checked" : ""}><span><b>${esc(name)}</b><small>${esc(detail)}</small></span></label></li>`;
+    }).join("")}</ul>`).join("");
+  }
+  function tasksPage() {
+    const now = new Date();
+    const feed = DC.species.map(s => ["midnight", s[1], "Feed " + s[0].toLowerCase(), s[3] + ". " + s[2]]);
+    main.innerHTML = `<h1>Daily and weekly</h1><p class="lead">Ticks clear by themselves at each reset.</p>
+      <section id="daily"><h2>Every day</h2>${taskList("daily", DC.daily, now)}</section>
+      <section id="feeding"><h2>Critter feeding</h2><p class="note">One feeding per species a day. <a href="#/now">See which are out now</a></p>${taskList("daily", feed, now)}</section>
+      <section id="weekly"><h2>Every week</h2>${taskList("weekly", DC.weekly, now)}</section>`;
+  }
+
+  // ---- Guides ----
+  const wiki = page => "https://dreamlightvalleywiki.com/" + page;
+  function guidePage(g) {
+    const names = g.collect.map(id => DC.collections.find(c => c.id === id));
+    main.innerHTML = `<a class="back" href="#/guides">All guides</a><h1>${esc(g.title)}</h1>
+      ${g.area !== "dv" ? `<p class="note">Needs ${esc(DC.areas[g.area])}.</p>` : ""}
+      <h2>How it works</h2><ul class="prose">${g.how.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+      <h2>Tips</h2><ul class="prose">${g.tips.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
+      <h2>Quests</h2><ul class="rows">${g.quests.filter(q => owned(DC.findQuest(q[0]))).map(([name, who, why]) => { const q = DC.findQuest(name); return row(q, esc(who) + "<br>" + esc(why)); }).join("")}</ul>
+      ${g.upgrades ? `<p class="note">${esc(g.upgrades)}</p>` : ""}
+      ${names.length ? `<h2>Checklists</h2>${cards(names, "collect")}` : ""}
+      <p><a href="${wiki(g.link)}">More on the wiki</a></p>`;
+  }
+
+  function settingsPage() {
+    main.innerHTML = `<h1>Settings</h1>
+      <h2>Areas you own</h2><p class="note">Hidden areas disappear from every list and total. Your ticks are kept.</p>
+      <ul class="rows">${allAreas.map(a => `<li><label><input type="checkbox" data-area="${a}"${state.areas.includes(a) ? " checked" : ""}${a === "dv" ? " disabled" : ""}><span><b>${esc(DC.areas[a])}</b>${a === "dv" ? "<small>Base game</small>" : ""}</span></label></li>`).join("")}</ul>
+      <h2>Move your progress</h2><p>Progress is saved in this browser only. Export a file here, then import it on your other device. Importing adds to the ticks already there.</p>
+      <p class="buttons"><button id="export">Export progress</button> <label class="button">Import progress<input type="file" id="import" accept="application/json,.json"></label></p>`;
+    main.querySelectorAll("[data-area]").forEach(b => b.onchange = () => { state.areas = allAreas.filter(a => a === "dv" || main.querySelector(`[data-area="${a}"]`).checked); save(); });
+    document.getElementById("export").onclick = () => {
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(Object.assign({ app: KEY }, state))], { type: "application/json" }));
+      a.download = "dreamcatcher-progress.json"; a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    };
+    document.getElementById("import").onchange = async e => {
+      try {
+        const raw = JSON.parse(await e.target.files[0].text());
+        if (raw.app !== KEY) throw new Error("not ours");
+        const add = clean(raw);
+        Object.assign(state.done, add.done);
+        for (const [id, t] of Object.entries(add.tasks)) state.tasks[id] = Math.max(t, state.tasks[id] || 0);
+        state.areas = add.areas; state.hideCollected = add.hideCollected;
+        save(); settingsPage(); say(`Imported ${Object.keys(add.done).length} ticks.`);
+      } catch (err) { say("That file isn't a Dreamcatcher export. Nothing was changed."); e.target.value = ""; }
+    };
+  }
+
+  function sourcesPage() {
+    main.innerHTML = `<h1>Sources and known gaps</h1>
+      <p>Most data comes from the <a href="https://dreamlightvalleywiki.com/">Dreamlight Valley Wiki</a>, shared under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. We reformatted and shortened it, and the data on this site is shared under the same license.</p>
+      <h2>Also used</h2><ul class="prose">
+      <li>Critter hours: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3231918177">Steam critter guide</a>, <a href="https://www.destructoid.com/disney-dreamlight-valley-critter-schedule/">Destructoid</a> and <a href="https://www.phoenixuprising.net/ddlv-critters-companions-guide/">Phoenix Uprising</a></li>
+      <li>Recipes: <a href="https://www.videogameschronicle.com/guide/disney-dreamlight-valley-guide-recipe-list/">VGC</a> and Destructoid's lists for <a href="https://www.destructoid.com/all-disney-dreamlight-valley-wishblossom-ranch-recipes/">Wishblossom</a>, <a href="https://www.destructoid.com/all-disney-dreamlight-valley-honeyglow-woods-recipes/">Honeyglow Woods</a> and <a href="https://www.destructoid.com/all-disney-dreamlight-valley-the-keepsake-sea-recipes/">Keepsake Sea</a></li>
+      <li>Resets and daily tasks: <a href="https://www.thegamer.com/disney-dreamlight-valley-daily-reset-respawn-times-schedule-guide/">TheGamer</a> and <a href="https://gamerant.com/disney-dreamlight-valley-what-do-each-every-day/">Game Rant</a></li>
+      <li>Flowers: <a href="https://www.destructoid.com/all-flowers-and-where-to-find-them-in-disney-dreamlight-valley/">Destructoid</a>. Villager unlocks: <a href="https://gamesradar.com/disney-dreamlight-valley-characters-how-to-get">GamesRadar</a>. Salvaging: <a href="https://www.theclick.gg/?p=117851">The Click</a></li></ul>
+      <h2>Still to be added</h2><ul class="prose">
+      <li>Furniture and clothing</li>
+      <li>Base Valley crafting recipes after the letter M, and materials for most furniture recipes</li>
+      <li>Event memories, and journals other than the Old Ruler's</li>
+      <li>Storybook Vale companions that aren't wild critters</li>
+      <li>Exact spots for some expansion ingredients</li>
+      <li>Event quests, and full walkthroughs for villager quests</li></ul>
+      <h2>Where sources disagree</h2><p>A few critter schedules differ between guides, mostly in Storybook Vale and Wishblossom Mountains. Those critters carry a note. For the rarest base-game colors we use the six-hour windows given by two guides, although the wiki lists the whole day.</p>`;
+  }
+
+  function home() {
+    const every = DC.collections.concat(DC.questLists).flatMap(c => c.items);
+    const now = new Date(), open = DC.timed.filter(i => owned(i) && !isDone(i) && !weather(i) && !DC.isAlways(i.week) && DC.isOpen(i.week, now));
+    main.innerHTML = `<h1>Your Dreamlight Valley checklist</h1><p class="total">${bar(count(every))}</p>
+      <p class="lead"><a href="#/now">${open.length} limited-time collectible${open.length === 1 ? "" : "s"} you're missing ${open.length === 1 ? "is" : "are"} out now</a></p>
+      <h2>Collectibles</h2>${cards(DC.collections, "collect")}<h2>Quests</h2>${cards(DC.questLists, "quests")}
+      <p class="note">Don't own every expansion? <a href="#/settings">Hide the areas you don't have</a></p>`;
+  }
+
+  // ---- Routing ----
+  function render() {
+    const [page = "", id] = location.hash.replace(/^#\/?/, "").split("/");
+    main.ondone = null;
+    const col = DC.collections.find(c => c.id === id), quest = DC.questLists.find(c => c.id === id), guide = DC.guides.find(g => g.id === id);
+    if (page === "now") nowPage();
+    else if (page === "tasks") tasksPage();
+    else if (page === "collect" && col) listPage(col.title, col.note, col.items, `<a class="back" href="#/collect">All collectibles</a>`);
+    else if (page === "collect") main.innerHTML = `<h1>Collectibles</h1>${cards(DC.collections, "collect")}`;
+    else if (page === "quests" && quest) listPage(quest.title, "", quest.items, `<a class="back" href="#/quests">All quests</a>`);
+    else if (page === "quests") main.innerHTML = `<h1>Quests</h1>${cards(DC.questLists, "quests")}`;
+    else if (page === "guides" && guide) guidePage(guide);
+    else if (page === "guides") main.innerHTML = `<h1>Guides</h1><p class="lead">How each activity works, and the quests that unlock or upgrade it.</p><ul class="cards">${DC.guides.filter(owned).map(g => `<li><a href="#/guides/${g.id}"><b>${esc(g.title)}</b><small>${g.quests.filter(q => owned(DC.findQuest(q[0]))).length} quests</small></a></li>`).join("")}</ul>`;
+    else if (page === "settings") settingsPage();
+    else if (page === "sources") sourcesPage();
+    else home();
+    document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#/" + page ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    const h = main.querySelector("h1");
+    document.title = (page ? h.textContent + " | " : "") + "Dreamcatcher";
+  }
+  main.addEventListener("change", e => {
+    const { id, task } = e.target.dataset, on = e.target.checked;
+    if (id) { if (on) state.done[id] = 1; else delete state.done[id]; save(); if (main.ondone) main.ondone(id, on); }
+    if (task) { if (on) state.tasks[task] = Date.now(); else delete state.tasks[task]; save(); }
+  });
+  document.querySelector(".skip").onclick = e => { e.preventDefault(); main.focus(); };
+  window.addEventListener("hashchange", () => { filters.text = ""; render(); window.scrollTo(0, 0); main.focus({ preventScroll: true }); });
+
+  // Schedules and resets all change on the hour, so refresh those pages when the hour turns.
+  let hourSeen = new Date().toDateString() + new Date().getHours();
+  function tick() {
+    const h = new Date().toDateString() + new Date().getHours();
+    if (h !== hourSeen) { hourSeen = h; if (/^#\/(now|tasks)/.test(location.hash) || location.hash.length < 3) render(); }
+  }
+  setInterval(tick, 20000);
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) tick(); });
+  render();
+})();
