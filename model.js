@@ -94,12 +94,14 @@
   const characters = grouped("characters", DC.characters);
   characters.forEach(c => { c.detail = [c.group, DC.characterNotes[c.name]].filter(Boolean).join(". "); });
   const memories = [];
+  // These sets have one picture for all their pages, saved under the set's name.
+  const ONE_PICTURE = ["Aurora's Journals", "Gaston's Journal", "Jafar's Journal", "Cruella's Journals", "Rapunzel's Lyrics", "Monsters, Inc. Sticky Notes", "Agrabah Marketplace Diaries", "TripleDent Gum Wrappers"];
   // Dreamlight Valley Memories keep their short names, "Memory 12", so ticks saved earlier still count.
   for (const row of DC.memoryGroups) {
     const [label, group, which, area] = typeof row[1] === "number" ? [row[0] + " Memory", row[0], row[1]] : row, short = label === "Dreamlight Valley Memory";
     if (group === "Old Ruler's Lost Diaries") for (let n = 1; n <= 62; n++) { if (n !== 22) memories.push(item("memories", label + " " + n, n >= 50 && n <= 58 ? "ei" : "dv", DC.diaries[n], { group })); }
     else for (const n of Array.isArray(which) ? which : Array.from({ length: which }, (x, k) => k + 1))
-      memories.push(item("memories", (short ? "Memory" : label) + " " + n, area || (short && Object.keys(DC.memoryAreas).find(a => DC.memoryAreas[a].includes(n))) || "dv", short ? DC.memoryNotes[n] : "", { group, icon: label + " " + n }));
+      memories.push(item("memories", (short ? "Memory" : label) + " " + n, area || (short && Object.keys(DC.memoryAreas).find(a => DC.memoryAreas[a].includes(n))) || "dv", short ? DC.memoryNotes[n] : "", { group, icon: ONE_PICTURE.includes(group) ? group : label + " " + n }));
   }
   // Notes in DC.extraWhere are "text" or "heading|text". For companions and memories the text also shows in the list.
   const extra = name => { const v = DC.extraWhere[name], bar = v.indexOf("|"); return bar < 0 ? ["Find it", v] : [v.slice(0, bar), v.slice(bar + 1)]; };

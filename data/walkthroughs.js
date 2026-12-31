@@ -2815,4 +2815,7 @@ Bring him 6 Night Shard.
 Talk to Merlin and look at the four sparkling potions in his house. Take the yellow Day's Leaf Potion.
 Place it on the Giant Night Thorn in the Vitalys Mine and talk to Jack.
 Pick up the Night Thorn Sprout and bring it to Jack.
+# A Sticky Situation|Olaf|A Lost Book and Ursula's Transformation Bundle, bought with 4,000 Moonstones, according to the one guide we found. It can start while you break sea debris on Dazzle Beach|10 Sturdy Chairs
+Talk to Olaf. He is learning to use crafting stations and has a secret project.
+Keep talking to him. He used the 100 sticks you gave him in A Lost Book to make 10 Sturdy Chairs, and gives them to you.
 `;
