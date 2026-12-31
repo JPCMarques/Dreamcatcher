@@ -1873,4 +1873,257 @@ Talk to Anna.
 Gather 40 Snowballs, 12 Pebbles, 8 Fabric, 8 Dry Wood and 4 Carrot, then talk to Anna.
 Craft the Snow Family and place it in the Forest of Valor.
 Join the party.
+# Breaking the Ice|Elsa|Welcoming Elsa|260 Friendship; pickaxe upgrade that clears small ice blocks
+Follow Elsa to the Ice Cavern.
+Gather a vial of ocean water, 5 Sunflower, 5 Lemon, 2 Sugarcane and 3 Garlic.
+Craft the Warmth of Summer Potion and bring it to Elsa.
+Enter the Ice Cavern and clear 4 ice blocks.
+Follow Elsa through the cavern and talk to her.
+Find where the sound comes from, deeper in the cave, and pick up the Blue Crest.
+Talk to Elsa, place the Blue Crest on the sculpted wall and talk to her again.
+# What Home Feels Like|Elsa|Elsa at friendship level 3, progress with Remy, and the Glade of Trust|530 Friendship; Arendellian Pickled Herring recipe
+Bring Elsa 1 Lemon, 5 Dandelion, 3 Garlic, 2 Onion and 1 Empty Vial for the Dandelion Syrup.
+Catch a Glittering Herring in the Glade of Trust on a rainy day.
+Cook an Arendellian Pickled Herring, and an Arendellian Fish Pie, which also needs Wheat and Butter. Bring both to Elsa.
+Dig up Elsa's Secret Chest near the Ice Cavern.
+Give Elsa an Arendellian Extra-Pickled Herring.
+Place the Purple Crest on the wall of the Ice Cavern and return to Elsa.
+# The Singing Ice|Elsa|Elsa at friendship level 6, and Frosted Heights|1,320 Friendship; pickaxe upgrade that breaks large ice blocks
+Follow Elsa deeper into the Ice Cavern.
+Gather White Daisy, Red Falling Penstemon and Pink Bromeliad.
+Craft an Icy Bouquet and bring it to Elsa.
+Collect 5 Ice Chunks in the Ice Cavern, a vial of freezing water in Frosted Heights and 3 Snowballs.
+Craft the Cold of Winter Potion and return to Elsa.
+Break the big ice block the sound comes from and collect the Orange Crest.
+Place it on the wall of the Ice Cavern and return to Elsa.
+# The Ice Cavern Mystery|Elsa|Elsa at friendship level 10|1,230 Friendship; Gleaming Ice Gown
+Follow Elsa to the ice statues in the Ice Cavern.
+Talk to Anna and take the Green Crest from her house.
+Place it on the wall of the Ice Cavern and return to Elsa.
+Place the items the game asks for on the pedestals. The wiki text doesn't name them.
+# Leaving The Woods Behind|Kristoff|Kristoff unlocked, and Burying the Eel for the Coconuts|330 Friendship
+Take the Burned Logs from Kristoff's old campfire in the Forest of Valor.
+Grind them into Ashes at a crafting station.
+Boil the Ashes at a cooking station to make Lye, and bring it to Kristoff.
+Talk to Maui.
+Gather the soap ingredients and show Kristoff the Coconuts.
+Craft Carrot Soap and bring it to him.
+# Frozen Memories|Kristoff|Kristoff at friendship level 3, Elsa, and Lost Loves and Missing Memories|670 Friendship
+Talk to Elsa.
+Gather 6 Aquamarine and 3 Swamp Water, and bring them to her.
+Ask Anna for a lock of her hair and bring it to Elsa.
+Place the Magic Ice Block in the Valley and sculpt it with your pickaxe.
+Talk to Kristoff.
+# A Broken Sled|Kristoff|Kristoff at friendship level 10, the Glade of Trust, and Frosted Heights|2,330 Friendship; Kristoff's Sled; three more items at Kristoff's Stall
+Follow Kristoff to his sled, free it from the ice and show it to him.
+Get the book "Ice-cident: How to Fix Your Sled" from the library in his house.
+Gather 50 Fiber, 30 Hardwood, 10 Iron Ingot and 9 Tinkering Parts.
+Repair the sled at a crafting station and bring it to Kristoff.
+Bring him one each of Fiber, Brick, Glass and Iron Ingot.
+# Kristoff: A Romantic in the Making|Kristoff|During Ask Daisy|1,000 Friendship
+Drop or place 20 flowers around Arendelle Castle and water them.
+Cook 10 meals with Cocoa Bean and bring them to Kristoff.
+Return to Daisy.
+# A Place for Joy|Olaf|Olaf at friendship level 2, Scar, progress with Mickey, and the Sunlit Plateau|260 Friendship
+Bring Olaf 3 Salmon, 4 Red Bromeliad, 4 White Passion Lily and 1 Blue Passion Lily.
+Watch him give the gift to Mother Gothel, then talk to him.
+Bring the flowers to Scar.
+Meet Olaf at the bridge on the Sunlit Plateau, pick up the memory there and talk to him.
+Gather 18 Softwood, 4 Iron Ingot and 4 Rope, and ask Minnie for a curtain.
+Craft the Stage and bring it to Olaf.
+# A Story to Tell|Olaf|Olaf at friendship level 4|510 Friendship
+Talk to Remy, then gather 2 Corn, Sugarcane and Butter for Olaf's snack.
+Get Pure Ice from Elsa and return to Olaf.
+Talk to Kristoff and Donald, then to Olaf.
+Photograph the Pillar of Courage in the Forest of Valor, the Elephant Graveyard on the Sunlit Plateau and the ruins in the Forgotten Lands.
+Return to Olaf.
+# The Role of a Lifetime|Olaf|Olaf at friendship level 7, Buzz Lightyear, and Anna|1,280 Friendship
+Gather 12 Softwood, 3 Purple Marsh Milkweed and 1 Empty Vial.
+Craft High-Quality Paper and Purple Ink, and bring them to Donald.
+Tell Olaf the bad news.
+Ask the villagers on the list to audition, then talk to Olaf.
+Listen to Anna's audition and talk to Olaf.
+# Olaf Presents..."Dreamlight Valley"|Olaf|Olaf at friendship level 10, and progress with Donald|1,850 Friendship; Theatrical Supplies; Permafrost Cloud
+Gather 12 Dry Wood, 4 Green Passion Lily, 2 White Impatiens and 2 Orange Marsh Milkweed.
+Craft the cutouts, bring them to Olaf and talk to Anna.
+Gather 15 Fiber, 6 Softwood and 3 Fabric, and find 4 of Donald's feathers in his house.
+Bring them to Anna, take the Donald Duck Mask and talk to Olaf.
+Put on the mask and rehearse with Olaf.
+Place the Stage in Frosted Heights and put on the play there.
+Talk to Olaf.
+# A Holiday Treat for Olaf|Jack Skellington|Jack at friendship level 7, and The Holiday Poll|875 Friendship
+Gather 4 Fabric, 6 Dark Wood and 12 Fiber.
+Craft a Blank Book and bring it to Jack.
+# A Hoot and a Half|Olaf|Olaf's Fun Facts, on a rug in the east wing of the Library of Lore|1,000 Friendship; 5 Barley; 500 Storybook Magic
+Pick up Olaf's Fun Facts.
+Listen to Olaf and the Lorekeeper, then talk to the Lorekeeper and to Anna.
+In the Bind, photograph the Library of Lore, the hidden doorway beneath the bridge, the fountains and the owls.
+Return to Olaf.
+Befriend any owl in the Bind and return to Olaf.
+Place an Autumn Mage Scarecrow in the Bind, crafting one if you need to. Return to Olaf.
+# Olaf's Grand Exhibition|Olaf|Olaf unlocked|The Grand Exhibition building
+Talk to Olaf.
+Place the Grand Exhibition in your Valley and pay for it at the Scrooge McDuck sign.
+Talk to Olaf inside, follow him to the Peaceful Meadow door and talk to him in the room behind it.
+Finish the room's aquarium, diorama and habitat. Each has its own quest.
+Talk to Olaf.
+# Grand Exhibition: Aquarium|Olaf|During Olaf's Grand Exhibition|
+Mine Garnet, Shiny Garnet, Peridot, Shiny Peridot and Onyx in the Peaceful Meadow.
+Put them in the display in front of the aquarium.
+Catch Bass, Bream, Catfish and Rainbow Trout in the Peaceful Meadow.
+Add them to the aquarium.
+# Grand Exhibition: Diorama|Olaf|During Olaf's Grand Exhibition|
+Gather Purple Rising Penstemon, Green Rising Penstemon, Yellow Daisy, Red Daisy and White Daisy in the Peaceful Meadow.
+Put them in the diorama's display case.
+Talk to Olaf in the Peaceful Meadow room.
+Repair the four blueprint panels: left, left center, right center and right.
+# Grand Exhibition: Habitat|Olaf|During Olaf's Grand Exhibition|
+Get Banana, Carrot, Raspberry, Wheat, Lettuce and Basil from the Peaceful Meadow.
+Put them in the habitat's display case.
+Befriend the critters of the Peaceful Meadow with their favorite foods, and add them to the habitat.
+# My Kingdom for a Scroll|Mother Gothel|Mother Gothel at friendship level 2, and WALL-E|260 Friendship
+Talk to Scrooge.
+Gather 50 Softwood, 30 Soil and a box of electronic components from WALL-E's House.
+Craft the Micberry Tree, place it beside Scrooge's Store and return to Scrooge.
+Dig up Scrooge's locked chest on Dazzle Beach, and fish his key out of the water in the Glade of Trust.
+Bring both to Mother Gothel.
+# Shine a Light|Mother Gothel|Mother Gothel at friendship level 4|530 Friendship
+Gather 45 Softwood, 60 Fiber, 3 Garnet, 3 Aquamarine and 3 Citrine.
+Craft 3 Sunlight Torches with them and the Magic Sap she gives you, then return to her.
+Go to the bottom of the Mystical Cave and place the torches on the Pedestal of the Sun.
+Photograph the symbols that appear and show Mother Gothel the picture.
+# The Sunstone Fragments|Mother Gothel|Mother Gothel at friendship level 7, progress with Merlin, and the Sunlit Plateau|1,320 Friendship
+Find the Dawn Fragment on the Sunlit Plateau between 12 AM and 8 AM.
+Find the Noon Fragment in the Glade of Trust between 8 AM and 3 PM.
+Find the Dusk Fragment in the Forest of Valor between 3 PM and 11 PM.
+Bring all three to Mother Gothel.
+# Village Project: Restoring the Sunstone|Mother Gothel|Mother Gothel at friendship level 10, Frosted Heights, and the Forgotten Lands|1,230 Friendship; Mother Gothel's Standing Mirror
+Gather Lemon, ocean water, Oregano and Mint, and restore the Dawn Fragment at a cooking station.
+Bring it to Mother Gothel.
+Bury the Dusk Fragment in the Forgotten Lands and tend it for about an hour, until it is restored.
+Bring it to Mother Gothel.
+Collect 5 Sun Meteorites in the Forgotten Lands and show them to her.
+Craft the Sunstone and bring it to her.
+# A House Fit for a Duck|Donald Duck|Progress with Kristoff, and Dazzle Beach|260 Friendship
+Talk to Scrooge about Donald's house.
+Gather 16 Softwood, 8 Hardwood, 2 Iron Ingot and 4 Rope.
+Craft the Boat Repair Kit and bring it to Donald.
+Follow him to his house on Dazzle Beach and pay for it at the Scrooge McDuck sign.
+Inside, pick up 2 of Donald's awards, 2 jugs, his book and the mysterious junk. Bring them to Donald.
+Open the Rusty Time Capsule from your inventory and talk to Donald about it.
+# A Fishy Dispute|Donald Duck|Donald at friendship level 4, and the Sunlit Plateau|530 Friendship
+Put on the Green Fishing Waders from Donald.
+Catch 10 fish in the ocean and tell him.
+Follow Donald to where he saw the catfish and catch it.
+Bring him the time capsule, open it and talk about what you found.
+Find the place from Memory 12 on the Sunlit Plateau and dig there.
+Bring the Locked Time Capsule to Donald.
+# The Forgotten Project|Donald Duck|Donald at friendship level 6, progress with Minnie and Mickey, and the Glade of Trust|1,320 Friendship
+Talk to Merlin about the time capsule.
+Gather 2 Yellow Bromeliad, 3 Pink Houseleek, 2 White Marsh Milkweed, 3 Blue Hydrangea and 1 Empty Vial.
+Craft Odorous Magnificus and bring it to Merlin.
+Open the time capsule and talk to Donald.
+Find the places from Memory 12 on the Sunlit Plateau and tell Donald about the wooden crates.
+Ask Mickey for his Dreamlight Magnifier and use it on the crates.
+Bring the crates to Donald.
+# The Dreamlight Fountain|Donald Duck|Donald at friendship level 10, and the Forgotten Lands|1,850 Friendship; Donald's Sailor Coat
+Follow Donald to the campsite on the Sunlit Plateau, search it and bring him the note.
+Find the second campsite, in the Forgotten Lands, and dig around it for the instructions.
+Pick up Memory 12 and talk to Donald.
+Gather 35 Stone, 5 Iron Ingot, 18 Soil, 8 Hardwood and 10 Clay.
+Craft the Dreamlight Fountain and bring it to Donald in the Forgotten Lands.
+Place the Celebration Ribbon near the fountain and celebrate.
+# The Mystery of the Stolen Socks|Donald Duck|A Slimy Stocking from Dazzle Beach, after Donald's boat is repaired|
+Ask the villagers whose Slimy Stocking it is.
+Search Donald's house and remove the 5 pieces of trash.
+Pick up the Strange Device and bring it to Donald.
+# The Sock-Stealing Space Alien Strikes Again!|Donald Duck|The Mystery of the Stolen Socks, and a Chewed-Up Sock from the ground|
+Ask the villagers whose Chewed-Up Sock it is.
+Search Goofy's House and remove the 5 pieces of trash.
+Bring the Blue Fur to Donald.
+# Built to Destroy!|Donald Duck|The Sock-Stealing Space Alien Strikes Again!, and a Knitted Orange Sock from the Forest of Valor|Stitch's Sock Stash; unlocks Stitch
+Ask Mickey, Kristoff and Merlin about the sock.
+Search Merlin's library and remove the 5 pieces of trash.
+Pick up the Mysterious Claw and bring it to Donald.
+Place the Homing Beacon on Skull Rock.
+Talk to Stitch, then to Donald.
+Place Stitch's House and pay for it at the Scrooge McDuck sign.
+Tell Stitch about his new home.
+# Villager of the Month: Donald|Donald Duck|During Sulley's Villager of the Month|
+Take 3 pictures of Donald beside the trash on Dazzle Beach, then talk to him.
+Remove the 8 pieces of trash and talk to him again.
+Bring the photo of Donald to Sulley.
+# A Warm Welcome|Goofy|Progress with Mickey and Merlin|180 Friendship
+Gather 3 Basil and 3 Oregano in the Peaceful Meadow and the Plaza.
+Follow the objectives in the game to the end. The wiki's list stops here.
+# Photographic Memory|Goofy|Goofy at friendship level 4|
+Photograph the trees Goofy lists while they are full of fruit, then return to him.
+Photograph squirrels in the Plaza and rabbits in the Peaceful Meadow, then return to him.
+Photograph dandelions and falling penstemons in the Plaza, and daisies and rising penstemons in the Peaceful Meadow. Flowers you drop from your inventory count too.
+Return to Goofy.
+# The Mysterious Wreck|Goofy|A Mysterious Paddle from Dazzle Beach|500 Friendship
+Ask Goofy about the wrecked raft.
+Gather 30 Hardwood, 7 Rope, 25 Clay and 10 Iron Ingot, then talk to Goofy.
+Craft a Raft Repair Kit and talk to him again.
+Repair the raft near Skull Rock on Dazzle Beach.
+Talk to Goofy.
+# Dinner with a Friend|Goofy|Goofy at friendship level 6, and Dazzle Beach|530 Friendship
+With Goofy at Dazzle Beach, catch 2 Shrimp in the blue ripples and pick up 2 Clam and 2 Scallop from the ground.
+Talk to Goofy.
+Cook 2 Bouillabaisse and bring them to him.
+# Photo Fervor|Goofy|Goofy at friendship level 8, progress with Remy and Scrooge, the Sunlit Plateau, the Forest of Valor, and the Glade of Trust|700 Friendship
+Photograph the giant willow tree in the Glade of Trust, the Elephant Graveyard on the Sunlit Plateau, Scrooge's Store, Chez Remy and the Dream Castle.
+Talk to Goofy.
+Photograph the Pillars he lists and talk to him again.
+Put on a hat and take a selfie with Goofy.
+Show him the photo.
+# Scrapbook Blitz|Goofy|Goofy at friendship level 10, Mickey, and Donald|790 Friendship; Goofy's Signature Hat
+Take pictures of 6 villagers, including Donald and Mickey.
+Return to Goofy.
+Place Goofy's Dreamlight Valley Scrapbook in the Valley and start the party.
+# The Ones That Got Away|Goofy|A Rift in Time|1,000 Friendship; 250 Mist; Mooncake
+Talk to Goofy.
+Catch 2 Dunebopper in the quicksand of the Glittering Dunes, 2 Robot Fish around Ancient's Landing and 2 Prisma Shrimp in the Wild Tangle.
+Bring them to Goofy.
+Cook any meal that uses one of those fish, then tell him about it.
+# Hangin' with Mickey|Mickey Mouse|Mickey at friendship level 2, and progress with Scrooge|150 Friendship
+Gather 3 White Daisy in the Peaceful Meadow, and 3 Blue Falling Penstemon and 8 Softwood in the Plaza.
+Craft a Tall Birdhouse and place it in the Valley.
+Talk to Mickey.
+# Missing Minnie|Mickey Mouse|Mickey at friendship level 3|310 Friendship
+Cook 2 Fish Sandwich, each with 1 fish and 1 Wheat, and 5 Crudités, each with 1 vegetable. Carrots are easiest.
+Bring all 7 meals to Mickey.
+Follow him to the big fishing spot on the right side of the Peaceful Meadow and talk to him.
+# Shadows and Bows|Mickey Mouse|Mickey at friendship level 6|600 Friendship
+Ask Goofy and Scrooge for their favorite memory of Minnie.
+Talk to Mickey and follow him to the Wishing Well in the Plaza.
+Talk to Minnie and let Mickey talk to her.
+Talk to Mickey.
+# Memory Magnification|Mickey Mouse|Mickey at friendship level 8, and the Forest of Valor|770 Friendship; unlocks Minnie
+Gather 1 Emerald and 2 Hardwood, and craft 6 Tinkering Parts.
+Craft the Dreamlight Magnifier and talk to Mickey.
+Find Minnie in the Valley and talk to her, then to Mickey.
+Place Minnie's House and have it built.
+Talk to Minnie, then to Mickey.
+# The Secret Door|Mickey Mouse|Mickey at friendship level 10, and the Sunlit Plateau|770 Friendship; Enchanting Fountain
+Try to open Mickey's chest in your inventory, then talk to him.
+Look at Mickey's third memory for the door's location.
+In the Dream Castle, go behind the plants just right of the bottom of the stairs. Use your magic on the large purple curtain.
+Talk to Mickey.
+Unlock the door with a Garnet, a Citrine, an Aquamarine and a Tourmaline.
+Go inside, then talk to Mickey about the room.
+# Flower Power|Mickey Mouse|The Promenade in the Wild Tangle, unlocked for 6,000 Mist|1,000 Friendship; 250 Mist; Miracle Growth Elixir
+Look for flowers on Eternity Isle, then talk to Mickey.
+Bring him 6 Blue Glass-Like Flower, 6 Orange Bird of Paradise and 6 Green Fly Trap.
+Gather the same flowers again. Bring them to Merlin for his experiments, or to Ursula for her potions.
+# You Have Mail!|Mickey Mouse|Faith, Trust, and Pixel Dust, and the Valley Visit Station placed|500 Friendship; unlocks Daisy and the Boutique
+Talk to Mickey.
+Place Daisy's House and pay for it at the Scrooge McDuck sign.
+Welcome Daisy, join her in her house and talk to her.
+Gather 3 Dream Shard, 5 Carrot, 3 Topaz and 3 White Daisy.
+Craft the Wonderland Amplification Elixir and use it from your inventory.
+Water the Mini Boutique in Daisy's House, pick it up and place the Boutique in the Valley.
+Go inside and talk to Daisy.
+Put one of your Touch of Magic creations on a mannequin or furniture pedestal, then talk to Daisy.
+Fill the Challenge Space with furniture that isn't Touch of Magic, and dress its mannequins. Talk to Daisy.
 `;
