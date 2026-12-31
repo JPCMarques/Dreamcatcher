@@ -629,7 +629,7 @@ Open all three pages, then return to Flynn.
 # The Trial of Virtue|Fauna|During The Ink-Stained World|
 Talk to the stained glass Fauna in the chamber.
 Use the Furniture menu to stop the shadows scaring the critters: put the raven's shadow in the cage and give the lion mouse ears.
-Cook Carrot Salad from 4 of these, starting with Enchanted Carrot: Enchanted Carrot, Tomato, Lettuce or Cucumber. Bring it to the rabbit.
-Cook Barley Salad from 3 of these, starting with Enchanted Barley: Enchanted Barley, Wheat or Carrot. Bring it to the Pegasus.
+Cook Carrot Salad from 4 of these: Enchanted Carrot, Tomato, Lettuce or Cucumber. Bring it to the rabbit.
+Cook Barley Salad from 3 of these: Enchanted Barley, Wheat or Carrot. Bring it to the Pegasus.
 Pick up the Sword of Truth and bring it to Fauna.
 `;
