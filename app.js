@@ -5,11 +5,12 @@
   // ---- Saved progress ----
   const allAreas = Object.keys(DC.areas);
   const blank = () => ({ done: {}, tasks: {}, areas: allAreas.slice(), hideCollected: false, compact: false });
+  const renamed = new Map(Object.entries(DC.renamed));
   // Accepts only the shapes we write, so a damaged or foreign backup can't break the page.
   function clean(raw) {
     const s = blank();
     if (!raw || typeof raw !== "object") return s;
-    for (const id of Object.keys(raw.done || {})) if (raw.done[id]) s.done[id] = 1;
+    for (const id of Object.keys(raw.done || {})) if (raw.done[id]) s.done[renamed.get(id) || id] = 1;
     for (const [id, t] of Object.entries(raw.tasks || {})) if (Number.isFinite(t)) s.tasks[id] = t;
     if (Array.isArray(raw.areas)) s.areas = allAreas.filter(a => a === "dv" || raw.areas.includes(a));
     s.hideCollected = !!raw.hideCollected;
