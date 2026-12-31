@@ -14,7 +14,6 @@ Gold Nugget|Gold Shard
 Iron Ingot|5 Iron Ore, 1 Coal Ore
 Rope|8 Fiber
 Tinkering Parts|2 Iron Ingot (makes 3)
-Dreamlight|10 Dream Shard (makes 250)
 Purified Night Shard|5 Night Shard, 1 Dream Shard
 Miracle Fishing Bait|10 Vitalys Crystal, 5 Red Algae, 500 Dreamlight
 Even More Miraculous Fishing Bait|20 Vitalys Crystal, 10 Red Algae, 1,000 Dreamlight
