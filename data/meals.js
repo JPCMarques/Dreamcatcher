@@ -111,7 +111,7 @@ Sake Maki|E3|Salmon, Seaweed, Rice
 Sake Sushi|E2|Salmon, Rice
 Savory Fish|E2|any fish, Lemon
 Scrambled Egg|E2|Egg, Cheese
-Seafood Boil||
+Seafood Boil|E4|any seafood, any spice, Potato, Corn
 Seafood Pasta|E3|any seafood, Wheat, Milk
 Seafood Pie|E3|any seafood, Wheat, Butter
 Seafood Salad|E2|any seafood, Lettuce
@@ -176,11 +176,13 @@ Garlic Chocolate Tart|D5|Garlic, Cocoa Bean, Egg, Wheat, Cheese
 Gingerbread House|D5|Wheat, Ginger, Sugarcane, Vanilla, Egg
 Gooseberry Boba Tea|D3|Gooseberry, Sugarcane, Milk
 Gray Stuff|D3|Sugarcane, Cocoa Bean, any dairy or oil
-Halloween Gingerbread Cookies||
+Halloween Gingerbread Cookies|D3|Wheat, Pumpkin, Ginger
+Roasted Marshmallows|D4|2 × Pink Marshmallow, 2 × Blue Marshmallow
+S'mores|D4|Pink Marshmallow, Blue Marshmallow, 2 × Wheat
 Hot Cocoa|D3|Cocoa Bean, Sugarcane, Milk
 Ice Cream|D3|Milk, Slush Ice, Sugarcane
 Jam Waffles|D4|any fruit, Wheat, Egg, Milk
-Joyful Meal||
+Joyful Meal|D4|Wheat, Blueberry, Raspberry, Banana
 Lemon Sorbet|D2|Lemon, Slush Ice
 Meringue Pie|D4|Lemon, Wheat, Egg, Butter
 Minnie's Gingerbread Cookies|D2|Wheat, Ginger
@@ -248,7 +250,7 @@ Burrito|E4|Wheat, Beans, Cumin, any meat
 Butter Chicken|E5|Poultry, Butter, Tomato, Lemon, Cumin
 Cheeseburger|E4|Venison, Wheat, Cheese, any vegetable
 Chicken Souvlaki|E4|Poultry, Lemon, Paprika, Mint
-Classic Frankfurter||
+Classic Frankfurter|E4|Pork, Poultry, Venison, Wheat
 Classic Mac & Cheese|E2|Cheese, Wheat
 Club Sandwich|E4|Pork, Wheat, Tomato, Poultry
 Coq en Barbouille|E4|Poultry, Onion, Grapes, any vegetable
@@ -356,7 +358,7 @@ Cacio e Pepe|E3|Flyleaf Feta, Elysian Grain, Black Pepper
 Cape Gooseberry Chia Pancakes|E4|Cape Gooseberry, Chia Seeds, Wheat, Shovel Bird Eggs
 Caprese Salad|E5|Flyleaf Feta, Olives, Salt Crystal, any vegetable, any spice
 Cauliflower Steak|E1|Cauliflower
-Chia Pudding||
+Chia Pudding|E4|Chia Seeds, Rhubarb, Cinnamon, any sweet
 Chia Seed Bread|E3|Chia Seeds, Wheat, Shovel Bird Eggs
 Chimera Skewer|E5|Trumpet Snail, Hippocampus, Flying Fish, Brussels Sprout, any fish
 Electric Radicchio & Persimmon Salad|E3|Lightning Spice, Radicchio, Persimmon

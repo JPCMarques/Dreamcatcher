@@ -2,6 +2,9 @@
 window.DC = window.DC || {};
 // How each villager is unlocked. Names of quests turn into links by themselves.
 DC.characterHow = {
+"Cheshire Cat":"Finish the Alice in Wonderland Realm up to Leaving Wonderland, then Mannequin Madness, Chaos in the Kitchen and Fixing the Boat. Moana then starts Cat Tree Catastrophe, which leads to Cheshire Cat's Tree",
+"The Forgotten":"Finish the main story through The Dark Castle and The Remembered, then Odds & Ends..., The Magic in Everything, Acts of Care, Poetic License and A Forgotten Name. Ariel must be unlocked",
+"Oogie Boogie":"Seasonal. Inspect the Strange Mirror at Scrooge's Store to start A Halloween Invasion while it is on, then finish the six quests up to Oogie Boogie's Big Game. They come back each year",
 "Mickey Mouse":"In the Valley from the start", "Merlin":"In the Valley from the start", "Goofy":"In the Valley from the start", "Scrooge McDuck":"In the Valley from the start",
 "Belle":"Open the Beauty and the Beast Realm for 12,500 Dreamlight, then finish A Prince in Disguise",
 "The Beast":"Open the Beauty and the Beast Realm for 12,500 Dreamlight, then finish A Prince in Disguise",
@@ -75,7 +78,61 @@ DC.companionSources = {
 for (const [how, names] of Object.entries(DC.companionSources)) for (const n of names.split("; ")) DC.companionNotes[n] = DC.companionNotes[n] || how;
 // Extra places for things whose own list doesn't say enough.
 DC.extraWhere = {
-"Festive Wrapping Paper":"Pick it up near Scrooge's Store during the Gift of Giving event. One or two appear every 2 hours, and no more than 4 at once"
+"Festive Wrapping Paper":"Pick it up near Scrooge's Store during the Gift of Giving event. One or two appear every 2 hours, and no more than 4 at once",
+"Magic Carpet":"Quest reward|Carpet Diem",
+"Maleficent's Raven":"Quest reward|The Corvid Companion",
+"Professor Mouffette":"Quest reward|The Skunk Rebellion",
+"Scholarly Fox":"Reward|Finish all eight main biome rooms of The Grand Exhibition, then open the chests in front of Olaf's desk",
+"Rainbow Fox":"Hidden quest|Collect the six colored potions hidden in potatoes around the Valley, combine them into a Rainbow Potion, then place it in the gray fox statue in the first room of the Dark Castle",
+"Zero":"Seasonal quest reward|The Ghost in the Portrait. Start A Halloween Invasion in time, or wait until the quests return next year",
+"Anxiety Squirrel":"Event reward|Memory Mania. Finish the Feeling Expansive task by completing Dreamlight Valley Memory 34, whose shards came from the hockey equipment in Goofy's, Mickey's and Merlin's houses",
+"Three-Leaf Clover":"Event only|Pick it up from the ground in any Valley biome during Lucky You!. About one appears every 5 minutes",
+"Gaston's Journal 1":"Pick it up|At the entrance to The Plains in the Glittering Dunes",
+"Flower Button":"Event only|Pick it up from the ground in the Plaza and Peaceful Meadow during Dreamlight Parks Fest. Five appear every 30 minutes, up to 10 at once",
+"Rapunzel's Lyrics 1":"Pick it up|The Grasslands, on the path from Ancient's Landing",
+"Rapunzel's Lyrics 2":"Pick it up|The Grasslands, beside Goofy's stall",
+"Rapunzel's Lyrics 3":"Pick it up|The Grasslands, by the river in the northeast",
+"Rapunzel's Lyrics 4":"Pick it up|The Grasslands, near the vine bridge over the river toward The Grove",
+"Rapunzel's Lyrics 5":"Pick it up|The Promenade, by the rock wall in the southwest, behind Large Swirling Sands",
+"Rapunzel's Lyrics 6":"Pick it up|The Promenade, by the river in the southwest",
+"Rapunzel's Lyrics 7":"Pick it up|The Promenade, by the northern rock wall near the ramp to the Glittering Dunes",
+"Rapunzel's Lyrics 8":"Pick it up|The Grove, by the western rock wall",
+"Rapunzel's Lyrics 9":"Pick it up|The Grove, near the western ramp down into The Lagoon",
+"Rapunzel's Lyrics 10":"Pick it up|The Grove, by the lake in the southwest",
+"Rapunzel's Lyrics 11":"Pick it up|The Promenade, southwest corner of the bamboo jungle, behind Copper Rocks",
+"Rapunzel's Lyrics 12":"Pick it up|The Lagoon, at the top of the ramp, east of and above the waterfall in The Grove",
+"Rapunzel's Lyrics 13":"Pick it up|The Lagoon, by the lake in the far north",
+"Rapunzel's Lyrics 14":"Pick it up|Rapunzel's Tower, on the floor inside",
+"Rapunzel's Lyrics 15":"Pick it up|The Lagoon, by the rock wall at the western wooden bridge, behind Small Swirling Sands",
+"Rapunzel's Lyrics 16":"Pick it up|The Lagoon, at the campfire halfway up the wooden vines from the southeast corner",
+"Rapunzel's Lyrics 17":"Pick it up|The Lagoon, at the end of the wooden vine path, behind Large Evil Plants",
+"Rapunzel's Lyrics 18":"Pick it up|The Promenade, along the northern ramp to the Glittering Dunes",
+"Rapunzel's Lyrics 19":"Pick it up|The Promenade, northwest corner of the bamboo jungle",
+"Rapunzel's Lyrics 20":"Pick it up|The Grasslands, behind the waterfall near the stone path to the Sundial island",
+"Rapunzel's Lyrics 21":"Pick it up|The Promenade, by the river on the east side of the bamboo jungle",
+"Red Button":"Event only|Pick it up from the ground near houses in the Valley during Dreamlight Parks Fest. One appears every 6 minutes, up to 10 at once",
+"Blue Button":"Event only|Fish in the pink and blue pools of Peaceful Meadow and Dazzle Beach during Dreamlight Parks Fest",
+"Green Button":"Event only|Finish the event quests during Dreamlight Parks Fest",
+"Red Candy":"Event only|Open the sparkling Orange Trick-or-Treater's Bounty in the Plaza, or the lit jack-o'-lanterns at villagers' houses, during Trick-or-Treat in October",
+"Green Candy":"Event only|Open the sparkling Green Trick-or-Treater's Bounty in the Plaza, or the lit jack-o'-lanterns at villagers' houses, during Trick-or-Treat in October",
+"Purple Candy":"Event only|Open the candy buckets in the Plaza, or the lit jack-o'-lanterns at villagers' houses, during Trick-or-Treat in October",
+"Red Rose":"Flower stall|Free at Beast's Greenhouse after A Gift in Crimson",
+"Plastic Scrap":"Find it|Ancient's Landing: fish in open water or clear rubble with the Shovel. Kristoff's Stall sometimes sells it too",
+"Gaston's Journal 2":"Pick it up|Near the stairs from The Plains into The Oasis",
+"Gaston's Journal 3":"Pick it up|In front of Gaston's Meat Stall in The Wastes",
+"Gaston's Journal 4":"Pick it up|Near the crates in Gaston's camp, through the cave on the left side of The Plains",
+"Gaston's Journal 5":"Pick it up|In front of Gaston's House in The Wastes",
+"Gaston's Journal 6":"Pick it up|Below the Wishing Well and the sand waterfall in The Borderlands",
+"Gaston's Journal 7":"Pick it up|Near the ramp up to the Palace in The Borderlands",
+"Gaston's Journal 8":"Pick it up|Near the quicksand where you meet Gaston in The Plains",
+"Gaston's Journal 9":"Pick it up|Above the bridge from The Borderlands into The Plains",
+"Gaston's Journal 10":"Pick it up|In a passage below the Wishing Well in The Borderlands, behind Large Glass Stalagmites",
+"Gaston's Journal 11":"Pick it up|In a narrow passage near the top left corner of The Wastes, behind Small Glass Stalagmites",
+"Gaston's Journal 12":"Pick it up|Next to the cooking station in Gaston's camp, through the cave on the left side of The Plains",
+"Gaston's Journal 13":"Pick it up|In The Oasis, above the O of its name on the map",
+"Gaston's Journal 14":"Pick it up|In The Oasis, near the small ramp close to page 13",
+"Gaston's Journal 16":"Pick it up|In the hidden cave behind the waterfall in The Oasis, reached by the ramp",
+"Gaston's Journal 17":"Pick it up|Near a Cactoberry bush on the narrow path from The Borderlands into the Wild Tangle"
 };
 // Where each page of the Old Ruler's Lost Diaries is. Number 22 isn't recorded yet.
 DC.diaries = {
@@ -141,3 +198,26 @@ DC.diaries = {
  61:"Quest: Curious About Critters",
  62:"Quest: Critters and Compassion"
 };
+// What gives the memory shards of each film's first five memories, in order.
+DC.shardFrom = {
+"WALL-E":"Digging;Foraging or gardening;Fishing;Cooking;Removing Night Thorns",
+"Moana":"Fishing;Digging;Foraging or gardening;Watering dried flowers;Removing Night Thorns",
+"Ratatouille":"Cooking;Fishing;Foraging or gardening;Feeding critters;Watering dried flowers",
+"Tim Burton's The Nightmare Before Christmas":"Foraging or gardening;Feeding critters;Fishing;Mining;Cooking",
+"Encanto":"Feeding critters;Foraging or gardening;Cooking;Mining;Fishing",
+"Lilo & Stitch":"Fishing;Feeding critters;Foraging or gardening;Cooking;Mining",
+"Aladdin":"Mining;Fishing;Feeding critters;Cooking;Foraging or gardening",
+"Beauty and the Beast":"Feeding critters;Cooking;Foraging or gardening;Removing Night Thorns;Watering dried flowers",
+"The Princess and the Frog":"Mining;Fishing;Feeding critters;Foraging or gardening;Cooking",
+"Wreck-It Ralph":"Removing Night Thorns;Feeding critters;Digging;Watering dried flowers;Foraging or gardening",
+"Cinderella":"Fishing;Mining;Feeding critters;Watering dried flowers;Cooking",
+"The Lion King":"Foraging or gardening;Cooking;Removing Night Thorns;Watering dried flowers;Feeding critters",
+"The Little Mermaid":"Fishing;Digging;Cooking;Removing Night Thorns;Foraging or gardening",
+"Frozen":"Mining;Fishing;Watering dried flowers;Feeding critters;Foraging or gardening",
+"Tangled":"Foraging or gardening;Watering dried flowers;Cooking;Removing Night Thorns;Feeding critters",
+"Monsters, Inc.":"Feeding critters;Foraging or gardening;Mining;Cooking;Fishing",
+"Toy Story":"Mining;Removing Night Thorns;Watering dried flowers;Foraging or gardening;Removing Night Thorns",
+"Mickey & Friends":"Fishing;Watering dried flowers;Mining;Feeding critters;Cooking",
+"The Sword in the Stone":"Cooking;Removing Night Thorns;Fishing;Mining;Feeding critters"
+};
+for (const [film, how] of Object.entries(DC.shardFrom)) how.split(";").forEach((h, k) => { DC.extraWhere[film + " Memory " + (k + 1)] = h + "|Collect the glowing memory shards that sometimes appear while you do this"; });

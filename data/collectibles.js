@@ -237,9 +237,14 @@ dv|Sparkling holes: Dream Shard; Night Shard
 dv|Mining: Stone; Iron Ore; Crystal
 dv|Rare fishing drop: Red Algae
 dv|Rare crop drop: Rich Soil
-dv|Beast's Greenhouse: Rainbow Rose Bouquet
+dv|Beast's Greenhouse: Rainbow Rose Bouquet; Red Rose
 dv|Goofy's Stall, seeds: Cotton
-dv|Events only: Three-Leaf Clover; Festive Wrapping Paper; Red Button; Blue Button; Green Button
+dv|Sunlit Plateau, Frosted Heights, Forgotten Lands, Mythopia and Vitalys Mine, mining: Gold Nugget
+dv|Large fire pits in the Aladdin Realm: Charcoal
+dv|On the ground while visiting other players or having visitors: Pixel Shard
+ei|The Oasis in the Glittering Dunes, fishing: Scales
+ei|Ancient's Landing, fishing: Plastic Scrap
+dv|Events only: Red Candy; Green Candy; Purple Candy; Three-Leaf Clover; Festive Wrapping Paper; Red Button; Blue Button; Green Button; Flower Button
 ei|Ancient's Landing, flowers: Blue Luminescent Flower; Green Luminescent Flower; Pink Luminescent Flower; Red Luminescent Flower; Orange Bird of Paradise; White Bird of Paradise; Yellow Bird of Paradise
 ei|Glittering Dunes, flowers: Black Glass-Like Flowers; Blue Glass-Like Flowers; Green Glass-Like Flowers; Orange Glass-Like Flowers; Pink Cactus Flower; Purple Cactus Flower; White Cactus Flower; Yellow Cactus Flower
 ei|Wild Tangle, flowers: Green Fly Trap; Purple Fly Trap; Orange Pitcher Plant; Red Pitcher Plant; Yellow Pitcher Plant
@@ -328,17 +333,36 @@ ei|Trees in the Wild Tangle (The Grove and The Lagoon): Dreamango
 ei|Bushes in Ancient's Landing (The Overlook and The Ruins): Nestling Pear
 ei|Gaston's Stall for 500 Star Coins, opened by Center of Attention: Poultry
 ei|Gaston's Stall for 1,000 Star Coins, opened by Center of Attention: Venison
-ei|Eternity Isle, exact spot to be added: Almonds; Cactoberries; Pork; Strawberry
+ei|Trees in the Wild Tangle: Almonds
+ei|Bushes in the Glittering Dunes (The Oasis and The Borderlands): Cactoberries
+ei|Bushes in Ancient's Landing: Strawberry
+ei|Gaston's Stall for 250 Star Coins, opened by Center of Attention: Pork
 sv|Goofy's Stall, The Bind: Barley; Cauliflower; Chia Seeds; Ring Squash
 sv|Goofy's Stall, Everafter: Faerie Rye; Green Beans; Oats; Radish; Rhubarb
 sv|Goofy's Stall, Mythopia, after its second upgrade. 140 Star Coins: Ambrosia
 sv|Goofy's Stall, Mythopia: Black Pepper; Honeydew Melon; Radicchio
-sv|Storybook Vale, exact spot to be added: Brussels Sprout; Cape Gooseberry; Elysian Grain; Flyleaf Feta; Golden Apple; Lightning Spice; Nutmeg; Olives; Persimmon; Plain Yogurt; Porcini Mushrooms; Salt Crystal; Sea Grapes; Shovel Bird Eggs; Sour Berries; Spiral Strawberries; Trumpet Snail
+sv|Bushes in Everafter: Brussels Sprout; Spiral Strawberries
+sv|On the ground in Everafter: Porcini Mushrooms
+sv|Fishing in open water in Everafter: Salt Crystal
+sv|Goofy's Stall in Everafter, after its second upgrade. 240 Star Coins: Plain Yogurt
+sv|On the ground in The Bind: Cape Gooseberry; Trumpet Snail
+sv|Trees in The Bind: Persimmon; Sour Berries
+sv|Fishing in open water in The Bind: Sea Grapes
+sv|Goofy's Stall in The Bind, after its second upgrade. 150 Star Coins: Flyleaf Feta
+sv|Goofy's Stall in The Bind, after its second upgrade. 160 Star Coins: Shovel Bird Eggs
+sv|Trees in Mythopia: Nutmeg; Olives
+sv|On the ground in Mythopia, and sometimes from feeding Baby Pegasi: Lightning Spice
+sv|Goofy's Stall in Mythopia, after its first upgrade. 260 Star Coins: Elysian Grain
+sv|Goofy's Stall in Mythopia, after its second upgrade. 220 Star Coins: Golden Apple
 wm|Seeds, Wishing Way: Beetroot; Dark Chocolate Coffee Beans; Pearly Barley; Scarlet Kale
 wm|Seeds, Sundae Shores: Fairy Kamut; Lollipop Fruit
 wm|Wishing Alps: Dill
 wm|Pixie Acres: Fairy Sprinkles
-wm|Wishblossom Mountains, exact spot to be added: Bonsai Starfruit; Button Mushroom; Pincushion Peach; Red Currants
+wm|On the ground in Glamour Gulch: Button Mushroom
+wm|Trees in Glamour Gulch: Pincushion Peach
+wm|Bushes in the Wishing Alps: Red Currants
+wm|Wishblossom Mountains, exact spot to be added: Bonsai Starfruit
+dv|Bushes in the Plaza or Peaceful Meadow, only during the Summer Sizzle event: Blue Marshmallow; Pink Marshmallow
 hw|Hunny Seed Stall, Drowsybloom Acre: Golden Pattypan; Parsnip; Pufflebud Pods
 hw|Bushes in Braveheart Grove and Gloommeadow: Juniper Berry
 hw|Trees in Drowsybloom Acre: Sweet Chestnut

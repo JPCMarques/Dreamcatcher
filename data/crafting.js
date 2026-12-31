@@ -385,6 +385,13 @@ Naughty Gift|1 Festive Wrapping Paper, 1 Coal Ore
 Shiny Gift|1 Festive Wrapping Paper, 1 Shiny Emerald, 1 Shiny Ruby
 Sandman|15 Sand, 3 Clam
 New Orleans Parade Arch|10 Gold Ingot, 15 Green Passion Lily, 15 Yellow Daisy, 15 Purple Marsh Milkweed
+Cinderella Popcorn Bucket|40 Green Button, 15 Blue Button, 10 Red Button, 5 Purple Button
+Disney Park Balloons|5 Rope, 1 White & Red Hydrangea, 1 Purple Hydrangea, 1 Yellow Daisy
+Purple Button|1 Blue Button, 2 Red Button, 100 Dreamlight
+Dug Pupcorn Bucket|40 Green Button, 15 Blue Button, 20 Flower Button, 5 Purple Button
+Figment Popcorn Bucket|40 Green Button, 20 Flower Button, 10 Red Button, 5 Purple Button
+Icy Counter|50 Snowball, 15 Crystal
+Metallic Mickey Popcorn Bucket|40 Green Button, 15 Blue Button, 20 Flower Button, 5 Purple Button
 `,
 ei: `
 Brass Ingot|3 Copper, 2 Zinc, 1 Coal Ore
@@ -508,6 +515,9 @@ Green Bivouac Tent|3 Bones, 1 Fiber, 1 Tin, 1 Green Glass-Like Flowers
 Large Black Bivouac Tent|3 Bones, 1 Fiber, 1 Tin, 1 Black Glass-Like Flowers
 Round Orange Bivouac Tent|3 Bones, 1 Fiber, 1 Tin, 1 Orange Glass-Like Flowers
 Sand Fountain|3 Bones, 1 Scales, 1 Sand
+Corner Zircon Tiles|3 Blue Zircon
+Fireworks Mount|3 Evergem, 1 Coal Ore, 1 Electric Power, 1 Blue Zircon, 1 Peridot
+Zircon Tiles|3 Blue Zircon
 `,
 sv: `
 Snippet-Catching Training Manual|500 Dreamlight, 2 Blue Bird Snippet, 2 Pink Demon Snippet, 2 Green Frog Snippet
@@ -722,6 +732,10 @@ Magnifying Glass Post|4 Glass, 1 Honeycomb Stone
 Outdoor Runway Lights|2 Glass, 1 Jasper, 2 Beady Soil
 Vintage Lamppost|2 Glass, 1 Jasper, 1 Beady Soil, 1 Wire Coat Hanger
 Leafy Hammock Seat|3 Copter Seeds, 3 Grassy Ore, 2 Balloon Fish, 1 Blue Lily of the Valley, 1 Yellow Lily of the Valley
+Antique British Lamppost|10 Pyrite, 10 Pixie Dust, 5 Jasper, 5 Fairy Sprinkles, 1 Cruella's Fashion Sense
+Blooming Rock Garden|15 Reclaimed Barn Wood, 5 Pink Crocus, 4 Purple Crocus, 2 Yellow Crocus (makes 4)
+Giant Galosh Planter|3 Balloon Fish, 1 Blue Lily of the Valley, 1 Yellow Lily of the Valley
+Horse Plushie Friend|10 Sequin Strands, 3 Black Silk Flower, 3 Measuring-Tape Snail
 `,
 hw: `
 Honeyed Memory|6 Golden Honey
@@ -865,14 +879,14 @@ Regal Coral Tower|10 Gold Sand, 5 Electric Kelp Linen, 5 Mermaid's Purse, 3 Gree
 Sea Anemone Chair|2 Ancient Artifact, 2 Blue Bubble Blooms, 1 Tarnished Doubloons
 Scattered Doubloon Path|1 Dark Pearl, 1 Ancient Artifact
 Strewn Doubloon Path|1 Dark Pearl, 1 Ancient Artifact
+Candy Airship and Mooring Tower|10 Nougat Nugget, 5 Bucket of Sweets, 5 Vanilla Neapolitan Oxalis, 3 Strawberry Neapolitan Oxalis, 3 Mint Neapolitan Oxalis
+Icy Mint Station|10 Candy Pebbles, 5 Electric Kelp Linen, 5 Bucket of Sweets, 3 Chocolate Neapolitan Oxalis, 3 Mint Neapolitan Oxalis
 `
 };
 // Craftable items whose materials are still to be added.
 DC.craftingNames = {
-dv: `Cinderella Popcorn Bucket; Disney Park Balloons; Dug Pupcorn Bucket; Figment Popcorn Bucket; Floral Fae Picnic Blanket; Icy Counter; Metallic Mickey Popcorn Bucket; Mickey Mouse Park Balloons; Mine Cart Popcorn Bucket`,
-ei: `Corner Zircon Tiles; Fireworks Mount; Zircon Tiles`,
+dv: `Floral Fae Picnic Blanket; Mickey Mouse Park Balloons; Mine Cart Popcorn Bucket`,
 sv: `Broken Teacup`,
-wm: `Antique British Lamppost; Blooming Rock Garden; Giant Galosh Planter; Horse Plushie Friend; Outdoor Silver Fire Pit`,
+wm: `Outdoor Silver Fire Pit`,
 hw: `Floating Umbrella; Pooh & Friends Picnic Set`,
-ks: `Candy Airship and Mooring Tower; Icy Mint Station`
 };
