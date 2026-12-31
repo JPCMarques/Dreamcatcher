@@ -55,16 +55,60 @@
     }
     return angles.length ? median(angles) : 0;
   }
+  // Slots that touch a neighbour or the page's frame are missed above. Look for them one step along the grid from those found.
+  function fillGrid(slots, side, tilt, px, W, H, cut) {
+    if (slots.length < 2) return slots;
+    const mid = s => ({ x: s.x + s.w / 2, y: s.y + s.h / 2 }), w = median(slots.map(s => s.w)), h = median(slots.map(s => s.h)), a = side ? h : w, b = side ? w : h;
+    // Along a row and down a column, in photo directions.
+    const u = side ? { x: -Math.sin(tilt), y: Math.cos(tilt) } : { x: Math.cos(tilt), y: Math.sin(tilt) }, v = side ? { x: -Math.cos(tilt), y: -Math.sin(tilt) } : { x: -Math.sin(tilt), y: Math.cos(tilt) };
+    const steps = { u: [], v: [] };
+    for (const s of slots) for (const t of slots) {
+      const dx = mid(t).x - mid(s).x, dy = mid(t).y - mid(s).y, du = dx * u.x + dy * u.y, dv = Math.abs(dx * v.x + dy * v.y);
+      for (const n of [1, 2, 3]) {
+        if (du / n > 1.03 * a && du / n < 1.3 * a && dv < 0.2 * b) steps.u.push(du / n);
+        if (dv / n > 1.03 * b && dv / n < 1.3 * b && Math.abs(du) < 0.2 * a) steps.v.push(dv / n);
+      }
+    }
+    // The gap between rows is about 1.2 times the gap between columns in the game.
+    const pu = steps.u.length ? median(steps.u) : 1.13 * a, pv = steps.v.length ? median(steps.v) : b + 1.35 * (pu - a);
+    const lit = (x, y) => { x = Math.round(x); y = Math.round(y); if (x < 0 || y < 0 || x >= W || y >= H) return -1; const p = (y * W + x) * 4; return px[p + 2] > 45 && px[p + 1] > cut * px[p + 2] ? 1 : 0; };
+    // How well a slot fits at a spot: its rim is light, and just outside its left and right sides is dark.
+    const fit = (cx, cy, sa, sb) => {
+      let inside = 0, outside = 0, n = 0;
+      for (let k = -9; k <= 9; k++) {
+        const t = k / 20, spot = (i, j) => lit(cx + u.x * i * sa + v.x * j * sb, cy + u.y * i * sa + v.y * j * sb), g = (pu - a) / 2 / sa;
+        for (const [i, j] of [[-0.46, t], [0.46, t], [t, -0.46], [t, 0.46]]) { const l = spot(i, j); if (l < 0) return -1; inside += l; n++; }
+        for (const i of [-0.5 - g, 0.5 + g]) outside += spot(i, t) === 1 ? 1 : 0;
+        for (const j of [-0.5 - (pv - b) / 2 / sb, 0.5 + (pv - b) / 2 / sb]) outside += spot(t, j) === 1 ? 1 : 0;
+      }
+      return inside / n - outside / n;
+    };
+    const all = slots.slice(), near = (x, y) => all.some(s => Math.hypot(mid(s).x - x, mid(s).y - y) < 0.5 * a);
+    for (let q = 0; q < all.length && all.length < 80; q++) {
+      const s = all[q], c = mid(s);
+      for (const [i, j] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) {
+        const x = c.x + u.x * i * pu + v.x * j * pv, y = c.y + u.y * i * pu + v.y * j * pv;
+        if (near(x, y)) continue;
+        let best = { f: 0 };
+        const r = Math.ceil(0.09 * a);
+        for (let dx = -r; dx <= r; dx += 2) for (let dy = -r; dy <= r; dy += 2) { const f = fit(x + dx, y + dy, s.a, s.b) - 0.002 * Math.hypot(dx, dy); if (f > best.f) best = { f, x: x + dx, y: y + dy }; }
+        if (best.f > 0.62 && !near(best.x, best.y)) all.push({ x: best.x - s.w / 2, y: best.y - s.h / 2, w: s.w, h: s.h, a: s.a, b: s.b });
+      }
+    }
+    return all;
+  }
   function findSlots(image) {
     const k = SIZE / Math.max(image.width, image.height), c = canvas(image.width * k, image.height * k), g = pen(c);
+    g.imageSmoothingQuality = "high";
     g.drawImage(image, 0, 0, c.width, c.height);
     const px = g.getImageData(0, 0, c.width, c.height).data;
-    let best = { slots: [], side: false };
-    for (const cut of [0.42, 0.47, 0.52, 0.37]) {
+    let best = { slots: [], side: false, cut: 0.42 };
+    for (const cut of [0.42, 0.47, 0.52, 0.57, 0.37]) {
       const got = pickSlots(boxes(px, c.width, c.height, cut));
-      if (got.slots.length > best.slots.length) best = got;
+      if (got.slots.length > best.slots.length) best = { ...got, cut };
     }
-    return { ...best, scale: k, tilt: lean(best.slots, best.side) };
+    const tilt = lean(best.slots, best.side);
+    return { side: best.side, cut: best.cut, seeds: best.slots.length, slots: fillGrid(best.slots, best.side, tilt, px, c.width, c.height, best.cut), scale: k, tilt };
   }
   // One slot cut out of the full photo and turned upright. `turn` is in quarter turns.
   function cutOut(image, slot, scale, turn, tilt, width) {
@@ -83,8 +127,19 @@
     return out.sort((a, b) => a - b);
   }
   const at = (sorted, q) => sorted[Math.floor((sorted.length - 1) * q)];
-  // Above 1 is collected, below 1 is missing.
-  const shade = c => at(levels(c, 0.06, 0.78, 0.88, 0.17), 0.7) / at(levels(c, 0.05, 0.6, 0.05, 0.1).concat(levels(c, 0.9, 0.6, 0.05, 0.1), levels(c, 0.05, 0.25, 0.05, 0.3), levels(c, 0.9, 0.25, 0.05, 0.3)).sort((a, b) => a - b), 0.6);
+  const tone = (c, x, y, w, h) => { const d = pen(c).getImageData(Math.round(c.width * x), Math.round(c.height * y), Math.round(c.width * w), Math.round(c.height * h)).data, sum = [0, 0, 0]; for (let p = 0; p < d.length; p++) if (p % 4 < 3) sum[p % 4] += d[p]; return { r: sum[0], b: sum[2], light: sum[0] + sum[1] + sum[2], n: d.length / 4 }; };
+  // Compares the caption with the picture's background. About 1.15 and up is collected, about 0.8 is missing.
+  // The background is taken from the darker spots around the picture's rim, since some pictures show a white figure. Null means too little of the slot is in view.
+  function shade(c, rowCovered) {
+    const text = at(levels(c, 0.06, 0.78, 0.88, 0.17), 0.7);
+    const rim = [[0.05, 0.05], [0.9, 0.05], [0.05, 0.28], [0.9, 0.28], [0.05, 0.52], [0.9, 0.52]].map(([x, y]) => at(levels(c, x, y, 0.05, 0.12), 0.5));
+    // The game's top bar, dark or gold, over both upper sides. The highlighted slot is yellow all over, so its caption is too.
+    const cap = tone(c, 0.05, 0.8, 0.9, 0.12), yellow = cap.b < 0.95 * cap.r;
+    const covered = rowCovered || [0.05, 0.9].every(x => { const t = tone(c, x, 0.2, 0.05, 0.07); return t.light / 3 < 0.5 * text * t.n || (!yellow && t.b < 0.6 * t.r); });
+    // A slot half under that bar is judged by the strip of picture just above its caption, if that is in view.
+    const ratio = text / (covered ? Math.min(...[0.05, 0.9].map(x => at(levels(c, x, 0.6, 0.05, 0.08), 0.5))) : rim.sort((a, b) => a - b)[1]);
+    return ratio < 0.6 || (covered && ratio > 1.7) ? null : { ratio, yellow, covered };
+  }
   // The caption in grey with its contrast stretched and a plain margin, which the reader copes with best.
   function caption(c) {
     const y = Math.round(c.height * 0.765), h = Math.round(c.height * 0.2), x = Math.round(c.width * 0.03), w = c.width - 2 * x, m = 24;
@@ -114,8 +169,9 @@
       return { item, off: Math.min(...names.map(n => distance(t, n) / Math.max(t.length, n.length, 1))) };
     }).sort((a, b) => a.off - b.off).slice(0, 6);
   }
+  // Never sure when two items share a name in the game, listed here as "Small Table" and "Small Table (2)".
   // Sure only when the name is close and nothing else on the list is nearly as close.
-  const isSure = m => m.length > 0 && m[0].off <= 0.22 && (m.length < 2 || m[1].off - m[0].off >= (m[0].off === 0 ? 0.01 : 0.12));
+  const isSure = m => m.length > 0 && m[0].off <= 0.25 && !m.some(x => x !== m[0] && x.item.name.replace(/ \(\d+\)$/, "") === m[0].item.name) && (m.length < 2 || m[1].off - m[0].off >= (m[0].off === 0 ? 0.01 : 0.12));
 
   let reader;
   function getReader() {
@@ -153,10 +209,15 @@
     let line = 0, last = placed[0].y;
     for (const p of placed) { if (p.y - last > p.s.b * 0.5) line++; last = p.y; p.line = line; }
     placed.sort((p, q) => p.line - q.line || p.x - q.x);
+    // The bar covers a whole row at once, so one covered slot tells about its neighbours.
+    for (const p of placed) { p.crop = card(p.s, turn); p.seen = shade(p.crop); }
+    const covers = new Set(placed.filter(p => p.seen && p.seen.covered).map(p => p.line));
     const out = [];
-    for (const { s } of placed) {
-      const crop = card(s, turn), ratio = shade(crop), slot = { collected: ratio > 1, ratio, crop, text: "", matches: [], sure: false };
-      if (slot.collected) { slot.text = await read(crop); slot.matches = match(slot.text, items); slot.sure = isSure(slot.matches) && ratio > 1.04; }
+    for (const { line, crop, seen: alone } of placed) {
+      const seen = covers.has(line) ? shade(crop, true) : alone;
+      if (!seen) continue;
+      const { ratio, yellow, covered } = seen, slot = { covered, collected: ratio > (yellow ? 0.9 : 0.95), ratio, yellow, crop, text: "", matches: [], sure: false };
+      if (slot.collected) { slot.text = await read(crop); slot.matches = match(slot.text, items); slot.sure = isSure(slot.matches) && ratio > 1.08 && !yellow; }
       out.push(slot);
       if (onSlot) onSlot(out.length, placed.length);
     }
@@ -171,7 +232,7 @@
     let slots = [], problems = [], missing = 0, busy = false;
     main.innerHTML = `<a class="back" href="#/collect/${list.id}">${esc(list.title)}</a><h1>Scan ${esc(list.title)} from a photo</h1>
       <p class="lead">Take a picture of this category in the game's Collection menu, and the slots you've collected get ticked here.</p>
-      <ul class="prose"><li>Open ${esc(list.title)} in the game${list.groups.length > 1 ? " and open a group, so you see its slots" : ""}.</li><li>Hold still and get the whole screen in view. The names under the slots must be sharp.</li><li>Scroll and take another picture for the rest. Slots cut off at the edge are skipped.</li></ul>
+      <ul class="prose"><li>Open ${esc(list.title)} in the game${list.groups.length > 1 ? " and open a group, so you see its slots" : ""}.</li><li>Hold still and get the whole screen in view. The names under the slots must be sharp.</li><li>Scroll and take another picture for the rest. A slot counts when its name and part of its picture show.</li></ul>
       <p class="buttons"><label class="button shoot">Take a photo<input type="file" id="shoot" accept="image/*" capture="environment"></label> <label class="button">Choose photos<input type="file" id="pick" accept="image/*" multiple></label></p>
       <p class="note">Photos are read on this device and never uploaded. The first scan downloads about 6 MB.</p>
       <p id="scanning" role="status"></p><div id="slots"></div>`;
