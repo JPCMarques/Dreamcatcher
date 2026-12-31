@@ -401,7 +401,6 @@
       <h2>Still to be added</h2><ul class="prose">
       <li>Furniture and clothing</li>
       <li>Materials for a few crafting recipes, and possibly some event recipes</li>
-      <li>Event memories, and journals other than the Old Ruler's</li>
       <li>${(n => `Where ${n[0]} things come from. For ${n[1]} more we only know part of it, such as the area or that it was an event reward`)([...finds().values()].reduce((n, f) => { if (!f.sure) n[f.ways.length ? 1 : 0]++; return n; }, [0, 0]))}</li>
       <li>Steps for most quests. ${quests.filter(q => q.walk).length} of ${quests.length} have them, and more are added in batches</li>
       <li>The last Holiday Vacay duties, the summer events and the other Floating Festivals</li></ul>

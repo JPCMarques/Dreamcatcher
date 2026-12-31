@@ -94,11 +94,14 @@
   const characters = grouped("characters", DC.characters);
   characters.forEach(c => { c.detail = [c.group, DC.characterNotes[c.name]].filter(Boolean).join(". "); });
   const memories = [];
-  for (let n = 1; n <= 101; n++) {
-    const area = Object.keys(DC.memoryAreas).find(a => DC.memoryAreas[a].includes(n)) || "dv";
-    memories.push(item("memories", "Memory " + n, area, DC.memoryNotes[n], { group: "Memories", icon: "Dreamlight Valley Memory " + n }));
+  // Dreamlight Valley Memories keep their short names, "Memory 12", so ticks saved earlier still count.
+  for (const row of DC.memoryGroups) {
+    const [label, group, which, area] = typeof row[1] === "number" ? [row[0] + " Memory", row[0], row[1]] : row, short = label === "Dreamlight Valley Memory";
+    if (group === "Old Ruler's Lost Diaries") for (let n = 1; n <= 62; n++) { if (n !== 22) memories.push(item("memories", label + " " + n, n >= 50 && n <= 58 ? "ei" : "dv", DC.diaries[n], { group })); }
+    else for (const n of Array.isArray(which) ? which : Array.from({ length: which }, (x, k) => k + 1))
+      memories.push(item("memories", (short ? "Memory" : label) + " " + n, area || (short && Object.keys(DC.memoryAreas).find(a => DC.memoryAreas[a].includes(n))) || "dv", short ? DC.memoryNotes[n] : "", { group, icon: label + " " + n }));
   }
-  for (let n = 1; n <= 62; n++) memories.push(item("memories", "Old Ruler's Lost Diaries " + n, n >= 50 && n <= 58 ? "ei" : "dv", DC.diaries[n], { group: "Old Ruler's Lost Diaries" }));
+  const puzzles = lines(DC.puzzles).map(l => { const [group, area, n, how] = l.split("|"); return item("puzzles", n, area, how, { group }); });
 
   const byDetail = (cat, area, table, more) => Object.entries(table).flatMap(([how, names]) => names.split("; ").map(n => item(cat, n, area, how, more)));
   const scramblecoin = byDetail("scramblecoin", "ei", DC.scramblecoin);
@@ -116,12 +119,13 @@
     { id: "ingredients", title: "Ingredients", items: grouped("ingredients", DC.ingredients) },
     { id: "meals", title: "Meals", items: meals },
     { id: "crafting", title: "Crafting recipes", items: crafting, note: `${crafting.filter(c => c.detail === "Materials to be added").length} recipes still need their materials filled in, and some event recipes may be missing.` },
-    { id: "memories", title: "Memories", items: memories, note: "Numbered as on the wiki. Where we couldn't confirm an area, the memory is listed under Dreamlight Valley. Event memories and other journals are still to be added." },
+    { id: "memories", title: "Memories", items: memories, note: "Numbered as on the wiki. We don't know the area of every one, so those count as Dreamlight Valley. Event memories come last." },
     { id: "timebending", title: "Timebending finds", items: grouped("timebending", DC.timebending) },
     { id: "snippets", title: "Snippets", items: grouped("snippets", DC.snippets).map(i => Object.assign(i, { icon: i.name + " Snippet" })) },
     { id: "mounts", title: "Mounts", items: grouped("mounts", DC.mounts) },
     { id: "gear", title: "Mounts Gear", items: gear },
     { id: "scramblecoin", title: "Scramblecoin", items: scramblecoin },
+    { id: "puzzles", title: "Puzzles", items: puzzles, note: "A Haunted Festival Tale could only be solved during its event." },
     { id: "tales", title: "Lorekeeper Tales", items: tales, note: "Each tale lists the Snippets it takes to put in order." }
   ];
   // The same items nested as in the game's Collection menu.
@@ -144,11 +148,12 @@
     ["ingredients", "Ingredients", split(listOf("ingredients").concat(fish.filter(i => i.name !== "Balloon Fish")), DC.ingredientGroups, () => "Fish")],
     ["crafting", "Crafting Recipes", split(crafting, DC.craftingGroups, i => /\bFence\b/.test(i.name) ? "Fences" : PAVING.test(i.name) ? "Paving" : "Furniture")],
     ["materials", "Materials", ordered(["Foraging", "Fishing", "Mining", "Underwater", "Digging", "Salvaging"], listOf("foraging").concat(gems, fish.filter(i => i.name === "Balloon Fish")), i => i.id.startsWith("gems:") ? "Mining" : i.id.startsWith("fish:") ? "Fishing" : MINED.test(i.name) ? "Mining" : (HOW.find(h => h[0].test(i.detail)) || [0, "Foraging"])[1])],
-    ["memories", "Memories", ordered([], memories, i => i.group === "Memories" ? "Dreamlight Valley" : i.group)],
+    ["memories", "Memories", ordered([], memories, i => i.group)],
     ["timebending", "Timebending", split(listOf("timebending"), {}, () => "Timebending")],
     ["scramblecoin", "Scramblecoin", split(scramblecoin, {}, () => "Scramblecoin")],
     ["snippets", "Snippets", split(listOf("snippets"), {}, () => "Snippets")],
     ["tales", "Lorekeeper Tales", split(tales, {}, () => "Lorekeeper Tales")],
+    ["puzzles", "Puzzles", ordered([], puzzles, i => i.group)],
     ["mounts", "Mounts", split(listOf("mounts").concat(gear), {}, i => i.id.startsWith("gear:") ? "Mounts Gear" : "Mounts")]
   ];
   DC.menu = menu.map(([id, title, groups]) => ({ id, title, groups, items: groups.flatMap(g => g.items), note: (DC.collections.find(c => c.id === id) || {}).note }));
@@ -199,7 +204,7 @@
   }
   // ---- Where to get ----
   // One entry per name, with every way we know to get it. `sure` is false when we only know part of the answer.
-  const KIND = { characters: "Character", critters: "Critter", companions: "Companion", fish: "Fish", gems: "Gem", foraging: "Material", ingredients: "Ingredient", meals: "Meal", crafting: "Crafted item", memories: "Memory", timebending: "Timebending find", snippets: "Snippet", mounts: "Mount", gear: "Mount gear", scramblecoin: "Scramblecoin figure", tales: "Lorekeeper tale" };
+  const KIND = { characters: "Character", critters: "Critter", companions: "Companion", fish: "Fish", gems: "Gem", foraging: "Material", ingredients: "Ingredient", meals: "Meal", crafting: "Crafted item", memories: "Memory", timebending: "Timebending find", snippets: "Snippet", mounts: "Mount", gear: "Mount gear", scramblecoin: "Scramblecoin figure", tales: "Lorekeeper tale", puzzles: "Puzzle" };
   const ACTIONS = [[/, flowers$/, "Pick the flower"], [/, digging$/, "Dig"], [/, mining$/, "Mine rocks"], [/, fishing$/, "Fish"], [/, on the ground$/, "Pick it up from the ground"]];
   DC.buildFinds = function () {
     const finds = new Map();
@@ -223,6 +228,7 @@
       else if (id === "timebending") way(f, "Timebending", "Use the Royal Hourglass on Eternity Isle. " + d, more);
       else if (id === "scramblecoin") way(f, "Scramblecoin figure", d, more);
       else if (id === "tales") way(f, "Lorekeeper tale", i.quest ? "Opened by " + i.quest + "." : "", Object.assign(more, { materials: i.cost }));
+      else if (id === "puzzles") { const m = d.match(/^(Quest|Event): (.*)/); way(f, "Solve it", m ? (m[1] === "Quest" ? "During the quest " : "At ") + m[2] : "In the Keepsake Sea. We don't know which quest yet.", Object.assign(more, { sure: !!m })); }
       else if (id === "gear") { if (/^Quest: /.test(d)) way(f, "Quest reward", d.slice(7), more); else way(f, "Mount gear", d, more); }
       else if (id === "mounts") { if (/premium/i.test(d)) way(f, d, "", more); }
       else if (id === "meals" || id === "crafting") {

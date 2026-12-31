@@ -68,3 +68,30 @@ DC.gear = {
 "Quest: The Decay":"Fairy Dust",
 "Yours from the start":"Dusty Trail"
 };
+// Memories by the game's groups, with the numbers in each. Areas are given where we know them.
+DC.memoryGroups = [
+["Dreamlight Valley Memory","Dreamlight Valley",[1,2,3,4,5,6,7,8,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,50,52,53,54,56,57,58,59,60,61,64,65,67,68,69,71,72,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,99,100]],
+["Gaston's Journal","Gaston's Journal",17,"ei"], ["Jafar's Journal","Jafar's Journal",7,"ei"], ["Aurora's Journals","Aurora's Journals",48,"sv"], ["Cruella's Journals","Cruella's Journals",4,"wm"],
+["Old Ruler's Lost Diaries","Old Ruler's Lost Diaries",[]],
+["Rapunzel's Lyrics","Rapunzel's Lyrics",21,"ei"], ["Monsters, Inc. Sticky Note","Monsters, Inc. Sticky Notes",10], ["Agrabah Marketplace Diary","Agrabah Marketplace Diaries",10], ["TripleDent Gum Wrapper","TripleDent Gum Wrappers",10],
+["Aladdin",5], ["Atlantis",5], ["Beauty and the Beast",5], ["Brave",6], ["Cinderella",5], ["Encanto",5], ["Finding Nemo",5], ["Frozen",5], ["Hercules",11], ["Lilo & Stitch",5], ["Mickey & Friends",5], ["Moana",5], ["Monsters, Inc.",5], ["Mulan",5], ["One Hundred and One Dalmatians",5], ["Peter Pan",10], ["Ratatouille",5], ["Sleeping Beauty",7], ["Snow White",5], ["Tangled",11], ["The Lion King",5], ["The Little Mermaid",10], ["The Princess and the Frog",5], ["The Sword in the Stone",5], ["Tim Burton's The Nightmare Before Christmas",5], ["Toy Story",5], ["WALL-E",5], ["Winnie the Pooh",15], ["Wreck-It Ralph",5],
+["Dreamlight Valley Memory","Events",[49,51,55,62,63,66]], ["Events Memory","Events",[7,8,9,10,11,12]]
+];
+// "group|area|name|where it comes from"
+DC.puzzles = `
+Keepsake Sea|ks|A Picture for Wendy|
+Keepsake Sea|ks|Shell Map|
+Keepsake Sea|ks|The Mysterious Paper...|
+Oogie Boogie|dv|A Skeleton and His Ghost Dog|Quest: The Ghost in the Portrait
+Wendy|ks|Friends Along the Way Tapestry|Quest: Back to Page One
+Wendy|ks|Wendy's Adventure Journal|Quest: Journal to Adventure
+The Winter Floating Festival|dv|Happy Holidays|Event: The Winter Floating Festival
+The Winter Floating Festival|dv|Holiday Cheers!|Event: The Winter Floating Festival
+Pocahontas|dv|Mystery Island Puzzle|Quest: Whispers in the Wind
+Wreck-It Ralph|dv|Ralph's Jealousy|Quest: Green Monster, Inc.
+Hercules|dv|Repairing the Urn|Quest: The Grecian Urn
+Hercules|dv|Ruined Mosaic of the Gods|Quest: A Real Godly Mess
+Lady and the Tramp|dv|The Most Precious Present|Quest: Critters and Compassion
+Lady and the Tramp|dv|Tramp's Feeling of... Guilt?|Quest: And How Did That Make You Feel?
+Megara|ks|Candy Bridge|
+The Haunted Floating Festival|dv|A Haunted Festival Tale|Event: The Haunted Floating Festival`;
