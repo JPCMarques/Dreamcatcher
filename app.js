@@ -79,6 +79,7 @@
 
   // ---- Checklist pages ----
   // Compact mode shows the same checklists as small tiles, several to a row. The choice is saved with the progress.
+  const az = new Intl.Collator("en", { numeric: true, ignorePunctuation: true });
   const compactBox = () => `<label class="check"><input type="checkbox" id="compact"${state.compact ? " checked" : ""}> Compact</label>`;
   const showCompact = () => main.classList.toggle("tiles", state.compact);
   const filters = { text: "", missing: false };
@@ -91,9 +92,10 @@
     const draw = () => {
       const words = filters.text.toLowerCase().split(/\s+/).filter(Boolean);
       const shown = items.filter(i => owned(i) && !(filters.missing && isDone(i)) && words.every(w => (i.name + " " + i.detail + " " + (i.group || "")).toLowerCase().includes(w)));
+      if (!byGroup) shown.sort((a, b) => az.compare(a.name, b.name));
       const groups = new Map();
       shown.forEach(i => { const k = byGroup ? i.group : i.area; groups.set(k, (groups.get(k) || []).concat(i)); });
-      list.innerHTML = [...groups].map(([k, g]) => `<details open><summary>${byGroup ? icon(k) : ""}<h2>${esc(byGroup ? k : DC.areas[k])}</h2> <span class="count">${g.length}</span></summary><ul class="rows${byGroup ? "" : " fit"}">${g.map(i => byGroup ? walkRow(i, "") : row(i, meta(i))).join("")}</ul></details>`).join("")
+      list.innerHTML = [...groups].sort((a, b) => byGroup ? 0 : allAreas.indexOf(a[0]) - allAreas.indexOf(b[0])).map(([k, g]) => `<details open><summary>${byGroup ? icon(k) : ""}<h2>${esc(byGroup ? k : DC.areas[k])}</h2> <span class="count">${g.length}</span></summary><ul class="rows${byGroup ? "" : " fit"}">${g.map(i => byGroup ? walkRow(i, "") : row(i, meta(i))).join("")}</ul></details>`).join("")
         || `<p class="empty">${items.some(owned) ? "Nothing matches. Clear the search or show collected items." : `This belongs to an area you've hidden. <a href="#/settings">Change your areas</a>`}</p>`;
     };
     document.getElementById("q").oninput = e => { filters.text = e.target.value; draw(); };
