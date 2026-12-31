@@ -4,7 +4,7 @@
 
   // ---- Saved progress ----
   const allAreas = Object.keys(DC.areas);
-  const blank = () => ({ done: {}, tasks: {}, areas: allAreas.slice(), hideCollected: false });
+  const blank = () => ({ done: {}, tasks: {}, areas: allAreas.slice(), hideCollected: false, compact: false });
   // Accepts only the shapes we write, so a damaged or foreign backup can't break the page.
   function clean(raw) {
     const s = blank();
@@ -13,6 +13,7 @@
     for (const [id, t] of Object.entries(raw.tasks || {})) if (Number.isFinite(t)) s.tasks[id] = t;
     if (Array.isArray(raw.areas)) s.areas = allAreas.filter(a => a === "dv" || raw.areas.includes(a));
     s.hideCollected = !!raw.hideCollected;
+    s.compact = !!raw.compact;
     return s;
   }
   let state = blank(), saveFailed = false;
@@ -77,20 +78,22 @@
   }
 
   // ---- Checklist pages ----
+  // Compact mode shows the same checklists as small tiles, several to a row. The choice is saved with the progress.
+  const compactBox = () => `<label class="check"><input type="checkbox" id="compact"${state.compact ? " checked" : ""}> Compact</label>`;
+  const showCompact = () => main.classList.toggle("tiles", state.compact);
   const filters = { text: "", missing: false };
   function listPage(title, note, items, back) {
-    const c = count(items);
+    const c = count(items), byGroup = title.includes("quests");
     main.innerHTML = `${back}<h1>${esc(title)}</h1><p class="total" id="total">${bar(c)}</p>${note ? `<p class="note">${esc(note)}</p>` : ""}
       <div class="tools"><label>Search <input type="search" id="q" value="${esc(filters.text)}" autocomplete="off"></label>
-      <label class="check"><input type="checkbox" id="missing"${filters.missing ? " checked" : ""}> Only show missing</label></div><div id="list"></div>`;
+      <label class="check"><input type="checkbox" id="missing"${filters.missing ? " checked" : ""}> Only show missing</label>${byGroup ? "" : compactBox()}</div>${byGroup ? "" : `<p class="note tilenote">Turn off Compact to see each item's details.</p>`}<div id="list"></div>`;
     const list = document.getElementById("list");
     const draw = () => {
       const words = filters.text.toLowerCase().split(/\s+/).filter(Boolean);
       const shown = items.filter(i => owned(i) && !(filters.missing && isDone(i)) && words.every(w => (i.name + " " + i.detail + " " + (i.group || "")).toLowerCase().includes(w)));
-      const byGroup = title.includes("quests");
       const groups = new Map();
       shown.forEach(i => { const k = byGroup ? i.group : i.area; groups.set(k, (groups.get(k) || []).concat(i)); });
-      list.innerHTML = [...groups].map(([k, g]) => `<details open><summary>${byGroup ? icon(k) : ""}<h2>${esc(byGroup ? k : DC.areas[k])}</h2> <span class="count">${g.length}</span></summary><ul class="rows">${g.map(i => byGroup ? walkRow(i, "") : row(i, meta(i))).join("")}</ul></details>`).join("")
+      list.innerHTML = [...groups].map(([k, g]) => `<details open><summary>${byGroup ? icon(k) : ""}<h2>${esc(byGroup ? k : DC.areas[k])}</h2> <span class="count">${g.length}</span></summary><ul class="rows${byGroup ? "" : " fit"}">${g.map(i => byGroup ? walkRow(i, "") : row(i, meta(i))).join("")}</ul></details>`).join("")
         || `<p class="empty">${items.some(owned) ? "Nothing matches. Clear the search or show collected items." : `This belongs to an area you've hidden. <a href="#/settings">Change your areas</a>`}</p>`;
     };
     document.getElementById("q").oninput = e => { filters.text = e.target.value; draw(); };
@@ -137,7 +140,10 @@
     const always = DC.timed.filter(i => !weather(i) && DC.isAlways(i.week) && wanted(i));
     const rain = DC.collections.flatMap(c => c.items).filter(i => weather(i) && !/event/.test(i.note) && wanted(i));
     const open = pool.filter(i => DC.isOpen(i.week, now)), next = DC.nextCycle(pool, now);
-    const info = (i, extra) => [extra, i.detail, foodOf(i) && "Eats " + foodOf(i), i.note].filter(Boolean).map(esc).join(" · ");
+    const info = (i, extra) => {
+      const rest = [i.detail, foodOf(i) && "Eats " + foodOf(i), i.note].filter(Boolean).map(esc).join(" · ");
+      return (extra ? `<span class="key">${esc(extra)}</span>` : "") + (rest ? `<span class="more">${extra ? " · " : ""}${rest}</span>` : "");
+    };
     const until = i => { const d = DC.closesAt(i, now); return d ? "Until " + when(d, now) : ""; };
     const soon = (a, b) => DC.closesAt(a, now) - DC.closesAt(b, now);
     const openIds = new Set(open.map(i => i.id));
@@ -146,14 +152,14 @@
     const none = pool.length ? "No limited-time collectibles are out right now." : "You've collected everything that keeps a schedule.";
     main.innerHTML = `<h1>Available now</h1><p class="lead">${DAY[now.getDay()]}, ${clock(now)} your time.${next ? ` Next change at ${when(next.at, now)}.` : ""}</p>
       ${materialsList(DC.timed.filter(i => !weather(i) && owned(i) && DC.isOpen(i.week, now)))}
-      <div class="tools"><label class="check"><input type="checkbox" id="hide"${state.hideCollected ? " checked" : ""}> Hide ones I've collected</label></div>
+      <div class="tools"><label class="check"><input type="checkbox" id="hide"${state.hideCollected ? " checked" : ""}> Hide ones I've collected</label>${compactBox()}</div>
       <section id="open"><h2>Out right now <span class="count">${open.length}</span></h2><p class="note">These keep a schedule. Critters also need to be fed, usually over several days.</p>
-      ${open.length ? `<ul class="rows compact">${open.sort(soon).map(i => row(i, info(i, until(i)))).join("")}</ul>` : `<p class="empty">${none}</p>`}</section>
+      ${open.length ? `<ul class="rows compact fit">${open.sort(soon).map(i => row(i, info(i, until(i)))).join("")}</ul>` : `<p class="empty">${none}</p>`}</section>
       ${next ? `<section id="next"><h2>Next cycle, ${when(next.at, now)} <span class="count">${nextRows.length}</span></h2>
       ${leaving.length ? `<p class="note">Leaving: ${leaving.map(i => esc(i.name)).join(", ")}</p>` : ""}
-      ${nextRows.length ? `<ul class="rows compact">${nextRows.map(i => row(i, info(i, DC.describeSchedule(i.week)), openIds.has(i.id) ? "" : "New")).join("")}</ul>` : `<p class="empty">Nothing with a schedule will be out.</p>`}</section>` : ""}
-      ${rain.length ? `<details id="rain"><summary><h2>Depends on the weather</h2> <span class="count">${rain.length}</span></summary><ul class="rows compact">${rain.map(i => row(i, info(i))).join("")}</ul></details>` : ""}
-      ${always.length ? `<details id="always"><summary><h2>Out at any time</h2> <span class="count">${always.length}</span></summary><ul class="rows compact">${always.map(i => row(i, info(i))).join("")}</ul></details>` : ""}`;
+      ${nextRows.length ? `<ul class="rows compact fit">${nextRows.map(i => row(i, info(i, DC.describeSchedule(i.week)), openIds.has(i.id) ? "" : "New")).join("")}</ul>` : `<p class="empty">Nothing with a schedule will be out.</p>`}</section>` : ""}
+      ${rain.length ? `<details id="rain"><summary><h2>Depends on the weather</h2> <span class="count">${rain.length}</span></summary><ul class="rows compact fit">${rain.map(i => row(i, info(i))).join("")}</ul></details>` : ""}
+      ${always.length ? `<details id="always"><summary><h2>Out at any time</h2> <span class="count">${always.length}</span></summary><ul class="rows compact fit">${always.map(i => row(i, info(i))).join("")}</ul></details>` : ""}`;
     const mats = document.getElementById("materials");
     if (mats) mats.ontoggle = () => { materialsOpen = mats.open; };
     document.getElementById("hide").onchange = e => { state.hideCollected = e.target.checked; save(); nowPage(); document.getElementById("hide").focus(); };
@@ -305,6 +311,7 @@
   function render() {
     const [page = "", id] = location.hash.replace(/^#\/?/, "").split("/");
     main.ondone = null;
+    showCompact();
     const col = DC.collections.find(c => c.id === id), quest = DC.questLists.find(c => c.id === id), guide = DC.guides.find(g => g.id === id), event = DC.events.find(e => e.id === id);
     if (page === "now") nowPage();
     else if (page === "tasks") tasksPage();
@@ -326,6 +333,7 @@
   }
   main.addEventListener("change", e => {
     const { id, task } = e.target.dataset, on = e.target.checked;
+    if (e.target.id === "compact") { state.compact = on; save(); showCompact(); }
     if (id) { if (on) state.done[id] = 1; else delete state.done[id]; save(); if (main.ondone) main.ondone(id, on); }
     if (task) { if (on) state.tasks[task] = Date.now(); else delete state.tasks[task]; save(); }
   });
