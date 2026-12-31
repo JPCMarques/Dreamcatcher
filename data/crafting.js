@@ -1,4 +1,4 @@
-// Crafting recipes: name|materials. Empty materials = the item is confirmed craftable, recipe not added yet.
+// Crafting recipes: name|materials (quantity first).
 window.DC = window.DC || {};
 DC.crafting = {
 dv: `
@@ -86,6 +86,272 @@ Gray Gas Stove|12 Iron Ingot, 2 Glass
 Gray Mailbox|2 Iron Ingot, 10 Hardwood, 1 White Bell Flower
 Hand on Hip Black Mannequin|15 Dry Wood, 15 Fiber
 Handcrafted Gift|1 Festive Wrapping Paper, 1 Holiday Feast Chair
+"End of the Rainbow" Cauldron|10 Four-Leaf Clover, 10 Iron Ingot, 20 Gold Ingot
+Autumn Harvest Pennants|10 Dark Wood, 5 Fabric, 10 Corn, 4 Pumpkin
+Autumn Wreath|2 Sunflower, 1 Rope, 3 Soil
+Barrel Part|5 Dark Wood, 1 Iron Ingot
+Basic Armchair|10 Hardwood, 10 Fiber
+Basic Beach Chair|10 Softwood, 10 Fiber, 10 Sand
+Basic Chair|5 Softwood
+Basic Couch|20 Hardwood, 20 Fiber
+Basic Desk|20 Hardwood
+Basic Double Bed|20 Hardwood, 5 Fabric
+Basic Dresser|25 Softwood
+Basic Fridge|10 Iron Ingot, 10 Snowball
+Basic Lamp|10 Dry Wood, 3 Fabric, 1 Glass
+Basic Large Table|15 Softwood
+Basic Picnic Table|10 Softwood, 20 Hardwood
+Basic Side Table|10 Softwood
+Basic Wardrobe|30 Softwood
+Basket|6 Fiber, 1 Pink Hydrangea
+Bench|5 Softwood, 1 Iron Ingot
+Bistro Chair|4 Hardwood, 1 Green Rising Penstemon
+Bistro Table|10 Softwood, 6 Fiber, 1 Green Rising Penstemon
+Black Wrought Iron Streetlamp|5 Iron Ingot, 2 Glass, 1 Topaz
+Blank Sandwich Board|15 Stone, 20 Hardwood, 10 Wheat, 5 Egg
+Blue and Silver Balloon Arch|5 Iron Ingot, 5 Blue Falling Penstemon, 5 Blue Star Lily, 5 Blue Marsh Milkweed
+Blue and Silver Balloon Cluster|1 Iron Ingot, 3 Blue Falling Penstemon, 3 Blue Star Lily, 3 Blue Marsh Milkweed
+Blue Light High Beach Torch|5 Softwood, 5 Fiber, 3 Sand, 1 Aquamarine
+Blue Light Low Beach Torch|5 Softwood, 5 Fiber, 3 Sand, 1 Aquamarine
+Blue Wrought Iron Streetlamp|5 Iron Ingot, 2 Glass, 1 Aquamarine
+Blue, Yellow and Pink Balloon Arch|5 Iron Ingot, 5 Pink Bromeliad, 5 Blue Falling Penstemon, 5 Yellow Bromeliad
+Blue, Yellow and Pink Balloon Cluster|1 Iron Ingot, 3 Pink Bromeliad, 3 Blue Falling Penstemon, 3 Yellow Bromeliad
+Bonfire Pit|15 Roasted Marshmallows, 50 Hardwood, 50 Stone, 10 Coal Ore
+Botanical Witch Seating|2 Hardwood, 2 Red Bell Flower, 1 Emerald
+Botanical Witch Table|5 Hardwood, 2 White Bell Flower, 2 Purple Bell Flower, 1 Aquamarine
+Bountiful Marigold Basket|1 Iron Ingot, 10 Soil, 5 Hardwood
+Broken Carved Pillar Base|25 Soil, 50 Stone, 15 Clay
+Broken Pillar Base|25 Soil, 50 Stone, 15 Clay
+Bromeliad and Marsh Milkweed Pot|1 Flower Pots, 3 Pink Bromeliad, 2 White Marsh Milkweed, 2 Blue Marsh Milkweed
+Bunny Cutout|6 Dry Wood, 1 White & Red Hydrangea, 1 Red Bromeliad, 1 Orange Star Lily
+Burlap Bags|10 Soil, 20 Fiber
+Cardboard Cyclops Monster Panel|15 Softwood, 5 Blue Passion Lily, 1 White Passion Lily, 1 Purple Hydrangea
+Cardboard Door Panel|25 Softwood, 3 Coal Ore, 3 White Passion Lily
+Cardboard Dragon Panel|25 Softwood, 5 Green Passion Lily, 1 White Bell Flower, 1 Sunflower
+Cardboard Fire Monster Panel|15 Softwood, 4 Orange & Red Marsh Milkweed, 3 Yellow Bromeliad
+Cardboard Ogre Panel|15 Softwood, 3 Coal Ore, 5 Green Rising Penstemon, 1 White Bell Flower
+Cardboard Scary Monster Panel|15 Softwood, 4 Coal Ore, 3 White Bell Flower
+Cart|20 Dark Wood, 5 Iron Ingot
+Charter Rug|20 Fabric
+Classic Snowman|10 Snowball, 1 Carrot, 2 Fabric, 3 Pebbles
+Colorful Park Bench|5 Iron Ingot, 2 Red Falling Penstemon, 3 Green Rising Penstemon, 1 Sunflower
+Compass Ottoman|8 Dark Wood, 8 Iron Ingot, 12 Fabric, 15 Tinkering Parts, 2 Rope
+Crate|10 Hardwood
+Daisy and Marsh Milkweed Pot|1 Flower Pots, 1 Red Daisy, 2 White Marsh Milkweed
+Dandelion and Rising Penstemon Pot|1 Flower Pots, 1 Dandelion, 1 Purple Rising Penstemon
+DJ Booth Rig|100 Iron Ingot, 6 Topaz, 6 Aquamarine, 6 Tourmaline
+Elegant Gazebo|200 Dry Wood, 50 Glass, 10 Diamond, 10 Crystal
+Elegant Town Square Clock|10 Stone, 10 Hardwood, 10 Gold Ingot, 10 Blue Passion Lily
+Enchanted Stage|15 Clam, 13 Scallop, 35 Clay, 20 Hardwood
+Falling Penstemon and Bell Flower Pot|1 Flower Pots, 1 Blue Falling Penstemon, 2 White Bell Flower
+Festive Pennants|5 Hardwood, 5 Fiber, 2 Fabric
+Floral Fae Parasol|4 Red Falling Penstemon, 3 Softwood, 2 White & Pink Falling Penstemon, 1 Rope
+Flower Boxes|6 Dry Wood, 2 Dandelion, 2 Pink Hydrangea, 2 Blue Marsh Milkweed
+Flower Pots|6 Clay, 2 Soil
+Fountain|50 Stone, 20 Pebbles, 10 Gold Ingot
+Fox Cutout|6 Dry Wood, 3 Orange Houseleek
+Granite Fire Bowl|20 Sand, 25 Stone, 10 Coal Ore, 3 Red Falling Penstemon
+Green Light High Beach Torch|5 Softwood, 5 Fiber, 3 Sand, 1 Peridot
+Green Light Low Beach Torch|5 Softwood, 5 Fiber, 3 Sand, 1 Peridot
+Green Wrought Iron Streetlamp|5 Iron Ingot, 2 Glass, 1 Emerald
+Green, Yellow and White Balloon Arch|5 Iron Ingot, 5 Green Rising Penstemon, 5 Dandelion, 5 White Daisy
+Green, Yellow and White Balloon Cluster|1 Iron Ingot, 3 Green Rising Penstemon, 3 Dandelion, 3 White Daisy
+Half-Barrel|5 Dark Wood, 1 Iron Ingot
+Haughty Snowman|10 Snowball, 1 Crystal, 2 Fabric, 2 Ruby
+Hay Bale|10 Fiber, 10 Wheat
+Hay Bales|10 Fiber, 10 Wheat
+Heavy Wooden Table|20 Softwood
+Helm Bookshelf|25 Dark Wood, 5 Iron Ingot
+Hesitant White Mannequin|15 Softwood, 15 Fiber
+Holiday Feast Chair|5 Hardwood, 3 Fabric
+Holiday Feast Plate and Cutlery|5 Clay, 1 Gold Ingot, 1 Fabric
+Hydrangea and Bell Flower Pot|1 Flower Pots, 1 Blue Hydrangea, 2 Purple Bell Flower
+Icy Armchair|25 Snowball, 10 Dry Wood, 10 Crystal
+Impatiens and Bromeliad Pot|1 Flower Pots, 1 Purple Impatiens, 2 Yellow Bromeliad
+Iron Crafting Station|10 Iron Ingot, 10 Hardwood, 1 Topaz
+Jubilant Topiary|5 Clay, 5 Soil, 3 Pink Houseleek
+Kinara|3 Softwood, 7 Soya
+Lake Dock|8 Softwood, 1 Blue Marshmallow, 1 Pink Marshmallow
+Lake Dock Boat Port|4 Softwood, 3 Blue Marshmallow, 3 Pink Marshmallow
+Lamppost with Blue Light|3 Iron Ingot, 1 Glass, 1 Sapphire
+Lamppost with Green Light|3 Iron Ingot, 1 Glass, 1 Emerald
+Lamppost with Red Light|3 Iron Ingot, 1 Glass, 1 Garnet
+Lamppost with Yellow Light|3 Iron Ingot, 1 Glass, 1 Topaz
+Large Blue Chest|25 Dark Wood, 5 Gold Ingot, 5,000 Dreamlight, 5 Blue Passion Lily
+Large Chest|25 Dark Wood, 5 Gold Ingot, 5,000 Dreamlight
+Large Green Chest|25 Dark Wood, 5 Gold Ingot, 5,000 Dreamlight, 10 Green Passion Lily
+Large Red Chest|25 Dark Wood, 5 Gold Ingot, 5,000 Dreamlight, 6 Red Nasturtium
+Large White Chest|25 Dark Wood, 5 Gold Ingot, 5,000 Dreamlight, 10 White Impatiens
+Large Yellow Chest|25 Dark Wood, 5 Gold Ingot, 5,000 Dreamlight, 3 Yellow Nasturtium
+Left Signpost|5 Hardwood, 1 Iron Ingot
+Log Cutout|4 Dry Wood, 2 White Bell Flower, 2 Orange & Red Marsh Milkweed
+Lost Boys Audition Sign|10 Softwood, 5 Dry Wood, 1 Red Passion Lily, 1 Green Passion Lily
+Low Sculpted Pillar|25 Soil, 50 Stone, 15 Clay
+Lucky Clover Archway|1 Four-Leaf Clover, 9 Three-Leaf Clover, 5 Iron Ingot
+Lucky Shamrock Banner|1 Four-Leaf Clover, 1 Glass, 1 Fiber, 1 Iron Ingot
+Mailbox|4 Hardwood, 2 Stone, 2 Iron Ingot
+Medium Blue Chest|25 Hardwood, 5 Iron Ingot, 1,000 Dreamlight, 3 Blue Star Lily
+Medium Chest|25 Hardwood, 5 Iron Ingot, 1,000 Dreamlight
+Medium Green Chest|25 Hardwood, 5 Iron Ingot, 1,000 Dreamlight, 5 Green Rising Penstemon
+Medium Red Chest|25 Hardwood, 5 Iron Ingot, 1,000 Dreamlight, 10 Red Bell Flower
+Medium White Chest|25 Hardwood, 5 Iron Ingot, 1,000 Dreamlight, 6 White Marsh Milkweed
+Medium Yellow Chest|25 Hardwood, 5 Iron Ingot, 1,000 Dreamlight, 6 Sunflower
+Menorah|1 Gold Ingot, 9 Soya
+Mickey Mouse Water Tower|100 Iron Ingot, 10 Topaz, 5 White Bell Flower
+Modular Dragon Body|5 Hardwood, 4 Brick, 1 Ruby
+Modular Dragon Head|5 Hardwood, 4 Brick, 1 Ruby, 1 Gold Ingot
+Modular Dragon Tail|5 Hardwood, 4 Brick, 1 Ruby
+Moss-Covered Rock Cutout|4 Dry Wood, 2 White Daisy, 2 Green Passion Lily
+Mossy Base|25 Soil, 50 Stone, 15 Clay
+Mossy Circle-Carving Stone|25 Soil, 50 Stone, 15 Clay
+Mossy Eye-Carving Stone|25 Soil, 50 Stone, 15 Clay
+Mossy Fallen Pillar|25 Soil, 50 Stone, 15 Clay
+Seaweed|1 Red Algae (makes 5)
+Soil|1 Rich Soil (makes 5)
+Night Shard|1 Onyx (makes 3)
+Pixel Shard Duplicates|5 Pixel Shard (makes 5)
+V-EGG-etable Seed|1 Egg-cellent Fruit, 1 Wild Spring Egg, 20 Dreamlight
+Election Sign|25 Softwood, 3 Black Passion Lily (makes 5)
+Lake Dock Corner|6 Softwood, 2 Blue Marshmallow, 2 Pink Marshmallow
+Ariel's Crafting Station|40 Sand, 10 Scallop, 3 Aquamarine, 10 Gold Ingot, 20 Hardwood
+Compost Bin|10 Soil, 15 Brick, 10 Dark Wood
+Fishing Trap|10 Softwood
+Harmonious Screen|25 Hardwood, 10 Green Passion Lily (makes 6)
+Imagination Land Arch|3 Topaz, 10 Dark Wood, 2 Yellow Nasturtium
+Large Marketplace Chest|2 Tinkering Parts, 2 Gold Ingot, 7 Dark Wood, 18 Dry Wood
+Nasturtium and Marsh Milkweed Pot|1 Flower Pots, 1 Yellow Nasturtium, 1 Purple Marsh Milkweed
+Nautical-Themed Couch|10 Dark Wood, 10 Iron Ingot, 2 Rope, 15 Tinkering Parts, 10 Fabric
+Oak Tree Cutout|4 Dry Wood, 3 Orange & Red Marsh Milkweed, 2 Green Rising Penstemon
+Old Barrel|5 Dark Wood, 1 Iron Ingot
+Outdoor Lounge Chair|5 Roasted Marshmallows, 25 Fabric, 5 Iron Ingot, 5 S'mores
+Outhouse|20 Softwood, 20 Hardwood, 10 Soil, 3 Iron Ingot
+Painted Wood Table|10 Dry Wood, 5 Blue Passion Lily
+Pale Gray Flat-Top Stove|10 Iron Ingot, 3 Glass
+Pale Gray Gas Stove|12 Iron Ingot, 2 Glass
+Palm Tree Cutout|4 Dry Wood, 3 White Passion Lily, 2 Green Passion Lily
+Pampas Grass Jug|2 Iron Ingot, 5 Soil
+Park Banner Lamppost|5 Iron Ingot, 1 Topaz, 10 Fiber
+Park Recycling Bin|15 Softwood
+Passion Lily and Houseleek Pot|1 Flower Pots, 1 Orange Houseleek, 1 White Passion Lily
+Photo Backdrop|20 Hardwood, 9 Tinkering Parts, 10 Fabric, 10 Glass
+Pine Tree Cutout|4 Dry Wood, 3 Orange Marsh Milkweed, 2 Green Rising Penstemon
+Pink and Blue Flower Disk|1 Round Soil Area, 2 Purple Impatiens, 2 Blue Star Lily, 1 Pink Bromeliad
+Pink Flat-Top Stove|10 Iron Ingot, 3 Glass, 1 Pink Houseleek
+Pink Gas Stove|12 Iron Ingot, 2 Glass, 1 Pink Houseleek
+Pink, Blue and Purple Flower Rectangle|1 Rectangular Soil Area, 1 Pink Houseleek, 2 Blue Marsh Milkweed, 2 Purple Impatiens
+Pink, Red and Purple Flower Rectangle|1 Rectangular Soil Area, 2 Purple Hydrangea, 3 Orange Marsh Milkweed, 3 Red Bell Flower
+Pink, Yellow and Black Flower Disk|1 Round Soil Area, 1 Pink Houseleek, 2 Orange Star Lily, 1 Red Nasturtium
+Pirate Map on the Wall|2 Dark Wood, 2 Gold Nugget, 8 Fabric
+Playful Companion Pinwheel|5 Softwood, 5 Fiber, 5 Pink Hydrangea
+Playful Pumpkin Scarecrow|10 Dark Wood, 10 Fabric, 20 Wheat, 1 Pumpkin
+Poplar Tree Cutout|4 Dry Wood, 3 White Daisy, 2 Green Passion Lily
+Potion Seller's Wagon|10 Hardwood, 6 Blue Star Lily, 2 Emerald, 2 Aquamarine
+Purple Wrought Iron Streetlamp|5 Iron Ingot, 2 Glass, 1 Amethyst
+Purple, Pink and Yellow Flower Disk|1 Round Soil Area, 2 Pink Hydrangea, 2 Purple Bell Flower, 1 Yellow Daisy
+Raccoon Cutout|6 Dry Wood, 3 White Passion Lily
+Rainbow Rose Glass Breezeway|8 Softwood, 4 Rainbow Rose Bouquet, 3 Tinkering Parts
+Rectangular Soil Area|8 Stone, 8 Soil
+Red and Black Passion Lily Pot|1 Flower Pots, 1 Red Passion Lily, 2 Black Passion Lily
+Red and Yellow Flower Disk|1 Round Soil Area, 2 Dandelion, 1 White Daisy, 2 Red Falling Penstemon
+Red Light High Beach Torch|5 Softwood, 5 Fiber, 3 Sand, 1 Ruby
+Red Light Low Beach Torch|5 Softwood, 5 Fiber, 3 Sand, 1 Ruby
+Red Mailbox|2 Iron Ingot, 10 Hardwood, 1 Red Bromeliad
+Red, Black, and Yellow Balloon Cluster|1 Iron Ingot, 3 Red Nasturtium, 3 Yellow Nasturtium, 3 Black Passion Lily
+Red, Blue and Green Flower Rectangle|1 Rectangular Soil Area, 2 Green Passion Lily, 2 Blue Falling Penstemon, 4 Orange Nasturtium
+Red, White and Purple Flower Rectangle|1 Rectangular Soil Area, 2 Red Bromeliad, 2 White Impatiens, 2 Purple Rising Penstemon
+Refreshment Chest|15 Dark Wood, 10 Iron Ingot, 2 Gold Nugget
+Relaxed Black Mannequin|15 Hardwood, 15 Fiber
+Relaxed White Mannequin|15 Hardwood, 15 Fiber
+Right Signpost|5 Hardwood, 1 Iron Ingot
+Rock and Ferns Cutout|4 Dry Wood, 2 Green Passion Lily, 2 White Bell Flower
+Rock Cutout|4 Dry Wood, 4 White Daisy
+Romantic Arch|3 Purple Hydrangea, 6 Green Rising Penstemon, 25 Softwood, 40 Stone
+Round Blue Three-Pronged Lamppost|4 Iron Ingot, 3 Glass, 3 Sapphire
+Round Lamppost with Blue Light|3 Iron Ingot, 1 Glass, 1 Sapphire
+Round Lamppost with Orange Light|3 Iron Ingot, 1 Glass, 1 Citrine
+Round Lamppost with Pink Light|3 Iron Ingot, 1 Glass, 1 Tourmaline
+Round Lamppost with White Light|3 Iron Ingot, 1 Glass, 1 Diamond
+Round Orange Three-Pronged Lamppost|4 Iron Ingot, 3 Glass, 3 Citrine
+Round Pink Three-Pronged Lamppost|4 Iron Ingot, 3 Glass, 3 Tourmaline
+Round Soil Area|5 Stone, 5 Soil
+Round White Three-Pronged Lamppost|4 Iron Ingot, 3 Glass, 3 Diamond
+Rustic Clock Tower|10 Stone, 10 Hardwood, 10 Iron Ingot, 10 Clay
+Rustic Wooden Case|10 Softwood
+Sack|15 Fiber, 5 Soil
+Scrooge McDuck's Store Sign|3 Softwood
+Ship Coffee Table|10 Dark Wood, 10 Iron Ingot, 15 Tinkering Parts
+Short Birdhouse|8 Softwood, 3 Yellow Bromeliad, 3 Pink Hydrangea
+Slow Cooker|2,500 Dreamlight, 6 Iron Ingot, 2 Tinkering Parts, 20 Hardwood
+Small Blue Chest|25 Softwood, 25 Stone, 6 Blue Falling Penstemon
+Small Chest|25 Softwood, 25 Stone
+Small Green Chest|25 Softwood, 25 Stone, 5 Green Rising Penstemon
+Small Marketplace Chest|1 Tinkering Parts, 1 Gold Ingot, 4 Dark Wood, 9 Dry Wood
+Small Red Chest|25 Softwood, 25 Stone, 10 Red Falling Penstemon
+Small White Chest|25 Softwood, 25 Stone, 6 White Daisy
+Small Yellow Chest|25 Softwood, 25 Stone, 6 Dandelion
+Snow Hut|100 Snowball
+Snow Kid|8 Snowball, 1 Carrot, 2 Fabric, 3 Pebbles
+Snow Lady|10 Snowball, 1 Carrot, 2 Fabric, 3 Pebbles
+Spring Stall|10 Wild Spring Egg, 10 Egg-cellent Fruit, 10 Spring V-EGG-etable, 20 Hardwood
+Squirrel Cutout|6 Dry Wood, 3 Orange Marsh Milkweed
+Stack of Firewood|5 Dry Wood
+Stall|20 Hardwood, 3 Iron Ingot, 3 Fabric
+Star Lily and Falling Penstemon Pot|1 Flower Pots, 1 Blue Star Lily, 1 White & Pink Falling Penstemon
+Stellar Blue DJ Booth|100 Dry Wood, 50 Iron Ingot, 10 Blue Hydrangea
+Stellar Pink DJ Booth|100 Dry Wood, 50 Iron Ingot, 10 Pink Hydrangea
+Stitch's Television|12 Tinkering Parts, 5 Gold Ingot, 5 Glass
+Stone Well|20 Softwood, 50 Stone, 10 Fiber
+Sturdy Chair|10 Softwood
+Summer Crafting Station|20 S'mores, 20 Fabric, 20 Hardwood
+Sunflower and Daisy Pot|1 Flower Pots, 2 Yellow Daisy, 1 Sunflower
+Sunny Side Up Arch|25 Wild Spring Egg, 25 Egg-cellent Fruit, 25 Spring V-EGG-etable, 10 Iron Ingot
+Swimming Pool|300 Stone, 50 Softwood, 10 White Daisy
+Tall Birdhouse|8 Softwood, 3 Blue Falling Penstemon, 3 White Daisy
+Thoughtful Black Mannequin|15 Softwood, 15 Fiber
+Tissue Box|3 Softwood, 2 Fiber
+Tool Rack|10 Dark Wood, 4 Iron Ingot, 3 Soil
+Training Mannequin|5 Hardwood, 3 Red Bell Flower, 3 Red Falling Penstemon
+Tree of Holiday Cheer|15 Glass, 10 Fabric, 25 Sugarcane, 3 Topaz
+Trellis|15 Softwood, 3 Soil, 2 White & Pink Falling Penstemon
+Trellis Arch|15 Softwood, 3 Soil, 3 White & Pink Falling Penstemon
+U-Carve-It Pumpkin|5 Softwood
+Uncrafting Station|28 Mushroom, 17 Glass, 6 Purple Bell Flower, 4 Blue Passion Lily, 35 Hardwood
+Vintage Cooler|15 S'mores, 5 Iron Ingot, 100 Snowball, 1,000 Dreamlight
+WALL-E's Boot Bouquet|4 Purple Impatiens, 3 Yellow Daisy, 4 White Daisy, 1 White Marsh Milkweed, 5 Fabric, 2 Fiber
+White Flat-Top Stove|10 Iron Ingot, 3 Glass
+White Gas Stove|12 Iron Ingot, 2 Glass, 1 Black Passion Lily
+White, Red and Purple Flower Disk|1 Round Soil Area, 2 White Impatiens, 2 Purple Rising Penstemon, 3 Orange & Red Marsh Milkweed
+White, Yellow and Black Balloon Arch|5 Iron Ingot, 5 Sunflower, 5 Black Passion Lily, 5 White Marsh Milkweed
+White, Yellow and Black Balloon Cluster|1 Iron Ingot, 3 Sunflower, 3 Black Passion Lily, 3 White Marsh Milkweed
+Wide Arched Window|20 Dark Wood, 12 Glass, 10 Gold Nugget
+Wooden Bucket|3 Softwood, 1 Iron Ingot
+Wooden Crafting Station|10 Iron Ingot, 10 Hardwood, 1 Topaz, 3 Red Falling Penstemon
+Wooden Lamppost with Blue Light|4 Dry Wood, 1 Glass, 2 Iron Ingot, 1 Sapphire
+Wooden Lamppost with Green Light|4 Dry Wood, 1 Glass, 2 Iron Ingot, 1 Emerald
+Wooden Lamppost with Pink Light|4 Dry Wood, 1 Glass, 2 Iron Ingot, 1 Tourmaline
+Wooden Lamppost with Yellow Light|4 Dry Wood, 1 Glass, 2 Iron Ingot, 1 Topaz
+Wooden Table|20 Softwood, 2 Fabric
+Wooden Training Dummy|2 Gold Ingot, 4 Dry Wood, 6 Hardwood, 15 Stone
+Woodland Fae Copper Topiary|2 Soil, 1 Green Rising Penstemon, 1 Peridot
+Wrought Iron Arch|10 Iron Ingot, 4 Fabric
+Yellow and White Flower Rectangle|1 Rectangular Soil Area, 2 White Daisy, 1 Yellow Bromeliad, 3 Orange Star Lily
+Yellow Light High Beach Torch|5 Softwood, 5 Fiber, 3 Sand, 1 Topaz
+Yellow Light Low Beach Torch|5 Softwood, 5 Fiber, 3 Sand, 1 Topaz
+Yellow, Green and Purple Flower Rectangle|1 Rectangular Soil Area, 2 Purple Falling Penstemon, 2 Dandelion, 2 Green Rising Penstemon
+Yellow, Red and Black Balloon Arch|5 Iron Ingot, 5 Red Nasturtium, 5 Black Passion Lily, 5 Yellow Nasturtium
+Yellow, Red and Blue Flower Disk|1 Round Soil Area, 4 Blue Passion Lily, 2 Red Bell Flower, 4 Sunflower
+Yule Goat|50 Wheat, 2 Fabric
+Zen Garden|100 Stone, 100 Pebbles, 200 Sand
+Giant Meatball|2 Tomato, 2 Chili Pepper, 3 Clay
+Mickey's Halloween Candy Bowl|5 Clay, 2 Green Candy, 2 Purple Candy, 2 Red Candy
+Royal Blossom Column|8 Red Rose, 8 Clay, 40 Stone (makes 4)
+Sandcastle Door|5 Sand, 2 Clay, 1 Seaweed
+Sandcastle Tower|8 Sand, 2 Clay, 2 Seaweed
+Sandcastle Tower Corner|8 Sand, 2 Clay, 2 Seaweed
+Sandcastle Tower Wall|8 Sand, 2 Clay, 2 Seaweed
+Sandcastle Wall|5 Sand, 2 Clay, 1 Seaweed
+Saucery Extract|1 Wheat, 3 Tomato, 2 Chili Pepper, 3 Clay
+Uncooked Spaghetti Wall|3 Wheat, 2 Tomato, 1 Chili Pepper, 3 Clay
 `,
 ei: `
 Brass Ingot|3 Copper, 2 Zinc, 1 Coal Ore
@@ -109,11 +375,123 @@ Red Bronze Pathway|3 Spinel, 1 Bronze Ingot (makes 4)
 Stone Slab Path|2 Ancient Radiator (makes 4)
 Stone Slab Road|2 Ancient Gear (makes 4)
 Yellow and Blue Speckled Path|Plastic Scrap, Topaz (makes 4)
+Ancient Canoe|3 Softwood, 1 Rope, 1 Amber
+Ancient's Fish Vehicle|3 Stone, 1 Mechanical Parts
+Ancient's Wooden Lamppost|3 Hardwood, 1 Bronze Ingot, 1 Amber
+Barbecue|3 Brass Ingot, 1 Coal Ore, 1 Ancient Plate, 1 Mechanical Parts, 1 Bronze Ingot
+Bird's Nest|2 Fiber, 2 Softwood
+Colorful Glass Tub|3 Oasis Glass, 1 Bronze Ingot, 1 Mechanical Parts
+Cooking Campfire|3 Copper, 1 Softwood, 1 Pebbles, 1 Bones
+Covered Canoe|3 Softwood, 1 Rope, 1 Fabric
+Large Blue Market Stall|3 Softwood, 1 Fabric, 1 Clay, 1 Green Glass-Like Flowers, 1 Mechanical Parts
+Large Red Market Stall|3 Tropical Wood, 1 Fabric, 1 Clay, 1 Yellow Cactus Flower, 1 Mechanical Parts
+Small Blue Market Stall|3 Softwood, 1 Fabric, 1 Clay, 1 Blue Glass-Like Flowers, 1 Mechanical Parts
+Small Red Market Stall|3 Tropical Wood, 1 Fabric, 1 Clay, 1 Pink Cactus Flower, 1 Mechanical Parts
+Timebending Table|10 Quartz, 10 Zinc, 3 Mechanical Parts, 3 Blue Luminescent Flower
+Blend Left-Curving Trolley Tracks|2 Tropical Wood, 1 Plastic Scrap, 2 Copper
+Blend Right-Curving Trolley Tracks|2 Tropical Wood, 1 Plastic Scrap, 2 Copper
+Curved Trolley Tracks|2 Tropical Wood, 1 Plastic Scrap, 2 Copper
+Straight Trolley Tracks|2 Tropical Wood, 1 Plastic Scrap, 2 Copper
+Oswaldian Blend Left-Curving Trolley Tracks|2 Tropical Wood, 1 Plastic Scrap, 2 Copper
+Oswaldian Blend Right-Curving Trolley Tracks|2 Tropical Wood, 1 Plastic Scrap, 2 Copper
+Oswaldian Curved Trolley Tracks|2 Tropical Wood, 1 Plastic Scrap, 2 Copper
+Oswaldian Straight Trolley Tracks|2 Tropical Wood, 1 Plastic Scrap, 2 Copper
+Clay Jug|3 Clay, 1 Tropical Wood, 1 Red Luminescent Flower
+Tall Clay Jar|3 Clay, 1 Tropical Wood, 1 Pink Luminescent Flower
+Double Bronze & Blue Barrier|3 Spinel, 1 Bronze Ingot, 1 Blue Zircon
+Double Bronze & Red Barrier|3 Spinel, 1 Bronze Ingot
+Single Bronze & Blue Barrier|3 Spinel, 1 Bronze Ingot, 1 Blue Zircon
+Single Bronze & Red Barrier|3 Spinel, 1 Bronze Ingot
+Single Iron Post|3 Spinel, 1 Bronze Ingot
+Green Cobra Statue|3 Bronze Ingot, 1 Quartz, 1 Green Fly Trap
+Orange Cobra Statue|3 Bronze Ingot, 1 Quartz, 1 Orange Pitcher Plant
+Purple Cobra Statue|3 Bronze Ingot, 1 Quartz, 1 Purple Fly Trap
+Red Cobra Statue|3 Bronze Ingot, 1 Quartz, 1 Red Pitcher Plant
+Yellow Cobra Statue|3 Bronze Ingot, 1 Quartz, 1 Yellow Pitcher Plant
+Large Heap of Riches|2 Gold Ingot, 2 Brass Ingot, 1 Bronze Ingot, 1 Spinel
 `,
 sv: `
 Snippet-Catching Training Manual|500 Dreamlight, 2 Blue Bird Snippet, 2 Pink Demon Snippet, 2 Green Frog Snippet
 Marble Fence|3 Marble, Crimson Eternal Poppies, Fuchsia Eternal Poppies (makes 3)
-${["Blue Bird","Blue Demon","Green Bird","Green Demon","Green Frog","Pink Demon","Pink Frog","Purple Frog","Red Bird","Red Demon","Shadowy Bird","Shadowy Demon","Shadowy Frog","Yellow Bird","Yellow Frog"].map(s=>s+" Snippet|White Bird Snippet").join("\n")}
+Blue Bird Snippet|White Bird Snippet
+Blue Demon Snippet|White Bird Snippet
+Green Bird Snippet|White Bird Snippet
+Green Demon Snippet|White Bird Snippet
+Green Frog Snippet|White Bird Snippet
+Pink Demon Snippet|White Bird Snippet
+Pink Frog Snippet|White Bird Snippet
+Purple Frog Snippet|White Bird Snippet
+Red Bird Snippet|White Bird Snippet
+Red Demon Snippet|White Bird Snippet
+Shadowy Bird Snippet|White Bird Snippet
+Shadowy Demon Snippet|White Bird Snippet
+Shadowy Frog Snippet|White Bird Snippet
+Yellow Bird Snippet|White Bird Snippet
+Yellow Frog Snippet|White Bird Snippet
+"La Ratatouille" Sign|5 Iron Ingot, 1 Sea Monster Tooth, 500 Storybook Magic
+Agrabah Chair|1 Sorcerer Hat Hermit Crab, 5 Iron Ingot, 500 Storybook Magic
+Basic Faerie Lure Trap|1 Magma, 1 Stygian Mudskipper, 5 Petrified Wood, 10 Volcanic Rock, 500 Storybook Magic
+Basic Faerie Slow Trap|1 Opal, 1 Sorcerer Hat Hermit Crab, 5 Petrified Wood, 10 Volcanic Rock, 500 Storybook Magic
+Basic Faerie Snippet Repellent|1 Star Sapphire, 1 Lamprey, 5 Petrified Wood, 10 Volcanic Rock, 500 Storybook Magic
+Basic Fall Leaves Lure Trap|1 Magma, 1 Stygian Mudskipper, 5 Pine Cone, 10 Moss, 500 Storybook Magic
+Basic Fall Leaves Slow Trap|1 Opal, 1 Sorcerer Hat Hermit Crab, 5 Pine Cone, 10 Moss, 500 Storybook Magic
+Basic Fall Leaves Snippet Repellent|1 Star Sapphire, 1 Lamprey, 5 Pine Cone, 10 Moss, 500 Storybook Magic
+Basic Olympic Lure Trap|1 Magma, 1 Stygian Mudskipper, 5 Gold Ingot, 10 Marble, 500 Storybook Magic
+Basic Olympic Slow Trap|1 Opal, 1 Sorcerer Hat Hermit Crab, 5 Gold Ingot, 10 Marble, 500 Storybook Magic
+Basic Olympic Snippet Repellent|1 Star Sapphire, 1 Lamprey, 5 Gold Ingot, 10 Marble, 500 Storybook Magic
+Corporate Ceiling Lamp|5 Iron Ore, 2 Sea Monster Tooth, 1 Star Sapphire, 500 Storybook Magic
+Dump Truck Armchair|5 Coal Ore, 10 Lightning Spice, 10 Volcanic Rock, 10 Gravel, 500 Storybook Magic
+Fountain of Thebes|5 Pure Ice, 2 Volcanic Rock, 5 Sea Monster Tooth, 5 Star Sapphire, 500 Storybook Magic
+Giant Leaf Chair|10 Mud, 5 Soil, 500 Storybook Magic
+Gray Storybook Frame|2 Petrified Wood, 250 Storybook Magic, 2 Green Frog Snippet
+Halloween Town Clock|5 Petrified Wood, 2 White Rose, 2 Trumpet Snail, 2 Sea Monster Tooth, 500 Storybook Magic
+Lilo's Bunk Bed|5 Posidonia, 10 Broken Weapon, 5 Goldenrod Eternal Poppies, 15 Petrified Wood, 500 Storybook Magic
+Madrigal Family Door|5 Gold Ingot, 2 Magma, 5 Lightning Spice, 5 Gravel, 500 Storybook Magic
+Medieval Wooden Chair|5 Broken Weapon, 5 Petrified Wood, 2 Moss, 500 Storybook Magic
+Potted Blooming Tree|4 Common Club Rush, 4 Petrified Wood, 5 Soil, 4 White Rose, 500 Storybook Magic
+Royal Candy Doors|10 Sour Berries, 5 Gold Ingot, 5 Broken Weapon, 500 Storybook Magic
+Sea Palace Window|10 Stone, 10 Marble, 10 Volcanic Rock, 500 Storybook Magic
+Storybook Frame|2 Petrified Wood, 250 Storybook Magic, 2 Pink Demon Snippet
+The Princess and the Frog Chest — Small|5 Gold Ingot, 2 Opal, 25 Petrified Wood, 25 Green Frog Snippet, 500 Storybook Magic
+Transportation Table|10 Iron Ingot, 10 Lightning Spice, 5 Fairy Bubbles, 1 Pure Ice, 500 Storybook Magic
+Wooden Storybook Frame|2 Petrified Wood, 250 Storybook Magic, 2 Blue Bird Snippet
+Autumn Mage Scarecrow|10 Petrified Wood, 5 Trumpet Snail, 5 Soil, 10 Pine Cone, 1 Sorcerer Hat Hermit Crab
+Bridge Lamppost|2 Iron Ingot, 4 Petrified Wood, 2 Topaz
+Grecian Workout Bench|20 Lightning Spice, 5 Gravel, 20 Marble, 5 Iron Ingot
+Green Rustic Wooden Desk|5 Petrified Wood, 3 Iron Ingot, 1 Opal, 2 Olive Green Tale Cone Flower
+Rustic Wooden Desk|5 Petrified Wood, 3 Iron Ingot, 1 Opal, 2 Yellow Tale Cone Flower
+Chariot Lift|20 Lightning Spice, 10 Gravel, 10 Broken Weapon, 5 Coal Ore, 5 Gold Ingot
+Red Novel Tennis Table|5 Petrified Wood, 10 Pine Cone, 5 Moss, 10 Mud, 10 Blue Bird Snippet
+Green Novel Tennis Table|5 Petrified Wood, 10 Pine Cone, 5 Moss, 10 Mud, 10 Blue Bird Snippet
+Green Bind L Couch|15 Petrified Wood, 6 Moss, 15 Pine Cone, 6 Posidonia, 10 Teal Eternal Poppies
+Orange Bind L Couch|15 Petrified Wood, 6 Moss, 15 Pine Cone, 6 Posidonia, 6 Goldenrod Eternal Poppies
+Green Bind Couch|20 Petrified Wood, 20 Moss, 1 Pine Cone, 1 Pink Rose
+Orange Bind Couch|10 Petrified Wood, 4 Moss, 10 Pine Cone, 4 Common Club Rush, 4 Teal Eternal Poppies
+Brave Bear Tapestry|20 Petrified Wood, 10 Pine Cone, 8 Topaz, 5 Olive Green Tale Cone Flower, 8 Yellow Tale Cone Flower
+Great Tome Banner|10 Fairy Bubbles, 20 Yellow Tale Cone Flower, 10 Blue Tale Cone Flower, 10 Olive Green Tale Cone Flower, 5 Beige Tale Cone Flower
+Garden Temple|10 Stone, 3 Crimson Eternal Poppies, 2 Ruby, 5 Gravel, 5 Petrified Wood
+The Bind Fountain|20 Marble, 5 Moss, 10 Posidonia, 10 Stone
+Archery Target|10 Petrified Wood, 2 Blue Tale Cone Flower, 3 Yellow Tale Cone Flower, 8 Wheat
+Elevated Display Bubble|2 Fairy Bubbles, 1 Opal
+Low Display Bubble|2 Fairy Bubbles, 1 Opal
+Large Elevated Display Bubble|4 Fairy Bubbles, 2 Opal
+Large Low Display Bubble|5 Fairy Bubbles, 2 Opal
+The Stained Glass Window to Imagination|20 Broken Weapon, 5 Dusty Violet Rose, 2 Pure Ice, 5 Fuchsia Eternal Poppies
+Greek Mosaic Rug|1 Gravel, 2 Broken Weapon, 1 Ruby, 4 Blue Tale Cone Flower
+Orange Bind Armchair|10 Petrified Wood, 2 Moss, 5 Pine Cone, 2 Olive Green Tale Cone Flower
+Green Bind Armchair|5 Petrified Wood, 2 Moss, 5 Pine Cone, 2 Goldenrod Eternal Poppies
+Classroom Blackboard|1 Sea Monster Tooth, 3 Volcanic Rock, 2 Pink Rose, 2 White Rose
+Transparent Blooming Teapot|1 Volcanic Rock, 1 Magma, 1 Dusty Violet Rose, 1 Ruby
+Autumnal Volleyball Net|10 Mud, 2 Petrified Wood, 4 Common Club Rush
+Swirly Striped Rug|2 Sea Monster Tooth, 10 Moss, 4 Pink Rose
+Classroom Pens & Pencils|2 Petrified Wood, 1 Coal Ore, 1 Slate Gray Rose
+Atrium Candles|3 Pine Cone, 1 Opal
+White Rose Stones|1 Sea Monster Tooth, 2 Common Club Rush, 2 Fairy Bubbles, 1 Pink Rose
+Black Rose Stones|1 Sea Monster Tooth, 2 Common Club Rush, 2 Fairy Bubbles, 1 White Rose
+Red Rose Stones|1 Sea Monster Tooth, 2 Common Club Rush, 2 Fairy Bubbles, 1 Crimson Eternal Poppies
+Mossy Stones|1 Sea Monster Tooth, 2 Common Club Rush, 2 Fairy Bubbles
+Broken Cobblestones|15 Stone, 6 Moss, 1 Common Club Rush
+Autumnal Bind Barrier|3 Mud, 1 Petrified Wood, 1 Yellow Tale Cone Flower
 `,
 wm: `
 Alpine Cobblestone Path|Pixie Dust, Pebbles (makes 4)
@@ -127,6 +505,59 @@ Slate Stone Path|Pebbles, Beady Soil
 Snowy Classic Farm Fence|Dry Wood, Pink Crocus, White Crocus, Snowball (makes 3)
 Snowy Rustic Log Fence|1 Reclaimed Barn Wood, 2 Rusty Hinge, 1 Snowball (makes 3)
 Snowy Stones|2 Pebbles (makes 4)
+Artful Roots Arch|6 Grassy Ore, 6 Soil, 6 Hardwood, 2 Honeycomb Stone
+Fairy Harp|6 Giant Acorns, 4 Hardwood, 4 Grassy Ore, 4 Blue Lily of the Valley, 2 Purple Lily of the Valley
+Fairy Pipe Organ|6 Giant Acorns, 4 Hardwood, 4 Grassy Ore, 4 Blue Lily of the Valley, 2 Pink Lily of the Valley
+Floral Bench Swing|4 Grassy Ore, 3 Blue Lily of the Valley, 3 Purple Lily of the Valley, 10 Hardwood
+Giant Feather Carpet|12 Goose Feathers, 8 Hardwood
+Honeycomb Picnic Table|4 Clay, 4 Hardwood, 2 Honeycomb Stone
+Horseshoe Archway|5 Hardwood, 6 Blue Lily of the Valley, 4 Pink Lily of the Valley, 3 Purple Lily of the Valley, 2 Yellow Lily of the Valley
+Leafy Canoe|5 Copter Seeds, 5 Giant Acorns, 10 Hardwood
+Nestling Bed|6 Goose Feathers, 4 Hardwood
+Alpine Cuckoo Clock|1 Pyrite, 2 Dry Wood, 2 Yellow Crocus, 1 White Crocus
+Alpine Floral Arch|4 Dry Wood, 4 White Crocus, 4 Yellow Crocus, 4 Purple Crocus, 4 Pink Crocus
+Farmhouse Pantry Wall|4 Rusty Hinge, 4 Dry Wood, 4 Silver Ore, 4 Pink Crocus, 4 Yellow Crocus
+Heart-Shaped Planter|1 Old Braided Rope, 2 Dry Wood, 1 Pink Crocus, 1 White Crocus
+Painted Farm Gate|1 Dry Wood, 1 Rusty Hinge, 1 White Crocus, 1 Pink Crocus
+Snowy Alpine Corner — Short|15 Pixie Dust, 10 Dry Wood, 15 Silver Ore, 5 Rusty Hinge, 5 Old Braided Rope
+Snowy Alpine Corner — Tall|15 Pixie Dust, 10 Dry Wood, 15 Silver Ore, 5 Yellow Crocus, 5 Purple Crocus
+Snowy Alpine Town Arch|15 Pixie Dust, 10 Dry Wood, 15 Silver Ore, 5 White Crocus, 5 Purple Crocus
+Swinging Alpine Door|2 Dry Wood, 2 Rusty Hinge, 2 Silver Ore, 2 Pink Crocus, 2 Yellow Crocus
+Floral Fairy Chair|2 Grassy Ore, 2 Giant Acorns, 1 Soil
+Alpine Dining Chair|2 Reclaimed Barn Wood, 1 Rusty Hinge, 1 Yellow Crocus, 1 Purple Crocus
+Alpine Farmhouse Sink|2 Rusty Hinge, 2 Reclaimed Barn Wood, 2 Silver Ore, 2 White Crocus, 2 Yellow Crocus
+Alpine Water Tower|5 Pixie Dust, 5 Pebbles, 5 Reclaimed Barn Wood, 3 Old Braided Rope, 5 Silver Ore
+Cozy Alpine Rocking Chair|2 Reclaimed Barn Wood, 1 Rusty Hinge, 1 Pink Crocus, 1 Purple Crocus
+De Vil Manor Archway|15 Pixie Dust, 2 Pyrite, 10 Reclaimed Barn Wood, 5 Black Silk Flower, 3 Jasper
+Decorative Horse Feeder|5 Reclaimed Barn Wood, 5 Wheat, 2 Snowball, 4 Pink Crocus, 4 White Crocus
+Farmhouse Water Trough|2 Reclaimed Barn Wood, 1 Snowball, 1 Pink Crocus, 1 Purple Crocus
+Floral Fairy Bench|3 Reclaimed Barn Wood, 1 Copter Seeds, 2 Pincushion Peach
+Floral Fairy Table|5 Reclaimed Barn Wood, 5 Giant Acorns, 3 Copter Seeds
+Flowery Wishblossom Garden|25 Pebbles, 10 Reclaimed Barn Wood, 10 Pink Crocus, 6 Purple Crocus, 4 Yellow Crocus
+Painted Alpine Dinner Table|4 Reclaimed Barn Wood, 2 Rusty Hinge, 2 Pink Crocus, 2 Purple Crocus
+Pink Alpine Lamppost|1 Pyrite, 1 Stone, 1 Pink Crocus, 1 Silver Ore, 1 Reclaimed Barn Wood
+Pink Pyrite Wood Stove|2 Pyrite, 2 Reclaimed Barn Wood, 2 Purple Crocus, 2 Pink Crocus
+Purple Alpine Lamppost|1 Pyrite, 1 Stone, 1 Purple Crocus, 1 Silver Ore, 1 Reclaimed Barn Wood
+Rustic Log Gate|1 Reclaimed Barn Wood, 2 Rusty Hinge
+Snowy Alpine Building|15 Pixie Dust, 10 Reclaimed Barn Wood, 15 Silver Ore, 5 White Crocus, 5 Yellow Crocus
+Snowy Alpine Half Arch|15 Pixie Dust, 10 Reclaimed Barn Wood, 15 Silver Ore, 5 Pink Crocus, 5 Yellow Crocus
+Snowy Alpine Half Arch with Fence|15 Pixie Dust, 10 Reclaimed Barn Wood, 15 Silver Ore, 5 Pink Crocus, 5 Purple Crocus
+Snowy Alpine Tower with Waterwheel|15 Pixie Dust, 10 Reclaimed Barn Wood, 15 Silver Ore, 5 Pink Crocus, 5 White Crocus
+Snowy Alpine Welcome Gate|20 Pixie Dust, 5 Pyrite, 15 Silver Ore, 10 Old Braided Rope, 10 Reclaimed Barn Wood
+Snowy Alpine Windmill|20 Pixie Dust, 5 Pyrite, 15 Silver Ore, 10 Rusty Hinge, 10 Reclaimed Barn Wood
+Snowy Pink Alpine Lamppost|1 Pyrite, 1 Snowball, 1 Pink Crocus, 1 Silver Ore, 1 Reclaimed Barn Wood
+Snowy Purple Alpine Lamppost|1 Pyrite, 1 Snowball, 1 Purple Crocus, 1 Silver Ore, 1 Reclaimed Barn Wood
+Snowy White Alpine Lamppost|1 Pyrite, 1 Snowball, 1 White Crocus, 1 Silver Ore, 1 Reclaimed Barn Wood
+Snowy Yellow Alpine Lamppost|1 Pyrite, 1 Snowball, 1 Yellow Crocus, 1 Silver Ore, 1 Reclaimed Barn Wood
+Stony Alpine Fireplace|2 Pyrite, 10 Pebbles, 4 Reclaimed Barn Wood, 2 White Crocus, 2 Purple Crocus
+Wagon Wheel Bookshelf|2 Reclaimed Barn Wood, 2 Silver Ore, 2 Old Braided Rope, 2 Pink Crocus, 2 Yellow Crocus
+White Alpine Lamppost|1 Pyrite, 1 Stone, 1 White Crocus, 1 Silver Ore, 1 Reclaimed Barn Wood
+Yellow Alpine Lamppost|1 Pyrite, 1 Stone, 1 Yellow Crocus, 1 Silver Ore, 1 Reclaimed Barn Wood
+Blue Birthday Candle Lamppost|1 Honeycomb Stone, 3 Blue Lily of the Valley, 1 Clay
+Pink Birthday Candle Lamppost|1 Honeycomb Stone, 3 Pink Lily of the Valley, 1 Clay
+Purple Birthday Candle Lamppost|1 Honeycomb Stone, 3 Purple Lily of the Valley, 1 Clay
+Yellow Birthday Candle Lamppost|1 Honeycomb Stone, 3 Yellow Lily of the Valley, 1 Clay
+Giant Beehive|2 Honeycomb Stone, 2 Clay, 2 Giant Acorns, 1 Honey Coral, 1 Yellow Lily of the Valley
 `,
 hw: `
 Honeyed Memory|6 Golden Honey
@@ -136,6 +567,30 @@ Driftwood Path — Corner|Driftwood, Golden Honey (makes 4)
 Honey Limestone Path|2 Soft Limestone, 1 Golden Honey (makes 4)
 Honeyglow Limestone Fence|Soft Limestone, Golden Honey, Hardwood (makes 3)
 Woodland Homestead Fence|Hardwood, Tree Resin (makes 3)
+Acorn Lantern|2 Honey Agate, 1 Acorn Snail, 1 Golden Honey
+Buzzing Hive Cluster|3 Yellow Thistle, 5 Tree Resin, 8 Golden Honey, 4 Honey Agate
+Cozy Honeyleaf Rug|5 Oak Leaves, 2 Golden Honey, 2 Purple Thistle, 2 Rose & Cream Foxglove, 5 Tree Resin
+Flowery Cupboard|3 Driftwood, 1 Golden Honey, 2 Purple & White Foxglove, 2 White Thistle
+Honey Blossom Topiary|10 Golden Honey, 5 Purple & White Foxglove, 6 Yellow & Orange Foxglove, 6 White Thistle, 15 Soft Limestone
+Honeycomb Shelves|3 Hardwood, 1 Golden Honey, 2 Tree Resin, 2 Yellow Thistle
+Honeyglow Firefly Arch|4 Driftwood, 2 Golden Honey, 3 Honey Agate, 3 Yellow Thistle, 3 White Thistle
+Honeyglow Tree Gate|5 Golden Honey, 5 Acorn Snail, 3 Shiny Honey Agate, 5 Sweet Jelly, 15 Tree Resin
+Honeypot Lamp|1 Honey Agate, 1 Golden Honey, 1 White & Pink Foxglove
+Old Windmill|5 Golden Honey, 10 Tree Resin, 10 Driftwood, 15 Soft Limestone, 10 Oak Leaves
+Pink Honeyglow Flower Pot|1 White Thistle, 1 White & Pink Foxglove, 1 Golden Honey
+Pooh's Thoughtful Spot|3 Golden Honey, 15 Tree Resin, 12 Driftwood, 10 Oak Leaves, 15 Soft Limestone
+Purple Honeyglow Flower Pot|1 Purple Thistle, 1 Purple & White Foxglove, 1 Golden Honey
+Red Honeyglow Flower Pot|1 Red Thistle, 1 Rose & Cream Foxglove, 1 Golden Honey
+Sticky Honey Tower|15 Golden Honey, 5 Honey Agate, 5 Driftwood, 5 White & Pink Foxglove, 10 Tree Resin
+The Busy Bees' House|5 Driftwood, 6 Tree Resin, 2 Shiny Honey Agate, 6 Oak Leaves, 30 Golden Honey
+Woodland Pavilion|5 Golden Honey, 6 Honey Agate, 10 Driftwood, 5 Rose & Cream Foxglove, 15 Soft Limestone
+Woodland Stump Stool|1 Hardwood, 1 Yellow & Orange Foxglove, 1 Golden Honey
+Yellow Honeyglow Flower Pot|1 Yellow Thistle, 1 Yellow & Orange Foxglove, 1 Golden Honey
+Hedgehog Companion Home|6 Hardwood, 5 Juniper Berry, 2 White & Pink Foxglove, 6 Soft Limestone
+Woodland Cozy Playground|3 Driftwood, 2 Yellow & Orange Foxglove, 4 Tree Resin, 8 Soft Limestone, 5 Hardwood
+Woodland Patchwork Armchair|3 Hardwood, 2 Driftwood, 1 Plush Fish, 2 Rose & Cream Foxglove
+Woodland Patchwork Table|2 Driftwood, 3 Oak Leaves, 3 Hardwood, 2 White & Pink Foxglove
+Woodland Stump Shelves|2 Driftwood, 2 Tree Resin, 3 Hardwood, 1 Truffle
 `,
 ks: `
 Electric Kelp Linen|Electric Eel Kelp
@@ -152,14 +607,86 @@ Rope Fence|Torn Net, Green Skull Snapdragon (makes 3)
 Sand and Shell Path|Pumice Stone, Yellow Skull Snapdragon (makes 4)
 Zen Garden Path|Gold Sand, Red Bubble Blooms (makes 4)
 Zen Garden Road|Gold Sand, Red Bubble Blooms (makes 4)
+Shipwreck Signpost|2 Pumice Stone, 2 Shipwreck Parts, 1 Torn Net
+Pirate Ship Bench|2 Shipwreck Parts, 2 Sand Dollar, 1 Blue Skull Snapdragon
+Bell Buoy|4 Mermaid's Purse, 3 Electric Eel Kelp, 3 Dark Pearl
+Framed Treasure Map|3 Ancient Artifact, 1 Treasure Map, 1 Mermaid's Purse
+Barrel Chair|2 Ancient Artifact, 2 Red Skull Snapdragon, 1 Tarnished Doubloons
+Piratical Coat Rack|3 Pumice Stone, 3 Shipwreck Parts, 2 Torn Net, 2 Red Skull Snapdragon
+Shipwreck Side Table|4 Pumice Stone, 2 Torn Net, 2 Yellow Skull Snapdragon, 2 Green Skull Snapdragon
+Cannon|4 Pumice Stone, 3 Shipwreck Parts, 2 Sand Dollar, 1 Crystalline Barnacle
+Steel Brazier|5 Pumice Stone, 5 Ancient Artifact, 2 Treasure Map, 1 Crystalline Barnacle
+Dockyard Bell|5 Electric Eel Kelp, 2 Mermaid's Purse, 2 Dark Pearl, 1 Crystalline Barnacle
+Nautical Wall Clock|6 Shipwreck Parts, 2 Ancient Artifact, 2 Treasure Map
+Shipwreck Table|3 Shipwreck Parts, 3 Torn Net, 2 Yellow Skull Snapdragon, 2 Blue Skull Snapdragon
+Wooden Skull and Crossbones Wall Decor|4 Dark Pearl, 3 Electric Eel Kelp, 2 Mermaid's Purse, 1 Crystalline Barnacle
+Wooden Shipyard Crane|8 Shipwreck Parts, 4 Pumice Stone, 4 Sand Dollar, 2 Green Skull Snapdragon, 2 Red Skull Snapdragon
+Big Bell Archway|5 Pumice Stone, 5 Blue Skull Snapdragon, 5 Green Skull Snapdragon, 3 Ancient Artifact, 2 Tarnished Doubloons
+Buccaneer Banner|5 Dark Pearl, 5 Pumice Stone, 4 Ancient Artifact, 3 Torn Net, 3 Yellow Skull Snapdragon
+Jack Sparrow Fountain|9 Mermaid's Purse, 4 Dark Pearl, 3 Electric Eel Kelp, 2 Sand Dollar, 2 Crystalline Barnacle
+Kraken Carnival Archway|3 Pumice Stone, 3 Shipwreck Parts, 2 Yellow Skull Snapdragon, 2 Green Skull Snapdragon
+Ship's Hold Pantry|10 Torn Net, 5 Sand Dollar, 2 Ancient Artifact, 2 Tarnished Doubloons, 1 Crystalline Barnacle
+Shiny Doubloon Path|1 Dark Pearl, 1 Ancient Artifact
+Candy Chandelier|3 Candy Pebbles, 1 Chocolate Neapolitan Oxalis, 1 Rock Candy
+Candy Lamppost|2 Nougat Nuggets, 2 Candy Pebbles, 1 Bucket of Sweets
+Wafer Cookie Bench|2 Candy Pebbles, 2 Gummiberry Juice, 1 Mint Neapolitan Oxalis
+Indoor Ice Fishing Hole|3 Electric Eel Kelp, 1 Dark Pearl, 1 Gummiberry Juice
+Candy Swimming Barrier Float|2 Ancient Artifact, 2 Vanilla Neapolitan Oxalis, 1 Tarnished Doubloons
+Sweet Dreams Bunk Bed|3 Nougat Nuggets, 3 Candy Pebbles, 2 Bucket of Sweets, 2 Vanilla Neapolitan Oxalis
+Confectionery Stove|4 Mermaid's Purse, 3 Electric Eel Kelp, 3 Nougat Nuggets
+Candy Buoy|4 Nougat Nuggets, 2 Bucket of Sweets, 2 Chocolate Neapolitan Oxalis, 2 Strawberry Neapolitan Oxalis
+S'mores Campfire Pit|4 Nougat Nuggets, 3 Candy Pebbles, 2 Gummiberry Juice, 1 Rock Candy
+Pink Cotton Candy Rug|5 Nougat Nuggets, 2 Ancient Artifact, 2 Treasure Map, 1 Rock Candy
+Dandy Candy Sled|5 Electric Eel Kelp, 2 Mermaid's Purse, 2 Dark Pearl, 1 Rock Candy
+Lollipop Potted Plant|3 Candy Pebbles, 3 Bucket of Sweets, 2 Chocolate Neapolitan Oxalis, 2 Mint Neapolitan Oxalis
+Cotton Candy Chair|4 Dark Pearl, 3 Electric Eel Kelp, 2 Mermaid's Purse, 1 Rock Candy
+Marshmallow Sofa|3 Nougat Nuggets, 3 Candy Pebbles, 2 Chocolate Neapolitan Oxalis, 2 Strawberry Neapolitan Oxalis
+Ice Cream Sundae Gazebo|8 Candy Pebbles, 4 Nougat Nuggets, 4 Gummiberry Juice, 2 Strawberry Neapolitan Oxalis, 2 Vanilla Neapolitan Oxalis
+Confectionary Archway|5 Nougat Nuggets, 5 Strawberry Neapolitan Oxalis, 5 Chocolate Neapolitan Oxalis, 3 Ancient Artifact, 2 Tarnished Doubloons
+Ice Fishing Candy Shanty|9 Nougat Nuggets, 4 Candy Pebbles, 3 Bucket of Sweets, 2 Chocolate Neapolitan Oxalis, 2 Mint Neapolitan Oxalis
+Candy Canoe|6 Mermaid's Purse, 6 Dark Pearl, 4 Electric Eel Kelp, 2 Gummiberry Juice, 2 Rock Candy
+Hot Chocolate Springs|10 Bucket of Sweets, 5 Gummiberry Juice, 2 Ancient Artifact, 2 Tarnished Doubloons, 1 Rock Candy
+Jelly Bean Path|1 Nougat Nuggets, 1 Chocolate Neapolitan Oxalis
+Coral Lamppost|3 Iridescent Seashells, 1 Green Bubble Blooms, 1 Geode
+Mother of Pearl Tea Set|2 Gold Sand, 2 Iridescent Seashells, 1 Pink Coral
+Coral Pillar|2 Iridescent Seashells, 2 Mother of Pearl, 1 Yellow Bubble Blooms
+Seashell Bench|3 Electric Eel Kelp, 1 Dark Pearl, 1 Mother of Pearl
+Pearly Pond|3 Mermaid's Purse, 3 Iridescent Seashells, 2 Pink Coral, 2 Blue Bubble Blooms
+Ariel's Rock|4 Mermaid's Purse, 3 Electric Eel Kelp, 3 Gold Sand
+Graceful Vine Lamp|4 Gold Sand, 2 Pink Coral, 2 Green Bubble Blooms, 2 Red Bubble Blooms
+Seafloor Mirror|4 Gold Sand, 3 Iridescent Seashells, 2 Mother of Pearl, 1 Geode
+Seashell Slumber Bed|5 Gold Sand, 2 Ancient Artifact, 2 Treasure Map, 1 Geode
+Sea Anemone Table|5 Electric Eel Kelp, 2 Mermaid's Purse, 2 Dark Pearl, 1 Geode
+Pink Willow Topiary|4 Dark Pearl, 3 Electric Eel Kelp, 2 Mermaid's Purse, 1 Geode
+Pearly Gondola|3 Gold Sand, 3 Iridescent Seashells, 2 Green Bubble Blooms, 2 Yellow Bubble Blooms
+Seashell Archway|8 Iridescent Seashells, 4 Gold Sand, 4 Mother of Pearl, 2 Red Bubble Blooms, 2 Blue Bubble Blooms
+Coral Pergola|5 Gold Sand, 5 Red Bubble Blooms, 5 Yellow Bubble Blooms, 3 Ancient Artifact, 2 Tarnished Doubloons
+Shell Chariot|9 Gold Sand, 4 Iridescent Seashells, 3 Pink Coral, 2 Green Bubble Blooms, 2 Yellow Bubble Blooms
+Koi Mosaic Door|6 Mermaid's Purse, 10 Dark Pearl, 2 Mother of Pearl, 2 Geode
+Sea Glass Mosaic|10 Pink Coral, 5 Mother of Pearl, 2 Ancient Artifact, 2 Tarnished Doubloons, 1 Geode
+Seashell Mosaic Path|1 Iridescent Seashells, 1 Green Bubble Blooms
+Jaunty Pirate Crow's Nest|10 Shipwreck Parts, 5 Restored Doubloons, 5 Torn Net, 3 Red Skull Snapdragon, 2 Crystalline Barnacle
+Jaunty Pirate Dock House|10 Shipwreck Parts, 5 Electric Kelp Linen, 5 Mermaid's Purse, 3 Blue Skull Snapdragon, 2 Crystalline Barnacle
+Jaunty Pirate Inn|10 Shipwreck Parts, 5 Electric Kelp Linen, 5 Torn Net, 3 Yellow Skull Snapdragon, 3 Blue Skull Snapdragon
+Ship Mast Lamppost|3 Shipwreck Parts, 1 Yellow Skull Snapdragon, 1 Crystalline Barnacle
+Dockyard Trading Post|10 Pumice Stone, 5 Torn Net, 5 Red Skull Snapdragon, 3 Green Skull Snapdragon, 3 Blue Skull Snapdragon
+Jaunty Pirate Boathouse|10 Pumice Stone, 5 Restored Doubloons, 5 Torn Net, 3 Green Skull Snapdragon, 2 Crystalline Barnacle
+Jaunty Pirate Sunshade|10 Pumice Stone, 5 Ancient Artifact, 5 Sand Dollar, 3 Red Skull Snapdragon, 2 Crystalline Barnacle
+Jaunty Pirate Workshop|10 Pumice Stone, 5 Electric Kelp Linen, 5 Mermaid's Purse, 3 Yellow Skull Snapdragon, 2 Crystalline Barnacle
+Pirate Ship Archway|10 Pumice Stone, 4 Blue Skull Snapdragon, 4 Yellow Skull Snapdragon, 2 Crystalline Barnacle
+Coral Fountain|3 Iridescent Seashells, 3 Pink Coral, 2 Green Bubble Blooms, 2 Yellow Bubble Blooms
+Pink Shell Wall Hanging|6 Iridescent Seashells, 2 Ancient Artifact, 2 Treasure Map
+Regal Coral Aquarium|10 Iridescent Seashells, 5 Electric Kelp Linen, 5 Pink Coral, 3 Green Bubble Blooms, 3 Yellow Bubble Blooms
+Regal Coral Bridge|10 Iridescent Seashells, 5 Electric Kelp Linen, 5 Mermaid's Purse, 3 Yellow Bubble Blooms, 2 Geode
+Regal Coral Storehouse|10 Iridescent Seashells, 5 Restored Doubloons, 5 Pink Coral, 3 Blue Bubble Blooms, 2 Geode
 `
 };
-// Items the wiki's crafting collection confirms, whose materials are still to be added.
+// Craftable items whose materials are still to be added.
 DC.craftingNames = {
-dv: `"Don't Put 'Em All in One Basket" Basket; "End of the Rainbow" Cauldron; Ancient's Road; Asphalt; Asphalt with Border; Autumn Harvest Pennants; Autumn Wreath; Barrel Part; Basic Armchair; Basic Beach Chair; Basic Chair; Basic Couch; Basic Desk; Basic Double Bed; Basic Dresser; Basic Fridge; Basic Lamp; Basic Large Table; Basic Parasol and Towel; Basic Picnic Table; Basic Rug; Basic Side Table; Basic Wardrobe; Basket; Bench; Bistro Chair; Bistro Table; Black Wrought Iron Streetlamp; Blank Sandwich Board; Blue and Silver Balloon Arch; Blue and Silver Balloon Cluster; Blue Egg Lamppost; Blue Light High Beach Torch; Blue Light Low Beach Torch; Blue Wrought Iron Streetlamp; Blue, Yellow and Pink Balloon Arch; Blue, Yellow and Pink Balloon Cluster; Bonfire Pit; Botanical Witch Seating; Botanical Witch Table; Bountiful Marigold Basket; Broken Carved Pillar Base; Broken Pillar Base; Bromeliad and Marsh Milkweed Pot; Bunny Cutout; Burlap Bags; Cardboard Cyclops Monster Panel; Cardboard Door Panel; Cardboard Dragon Panel; Cardboard Fire Monster Panel; Cardboard Ogre Panel; Cardboard Scary Monster Panel; Cart; Charter Rug; Cinderella Popcorn Bucket; Classic Snowman; Colorful Park Bench; Compass Ottoman; Crate; Daisy and Marsh Milkweed Pot; Dandelion and Rising Penstemon Pot; Disney Park Balloons; DJ Booth Rig; Dug Pupcorn Bucket; Egg Banner; Egg-cellent Balloons; Elegant Gazebo; Elegant Town Square Clock; Enchanted Stage; Falling Penstemon and Bell Flower Pot; Fancy Gift Box; Festive Pennants; Figment Popcorn Bucket; Floral Fae Parasol; Floral Fae Picnic Blanket; Flower Boxes; Flower Pots; Fountain; Fox Cutout; Giant Meatball; Granite Fire Bowl; Green Egg Lamppost; Green Light High Beach Torch; Green Light Low Beach Torch; Green Wrought Iron Streetlamp; Green, Yellow and White Balloon Arch; Green, Yellow and White Balloon Cluster; Half-Barrel; Hanging Egg Chair; Haughty Snowman; Hay Bale; Hay Bales; Heavy Wooden Table; Helm Bookshelf; Hesitant White Mannequin; Holiday Feast Chair; Holiday Feast Plate and Cutlery; Hydrangea and Bell Flower Pot; Icy Armchair; Icy Counter; Impatiens and Bromeliad Pot; Iron Crafting Station; Jubilant Topiary; Kinara; Lake Dock; Lake Dock Boat Port; Lamppost with Blue Light; Lamppost with Green Light; Lamppost with Red Light; Lamppost with Yellow Light; Large Blue Chest; Large Chest; Large Green Chest; Large Red Chest; Large Round Gift Box; Large Square Gift Box; Large White Chest; Large Yellow Chest; Left Signpost; Log Cutout; Lost Boys Audition Sign; Low Sculpted Pillar; Lucky Clover Archway; Lucky Shamrock Banner; Mailbox; Medium Blue Chest; Medium Chest; Medium Green Chest; Medium Red Chest; Medium White Chest; Medium Yellow Chest; Menorah; Metallic Mickey Popcorn Bucket; Mickey Mouse Park Balloons; Mickey Mouse Water Tower; Mickey's Halloween Candy Bowl; Mine Cart Popcorn Bucket; Modular Dragon Body; Modular Dragon Head; Modular Dragon Tail; Moss-Covered Rock Cutout; Mossy Base; Mossy Circle-Carving Stone; Mossy Eye-Carving Stone`,
-ei: `Adirondack Chair; Ancient Canoe; Ancient's Fish Vehicle; Ancient's Landing Wall; Ancient's Wooden Lamppost; Bamboo Bench; Barbecue; Basic Canvas; Bird's Nest; Black and White Flower Disk; Black and White Flower Rectangle; Blue Ancient's Lamppost; Blue Bivouac Tent; Blue, Green, and Purple Flower Disk; Blue, Green, and Purple Flower Rectangle; Broken Stone Pillar; Broken Stone Wall Corner; Cactus Grove; Clay Jug; Colorful Glass Tub; Cooking Campfire; Corner Wall Shelf; Corner Zircon Tiles; Covered Canoe; Crumbling Landing Wall; Double Bronze & Blue Barrier; Double Bronze & Red Barrier; Fireworks Mount; Giant Hourglass; Gold Bumblestone Block; Green Ancient's Lamppost; Green Bivouac Tent; Green Bumblestone Block; Green Cobra Statue; Green Leafy Trellis; Large Black Bivouac Tent; Large Blue Market Stall; Large Heap of Riches; Large Red Market Stall; Luminescent Flower Disk; Luminescent Flower Rectangle; Medium Heap of Riches; Metallic Flagstone Tile; Orange Ancient's Lamppost; Orange BBQ Tools; Orange Cobra Statue; Orange Flower Disk; Orange Flower Rectangle; Orange Tea Set; Papasan Swing Chair; Pink and White Cactus Grove; Pink Cactus Pot; Purple Ancient's Lamppost; Purple Cactus Pot; Purple Cobra Statue; Purple Leafy Trellis; Purple Tea Set; Red Ancient's Lamppost; Red BBQ Tools; Red Cobra Statue; Round Orange Bivouac Tent; Round White Basket; Sand Fountain; Shallow Orange Basket; Shallow Yellow Basket; Short Ancient Pillar; Single Bronze & Blue Barrier; Single Bronze & Red Barrier; Single Iron Post; Small Blue Market Stall; Small Broken Stone Pillar; Small Broken Stone Wall Corner; Small Heap of Riches; Small Red Market Stall; Small Wall Shelf; Stone Jacuzzi; Stony Bench; Tall Ancient Pillar; Tall Clay Jar; Timebending Table; Tropical Companion Home; Tropical Wood Floor; Tropical Wood Floor — Corner; Wall Shelf; White Cactus Pot; Yellow Ancient's Lamppost; Yellow and Purple Cactus Grove; Yellow BBQ Tools; Yellow Cactus Pot; Yellow Cobra Statue; Yellow Flower Disk; Yellow Flower Rectangle; Zircon Tiles`,
-sv: `"La Ratatouille" Sign; Agrabah Chair; Atrium Candles; Autumn Mage Scarecrow; Autumnal Bind Barrier; Autumnal Volleyball Net; Basic Faerie Lure Trap; Basic Faerie Slow Trap; Basic Faerie Snippet Repellent; Basic Fall Leaves Lure Trap; Basic Fall Leaves Slow Trap; Basic Fall Leaves Snippet Repellent; Basic Olympic Lure Trap; Basic Olympic Slow Trap; Basic Olympic Snippet Repellent; Black Rose Stones; Brave Bear Tapestry; Bridge Lamppost; Broken Cobblestones; Broken Teacup; Chariot Lift; Classroom Blackboard; Classroom Pens & Pencils; Corporate Ceiling Lamp; Dump Truck Armchair; Fountain of Thebes; Garden Temple; Giant Leaf Chair; Gray Storybook Frame; Great Tome Banner; Grecian Workout Bench; Greek Mosaic Rug; Green Bind Armchair; Green Bind Couch; Green Bind L Couch; Green Novel Tennis Table; Green Rustic Wooden Desk; Halloween Town Clock; Lilo's Bunk Bed; Madrigal Family Door; Medieval Wooden Chair; Mossy Stones; Orange Bind Armchair; Orange Bind Couch; Orange Bind L Couch; Potted Blooming Tree; Red Novel Tennis Table; Red Rose Stones; Royal Candy Doors; Rustic Wooden Desk; Sea Palace Window; Storybook Frame; Swirly Striped Rug; The Bind Fountain; The Princess and the Frog Chest — Small; The Stained Glass Window to Imagination; Transparent Blooming Teapot; Transportation Table; White Rose Stones; Wooden Storybook Frame`,
-wm: `'60s Era TV Set; Acorn Drums; Alpine Cuckoo Clock; Alpine Dining Chair; Alpine Farmhouse Sink; Alpine Floral Arch; Alpine Water Tower; Antique British Lamppost; Artful Roots Arch; Bicycle Coffee Bar; Black and White Striped Settee; Black Glass Mod Coffee Table; Black Leaf Sculpture; Blooming Rock Garden; Blue Birthday Candle Lamppost; Blue Heffalump Hot Air Balloon; Cast Iron Greenhouse; Cast Iron Greyhound Sculpture; Checkered Fashion-Show Runway; Cozy Alpine Rocking Chair; Dark Deco Mirror; De Vil Manor Archway; De Vil Manor Corner; De Vil Manor Corner Storehouse; De Vil Manor Entry; De Vil Manor Small Entry; De Vil Manor Wing; De Vil Solarium; Decorative Horse Feeder; Elegant Skunk House; Fairy Harp; Fairy Pipe Organ; Farmhouse Pantry Wall; Farmhouse Water Trough; Fitting Room Screen; Flat Straw Bale; Floral Bench Swing; Floral Fairy Bench; Floral Fairy Chair; Floral Fairy Table; Flowery Alpine Rug; Flowery Wishblossom Garden; Giant Beehive; Giant Feather Carpet; Giant Galosh Planter; Gothic Bench; Gothic Patio Chair; Gothic Patio Table; Green Heffalump Hot Air Balloon; Green Leaf Sculpture; Heart-Shaped Planter; Honeycomb Picnic Table; Horse Plushie Friend; Horseshoe Archway; Iron Dress Form; Leafy Canoe; Leafy Hammock Seat; Magnifying Glass Post; Matchbox Bed; Mod Red Settee; Monochrome Gate; Mossy Spiral Pillar; Nestling Bed; Orange Heffalump Hot Air Balloon; Outdoor Runway Lights; Outdoor Silver Fire Pit; Oversized Umbrella; Painted Alpine Dinner Table; Painted Farm Gate; Pink Alpine Lamppost; Pink Birthday Candle Lamppost; Pink Heffalump Hot Air Balloon; Pink Pyrite Wood Stove; Pixie Acres Awning; Pixie Acres Market Building; Pixie Acres Mossy Building; Pixie Acres Shelter Building; Pixie Acres Short Building; Pixie Acres Tall Building; Pixie Acres Terrarium; Pixie Acres Waterslide; Pretty Flower Garlands; Purple Alpine Lamppost; Purple Birthday Candle Lamppost; Purple Striped Settee; Rack of Fabric Rolls; Rectangular Straw Bale; Red Leaf Sculpture; Red Phone Booth; Round Snowy Straw Bale; Round Snowy Straw Bales; Round Straw Bale; Round Straw Bales; Rustic Log Gate; Scarlet Bell Tower; Shear Topiary; Silver Leaf Sculpture; Snowy Alpine Building; Snowy Alpine Corner — Short; Snowy Alpine Corner — Tall; Snowy Alpine Half Arch; Snowy Alpine Half Arch with Fence; Snowy Alpine Tower with Waterwheel; Snowy Alpine Town Arch; Snowy Alpine Welcome Gate; Snowy Alpine Windmill; Snowy Flat Straw Bale; Snowy Pink Alpine Lamppost; Snowy Purple Alpine Lamppost; Snowy Rectangular Straw Bale; Snowy White Alpine Lamppost; Snowy Yellow Alpine Lamppost; Spotted Settee; Stony Alpine Fireplace; Swinging Alpine Door; Tack Rack; Vintage Lamppost; Vintage Sewing Machine; Wagon Wheel Bookshelf; White Alpine Lamppost; Wrought Iron Flower Trellises; Yellow Alpine Lamppost; Yellow Birthday Candle Lamppost`,
-hw: `Honeyglow Tree Gate; Acorn Lantern; Babbling Pond; Buzzing Hive Cluster; Chime Arch; Christopher Robin's Swing; Cozy Frilly-Topped Fireplace; Cozy Honeyleaf Rug; Floating Umbrella; Flowery Cupboard; Hedgehog Companion Home; Honey Blossom Topiary; Honeycomb Shelves; Honeyglow Firefly Arch; Honeypot Lamp; Little Wins Leaderboard; Pink Honeyglow Flower Pot; Pooh & Friends Picnic Set; Pooh's Thoughtful Spot; Purple Honeyglow Flower Pot; Red Honeyglow Flower Pot; Sticky Honey Tower; The Busy Bees' House; Woodland Cozy Playground; Woodland Patchwork Armchair; Woodland Patchwork Table; Woodland Pavilion; Woodland Pots Fountain; Woodland Stump Shelves; Woodland Stump Stool; Yellow Honeyglow Flower Pot`,
-ks: `Ariel's Rock; Barrel Chair; Bell Buoy; Big Bell Archway; Buccaneer Banner; Candy Airship and Mooring Tower; Candy Buoy; Candy Canoe; Candy Chandelier; Candy Lamppost; Candy Swimming Barrier Float; Cannon; Confectionary Archway; Confectionery Stove; Coral Fountain; Coral Lamppost; Coral Pergola; Coral Pillar; Cotton Candy Chair; Dandy Candy Sled; Dockyard Bell; Dockyard Trading Post; Framed Treasure Map; Frosted Candy Arch; Frosted Candy Castle Tower; Frosted Candy Dome; Frosted Candy Gazebo; Frosted Candy Igloo; Giant Gumball Machine; Graceful Vine Lamp; Hot Chocolate Springs; Ice Cream Sundae Gazebo; Ice Fishing Candy Shanty; Ice Fishing Pond; Icy Mint Station; Indoor Ice Fishing Hole; Jack Sparrow Fountain; Jaunty Pirate Boathouse; Jaunty Pirate Crow's Nest; Jaunty Pirate Dock House; Jaunty Pirate Inn; Jaunty Pirate Sunshade; Jaunty Pirate Workshop; Jelly Bean Path; Koi Mosaic Door; Kraken Carnival Archway; Lollipop Potted Plant; Marshmallow Sofa; Mother of Pearl Tea Set; Nautical Wall Clock; Pearly Gondola; Pearly Pond; Pink Cotton Candy Rug; Pink Shell Wall Hanging; Pink Willow Topiary; Pirate Ship Archway; Pirate Ship Bench; Piratical Coat Rack; Regal Coral Aquarium; Regal Coral Aqueduct; Regal Coral Bridge; Regal Coral Ramp; Regal Coral Slope; Regal Coral Storehouse; Regal Coral Tower; S'mores Campfire Pit; Scattered Doubloon Path; Sea Anemone Chair; Sea Anemone Table; Sea Glass Mosaic; Seafloor Mirror; Seashell Archway; Seashell Bench; Seashell Mosaic Path; Seashell Slumber Bed; Shell Chariot; Shiny Doubloon Path; Ship Mast Lamppost; Ship's Hold Pantry; Shipwreck Side Table; Shipwreck Signpost; Shipwreck Table; Steel Brazier; Strewn Doubloon Path; Sweet Dreams Bunk Bed; Wafer Cookie Bench; Wooden Shipyard Crane; Wooden Skull and Crossbones Wall Decor`
+dv: `"Don't Put 'Em All in One Basket" Basket; Ancient's Road; Asphalt; Asphalt with Border; Basic Parasol and Towel; Basic Rug; Blue Egg Lamppost; Cinderella Popcorn Bucket; Disney Park Balloons; Dug Pupcorn Bucket; Egg Banner; Egg-cellent Balloons; Fancy Gift Box; Figment Popcorn Bucket; Floral Fae Picnic Blanket; Green Egg Lamppost; Hanging Egg Chair; Icy Counter; Large Round Gift Box; Large Square Gift Box; Metallic Mickey Popcorn Bucket; Mickey Mouse Park Balloons; Mine Cart Popcorn Bucket`,
+ei: `Adirondack Chair; Ancient's Landing Wall; Bamboo Bench; Basic Canvas; Black and White Flower Disk; Black and White Flower Rectangle; Blue Ancient's Lamppost; Blue Bivouac Tent; Blue, Green, and Purple Flower Disk; Blue, Green, and Purple Flower Rectangle; Broken Stone Pillar; Broken Stone Wall Corner; Cactus Grove; Corner Wall Shelf; Corner Zircon Tiles; Crumbling Landing Wall; Fireworks Mount; Giant Hourglass; Gold Bumblestone Block; Green Ancient's Lamppost; Green Bivouac Tent; Green Bumblestone Block; Green Leafy Trellis; Large Black Bivouac Tent; Luminescent Flower Disk; Luminescent Flower Rectangle; Medium Heap of Riches; Metallic Flagstone Tile; Orange Ancient's Lamppost; Orange BBQ Tools; Orange Flower Disk; Orange Flower Rectangle; Orange Tea Set; Papasan Swing Chair; Pink and White Cactus Grove; Pink Cactus Pot; Purple Ancient's Lamppost; Purple Cactus Pot; Purple Leafy Trellis; Purple Tea Set; Red Ancient's Lamppost; Red BBQ Tools; Round Orange Bivouac Tent; Round White Basket; Sand Fountain; Shallow Orange Basket; Shallow Yellow Basket; Short Ancient Pillar; Small Broken Stone Pillar; Small Broken Stone Wall Corner; Small Heap of Riches; Small Wall Shelf; Stone Jacuzzi; Stony Bench; Tall Ancient Pillar; Tropical Companion Home; Tropical Wood Floor; Tropical Wood Floor — Corner; Wall Shelf; White Cactus Pot; Yellow Ancient's Lamppost; Yellow and Purple Cactus Grove; Yellow BBQ Tools; Yellow Cactus Pot; Yellow Flower Disk; Yellow Flower Rectangle; Zircon Tiles`,
+sv: `Broken Teacup`,
+wm: `'60s Era TV Set; Acorn Drums; Antique British Lamppost; Bicycle Coffee Bar; Black and White Striped Settee; Black Glass Mod Coffee Table; Black Leaf Sculpture; Blooming Rock Garden; Blue Heffalump Hot Air Balloon; Cast Iron Greenhouse; Cast Iron Greyhound Sculpture; Checkered Fashion-Show Runway; Dark Deco Mirror; De Vil Manor Corner; De Vil Manor Corner Storehouse; De Vil Manor Entry; De Vil Manor Small Entry; De Vil Manor Wing; De Vil Solarium; Elegant Skunk House; Fitting Room Screen; Flat Straw Bale; Flowery Alpine Rug; Giant Galosh Planter; Gothic Bench; Gothic Patio Chair; Gothic Patio Table; Green Heffalump Hot Air Balloon; Green Leaf Sculpture; Horse Plushie Friend; Iron Dress Form; Leafy Hammock Seat; Magnifying Glass Post; Matchbox Bed; Mod Red Settee; Monochrome Gate; Mossy Spiral Pillar; Orange Heffalump Hot Air Balloon; Outdoor Runway Lights; Outdoor Silver Fire Pit; Oversized Umbrella; Pink Heffalump Hot Air Balloon; Pixie Acres Awning; Pixie Acres Market Building; Pixie Acres Mossy Building; Pixie Acres Shelter Building; Pixie Acres Short Building; Pixie Acres Tall Building; Pixie Acres Terrarium; Pixie Acres Waterslide; Pretty Flower Garlands; Purple Striped Settee; Rack of Fabric Rolls; Rectangular Straw Bale; Red Leaf Sculpture; Red Phone Booth; Round Snowy Straw Bale; Round Snowy Straw Bales; Round Straw Bale; Round Straw Bales; Scarlet Bell Tower; Shear Topiary; Silver Leaf Sculpture; Snowy Flat Straw Bale; Snowy Rectangular Straw Bale; Spotted Settee; Tack Rack; Vintage Lamppost; Vintage Sewing Machine; Wrought Iron Flower Trellises`,
+hw: `Babbling Pond; Chime Arch; Christopher Robin's Swing; Cozy Frilly-Topped Fireplace; Floating Umbrella; Little Wins Leaderboard; Pooh & Friends Picnic Set; Woodland Pots Fountain`,
+ks: `Candy Airship and Mooring Tower; Frosted Candy Arch; Frosted Candy Castle Tower; Frosted Candy Dome; Frosted Candy Gazebo; Frosted Candy Igloo; Giant Gumball Machine; Ice Fishing Pond; Icy Mint Station; Regal Coral Aqueduct; Regal Coral Ramp; Regal Coral Slope; Regal Coral Tower; Scattered Doubloon Path; Sea Anemone Chair; Strewn Doubloon Path`
 };

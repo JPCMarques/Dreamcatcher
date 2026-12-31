@@ -184,11 +184,12 @@
       <h2>Also used</h2><ul class="prose">
       <li>Critter hours: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3231918177">Steam critter guide</a>, <a href="https://www.destructoid.com/disney-dreamlight-valley-critter-schedule/">Destructoid</a> and <a href="https://www.phoenixuprising.net/ddlv-critters-companions-guide/">Phoenix Uprising</a></li>
       <li>Recipes: <a href="https://www.videogameschronicle.com/guide/disney-dreamlight-valley-guide-recipe-list/">VGC</a> and Destructoid's lists for <a href="https://www.destructoid.com/all-disney-dreamlight-valley-wishblossom-ranch-recipes/">Wishblossom</a>, <a href="https://www.destructoid.com/all-disney-dreamlight-valley-honeyglow-woods-recipes/">Honeyglow Woods</a> and <a href="https://www.destructoid.com/all-disney-dreamlight-valley-the-keepsake-sea-recipes/">Keepsake Sea</a></li>
+      <li>Crafting: <a href="https://www.mydreamlightvalley.com/en/crafting/furniture">My Dreamlight Valley</a>, <a href="https://segmentnext.com/disney-dreamlight-valley-crafting">SegmentNext</a>, <a href="https://gamerant.com/disney-dreamlight-valley-ddv-all-storybook-vale-crafting-recipes-materials/">Game Rant</a> and <a href="https://www.destructoid.com/all-the-keepsake-sea-crafting-recipes-in-disney-dreamlight-valley/">Destructoid</a>. Where they differ from the wiki, we use the wiki's amounts</li>
       <li>Resets and daily tasks: <a href="https://www.thegamer.com/disney-dreamlight-valley-daily-reset-respawn-times-schedule-guide/">TheGamer</a> and <a href="https://gamerant.com/disney-dreamlight-valley-what-do-each-every-day/">Game Rant</a></li>
       <li>Flowers: <a href="https://www.destructoid.com/all-flowers-and-where-to-find-them-in-disney-dreamlight-valley/">Destructoid</a>. Villager unlocks: <a href="https://gamesradar.com/disney-dreamlight-valley-characters-how-to-get">GamesRadar</a>. Salvaging: <a href="https://www.theclick.gg/?p=117851">The Click</a></li></ul>
       <h2>Still to be added</h2><ul class="prose">
       <li>Furniture and clothing</li>
-      <li>Base Valley crafting recipes after the letter M, and materials for most furniture recipes</li>
+      <li>Materials for some crafting recipes, mostly for Eternity Isle and Wishblossom Mountains, and possibly a few base Valley recipes</li>
       <li>Event memories, and journals other than the Old Ruler's</li>
       <li>Storybook Vale companions that aren't wild critters</li>
       <li>Exact spots for some expansion ingredients</li>

@@ -89,7 +89,7 @@
   }));
   const crafting = Object.keys(DC.crafting).flatMap(area =>
     lines(DC.crafting[area]).map(l => { const [n, m] = l.split("|"); return item("crafting", n, area, m); })
-      .concat(DC.craftingNames[area].split("; ").map(n => item("crafting", n, area, "Materials to be added"))));
+      .concat((DC.craftingNames[area] || "").split("; ").filter(Boolean).map(n => item("crafting", n, area, "Materials to be added"))));
   const companions = Object.entries(DC.companions).flatMap(([area, t]) => t.split("; ").map(n => item("companions", n, area, DC.companionNotes[n])));
   const characters = grouped("characters", DC.characters);
   characters.forEach(c => { c.detail = [c.group, DC.characterNotes[c.name]].filter(Boolean).join(". "); });
@@ -109,7 +109,7 @@
     { id: "foraging", title: "Foraging and materials", items: grouped("foraging", DC.foraging) },
     { id: "ingredients", title: "Ingredients", items: grouped("ingredients", DC.ingredients) },
     { id: "meals", title: "Meals", items: meals },
-    { id: "crafting", title: "Crafting recipes", items: crafting, note: "The base Valley list stops partway through the letter M for furniture. The rest is still to be added." },
+    { id: "crafting", title: "Crafting recipes", items: crafting, note: `${crafting.filter(c => c.detail === "Materials to be added").length} recipes still need their materials filled in, and a few base Valley recipes may be missing.` },
     { id: "memories", title: "Memories", items: memories, note: "Numbered as on the wiki. Where we couldn't confirm an area, the memory is listed under Dreamlight Valley. Event memories and other journals are still to be added." },
     { id: "timebending", title: "Timebending finds", items: grouped("timebending", DC.timebending) },
     { id: "snippets", title: "Snippets", items: grouped("snippets", DC.snippets) },
