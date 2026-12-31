@@ -98,7 +98,7 @@
     const area = Object.keys(DC.memoryAreas).find(a => DC.memoryAreas[a].includes(n)) || "dv";
     memories.push(item("memories", "Memory " + n, area, DC.memoryNotes[n], { group: "Memories", icon: "Dreamlight Valley Memory " + n }));
   }
-  for (let n = 1; n <= 62; n++) memories.push(item("memories", "Old Ruler's Lost Diaries " + n, n >= 50 && n <= 58 ? "ei" : "dv", "", { group: "Old Ruler's Lost Diaries" }));
+  for (let n = 1; n <= 62; n++) memories.push(item("memories", "Old Ruler's Lost Diaries " + n, n >= 50 && n <= 58 ? "ei" : "dv", DC.diaries[n], { group: "Old Ruler's Lost Diaries" }));
 
   DC.collections = [
     { id: "characters", title: "Characters", items: characters },
@@ -158,6 +158,82 @@
     const [y2, m2, d2] = e.start.split("-").map(Number);
     e.opens = new Date(y2, m2 - 1, d2);
   }
+  // ---- Where to get ----
+  // One entry per name, with every way we know to get it. `sure` is false when we only know part of the answer.
+  const KIND = { characters: "Character", critters: "Critter", companions: "Companion", fish: "Fish", gems: "Gem", foraging: "Material", ingredients: "Ingredient", meals: "Meal", crafting: "Crafted item", memories: "Memory", timebending: "Timebending find", snippets: "Snippet", mounts: "Mount" };
+  const ACTIONS = [[/, flowers$/, "Pick the flower"], [/, digging$/, "Dig"], [/, mining$/, "Mine rocks"], [/, fishing$/, "Fish"], [/, on the ground$/, "Pick it up from the ground"]];
+  DC.buildFinds = function () {
+    const finds = new Map();
+    const entry = (name, kind, icon) => {
+      const k = slug(name);
+      if (!finds.has(k)) finds.set(k, { key: k, name, kinds: [], icon: icon || name, items: [], ways: [] });
+      const f = finds.get(k);
+      if (!f.kinds.includes(kind)) f.kinds.push(kind);
+      return f;
+    };
+    const way = (f, how, text, more) => f.ways.push(Object.assign({ how, text, sure: true }, more));
+    const place = (f, i, id) => {
+      const d = i.detail, area = i.area, more = { area, item: i };
+      if (/exact spot to be added/.test(d)) way(f, "Found in", d.split(",")[0] + ". We don't know the exact spot yet.", Object.assign(more, { sure: false }));
+      else if (id === "characters") { if (DC.characterHow[i.name]) way(f, "Unlock", DC.characterHow[i.name], more); }
+      else if (id === "critters") way(f, "Feed it to befriend it", "Lives in " + d, more);
+      else if (id === "companions") { if (d === "Quest reward") {} else if (d) way(f, d, /event/i.test(d) ? "The wiki doesn't name the event." : "", Object.assign(more, { sure: !/event/i.test(d) && d !== "Limited-time companion" })); }
+      else if (id === "fish") way(f, "Fish", d, more);
+      else if (id === "gems") way(f, "Mine rocks", d, more);
+      else if (id === "snippets") way(f, "Catch it", d, more);
+      else if (id === "timebending") way(f, "Timebending", "Use the Royal Hourglass on Eternity Isle. " + d, more);
+      else if (id === "mounts") { if (/premium/i.test(d)) way(f, d, "", more); }
+      else if (id === "meals" || id === "crafting") {
+        const known = !UNKNOWN.includes(d);
+        way(f, id === "meals" ? "Cook it" : "Craft it", known ? "" : id === "meals" ? "At a cooking station. We don't have the recipe yet." : "At a crafting station. We don't have the materials yet.", Object.assign(more, known ? { materials: d } : { sure: false }));
+      }
+      else if (id === "memories") {
+        const paper = /^Old Ruler/.test(i.name);
+        if (/^Quest: /.test(d)) way(f, "Found during a quest", d.slice(7), more);
+        else if (paper) way(f, "Pick it up", "A scrap of paper on the ground. " + (d || "We don't have its spot yet."), Object.assign(more, { sure: !!d }));
+        else if (d) way(f, "How", d, more);
+        else way(f, "Collect it", "Memory pieces come from quests, glowing orbs and activities such as cooking, digging, fishing and mining. We don't know which one gives this memory yet.", Object.assign(more, { sure: false }));
+      }
+      else if (d === "Events only") way(f, "Event only", "We don't know which event yet.", Object.assign(more, { sure: false }));
+      else if (/^Goofy's Stall|Seed Stall/.test(d)) way(f, "Buy or grow", d + ". It sells the seeds, and the crop itself once the stall is upgraded.", more);
+      else { const a = id === "foraging" && ACTIONS.find(x => x[0].test(d)); if (a) way(f, a[1], d.replace(a[0], ""), more); else way(f, /Stall|pantry/.test(d) ? "Buy it" : "Find it", d, more); }
+    };
+    for (const c of DC.collections) for (const i of c.items) {
+      const f = entry(i.name, KIND[c.id], i.icon);
+      f.items.push(i);
+      if (DC.extraWhere[i.name]) way(f, "Find it", DC.extraWhere[i.name], { area: i.area }); else place(f, i, c.id);
+    }
+    // Quest and event rewards. "2 Carrot Seed; Gray Jean Overalls" gives two things.
+    const CURRENCY = /^(Friendship|Dreamlight|Star Coins|Mist|Storybook Magic|Moonstones)\b/;
+    // Rewards that open a place, upgrade a tool or only name half of a pair.
+    const NOT_ITEMS = /[:.]|\bquest|upgrade|^Opens |^Recipes |for sale|stall in|(human|merfolk) form$|building$|tickets$|festive version|^The snowman|with flowers|dream style|^Wendy's house|^Floating Islands|^(Outfit|Dress|Shield|Happy|Mischievous|Friendly Jack.*)$/i;
+    for (const q of quests.concat(DC.events.flatMap(e => e.items))) {
+      if (!q.walk || !q.walk.reward) continue;
+      for (let part of q.walk.reward.split(/; |, |(?<=recipe)\. /)) {
+        const recipe = / recipes?$|^recipes? /.test(part), both = / and its recipe$/.test(part);
+        const tidy = s => s.trim().replace(/^(and|then|a|an|the option of) /, "").replace(/^\d+ quests?: /, "").replace(/^unlocks /i, "").replace(/^recipes? for /, "").replace(/^[\d,]+ (each of )?/, "").replace(/ as (a )?companions?$/, "").replace(/( and its)? recipes?$/, "");
+        part = tidy(part);
+const parts = part.split(/ and | or /).map(tidy), list = finds.has(slug(part)) || part === "Sink and Tiled Wall" ? [part] : parts;
+        for (let n of list) {
+          if (n === "Minnie") n = "Minnie Mouse";
+          if (/s$/.test(n) && !finds.has(slug(n)) && finds.has(slug(n.slice(0, -1)))) n = n.slice(0, -1);
+          if (CURRENCY.test(n) || !/^["\u201c]?[A-Z]/.test(n) || (!finds.has(slug(n)) && (n.length > 48 || NOT_ITEMS.test(n)))) continue;
+          const f = finds.get(slug(n)) || entry(n, / Seed$/.test(n) ? "Seed" : "Quest or event reward");
+          way(f, recipe ? "Recipe reward" : "Reward", (recipe || both ? "You also learn its recipe. " : "").replace(recipe ? "You also learn its recipe. " : "\u0000", ""), { quest: q, area: q.area });
+        }
+      }
+    }
+    // Things that recipes ask for but that no list has.
+    for (const [title, list] of DC.materials(meals.concat(crafting)).groups.map(g => [g[0], g[1].map(x => x.name)])) if (title === "Other") list.forEach(n => entry(n, / Seed$/.test(n) ? "Seed" : "Material"));
+    for (const f of finds.values()) {
+      if (!f.ways.length && f.items.some(i => i.detail === "Quest reward")) way(f, "Quest reward", "We don't know which quest yet.", { sure: false });
+      const crop = / Seed$/.test(f.name) && (finds.get(slug(f.name.replace(/ Seed$/, ""))) || finds.get(slug(f.name.replace(/ Seed$/, "s"))));
+      const stall = crop && crop.ways.find(w => w.how === "Buy or grow");
+      if (stall) f.ways.unshift({ how: "Buy the seeds", text: stall.item.detail, area: stall.area, sure: true });
+      f.sure = f.ways.some(w => w.sure);
+    }
+    return finds;
+  };
   DC.findQuest = name => quests.find(q => q.name === name);
   DC.timed = critters.concat(fish.filter(f => f.week));
 })();

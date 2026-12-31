@@ -244,6 +244,76 @@
     main.ondone = () => { document.getElementById("total").innerHTML = bar(count(e.items)); };
   }
 
+  // ---- Where to get ----
+  let findsCache;
+  const finds = () => findsCache || (findsCache = DC.buildFinds());
+  const plain = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[\u2019']/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  const whereUrl = f => "#/where/" + f.key;
+  // Best matches first: the name starts with the text, then a word in it does, then the text is anywhere.
+  function suggest(text) {
+    const t = plain(text), words = t.split(" ");
+    if (!t) return [];
+    return [...finds().values()].map(f => {
+      const n = f.plain || (f.plain = plain(f.name));
+      return [n === t ? 0 : n.startsWith(t) ? 1 : (" " + n).includes(" " + t) ? 2 : words.every(w => n.includes(w)) ? 3 : 9, f];
+    }).filter(x => x[0] < 9).sort((a, b) => a[0] - b[0] || az.compare(sortName(a[1]), sortName(b[1]))).map(x => x[1]);
+  }
+  function materialLinks(text) {
+    return `<ul class="mats">${text.replace(/ \((makes[^)]*)\)/g, ", ($1)").split(", ").map(part => {
+      const m = part.match(/^([\d,]+) (?:× )?(.+)$/), name = m ? m[2] : part, f = finds().get(DC.slug(name));
+      return `<li>${icon(name)}${m ? m[1] + " " : ""}${f ? `<a href="${whereUrl(f)}">${esc(name)}</a>` : esc(name)}</li>`;
+    }).join("")}</ul>`;
+  }
+  function wayRow(w) {
+    const i = w.item, lines = [];
+    if (w.text) lines.push(withLinks(w.text, null));
+    if (w.quest) { const e = DC.events.find(x => x.items.includes(w.quest)); lines.push(`${e && !w.quest.walk.who ? `<a href="#/events/${e.id}">${esc(e.title)}</a>: ${esc(w.quest.name)}` : `<a href="${questUrl(w.quest)}">${esc(w.quest.name)}</a>${e ? ", in " + esc(e.title) : ""}`}`); }
+    if (i && i.week) lines.push(esc(DC.describeSchedule(i.week)) + (DC.isAlways(i.week) || weather(i) ? "" : DC.isOpen(i.week, new Date()) ? ` <em class="tag">Out now</em>` : ""));
+    if (i && foodOf(i)) lines.push("Favorite food: " + materialLinks(foodOf(i).split(" or ").join(", ")));
+    if (i && i.note) lines.push(esc(i.note));
+    if (w.area && w.area !== "dv" && !lines.join().includes(esc(DC.areas[w.area]))) lines.push("Needs " + esc(DC.areas[w.area]));
+    return `<li><h3>${esc(w.how)}</h3>${lines.map(l => `<div>${l}</div>`).join("")}${w.materials ? materialLinks(w.materials) : ""}</li>`;
+  }
+  function wherePage(key) {
+    const f = finds().get(key), MOST = 10;
+    main.innerHTML = `<h1>Where to get</h1><p class="lead">Search for any item, ingredient, critter or character to see where it comes from.</p>
+      <div class="find"><label for="find">Item</label><input id="find" type="text" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" value="${f ? esc(f.name) : ""}">
+      <ul id="found" role="listbox" aria-label="Matching items" hidden></ul></div><p class="note" id="matches" role="status"></p>
+      ${f ? `<section class="answer"><div class="what">${icon(f.icon)}<div><h2>${esc(f.name)}</h2><p class="note">${esc(f.kinds.join(", "))}${f.items.some(isDone) ? " · Ticked in your checklist" : ""}</p></div></div>
+      ${f.ways.length ? `<ul class="ways">${f.ways.map(wayRow).join("")}</ul>` : `<p class="empty">We don't know where this comes from yet. The wiki may have it.</p>`}
+      <p><a href="${wiki(encodeURIComponent((f.name === f.icon ? f.name : f.icon).replace(/ /g, "_")))}">More on the wiki</a></p></section>` : key ? `<p class="empty">There's no item at this address. Search for it above.</p>` : ""}`;
+    const box = document.getElementById("find"), list = document.getElementById("found"), status = document.getElementById("matches");
+    let shown = [], at = -1;
+    const close = () => { list.hidden = true; at = -1; box.setAttribute("aria-expanded", "false"); box.removeAttribute("aria-activedescendant"); };
+    const mark = n => {
+      at = n;
+      [...list.children].forEach((o, k) => o.setAttribute("aria-selected", k === at));
+      if (at < 0) return box.removeAttribute("aria-activedescendant");
+      box.setAttribute("aria-activedescendant", "found-" + at); list.children[at].scrollIntoView({ block: "nearest" });
+    };
+    const open = () => {
+      const all = suggest(box.value);
+      shown = all.slice(0, MOST);
+      list.innerHTML = shown.map((o, k) => `<li role="option" id="found-${k}" aria-selected="false" data-n="${k}">${icon(o.icon)}<span><b>${esc(o.name)}</b><small>${esc(o.kinds.join(", "))}</small></span></li>`).join("");
+      close(); list.hidden = !shown.length; box.setAttribute("aria-expanded", String(!!shown.length));
+      status.textContent = !plain(box.value) ? "" : all.length > MOST ? `${all.length} matches. Keep typing to narrow them down.` : all.length ? `${all.length} match${all.length === 1 ? "" : "es"}` : "Nothing here has that name. Check the spelling, or try one word of it.";
+    };
+    const pick = o => { close(); status.textContent = ""; if (location.hash === whereUrl(o)) { box.value = o.name; render(); } else location.hash = whereUrl(o); };
+    box.oninput = open;
+    box.onfocus = () => box.select();
+    box.onblur = close;
+    box.onkeydown = e => {
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault();
+        if (list.hidden) open();
+        if (shown.length) mark(e.key === "ArrowDown" ? (at + 1) % shown.length : (at <= 0 ? shown.length : at) - 1);
+      } else if (e.key === "Enter") { if (list.hidden) open(); if (shown.length) pick(shown[Math.max(at, 0)]); }
+      else if (e.key === "Escape") { if (list.hidden) { box.value = ""; status.textContent = ""; } else close(); }
+    };
+    list.onmousedown = e => e.preventDefault(); // keeps the box focused until the click lands
+    list.onclick = e => { const o = e.target.closest("[data-n]"); if (o) pick(shown[+o.dataset.n]); };
+  }
+
   // One quest on its own page, for links from other quests' steps.
   function questPage(q) {
     const e = DC.events.find(x => x.items.includes(q)), l = DC.questLists.find(x => x.items.includes(q));
@@ -309,8 +379,7 @@
       <li>Furniture and clothing</li>
       <li>Materials for a few crafting recipes, and possibly some event recipes</li>
       <li>Event memories, and journals other than the Old Ruler's</li>
-      <li>Storybook Vale companions that aren't wild critters</li>
-      <li>Exact spots for some expansion ingredients</li>
+      <li>${(n => `Where ${n[0]} things come from. For ${n[1]} more we only know part of it, such as the area or that it was an event reward`)([...finds().values()].reduce((n, f) => { if (!f.sure) n[f.ways.length ? 1 : 0]++; return n; }, [0, 0]))}</li>
       <li>Steps for most quests. ${quests.filter(q => q.walk).length} of ${quests.length} have them, and more are added in batches</li>
       <li>The last Holiday Vacay duties, the summer events and the other Floating Festivals</li></ul>
       <h2>Where sources disagree</h2><p>A few critter schedules differ between guides, mostly in Storybook Vale and Wishblossom Mountains. Those critters carry a note. For the rarest base-game colors we use the six-hour windows given by two guides, although the wiki lists the whole day.</p>`;
@@ -336,6 +405,7 @@
     else if (page === "tasks") tasksPage();
     else if (page === "collect" && col) listPage(col.title, col.note, col.items, `<a class="back" href="#/collect">All collectibles</a>`);
     else if (page === "collect") collectPage();
+    else if (page === "where") wherePage(id);
     else if (page === "quests" && quest) listPage(quest.title, "", quest.items, `<a class="back" href="#/quests">All quests</a>`);
     else if (page === "quests") main.innerHTML = `<h1>Quests</h1>${cards(DC.questLists, "quests")}`;
     else if (page === "quest" && linkable.some(q => q.id === decodeURIComponent(id || ""))) questPage(linkable.find(q => q.id === decodeURIComponent(id)));
@@ -348,7 +418,8 @@
     else home();
     document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#/" + (page === "quest" ? "quests" : page) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
     const h = main.querySelector("h1");
-    document.title = (page ? h.textContent + " | " : "") + "Dreamcatcher";
+    const found = page === "where" && main.querySelector(".answer h2");
+    document.title = (found ? found.textContent + ": " : "") + (page ? h.textContent + " | " : "") + "Dreamcatcher";
   }
   main.addEventListener("change", e => {
     const { id, task } = e.target.dataset, on = e.target.checked;

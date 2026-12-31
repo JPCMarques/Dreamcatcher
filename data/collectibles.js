@@ -314,14 +314,26 @@ dv|Chez Remy pantry: Butter; Cheese; Egg; Milk; Peanut; Slush Ice
 dv|Mulan's Tea Stall: Chrysanthemum Tea Leaves; Jasmine Tea Leaves; Oolong Tea Leaves
 dv|Dazzle Beach: Clam; Oyster; Scallop
 dv|Eggstravaganza event only: Egg-cellent Fruit; Purple Spring Egg; Spring V-EGG-etable; Wild Spring Egg
-ei|Goofy's Stall, Ancient's Landing: Celery; Cosmic Figs; Grapes
+ei|Goofy's Stall, Ancient's Landing: Celery; Cosmic Figs; Grapes; Yam
 ei|Goofy's Stall, Glittering Dunes: Beans; Broccoli; Flute Root; Melon
-ei|Goofy's Stall, Wild Tangle: Cabbage; Pineapple; Ruby Lentils
-ei|Eternity Isle, exact spot to be added: Agave; Almonds; Bamboo; Cactoberries; Cinnamon; Cumin; Dates; Dreamango; Majestea; Nestling Pear; Paprika; Pork; Poultry; Strawberry; Turnip; Venison; Yam
+ei|Goofy's Stall, Wild Tangle: Cabbage; Pineapple; Ruby Lentils; Turnip
+ei|Wild, Glittering Dunes: Agave
+ei|Wild, Wild Tangle: Bamboo
+ei|Wild, Wild Tangle and The Bind: Cinnamon
+ei|Wild, Ancient's Landing: Cumin
+ei|Wild, Ancient's Landing (The Overlook and The Ruins): Majestea
+ei|Wild, Glittering Dunes (The Oasis and The Borderlands): Paprika
+ei|Trees in the Glittering Dunes: Dates
+ei|Trees in the Wild Tangle (The Grove and The Lagoon): Dreamango
+ei|Bushes in Ancient's Landing (The Overlook and The Ruins): Nestling Pear
+ei|Gaston's Stall for 500 Star Coins, opened by Center of Attention: Poultry
+ei|Gaston's Stall for 1,000 Star Coins, opened by Center of Attention: Venison
+ei|Eternity Isle, exact spot to be added: Almonds; Cactoberries; Pork; Strawberry
 sv|Goofy's Stall, The Bind: Barley; Cauliflower; Chia Seeds; Ring Squash
 sv|Goofy's Stall, Everafter: Faerie Rye; Green Beans; Oats; Radish; Rhubarb
+sv|Goofy's Stall, Mythopia, after its second upgrade. 140 Star Coins: Ambrosia
 sv|Goofy's Stall, Mythopia: Black Pepper; Honeydew Melon; Radicchio
-sv|Storybook Vale, exact spot to be added: Ambrosia; Brussels Sprout; Cape Gooseberry; Elysian Grain; Flyleaf Feta; Golden Apple; Lightning Spice; Nutmeg; Olives; Persimmon; Plain Yogurt; Porcini Mushrooms; Salt Crystal; Sea Grapes; Shovel Bird Eggs; Sour Berries; Spiral Strawberries; Trumpet Snail
+sv|Storybook Vale, exact spot to be added: Brussels Sprout; Cape Gooseberry; Elysian Grain; Flyleaf Feta; Golden Apple; Lightning Spice; Nutmeg; Olives; Persimmon; Plain Yogurt; Porcini Mushrooms; Salt Crystal; Sea Grapes; Shovel Bird Eggs; Sour Berries; Spiral Strawberries; Trumpet Snail
 wm|Seeds, Wishing Way: Beetroot; Dark Chocolate Coffee Beans; Pearly Barley; Scarlet Kale
 wm|Seeds, Sundae Shores: Fairy Kamut; Lollipop Fruit
 wm|Wishing Alps: Dill
@@ -345,7 +357,7 @@ ks|Trees in Kingdom of Oublié: Pomegranate`;
 
 // Companions that aren't wild critters. Many come from events or the Premium Shop.
 DC.companions = {
-dv: `"Lion" Cub Fox; Abigail the Goose; Amelia the Goose; Anger Raccoon; Anxiety Squirrel; Baby Bat; Baby Lynx; BamBee; BB-8; Bee a Good Witch; Bee an Evil Witch; Blooming Puppy; Blue Spring Rabbit; Blue Whimsical Crocodile; Blue Whimsical Fox; Blue Whimsical Rabbit; Blue Whimsical Raccoon; Blue Whimsical Raven; Blue Whimsical Squirrel; Blue Whimsical Sunbird; Blue Whimsical Turtle; Botanical Pegasus; Bountiful Croc; Bread and Butterfly; Busy Bee Hedgehog; Butterfly Companion; Calico Kitten; Celestial Sea Turtle; Choco Crocodile; Corgi Puppy; Dancing Lion Fox; Dapper Crocodile; Deep Dark Secret Goose; Dinah; Disgust Raccoon; Embarrassment Turtle; Ennui Raven; Envy Rabbit; Fantasia Broomstick; Fear Raccoon; Fennec Fox; Festive Fox; Festive Pegasus; Fiery Raven; Figaro; Frosty Rabbit; Gentle Rabbit; Ghostly "Zero" Fox; Gingerbread Rabbit; Good, Good, Good Puppy; Green Lovebird; Grizzly Bear Cub; Heihei; Hermit Garden Turtle; Honey Bunny; Husky Puppy; IncrediSquirrel; Jester Monkey; Jester Skunk; Joy Raccoon; Knightly Dragon; Lieutenant Monkey; Lucifer; Lucky; Magic Carpet; Magical Squirrel; Max; Meeko; Mini Reindeer; Mochi; Mystical Phoenix; Nana; Nostalgia Capybara; Peppy Popcorn Squirrel; Percy; Pink Baby Pegasus; Pink Crochet Pig; Pink Lovebird; Pink Spring Rabbit; Pink Whimsical Crocodile; Pink Whimsical Fox; Pink Whimsical Rabbit; Pink Whimsical Raccoon; Pink Whimsical Raven; Pink Whimsical Squirrel; Pink Whimsical Sunbird; Pink Whimsical Turtle; Pirate Crocodile; Pirate Monkey; Pirate Parrot; Pluto; Pooh Adorable Loungefly Harness Fox; Pua; Purple Fiery Raven; R2-D2; Rainbow Fox; Rajah; Red Riding Hood Wolf; Regal Fox; Relaxing Capybara; Robo Capybara; Rock and Roll Fox; Rock Star Turtle; Rosy Cloud Turtle; Sadness Raccoon; Sailing Skipper Dachshund; Sakura Blossom Dragon; Scary Squirrel; Scholarly Baby Dragon; Scholarly Fox; Scholarly Owl; Scottish Fold Cat; Shiba Inu; Snowy Raccoon; Star Command Cat; Tart Turtle; Tea Party Monkey; The Footstool; Tiger Cub; Tinker Bell Capybara; Train Conductor Dragon; Tremendous Turkey; Wind-Up Raccoon; Winter Fairy Unicorn; Witching Owl; Witchy Kitty; Wolf Cub; Yeehaw Goose; Yellow Spring Rabbit; Zero`,
+dv: `"Lion" Cub Fox; Abigail the Goose; Amelia the Goose; Anger Raccoon; Anxiety Squirrel; Baby Bat; Baby Lynx; Baby Pegasus; BamBee; BB-8; Bee a Good Witch; Bee an Evil Witch; Blooming Puppy; Blue Spring Rabbit; Blue Whimsical Crocodile; Blue Whimsical Fox; Blue Whimsical Rabbit; Blue Whimsical Raccoon; Blue Whimsical Raven; Blue Whimsical Squirrel; Blue Whimsical Sunbird; Blue Whimsical Turtle; Botanical Pegasus; Bountiful Croc; Bread and Butterfly; Busy Bee Hedgehog; Butterfly Companion; Calico Kitten; Celestial Sea Turtle; Choco Crocodile; Corgi Puppy; Dancing Lion Fox; Dapper Crocodile; Deep Dark Secret Goose; Dinah; Disgust Raccoon; Embarrassment Turtle; Ennui Raven; Envy Rabbit; Fantasia Broomstick; Fear Raccoon; Fennec Fox; Festive Bells Baby Dragon; Festive Fox; Festive Mini Reindeer; Festive Pegasus; Fiery Raven; Figaro; Frosty Rabbit; Gentle Rabbit; Ghostly "Zero" Fox; Gingerbread Rabbit; Good, Good, Good Puppy; Green Lovebird; Grizzly Bear Cub; Heihei; Hermit Garden Turtle; Holiday Penguin; Honey Bunny; Husky Puppy; IncrediSquirrel; Jester Monkey; Jester Skunk; Joy Raccoon; Knightly Dragon; Lieutenant Monkey; Lucifer; Lucky; Magic Carpet; Magical Squirrel; Maleficent's Raven; Max; Meeko; Mini Reindeer; Mochi; Mystical Phoenix; Nana; Nostalgia Capybara; Peppy Popcorn Squirrel; Percy; Pink Baby Pegasus; Pink Crochet Pig; Pink Lovebird; Pink Spring Rabbit; Pink Whimsical Crocodile; Pink Whimsical Fox; Pink Whimsical Rabbit; Pink Whimsical Raccoon; Pink Whimsical Raven; Pink Whimsical Squirrel; Pink Whimsical Sunbird; Pink Whimsical Turtle; Pirate Crocodile; Pirate Monkey; Pirate Parrot; Pluto; Pooh Adorable Loungefly Harness Fox; Pua; Purple Fiery Raven; R2-D2; Rainbow Fox; Rajah; Red Riding Hood Wolf; Regal Fox; Relaxing Capybara; Robo Capybara; Rock and Roll Fox; Rock Star Turtle; Rosy Cloud Turtle; Sadness Raccoon; Sailing Skipper Dachshund; Sakura Blossom Dragon; Scary Squirrel; Scholarly Baby Dragon; Scholarly Fox; Scholarly Owl; Scottish Fold Cat; Scratch; Shiba Inu; Snowy Raccoon; Star Command Cat; Tart Turtle; Tea Party Monkey; The Footstool; Tiger Cub; Tinker Bell Capybara; Train Conductor Dragon; Tremendous Turkey; Wind-Up Raccoon; Winter Fairy Unicorn; Witching Owl; Witchy Kitty; Wolf Cub; Yeehaw Goose; Yellow Spring Rabbit; Zero`,
 ei: `Ancient Robot; Flowery Capybara`,
 wm: `Professor Mouffette`,
 ks: `Dory; Flounder; Sebastian; Polar Bear Cub`
