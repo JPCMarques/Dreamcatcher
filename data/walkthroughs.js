@@ -3086,7 +3086,7 @@ Show the Emotive Essences to Jafar.
 # The Serpent's Gift|Jafar|Jafar at friendship level 7|790 Friendship
 Place Jafar's Imagination Generators in the Lagoon, the Borderlands and the Docks, and near Oswald's House.
 Wait 10 minutes and talk to Oswald.
-Cook a Poutine and bring it to Oswald.
+Cook a Poutine from Potato, Cheese and Canola, and bring it to Oswald.
 Talk to Gaston, Scrooge, Rapunzel and EVE.
 Look around Rapunzel's Tower, Gaston's Lodge and Scrooge's Store.
 Listen to Rapunzel and Scrooge outside the store, then talk to Gaston.
@@ -3103,7 +3103,7 @@ Find good memories of Jafar with the Royal Hourglass. The wiki doesn't list the 
 Return to the judge's chair and tell Jafar your judgment.
 # Something's Off|Pumbaa|Pumbaa at friendship level 2|440 Friendship
 Ask Daisy and Elsa why they left Chez Remy, then ask Remy what Pumbaa orders.
-Cook Roasted Asparagus, Onion Puffs and Minnie's Gingerbread Cookies with the recipes Remy gives you. Bring them to Pumbaa.
+Cook Roasted Asparagus (Asparagus, Canola), Onion Puffs (Onion, Egg, Cheese) and Minnie's Gingerbread Cookies (Wheat, Ginger). Bring them to Pumbaa.
 Gather 8 Soil, 10 Sand, 12 Dry Wood and 15 Stone. Craft a Luxury Mud Bath, place it in the Valley and tell Pumbaa.
 Talk to Sulley, the Beast and Minnie. Find the toothpaste in Sulley's home and the Spare Toothbrush in the Beast's castle, and pick 3 Mint in Frosted Heights.
 Bring everything to Pumbaa.
@@ -3145,7 +3145,7 @@ Return to Timon. If he has nothing new to say, take the pictures again.
 # The Big Worry|Sadness|Sadness at friendship level 7, Imagination Land, the Beast and Elsa unlocked, and Frosted Heights|1,320 Friendship
 Talk to Sadness and offer to help.
 Invite Elsa, WALL-E, the Beast, Remy and Mickey, then talk to Sadness.
-Cook 4 Gooseberry Boba Tea and 4 Margherita Pizza.
+Cook 4 Gooseberry Boba Tea (Gooseberry, Sugarcane, Milk) and 4 Margherita Pizza (any spice, Tomato, Cheese, Wheat).
 Bring them to Sadness with 12 Fabric, 16 Softwood, 8 Black Passion Lily, 4 Purple Boba Tea and 4 Tissue Boxes.
 Meet Sadness at the headquarters and start the session. Pick up the Big Worry that appears.
 Talk to Sadness, then plant the Big Worry. Water it, let it grow and harvest it.
@@ -3186,4 +3186,208 @@ Look at the globe in the Library of Lore and pick up the clue beside it.
 Go to the place in Merida's memory, in the Bind. Show her the note you find.
 Talk to Hades and search his house for the Clan DunBroch Family Treasure.
 Give it to Merida.
+# The Red Pouch Hunt|Mushu|Starts during The Guardian Party|500 Friendship
+Find the seven Red Pouches hidden in the Vitalys Mine. You can open any you have left.
+Return to the party in the mine and talk to Mushu.
+# Cooking Sesame Balls|Mushu|Starts during The Guardian Party|500 Friendship
+Read the Sesame Balls recipe in your inventory.
+Gather Wheat, Ginger, Rice, Soya and Seaweed outside the mine.
+Cook Sesame Balls from the five ingredients and give Mushu a plate.
+# The Tiny Villagers Society|Mushu|Mushu at friendship level 10, and Scar, Buzz Lightyear and Woody unlocked|1,850 Friendship; Guardian Track Jacket
+Ask Buzz, Woody, Stitch and Remy about Scar, then talk to Mushu.
+Gather 25 Softwood, 5 Iron Ingot and 5 Fabric. Craft 5 Tiny Chairs and bring them to Mushu.
+Talk to Remy about a tiny meal. Plant, water and harvest the Miniature Leek Seeds he gives you.
+Cook 3 Miniature Leek Soup from 3 Miniature Leek, 3 Onion, 3 Mushroom and 3 Butter, and bring them to Mushu.
+Go to the first meeting in Mushu's House and talk to him.
+Find a Hand Fan in the Training Camp in the Mulan Realm and tell Mushu.
+Give him the Hand Fan in Scar's House. Get Scar to come home and watch Mushu face him.
+Talk to Mushu and go to the second meeting in his house.
+Talk to Mushu, place the Tiny Party Set outdoors and celebrate. Talk to Mushu.
+# Imagination Land|Joy|Joy at friendship level 7, The Fortress of Saditude, Fire Alarm, and the Forgotten Lands|2,200 Friendship; recipe for the Imagination Land Arch, Brown Plush Bear Yarn
+Talk to Joy and offer to help.
+Get the Forgotten Lands Biome Plans from the Fairy Godmother's House and bring them to Joy.
+Clear the fires and Night Thorns in the Forgotten Lands. Look at the plush bear parts that appear.
+Talk to Joy and choose a plan.
+Craft the Imagination Land Arch from 3 Topaz, 10 Dark Wood and 2 Yellow Nasturtium, and give it to Joy.
+Gather Sunflower and Yellow Daisy and craft Flower Pots for them. The wiki doesn't give the amounts, so check the quest in your game.
+# A Growing Mystery|Cogsworth|Starts by itself after The Haunting of Beast's Castle|Leads to Belle, Book, and Candle
+Talk to Cogsworth.
+Find the Rose Seeds in the West Wing, in the Prince's rooms.
+Return to the middle of the garden, clear it and plant one Rose Seed in each of the four plots.
+Ask Cogsworth what is wrong with the bushes.
+Gather 10 Castle Softwood, 3 Rich Soil and 3 Castle Stone in the garden, and craft the Rose Fertilizer.
+Add it to your Watering Can and water the four bushes.
+Pick 6 Rainbow Roses and show them to Cogsworth.
+Put them in the three empty vases in the hall.
+Pick up the Domestic Manual Page 2 and the First Enigmatic Key, then talk to Cogsworth.
+# Mythic Restoration|Hades|Remy, Merida and Mickey unlocked, some progress with Mickey, and the Elysian Fields|440 Friendship; Pickaxe upgrade
+Gather 3 Crimson Eternal Poppies, 5 Posidonia from the water in Mythopia (outside the ripples) and 10 Gravel from the ground there. Bring them to Hades to upgrade your Pickaxe.
+Clear 10 pieces of fallen marble and catch 5 Demon Snippets in Mythopia. Talk to Hades.
+Gather 4 Marble, 4 Magma and 4 Gold Nugget. Craft 4 statues of Hades, place them around Mythopia and talk to him.
+Put on rustic, green and brown clothing. The wiki has no list of what counts, so check the tags on each piece in your wardrobe.
+Listen in on the villagers at the Library of Lore twice.
+Talk to the Lorekeeper and gather 3 Lightning Spice.
+Use them on the Lightning Generator in the east wing of the Library of Lore. Don't add more than five. Talk to Hades.
+# The Company of the Wolf|Flynn|Kristoff, Mirabel and WALL-E unlocked, some progress with Kristoff, the Bind, and the Royal Net|440 Friendship
+Talk to Flynn and catch some Frog Snippets.
+Talk to the Lorekeeper, who gives you a recipe.
+Craft the Basic Faerie Snippet Repellent from 1 Star Sapphire, 1 Lamprey, 5 Petrified Wood, 10 Volcanic Rock and 500 Storybook Magic.
+Talk to Flynn, place the repellent near his house and talk to him again.
+Dig up the things buried outside his house. Return the photo album to Mirabel, the framed picture of Minnie to Mickey and the fishing cooler to WALL-E.
+Talk to Flynn, then ask Kristoff for help.
+Talk to Flynn in his house, return to Kristoff, then talk to Flynn.
+# Memory Lane|Flynn|Flynn at friendship level 4, Hades unlocked, some progress with Merlin, and the Elysian Fields|880 Friendship
+Listen to Flynn and the Lorekeeper, and pick up Flynn's memory near her.
+Talk to Flynn, then to Ursula.
+Gather 1 Sea Monster Tooth, 5 Salt Crystal, 5 Lightning Spice, 8 Olives and 16 Petrified Wood, and bring them to Ursula. She makes the potion.
+Bring the potion to Flynn at his house. Look at his memory and talk to him.
+Talk to Hades and search the box in his house for Princess Aurora's Tiara.
+Bring it to Flynn at his house. Look at his memory and talk to him.
+# An Old-Fashioned Heist|Flynn|Flynn at friendship level 7, and Stitch, Vanellope, Mulan, Merida, Buzz Lightyear, Remy, Olaf and Mushu unlocked|2,200 Friendship; Watering Can upgrade
+Go to the Fallen Fortress with Flynn and follow him to the entrance of the vault. Talk to him.
+Gather 2 White Rose, 2 Olive Green Tale Cone Flower, 4 Honeydew Melon and 8 Posidonia. Craft the Flower Extract and use it.
+Return to the vault in the Fallen Fortress and use your Watering Can 4 times to clear the way.
+Go to the vault with Flynn, talk to him, look at the three corridors and talk to him again.
+Ask Stitch, who can stand thick smoke, Mushu, who can make fire, and Merida, who is an expert archer.
+Return to the vault and talk to Flynn. Talk to the crew and use the wall, target and gas levers.
+Go in and look around for something valuable, twice.
+Talk to Flynn.
+# A Romantic Reunion|Flynn|Flynn and Rapunzel at friendship level 10, Home is Where the Art Is, and The Adventures of Flynn Rider. Take the book from your mailbox to start|1,000 Friendship
+Bring The Adventures of Flynn Rider (2) to Rapunzel, then talk to Flynn.
+Cook 3 romantic meals from Eternity Isle and 3 from Storybook Vale, and bring them to Flynn. The wiki has no list of what counts, so check the quest in your game.
+Gather 2 Iron Ingot, 9 Common Club Rush, 12 Pine Cone, 12 Coal Ore and 18 Petrified Wood, and craft a Dinghy Boat.
+Place the boat in Storybook Vale. Waiting for night (6 PM to 8 AM) is optional.
+Listen to Flynn and Rapunzel, then talk to Flynn.
+# Uncanny Romance|Sally|Sally at friendship level 2, and Daisy and Minnie unlocked|260 Friendship
+Plant a Deadly Nightshade Seed, harvest it after 15 minutes and bring it to Sally.
+Talk to Jack about his date. Gather 2 Night Shard and bring them to him.
+Listen to their date, then talk to Sally.
+Ask Daisy and Minnie for advice.
+Cook Halloween Gingerbread Cookies (Wheat, Pumpkin, Ginger) and Caramel Apples (Apple, Sugarcane).
+In the Forgotten Lands, place 1 Holiday Tree Portal, 2 outdoor, 3 Halloween and 4 black pieces of furniture. The wiki has no list of what counts, so check the tags on each piece in the furniture menu.
+Bring the food to Sally, listen to the second date and talk to her.
+Place the Halloween Picnic Kit near the portal and take a picture of Sally and Jack.
+Talk to Sally.
+# Decay to Grow|Sally|Sally at friendship level 4, and Mike Wazowski unlocked|530 Friendship; Compost Bin, 8 Soil, 5 Rich Soil
+Get 3 Vegetable Trimmings from Remy, and gather 15 Brick, 10 Soil and 10 Dark Wood.
+Craft the Compost Bin and bring it to Sally in the Vitalys Mine. Follow her and talk to her.
+Gather 6 Dry Wood and 8 Dried Plants on the Sunlit Plateau.
+Put them in the Compost Bin in the mine, take them out again and bring them to Sally.
+Craft a Critter Trap from 10 Hardwood, 5 Blueberry, 2 Iron Ingot and 5 Dream Shard. Place it in the mine and talk to Sally.
+Dig up 3 worms in the Glade of Trust and bring them to Sally.
+Check the Compost Bin and talk to Mike, who is in the trap.
+Listen to Sally and Mike, then talk to Sally.
+# Patchwork Party|Sally|Sally at friendship level 7|1,320 Friendship; Dreamlight Memory Quilt
+Ask Daisy to work with Sally.
+Gather 3 Gold Ingot, 5 Purple Impatiens, 5 Fabric and 6 Red Bell Flower, and bring them to Sally.
+Listen to Sally and Daisy in Minnie's House, then talk to Sally.
+Talk to the Fairy Godmother.
+Fish the Ancient Crystal out of the Mystical Cave. Find Donald's Feather in the Forest of Valor, the Snowman's Nose in the Secret Chamber in Frosted Heights and the Forgotten Storybook in the Forgotten Lands.
+Cook Fruit Salad (any fruit) and Root Beer (Ginger, Sugarcane, Vanilla).
+Take all six things into the Fairy Godmother's House, then bring them to Sally.
+Ask Mickey, the Forgotten, Kristoff and Donald about their favorite food memories.
+Cook a Fish Sandwich (any fish, Wheat), Bouillabaisse (2 seafood, Shrimp, Tomato, any vegetable), Carrot Cake (Carrot, Sugarcane, Wheat, Egg) and Fish Salad (any fish, Lemon, Lettuce). Bring them to Sally.
+Place the quilt in the Valley and celebrate, then talk to Sally.
+# Good As Gold|Aladdin|Aladdin at friendship level 2, some progress with Scrooge, and Dazzle Beach|440 Friendship
+Talk to Scrooge about testing his security.
+In Scrooge's Store, take pictures of the door to the treasure, 2 ways to the second floor and 3 ways to escape the guards.
+Put on 2 sporty and 5 dark items. The wiki has no list of what counts, so check the tags on each piece in your wardrobe. Waiting for night is optional.
+Press the button on the wall beside the counter in the store and talk to Aladdin.
+Press the button on the table upstairs, then use the buttons to get back to the first floor.
+Switch the system off with the button on the wall behind the counter.
+Follow Aladdin to the vault, catch the 4 Flying Coins and bring them to him.
+Catch the other 9 Flying Coins around the Valley and bring them to Aladdin in his house.
+Take a picture of Aladdin with the coins.
+Listen to Aladdin and Scrooge, then talk to Aladdin.
+# Bring Your Own Carpet|Aladdin|Aladdin at friendship level 4, Minnie and Maui unlocked, and some progress with Kristoff, Mickey and Maui|530 Friendship; Dreamlight Magic Carpet
+Talk to Merlin.
+In the Dreamlight Library, find the books on carpet weaving, enchanting fabric and flying. Bring them to Aladdin.
+Talk to Minnie.
+Gather 4 Dream Shard, 4 Blue Hydrangea, 4 Purple Bell Flower and 25 Fiber, and bring them to Aladdin in his house.
+Use the Magic Scroll to enchant the carpet and talk to Aladdin.
+Follow him, equip the carpet and glide along his tour: under the banner in the Plaza, to the Forest of Valor, to Dazzle Beach, to the stairs from the Peaceful Meadow, over the bridge on Dazzle Beach and to the wooden dock near Skull Rock. Eat something if you run out of energy.
+Talk to Aladdin.
+# Advanced Marketing|Aladdin|Aladdin at friendship level 10, WALL-E unlocked, A Gift in Crimson, some progress with Mulan, Kristoff and Tiana, and the Forgotten Lands|1,850 Friendship; Diamond in the Rough top, vest, trousers and loafers
+Mine 3 red, 4 blue and 5 green gems. Garnet and Ruby are red, Aquamarine and Sapphire are blue, and Peridot and Emerald are green. Bring them to Aladdin.
+Watch him give them to WALL-E, then talk to him.
+In the South Market in the Aladdin Realm, find 1 Marketplace Stall Signage, 1 Marketplace Rug and 6 Marketplace Baskets. Bring them to Aladdin.
+Gather 3 Tinkering Parts, 3 Gold Ingot, 11 Dark Wood, 20 Softwood and 27 Dry Wood.
+Craft a Small Marketplace Chest, a Large Marketplace Chest and 2 Custom Signposts, and bring them to Aladdin.
+Talk to Goofy, Mulan, Kristoff, the Beast and Tiana. They can lend you up to 3 more stalls.
+Talk to Aladdin. Place the Gem Stall, the chests, the signposts and 6 market decorations, and open the stall at the Scrooge McDuck sign.
+Buy something from the stall and talk to Aladdin.
+Place the Grand Opening Balloon Arch near the stall, celebrate and talk to Aladdin.
+# The Enchanted Flower|Jasmine|Jasmine at friendship level 2, and some progress with Aladdin|
+Talk to Jasmine, then to Merlin.
+Find the Envelope of Seeds in the Dreamlight Library and bring it to Jasmine.
+Gather 15 Soil, 5 Dream Shard, and 1 each of Green Rising Penstemon, Purple Rising Penstemon, Red Daisy, White Daisy and Yellow Daisy.
+Craft 3 Enchanted Pots of Blooming and bring them to Jasmine.
+Talk to Jasmine in her house and put the 5 flowers in the right pots.
+Talk to Jasmine.
+# Hot and Cold|Jasmine|Jasmine at friendship level 7, some progress with Elsa, and the Sunlit Plateau|
+Talk to Elsa, then find her at the back of her Ice Cavern.
+Take pictures of the sun and snow symbols on the pedestals there.
+Take pictures of 5 matching symbols in Frosted Heights and 5 on the Sunlit Plateau.
+Return to the pedestals in the Ice Cavern. When the ice melts, take the Ice Key.
+Talk to Jasmine and go into her house. The Enchanted Flower is gone.
+Talk to Jasmine and follow her to the Plaza. Follow the giant petals into the giant willow tree.
+Face Mother Gothel and take the flower back.
+Use the flower in Jasmine's house to open the Secret Journal, and bring the journal to Jasmine.
+# Books with No Pictures|Alice|Alice at friendship level 2, Vanellope, Ursula, Remy and Mirabel unlocked, and Dazzle Beach|260 Friendship; Literary Pop-Up Book
+Ask Vanellope to spend time with Alice, then talk to both in the Dreamlight Library.
+Ask Mickey, Goofy and Scrooge about the missing nouns. Fish the 3 Magical Nouns out of the ponds in the Peaceful Meadow and bring them to Alice.
+Catch the 3 Magical Verbs in the Dream Castle and bring them to Alice.
+Ask Ursula, Mirabel and Remy about the 3 Magical Adjectives. If one is still missing, look in Mickey's House. Bring them to Alice.
+Listen to Alice's poem and talk to Merlin.
+Craft a Literary Pop-Up Book from 4 Sunflower, 5 Pink Hydrangea, 9 Softwood and 12 Fiber, then talk to Alice.
+Make a reading room in your house with the book, a rug, a table, 2 lights and 3 calm pieces of furniture. The wiki has no list of what counts, so check the tags on each piece in the furniture menu.
+Read the story to Alice.
+# Mimsy Were the Borogoves|Alice|Alice at friendship level 4, some progress with Merlin and Anna, and the Forest of Valor|530 Friendship
+Dig up the sparkling spot on Dazzle Beach beside the way to the Glade of Trust. Bring the bottled message to Alice.
+Go into the Mystical Cave on Dazzle Beach, find the False Mome Raths and talk to Alice.
+Water each group of them on your way down.
+Fish the second Poem in a Bottle out of the water and show it to Alice in the cave.
+Return to the Valley. Find the big log with glowing eyes in the Forest of Valor, just left of Elsa's Ice Cavern, and go there with Alice.
+Gather 3 Tinkering Parts, 6 Glass, 9 Coal Ore, 10 Red Bell Flower and 12 Yellow Daisy, and craft 6 Wonderland Candles.
+Place the 6 candles near the log.
+Take the Kaleidoscope out of the log and give it to Alice.
+# A Very Merry Unbirthday|Alice|Alice at friendship level 10, Mushu, Pumbaa and WALL-E unlocked, some progress with Elsa, and the Forgotten Lands. Starts with Merlin's letter "A Kaleidoscopic Eureka!"|1,850 Friendship; Whimsical Wonderland Dress, Kaleidoscope
+Talk to Alice, then get the icing from Remy.
+Gather 1 Banana, 1 Raspberry, 1 Blueberry, 3 Milk, 3 Wheat and 6 Egg.
+Cook a Banana, a Blueberry and a Raspberry Cake Layer, and bring them to Alice. The totals suggest 1 fruit, 1 Milk, 1 Wheat and 2 Egg for each.
+Ask Mushu about candles. Gather 4 Blue Passion Lily, 5 Red Nasturtium, 7 Green Passion Lily and 12 Coal Ore, and craft the Unbirthday Party Candles.
+Get the sprinkles and lollipops from Vanellope, and bring them to Alice with the candles.
+Ask Pumbaa, Goofy and Anna for decorations, and bring them to Alice.
+Put the cake together at Alice's House: layers, icing, candies, the decorations you can't eat, then the Kaleidoscope. Talk to Alice.
+Look for clues after the cake disappears, and bring the Cheshire Cat's Random Note to Alice.
+Ask WALL-E about the riddle. Plant his Mystery Seed and harvest the Purple Cactus Flower.
+Bring the flower to the Cheshire Cat in the Dream Castle, then bring the cake back to Alice.
+Place the cake in the middle of the Valley, celebrate and talk to Alice.
+# The Queen's Maze|Alice|Reach the maze in the Alice in Wonderland Realm|Leads to Teeny, Tiny Problems
+You need to use four levers without being seen by the card guards. If one catches you, you start again nearby.
+First lever: go forward to the brick and metal fence, left, left again, forward at the crossing, then right. Follow the path past the iron gate, out of the guard's view. It opens the first gate.
+Second lever: go through the gate and turn left to a large hedge. Walk up to it and it shrinks, so you can reach the lever. Side paths lead around the guards to the third area.
+Third lever: run forward and turn right, past a hedge. It is right beside you.
+Fourth lever: go left past another hedge, avoid the guard and circle around to the lever behind them. The exit opens.
+Get past the last guards and talk to Alice.
+# Have Your People Talk to My People|Mike Wazowski|Mike at friendship level 10|
+Talk to Mike, then to Vanellope, who sends you to Scrooge.
+Get the Cheesecake recipe from Scrooge. Cook one from Cheese, Wheat and 2 fruit, and give it to Vanellope. Talk to Mike.
+Put on something professional, elegant or modern. The guide we found has no list of what counts, so check the tags on each piece in your wardrobe.
+Listen to Scrooge and Sulley, then talk to Mike.
+Cover Vanellope's posters with Mike's stickers in the Plaza, on Dazzle Beach, in the Forest of Valor and in the Peaceful Meadow. Talk to Mike.
+Clear all the rubber chickens in Mike's house.
+Pick up Sulley's camera and bring it to Mike.
+Go into Mike's house to start the show and take a picture.
+Open the purple pouch you get, place the billboard near Mike's house and talk to Mike.
+# Dreamlight Gastronomy|Tiana|Tiana at friendship level 7, Mulan, Anna, Mike Wazowski and Kristoff unlocked, some progress with Woody and Remy, and Frosted Heights|
+Ask Woody, Mike, Mulan, Anna and Kristoff to take part. Mike, Anna and Kristoff say yes. Talk to Tiana at Remy's house.
+Near the east side of the house, use your Pickaxe on the barrels for Potatoes and Corn, and your Watering Can on the plates for Herbs. Pick them all up.
+Catch 2 Crab (blue ripples in Frosted Heights), 2 Shrimp (blue ripples on Dazzle Beach) and 2 Lobster (gold ripples in the Glade of Trust). They must be fresh, not from storage.
+Bring everything to Tiana. Eat the Seafood Boil she gives you and talk to her.
+Craft a Sandwich Board from 15 Stone, 10 Wheat, 20 Hardwood and 5 Egg. Talk to Tiana at Remy's house to start the contest.
+Take a picture of Anna, Kristoff and Mike with their dishes.
+Eat all three dishes from the table by the counter and tell each of them what you think. Talk to Tiana.
+Choose a winner and talk to them. Place the Victory Sandwich Board near Tiana's Palace and Tiana's Meal Stall.
+Go to Tiana's Palace, listen to her and talk to her.
 `;
