@@ -156,6 +156,12 @@
   const PAVING = /\b(Road|Path|Pathway|Trolley Tracks)\b|^Ancient Tile/;
   // The game lists this one under both Materials and Ingredients. It is one item, so ticking it in either place counts in both.
   const kelp = listOf("foraging").find(i => i.name === "Electric Eel Kelp");
+  // Materials that are also under Ingredients or Fish are one item with one tick, the same way. Ticks saved under the Materials id move over.
+  const twin = new Map(listOf("ingredients").concat(fish.filter(i => i.name !== "Balloon Fish")).map(i => [i.name, i]));
+  const shared = {};
+  const group = i => i.id.startsWith("gems:") ? "Mining" : i.id.startsWith("fish:") ? "Fishing" : MINED.test(i.name) ? "Mining" : (HOW.find(h => h[0].test(i.detail)) || [0, "Foraging"])[1];
+  const materials = ordered(["Foraging", "Fishing", "Mining", "Underwater", "Digging", "Salvaging"], listOf("foraging").concat(gems, fish.filter(i => i.name === "Balloon Fish")), group)
+    .map(g => ({ title: g.title, items: g.items.map(i => { const t = twin.get(i.name); if (!t || t === i) return i; shared[i.id] = t.id; return t; }) }));
   const menu = [
     ["characters", "Characters", split(listOf("characters"), {}, () => "Characters")],
     ["adventure", "Adventure Companions", split(listOf("companions").filter(i => DC.adventureCompanions.split("; ").includes(i.name)), {}, () => "Adventure Companions")],
@@ -163,7 +169,7 @@
     ["meals", "Cooking Recipes", ordered(["Appetizers", "Entrées", "Desserts"], meals, i => i.group === "Other" ? "Course not known yet" : i.group + "s")],
     ["ingredients", "Ingredients", split(listOf("ingredients").concat(kelp, fish.filter(i => i.name !== "Balloon Fish")), DC.ingredientGroups, i => i === kelp ? "Vegetables" : "Fish")],
     ["crafting", "Crafting Recipes", split(crafting, DC.craftingGroups, i => /\bFence\b/.test(i.name) ? "Fences" : PAVING.test(i.name) ? "Paving" : "Furniture")],
-    ["materials", "Materials", ordered(["Foraging", "Fishing", "Mining", "Underwater", "Digging", "Salvaging"], listOf("foraging").concat(gems, fish.filter(i => i.name === "Balloon Fish")), i => i.id.startsWith("gems:") ? "Mining" : i.id.startsWith("fish:") ? "Fishing" : MINED.test(i.name) ? "Mining" : (HOW.find(h => h[0].test(i.detail)) || [0, "Foraging"])[1])],
+    ["materials", "Materials", materials],
     ...BIG.filter(c => c.items.length).map(c => [c.id, c.title, ordered([], c.items, i => i.group)]),
     ["memories", "Memories", ordered([], memories, i => i.group)],
     ["timebending", "Timebending", split(listOf("timebending"), {}, () => "Timebending")],
@@ -314,5 +320,6 @@ const parts = part.split(/ and | or /).map(tidy), list = finds.has(slug(part)) |
   DC.findQuest = name => quests.find(q => q.name === name);
   // "old id": "new id" for things whose name was corrected, so ticks saved under the old name still count.
   DC.renamed = { "critters:light-owl": "critters:white-owl", "ingredients:bonsai-starfruit": "ingredients:bonsai-star-fruit", "meals:wheat-porridge-with-fruits": "meals:wheat-porridge-with-fruit" };
+  Object.assign(DC.renamed, shared);
   DC.timed = critters.concat(fish.filter(f => f.week));
 })();
