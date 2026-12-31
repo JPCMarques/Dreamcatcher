@@ -395,6 +395,8 @@ Metallic Mickey Popcorn Bucket|40 Green Button, 15 Blue Button, 20 Flower Button
 Floral Fae Picnic Blanket|4 Rope, 2 Purple Falling Penstemon, 2 Dandelion, 2 Red Daisy
 Mickey Mouse Park Balloons|5 Rope, 1 Purple Rising Penstemon, 1 Dandelion, 1 Blue Hydrangea
 Mine Cart Popcorn Bucket|40 Green Button, 15 Blue Button, 10 Red Button, 5 Purple Button
+Basic Dresser (2)|25 Softwood
+Cozy Aquarium|6 Hardwood, 6 Softwood, 6 Glass, 3 Sand, 1 Herring
 `,
 ei: `
 Brass Ingot|3 Copper, 2 Zinc, 1 Coal Ore
@@ -521,6 +523,47 @@ Sand Fountain|3 Bones, 1 Scales, 1 Sand
 Corner Zircon Tiles|3 Blue Zircon
 Fireworks Mount|3 Evergem, 1 Coal Ore, 1 Electric Power, 1 Blue Zircon, 1 Peridot
 Zircon Tiles|3 Blue Zircon
+Agrabah Palace Model|1,000 Mist, 5 Glimmer, 2 Cracked Palace Tower
+Bing Bong's Wagon|1,000 Mist, 5 Glimmer, 2 Wagon Wheel
+Enchanted Stained Glass Window|1,000 Mist, 5 Glimmer, 2 Stained Glass Fragment
+Highland Family Tapestry|1,000 Mist, 5 Glimmer, 2 Tapestry Piece
+Ice Harvester's Pallet Bed|1,000 Mist, 5 Glimmer, 2 Lute Head
+Isabela's Flower Bed|1,000 Mist, 5 Glimmer, 2 Pink Floral Pillow
+King Triton's Throne|1,000 Mist, 5 Glimmer, 2 Green Stone Carving
+Monster-of-the-Month Frames|1,000 Mist, 5 Glimmer, 2 Jokester-of-the-Month Frame
+Mythic Vase|1,000 Mist, 5 Glimmer, 2 Mythic Vase Handle
+Ratatouille Metro Entrance|1,000 Mist, 5 Glimmer, 2 Broken Metal Sign
+Scrooge's First Dime|1,000 Mist, 5 Glimmer, 2 Pedestal Chunk
+Sugar Rush Starting Line|1,000 Mist, 5 Glimmer, 2 Broken Lollipop
+Sword in a Stone|1,000 Mist, 5 Glimmer, 2 Broken Sword
+Tavern Piano|1,000 Mist, 5 Glimmer, 2 Piano Leg
+Toontown Fire Engine|1,000 Mist, 5 Glimmer, 2 Toonish Canister
+The V8 Cafe|1,000 Mist, 5 Glimmer, 2 V8 Decoration
+Basic Ancient Cooker|500 Mist, 1 Ancient Core (Level 1), 2 Ancient Radiator, 2 Ancient Plate
+Regular Ancient Cooker|750 Mist, 1 Ancient Core (Level 2), 1 Basic Ancient Cooker
+Advanced Ancient Cooker|1,000 Mist, 1 Ancient Core (Level 3), 1 Regular Ancient Cooker
+Basic Ancient Gardener|500 Mist, 1 Ancient Core (Level 1), 2 Ancient Gear, 2 Ancient Pipe
+Regular Ancient Gardener|750 Mist, 1 Ancient Core (Level 2), 1 Basic Ancient Gardener
+Advanced Ancient Gardener|1,000 Mist, 1 Ancient Core (Level 3), 1 Regular Ancient Gardener
+Basic Ancient Vacuum|500 Mist, 1 Ancient Core (Level 1), 2 Ancient Magnet, 2 Ancient Belt
+Regular Ancient Vacuum|750 Mist, 1 Ancient Core (Level 2), 1 Basic Ancient Vacuum
+Advanced Ancient Vacuum|1,000 Mist, 1 Ancient Core (Level 3), 1 Regular Ancient Vacuum
+Ancient Fountain|10 Bronze Ingot, 2 Ancient Pipe, 2 Ancient Belt
+Ancient Hammock|5 Plastic Scrap, 2 Ancient Magnet, 2 Ancient Belt
+Ancient Mine Cart|2 Ancient Magnet, 2 Ancient Plate
+Ancient Part Bookshelf|3 Ancient Handle, 3 Ancient Pipe
+Ancient Part Chair|4 Ancient Magnet, 1 Ancient Screw, 1 Ancient Hook
+Ancient Part Shower|10 Bronze Ingot, 6 Fabric, 2 Ancient Hook, 1 Ancient Handle
+Ancient Part Side Table|4 Mechanical Parts, 3 Ancient Screw
+Ancient Part Sink|3 Ancient Screw, 2 Ancient Handle, 2 Ancient Pipe, 1 Glass
+Ancient Part Towel Rack|5 Bronze Ingot, 3 Ancient Hook
+Ancient Treadmill|2 Ancient Belt, 2 Ancient Gear, 1 Ancient Pipe
+Ancient Vinyl Holder|2 Ancient Pipe, 2 Ancient Radiator, 2 Ancient Gear
+Blue Ancient Lamppost|2 Ancient Pipe, 1 Blue Zircon
+Green Ancient Lamppost|2 Ancient Pipe, 1 Jade
+Decorative Ancient Door|1 Ancient Gear, 1 Ancient Plate, 1 Ancient Radiator, 1 Ancient Belt
+Decorative Vacuum|2 Ancient Radiator, 2 Ancient Plate, 2 Ancient Magnet
+Geared-Up Clock|2 Ancient Magnet, 2 Ancient Gear
 `,
 sv: `
 Snippet-Catching Training Manual|500 Dreamlight, 2 Blue Bird Snippet, 2 Pink Demon Snippet, 2 Green Frog Snippet
@@ -891,5 +934,7 @@ Icy Mint Station|10 Candy Pebbles, 5 Electric Kelp Linen, 5 Bucket of Sweets, 3 
 };
 // Craftable items whose materials are still to be added.
 DC.craftingNames = {
+dv: `Snowy Road; Snowy Road with Border; Tatooine Sand; Tatooine Sand Path; Worn Brick Road; Worn Brick Road with Border`,
+ei: `Pink Ancient Lamppost; White Ancient Lamppost; Yellow Ancient Lamppost`,
 sv: `Broken Teacup`
 };

@@ -313,6 +313,6 @@ const parts = part.split(/ and | or /).map(tidy), list = finds.has(slug(part)) |
   };
   DC.findQuest = name => quests.find(q => q.name === name);
   // "old id": "new id" for things whose name was corrected, so ticks saved under the old name still count.
-  DC.renamed = { "critters:light-owl": "critters:white-owl" };
+  DC.renamed = { "critters:light-owl": "critters:white-owl", "ingredients:bonsai-starfruit": "ingredients:bonsai-star-fruit", "meals:wheat-porridge-with-fruits": "meals:wheat-porridge-with-fruit" };
   DC.timed = critters.concat(fish.filter(f => f.week));
 })();

@@ -61,6 +61,15 @@ Creamy Garlic Scallops|E4|Scallop, Lemon, Butter, Garlic
 Crispy Baked Cod|E2|Cod, Wheat
 Fish Creole|E5|any fish, any vegetable, Garlic, Rice, Tomato
 Fish 'n' Chips|E4|any fish, Wheat, Canola, Potato
+Wonton Soup|E4|Egg, Shrimp, Wheat, Onion
+Festive Blueberry Hot Cocoa|D4|Sugarcane, Milk, Festive Cocoa Bean, Blueberry
+Festive Cherry Hot Cocoa|D4|Sugarcane, Milk, Festive Cocoa Bean, Cherry
+Festive Mint Hot Cocoa|D4|Sugarcane, Milk, Festive Cocoa Bean, Mint
+Mermaid Cupcake|D5|Milk, Wheat, Butter, Sugarcane, Scallop
+Minnie Cupcake|D5|Milk, Wheat, Butter, Sugarcane, Apple
+Princess Aurora Raspberry Cupcake|D5|Milk, Wheat, Butter, Sugarcane, Raspberry
+Spaceship Earth Cupcake|D5|Milk, Wheat, Butter, Sugarcane, Coconut
+Stitch Cupcake|D5|Milk, Wheat, Butter, Sugarcane, Blueberry
 Fish Pasta|E4|any fish, Garlic, Wheat, Milk
 Fish Pie|E3|any fish, Wheat, Butter
 Fish Risotto|E3|any fish, Rice, Butter
@@ -104,7 +113,7 @@ Pizza|E3|Tomato, Cheese, Wheat
 Poached Basil-Butter Sturgeon|E4|White Sturgeon, Basil, Butter, Lemon
 Poutine|E3|Potato, Cheese, Canola
 Wheat Porridge|E2|Wheat, Milk
-Wheat Porridge with Fruits|E3|Wheat, Milk, any fruit
+Wheat Porridge with Fruit|E3|Wheat, Milk, any fruit
 Ranch Salad|E5|Lettuce, Corn, Tomato, Bell Pepper, Onion
 Ratatouille|E5|Tomato, Onion, Eggplant, Zucchini, any spice
 Sake Maki|E3|Salmon, Seaweed, Rice
@@ -432,7 +441,7 @@ Vanilla Yogurt|D2|Vanilla, Plain Yogurt`,
 wm: `
 Alpine Fishcakes|A2|Dill, Red Alpine Bass
 Buttermilk Borscht|A4|Beetroot, Dill, Milk, Egg
-Fizzy Nectar Soda|A2|Bonsai Starfruit, Slush Ice
+Fizzy Nectar Soda|A2|Bonsai Star Fruit, Slush Ice
 Rosehip Honey Tea|A1|Honey Coral
 Scarlet Bouquet Salad|A1|Scarlet Kale
 Smoked Fish Charcuterie Spread|A4|Wheat, Tuna, Mountain Whitefish, any fish
@@ -461,7 +470,7 @@ Beet Brownie Stack|D3|Beetroot, Egg, any sweet
 Beet Sugar Sculpture|D2|Beetroot, Sugarcane
 Fairy Boot Cake|D5|Fairy Kamut, Honey Coral, Dark Chocolate Coffee Beans, Egg, Butter
 Fairy Bread|D2|Fairy Kamut, Fairy Sprinkles
-Fairy Wands|D3|Bonsai Starfruit, Lollipop Fruit, any fruit
+Fairy Wands|D3|Bonsai Star Fruit, Lollipop Fruit, any fruit
 Pixie Ice Cream Dome Cake|D4|Fairy Kamut, Fairy Sprinkles, Slush Ice, Red Currants
 Red Currant Linzer Cookies|D4|Red Currants, Sugarcane, Wheat, Butter
 Red Currant Valley Cakes|D3|Red Currants, Milk, Egg

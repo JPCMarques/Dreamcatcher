@@ -363,7 +363,7 @@ wm|Pixie Acres: Fairy Sprinkles
 wm|On the ground in Glamour Gulch: Button Mushroom
 wm|Trees in Glamour Gulch: Pincushion Peach
 wm|Bushes in the Wishing Alps: Red Currants
-wm|Trees in Pixie Acres: Bonsai Starfruit
+wm|Trees in Pixie Acres: Bonsai Star Fruit
 dv|Bushes in the Plaza or Peaceful Meadow, only during the Summer Sizzle event: Blue Marshmallow; Pink Marshmallow
 hw|Hunny Seed Stall, Drowsybloom Acre: Golden Pattypan; Parsnip; Pufflebud Pods
 hw|Bushes in Braveheart Grove and Gloommeadow: Juniper Berry
