@@ -465,10 +465,10 @@ Purple Silk Shirt|Probably Scrooge's Store, where its other colors are sold
 Red Faux Trim Jacket|Scrooge's Store, 8,000 Star Coins
 Red Leafy Mane|Finding Old Friends quest (Simba, The Lion King)
 Silver and Purple Watch|Probably Scrooge's Store, where its other colors are sold
-Tan Sunny Slacks
-White Sunny Slacks
+Tan Sunny Slacks|Scrooge's Store, 2,600 Star Coins
+White Sunny Slacks|Scrooge's Store, 2,600 Star Coins
 Yellow "Time Flies" Top|Probably Scrooge's Store, where its other colors are sold
-Yellow Headwrap
+Yellow Headwrap|Scrooge's Store, 2,000 Star Coins
 `,
 "The Little Mermaid":`
 Aqua Mermaid Backpack|Seafaring Star Path
@@ -481,7 +481,7 @@ Coral Branch Bracelet|Adventures in Never Land Star Path
 Coral Crown|Adventures in Never Land Star Path, or Seafaring Star Path
 Coral Mermaid Headband|Adventures in Never Land Star Path
 Cream Silk Gloves|Scrooge's Store
-Crown of the Sea Witch
+Crown of the Sea Witch|A Show Like No Other quest
 Dark Blue Button-Up Vest|Friendship level 2 with Ursula
 Gold Mariner's Watch|Scrooge's Store
 Golden Shores Suit|Scrooge's Store
@@ -506,7 +506,7 @@ Blue "Frosty Finery" Evening Gloves|Friendship level 5 with Elsa
 Blue Ice Shard Earrings|Scrooge's Store
 Blue Reindeer-Cinched Scarf|Scrooge's Store
 Cozy Blue Sweater|Friendship level 2 with Kristoff
-Cozy Blue-Green Sweater
+Cozy Blue-Green Sweater|Scrooge's Store, 4,000 Star Coins
 Cozy Orange Sweater|Scrooge's Store
 Cozy Winter Anna Costume Dress|Winter Warmth Star Path
 Cropped Arendellian Riding Outfit|Premium Shop
@@ -517,7 +517,7 @@ Elsa's Braid|Premium Shop
 "Fall's Bounty" Gown|Friendship level 10 with Anna
 Fancy Black and Gold Boots|Scrooge's Store
 Fancy Black and Silver Boots|Scrooge's Store
-Fireproof Gloves
+Fireproof Gloves|The Spirits of Nature quest (Anna, Frozen Realm)
 Frosted Hair|Friendship level 2 with Elsa
 Frosty Holly Diadem|Winter Warmth Star Path
 Frozen Adventure Dress|Premium Shop
@@ -531,27 +531,27 @@ Icy Wings|Premium Shop
 Kristoff Coronation Outfit|Premium Shop
 Olaf Presents... This Sweater!|Friendship level 8 with Olaf
 Open-Front Frosty Cardigan|Scrooge's Store
-Pink and Blue "Frosty Finery" Evening Gloves
+Pink and Blue "Frosty Finery" Evening Gloves|Scrooge's Store, 8,000 Star Coins
 Purple Ice Shard Earrings|Probably Scrooge's Store, where its other colors are sold
 Purple Winter Jacket|Probably Scrooge's Store, where its other colors are sold
 Red Reindeer-Cinched Scarf|Probably Scrooge's Store, where its other colors are sold
 Red Snow Gloves|Probably Scrooge's Store, where its other colors are sold
 Red Winter Jacket|Probably Scrooge's Store, where its other colors are sold
 Small Pink Wings|Premium Shop
-Snow Boots
+Snow Boots|Scrooge's Store, 2,000 Star Coins
 Snow Jumpsuit|Scrooge's Store
-Sparkling Sea Blazer
+Sparkling Sea Blazer|Scrooge's Store in the Keepsake Sea, 8,000 Star Coins
 Sparkling-Ice Gown|Scrooge's Store
 Wintery Fancy Shirt and Bow|Premium Shop
 `,
 "Tangled":`
-Artist's Painted Overalls||ei
+Artist's Painted Overalls|Founder's Pack: Gold Edition|ei
 Blue Silk Camisole|Scrooge's Store
 Brown Artist's Satchel|Scrooge's Store
 Crisp Blue Button-Up|Scrooge's Store
 Crisp White Button-Up|Scrooge's Store
 Floral Braid|Scrooge's Store
-Flynn-spired Overalls||ei
+Flynn-spired Overalls|Founder's Pack: Gold Edition|ei
 Glowing Floral Gown|Friendship level 10 with Rapunzel|ei
 Glowing Floral Suit|Friendship level 10 with Rapunzel|ei
 Golden "Dagger of Betrayal" Earrings|Scrooge's Store
@@ -569,7 +569,7 @@ Purple Floral Cardigan|Probably Scrooge's Store, where its other colors are sold
 Purple Silk Camisole|Probably Scrooge's Store, where its other colors are sold
 Rapunzel Costume Dress|Premium Shop
 Rapunzel's Summer Sundrop Gown|Scrooge's Store
-Sharp Heels
+Sharp Heels|Scrooge's Store, 2,000 Star Coins
 Silver "Dagger of Betrayal" Earrings|Probably Scrooge's Store, where its other colors are sold
 Silver Dagger-Sharp Nails
 Silver Tower Necklace
