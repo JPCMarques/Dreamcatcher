@@ -9,12 +9,12 @@ window.DC = window.DC || {};
   const ENERGY = new Map(lines(DC.energy).map(([n, e]) => [n, +e]));
   const VISITS = [[5, "every 5 minutes"], [15, "every 15 minutes"], [30, "every half hour"], [60, "every hour"], [180, "every 3 hours"], [1440, "once a day"]];
   const GOALS = { money: "Money", looks: "Looks", both: "Money and looks" };
-  const PATTERNS = { blocks: "Blocks, one per crop", stripes: "Stripes", checker: "Checkerboard", rings: "Rings around the well", mirror: "Mirrored quarters" };
+  const PATTERNS = { blocks: "Blocks", stripes: "Stripes", checker: "Checkerboard", rings: "Rings around the well", mirror: "Mirrored quarters" };
   // Colours that sit well side by side, used when looks matter more than money.
   const PRETTY = ["Tomato", "Carrot", "Corn", "Lettuce", "Eggplant", "Cotton", "Scarlet Kale", "Sugarcane", "Pumpkin", "Radish", "Cosmic Figs", "Wheat"];
 
   const blank = () => ({ goal: "both", mode: "auto", kinds: 4, picks: [], total: 0, visit: 60, once: false, pattern: "blocks", path: 0, every: 8,
-    square: 1, wellX: 0, wellY: 0, garden: false, dish: "", energy: 0 });
+    square: 1, blockW: 0, blockH: 0, wellX: 0, wellY: 0, garden: false, dish: "", energy: 0 });
   const int = (v, lo, hi, d) => Number.isFinite(+v) && v !== "" && v !== null ? Math.min(hi, Math.max(lo, Math.round(+v))) : d;
   // Accepts only the shapes we write, so a damaged or foreign backup can't break the page.
   function cleanPlan(raw) {
@@ -30,6 +30,8 @@ window.DC = window.DC || {};
     p.path = int(raw.path, 0, 4, 0);
     p.every = int(raw.every, 2, 40, p.every);
     p.square = raw.square === 2 ? 2 : 1;
+    p.blockW = int(raw.blockW, 0, ISLAND, 0);
+    p.blockH = int(raw.blockH, 0, ISLAND, 0);
     p.wellX = int(raw.wellX, 0, ISLAND, 0);
     p.wellY = int(raw.wellY, 0, ISLAND, 0);
     p.once = !!raw.once; p.garden = !!raw.garden;
@@ -68,6 +70,39 @@ window.DC = window.DC || {};
   }
 
   // ---- Laying out the island ----
+  const LIMITED = ["blocks", "checker"]; // the patterns made of blocks, so a largest size means something
+  const limited = plan => LIMITED.includes(plan.pattern) && (plan.blockW > 0 || plan.blockH > 0);
+  // Fills the island block by block, no block bigger than asked for. Neighbouring blocks take different crops, and where
+  // that isn't possible a square is left empty between them, so two never join into a bigger one.
+  function fillBlocks(plan, size, cells, grid, quota) {
+    const w = plan.blockW || size, h = plan.blockH || size, remain = quota.slice(), tiles = new Map();
+    for (const c of cells) {
+      const key = Math.floor(c[1] / h) * size + Math.floor(c[0] / w);
+      if (!tiles.has(key)) tiles.set(key, []);
+      tiles.get(key).push(c);
+    }
+    // The crops touching this square from the block to its left or above.
+    const beside = ([x, y, i]) => [x % w === 0 && x ? grid[i - 1] : -1, y % h === 0 && y ? grid[i - size] : -1].filter(v => v >= 0);
+    for (const key of [...tiles.keys()].sort((a, b) => a - b)) {
+      const tile = tiles.get(key), taken = new Set(tile.flatMap(beside));
+      const behind = () => {
+        let best = -1, clash = -1;
+        remain.forEach((n, k) => {
+          if (n <= 0) return;
+          const b = taken.has(k) ? clash : best, better = b < 0 || n / quota[k] > remain[b] / quota[b];
+          if (better) { if (taken.has(k)) clash = k; else best = k; }
+        });
+        return best < 0 ? clash : best;
+      };
+      let k = behind();
+      for (const c of tile) {
+        if (k >= 0 && remain[k] <= 0) k = behind();
+        if (k < 0) break;
+        if (beside(c).includes(k)) continue;
+        grid[c[2]] = k; remain[k]--;
+      }
+    }
+  }
   function layout(plan, chosen) {
     const size = Math.floor(ISLAND / plan.square), well = Math.ceil(WELL / plan.square), mid = Math.floor((size - well) / 2);
     const wx = plan.wellX ? Math.min(size - well, plan.wellX - 1) : mid, wy = plan.wellY ? Math.min(size - well, plan.wellY - 1) : mid;
@@ -96,6 +131,12 @@ window.DC = window.DC || {};
     const quota = chosen.map(c => { const n = Math.min(c.n, left); left -= n; return n; });
     const blanks = chosen.map((c, k) => k).filter(k => !chosen[k].n);
     blanks.forEach((k, j) => { quota[k] = Math.floor(left / blanks.length) + (j < left % blanks.length ? 1 : 0); });
+    const done = () => {
+      const counts = chosen.map(() => 0);
+      for (const v of grid) if (v >= 0) counts[v]++;
+      return { size, well, wx, wy, grid, counts, room: order.length };
+    };
+    if (limited(plan)) { fillBlocks(plan, size, cells, grid, quota); return done(); }
     const remain = quota.slice(), repeat = ["stripes", "checker", "rings"].includes(plan.pattern);
     const next = after => {
       for (let j = 1; j <= remain.length; j++) { const k = (after + j) % remain.length; if (remain[k] > 0) return k; }
@@ -110,9 +151,7 @@ window.DC = window.DC || {};
       if (k < 0) break;
       grid[i] = k; remain[k]--;
     }
-    const counts = chosen.map(() => 0);
-    for (const v of grid) if (v >= 0) counts[v]++;
-    return { size, well, wx, wy, grid, counts, room: order.length };
+    return done();
   }
 
   // Waterings needed to reach every square that wants one, with a w × h patch turned whichever way reaches more.
@@ -183,6 +222,7 @@ window.DC = window.DC || {};
           <p><label>Add a crop <select id="addcrop">${opts([["", "Choose…"]].concat(free.map(c => [c.name, c.name + (areas.includes(c.area) ? "" : " (area you don't own)")])), "")}</select></label></p>` : ""}
         <div class="tools">
           ${pick("pattern", "Pattern", Object.entries(PATTERNS))}
+          ${LIMITED.includes(plan.pattern) ? numberBox("blockW", "Largest block: wide", 1, ISLAND, "no limit") + numberBox("blockH", "Largest block: deep", 1, ISLAND, "no limit") : ""}
           ${pick("path", "Paths", [[0, "None"], [1, "1 wide"], [2, "2 wide"], [3, "3 wide"], [4, "4 wide"]])}
           ${plan.path ? numberBox("every", "A path every … rows", 2, 40, "8") : ""}
         </div>
@@ -202,12 +242,14 @@ window.DC = window.DC || {};
       if (!rows.length) return `<p class="note">${who}</p><p class="empty">${plan.mode === "mine" ? "Add a crop to see your island." : "No crop fits these choices. Try harvesting less often, or untick “Only crops watered once”."}</p>`;
       const slow = rows.filter(x => x.crop.min > plan.visit);
       const short = plan.mode === "mine" && rows.some(x => x.asked > x.plants);
+      const wanted = Math.min(map.room, plan.total || map.room), gaps = limited(plan) && (plan.mode !== "mine" || !rows.some(x => x.asked)) ? wanted - r.plants : 0;
       const energy = plan.energy || ENERGY.get(plan.dish) || 0;
       const dishes = e => energy ? `<b>${num(Math.ceil(e / energy))}</b> ${Math.ceil(e / energy) === 1 ? "dish" : "dishes"}` : "";
       const jobs = [["Harvest", () => 0], ["Replant", () => r.replant], ["Water", p => p.water], ["All of the above", p => r.replant + p.water], ["Dig the holes (new farm only)", () => r.digging], ["First-time setup: dig, plant, water", p => r.digging + r.replant + p.water]];
       return `<p class="note">${who}</p>
         ${slow.length ? `<p class="note">Not ready by your next visit: ${slow.map(x => esc(x.crop.name)).join(", ")}.</p>` : ""}
         ${short ? `<p class="note">You asked for more plants than fit, so the later crops on your list got fewer.</p>` : ""}
+        ${gaps > 0 ? `<p class="note">${gaps === 1 ? "1 square is" : num(gaps) + " squares are"} left empty to keep blocks apart.</p>` : ""}
         <figure class="island"><canvas id="map" role="img" aria-label="Top-down map of the island. The list below gives the number of each crop."></canvas>
           <figcaption class="note" id="under">${num(r.plants)} plants on ${map.size} × ${map.size} squares. The grey block is the teleport well. Tap the map to see what is where.</figcaption></figure>
         <ul class="key">${rows.map(x => `<li><i style="background:${x.crop.colour}"></i>${esc(x.crop.name)} ${num(x.plants)}</li>`).join("")}</ul>
