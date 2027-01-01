@@ -51,7 +51,6 @@ DC.characterHow = {
 "Cruella":"Finish the Wishblossom Mountains quests up to The Skunk Rebellion",
 "Tinker Bell":"Finish the Wishblossom Mountains story, the last quest being The Decay, then Home Is Where the Heart Is",
 "Winnie the Pooh":"You meet them at the start of the Honeyglow Woods story, in Prologue: Childhood Treasures",
-"The Lorekeeper":"You meet them at the start of the Storybook Vale story, in Welcome to the Storybook Vale",
 "EVE":"Upgrade the Royal Pickaxe, then finish The Flying Metal Nuisance",
 "Gaston":"Open the Glittering Dunes and the Wild Tangle for 2,000 Mist each, then finish the quests up to Diamond in the Rough",
 "Rapunzel":"Open The Grove in the Wild Tangle for 4,000 Mist, then finish The Ancient Door, The Sundial and The Tower",

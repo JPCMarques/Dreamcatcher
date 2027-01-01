@@ -408,7 +408,7 @@ dv|Beauty and the Beast: Belle; The Beast; Cogsworth; Lumiere
 ei|Beauty and the Beast: Gaston
 sv|Brave: Merida
 dv|Cinderella: Cinderella; The Fairy Godmother
-dv|Dreamlight Valley: The Forgotten; The Lorekeeper
+dv|Dreamlight Valley: The Forgotten
 dv|Encanto: Mirabel
 dv|Frozen: Anna; Elsa; Kristoff; Olaf
 dv|Hercules: Hercules; Phil
