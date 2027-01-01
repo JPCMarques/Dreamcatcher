@@ -4,7 +4,7 @@
 
   // ---- Saved progress ----
   const allAreas = Object.keys(DC.areas);
-  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, levels: {}, areas: allAreas.slice(), hideCollected: false, compact: false, premium: false, duties: false, pick: "", pickList: "" });
+  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, levels: {}, areas: allAreas.slice(), hideCollected: false, compact: false, premium: false, duties: false, hideMaxed: false, pick: "", pickList: "" });
   const renamed = new Map(Object.entries(DC.renamed));
   // Hangout roles: [name, base chance, area that unlocks it].
   const ROLES = [["Gardening", 20, "dv"], ["Fishing", 25, "dv"], ["Foraging", 25, "dv"], ["Digging", 25, "dv"], ["Mining", 25, "dv"], ["Timebending", 25, "ei"], ["Snippet Catching", 25, "sv"]];
@@ -26,6 +26,7 @@
     s.compact = !!raw.compact;
     s.premium = !!raw.premium;
     s.duties = !!raw.duties;
+    s.hideMaxed = !!raw.hideMaxed;
     if (typeof raw.pick === "string") { s.pick = renamed.get(raw.pick) || raw.pick; s.pickList = String(raw.pickList || ""); }
     return s;
   }
@@ -463,7 +464,8 @@
   const maxLevel = i => /^characters:/.test(i.id) ? 10 : 5;
   const levelOf = i => Math.min(state.levels[i.id] || 1, maxLevel(i));
   const options = (values, picked, label) => values.map(v => `<option value="${esc(v)}"${v === picked ? " selected" : ""}>${esc(label ? label(v) : v)}</option>`).join("");
-  const levelSelect = i => `<select data-level="${esc(i.id)}" aria-label="Friendship level of ${esc(i.name)}">${options(Array.from({ length: maxLevel(i) }, (x, n) => n + 1), levelOf(i), v => "Level " + v + (v === maxLevel(i) ? " (max)" : ""))}</select>`;
+  const stepButton = (i, by, off) => `<button type="button" data-step="${by}" aria-label="${by > 0 ? "Raise" : "Lower"} friendship level of ${esc(i.name)}"${off ? " disabled" : ""}>${by > 0 ? "+" : "−"}</button>`;
+  const levelSelect = i => `<span class="stepper">${stepButton(i, -1, levelOf(i) <= 1)}<select data-level="${esc(i.id)}" aria-label="Friendship level of ${esc(i.name)}">${options(Array.from({ length: maxLevel(i) }, (x, n) => n + 1), levelOf(i), v => "Level " + v + (v === maxLevel(i) ? " (max)" : ""))}</select>${stepButton(i, 1, levelOf(i) >= maxLevel(i))}</span>`;
   // The chance of extra items per skill: base, plus 3.5% a level for the one hanging out and 1% a level for every other
   // with the same role. Who to take: one whose friendship can still grow comes before a maxed one, then the lowest level.
   const unmaxedFirst = (a, b) => (levelOf(a) === maxLevel(a)) - (levelOf(b) === maxLevel(b)) || levelOf(a) - levelOf(b);
@@ -484,15 +486,21 @@
   function hangoutPage() {
     const list = friends(), others = pals(), roles = ROLES.filter(r => state.areas.includes(r[2])).map(r => r[0]);
     const who = (i, controls) => `<li>${iconOf(i)}<b>${esc(i.name)}</b>${controls}</li>`;
+    const shown = all => state.hideMaxed ? all.filter(c => levelOf(c) < maxLevel(c)) : all;
+    const rows = (all, controls) => {
+      const some = shown(all), hidden = all.length - some.length;
+      return (hidden ? `<p class="note">${hidden} maxed hidden.</p>` : "") + `<ul class="rows hang">${some.map(c => who(c, controls(c))).join("")}</ul>`;
+    };
     main.innerHTML = `<h1>Hangout</h1>
       <h2>Bonus by skill</h2><ul class="skills" id="skills">${skillCards()}</ul>
       <p class="note" id="paltip">${palTip()}</p>
       <p class="note">The chance of an extra item while you hang out with the villager named. Ones whose friendship can still grow come first, lowest level first. At 100% or more you get one every time. The others with the same role count even when they aren't with you.</p>
+      <p><label class="check"><input type="checkbox" id="hidemaxed"${state.hideMaxed ? " checked" : ""}> Hide maxed friendships</label></p>
       <h2>Your villagers</h2>${list.length ? `<p class="note">The characters you've ticked in <a href="#/collect/characters">Characters</a>. Set each friendship level as it is in your game. To change a role there, craft that role's Training Manual and give it to the villager.</p>
-      <ul class="rows hang">${list.map(c => who(c, `<select data-role="${esc(c.id)}" aria-label="Role of ${esc(c.name)}"><option value="">No role</option>${options(roles, state.hangouts[c.id])}</select> ${levelSelect(c)}`)).join("")}</ul>`
+      ${rows(list, c => `<select data-role="${esc(c.id)}" aria-label="Role of ${esc(c.name)}"><option value="">No role</option>${options(roles, state.hangouts[c.id])}</select> ${levelSelect(c)}`)}`
       : `<p class="empty">Tick the characters you've unlocked in <a href="#/collect/characters">Characters</a> and they'll appear here.</p>`}
       <h2>Your companions</h2>${others.length ? `<p class="note">The companions you've ticked in <a href="#/collect/companions">Companions</a> and <a href="#/collect/adventure">Adventure Companions</a>. They max out at level 5.</p>
-      <ul class="rows hang">${others.map(c => who(c, levelSelect(c))).join("")}</ul>`
+      ${rows(others, levelSelect)}`
       : `<p class="empty">Tick the companions you have in <a href="#/collect/companions">Companions</a> and they'll appear here.</p>`}`;
   }
   function setFriendship(select) {
@@ -505,6 +513,17 @@
       const box = main.querySelector(`[data-level="${CSS.escape(id)}"]`); if (box) box.value = "2";
     }
     save();
+    const who = friends().concat(pals()).find(c => c.id === id), box = main.querySelector(`[data-level="${CSS.escape(id)}"]`);
+    if (who && box) {
+      box.previousElementSibling.disabled = levelOf(who) <= 1;
+      box.nextElementSibling.disabled = levelOf(who) >= maxLevel(who);
+      if (state.hideMaxed && levelOf(who) >= maxLevel(who) && !select.closest(".goafter") && document.getElementById("hidemaxed")) {
+        const y = window.scrollY;
+        hangoutPage(); window.scrollTo(0, y); document.getElementById("hidemaxed").focus({ preventScroll: true });
+        say(`${who.name} is maxed and now hidden.`);
+        return;
+      }
+    }
     const skills = document.getElementById("skills");
     if (skills) { skills.innerHTML = skillCards(); document.getElementById("paltip").innerHTML = palTip(); }
     if (select.closest(".goafter")) { home(); (main.querySelector(".goafter [data-level]") || document.getElementById("go-after")).focus({ preventScroll: true }); }
@@ -713,8 +732,18 @@
     if (e.target.id === "compact") { state.compact = on; save(); showCompact(); }
     if (e.target.id === "duties-too") { state.duties = on; save(); }
     if (e.target.id === "premium") { state.premium = on; save(); }
+    if (e.target.id === "hidemaxed") { state.hideMaxed = on; save(); hangoutPage(); document.getElementById("hidemaxed").focus(); }
     if (id) { if (on) state.done[id] = 1; else delete state.done[id]; save(); if (main.ondone) main.ondone(id, on); }
     if (task) { if (on) state.tasks[task] = Date.now(); else delete state.tasks[task]; save(); }
+  });
+  main.addEventListener("click", e => {
+    const button = e.target.closest("button[data-step]");
+    if (!button) return;
+    const select = button.parentElement.querySelector("select");
+    select.value = String(+select.value + +button.dataset.step);
+    select.dispatchEvent(new Event("change", { bubbles: true }));
+    // A button that has just reached the end is disabled, so hand the keyboard to the list beside it.
+    if (button.isConnected && button.disabled) select.focus();
   });
   document.querySelector(".skip").onclick = e => { e.preventDefault(); main.focus(); };
   window.addEventListener("hashchange", () => { filters.text = ""; render(); window.scrollTo(0, 0); main.focus({ preventScroll: true }); });
