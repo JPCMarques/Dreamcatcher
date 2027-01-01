@@ -4,7 +4,7 @@
 
   // ---- Saved progress ----
   const allAreas = Object.keys(DC.areas);
-  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, levels: {}, areas: allAreas.slice(), hideCollected: false, compact: false, premium: false, duties: false, hideMaxed: false, pick: "", pickList: "" });
+  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, levels: {}, areas: allAreas.slice(), hideCollected: false, compact: false, premium: false, duties: false, hideMaxed: false, pick: "", pickList: "", farm: DC.farm.cleanFarm() });
   const renamed = new Map(Object.entries(DC.renamed));
   // Hangout roles: [name, base chance, area that unlocks it].
   const ROLES = [["Gardening", 20, "dv"], ["Fishing", 25, "dv"], ["Foraging", 25, "dv"], ["Digging", 25, "dv"], ["Mining", 25, "dv"], ["Timebending", 25, "ei"], ["Snippet Catching", 25, "sv"]];
@@ -28,6 +28,7 @@
     s.duties = !!raw.duties;
     s.hideMaxed = !!raw.hideMaxed;
     if (typeof raw.pick === "string") { s.pick = renamed.get(raw.pick) || raw.pick; s.pickList = String(raw.pickList || ""); }
+    s.farm = DC.farm.cleanFarm(raw.farm);
     return s;
   }
   let state = blank(), saveFailed = false;
@@ -464,7 +465,7 @@
         const add = clean(raw);
         Object.assign(state.done, add.done);
         for (const [id, t] of Object.entries(add.tasks)) state.tasks[id] = Math.max(t, state.tasks[id] || 0);
-        Object.assign(state.hangouts, add.hangouts); Object.assign(state.levels, add.levels);
+        Object.assign(state.hangouts, add.hangouts); Object.assign(state.levels, add.levels); Object.assign(state.farm.plans, add.farm.plans);
         state.areas = add.areas; state.hideCollected = add.hideCollected; state.premium = state.premium || add.premium;
         save(); settingsPage(); say(`Imported ${Object.keys(add.done).length} ticks.`);
       } catch (err) { say("That file isn't a Dreamcatcher export. Nothing was changed."); e.target.value = ""; }
@@ -508,11 +509,24 @@
     const [gives, xp] = ROLE_HELP[role];
     return `<details class="help" data-role-help="${esc(role)}"${helpOpen.has(role) ? " open" : ""}><summary aria-label="What the ${esc(role)} bonus gives" title="What this bonus gives">?</summary><p>${esc(gives)} It works while you hang out with a villager who has this role.${xp ? " The one with you earns " + esc(xp) : ""}</p></details>`;
   };
+  // The chance with this villager along and the others with the same role counted.
+  const chanceWith = (mine, base, c) => base + mine.reduce((n, x) => n + levelOf(x), 0) + 2.5 * levelOf(c);
+  const expected = chance => { const k = Math.floor(chance / 100); return +(k * k + chance % 100 / 100 * (2 * k + 1)).toFixed(2); };
+  function gardener() {
+    const mine = friends().filter(c => state.hangouts[c.id] === "Gardening");
+    const best = mine.slice().sort((a, b) => levelOf(b) - levelOf(a))[0];
+    if (!best) return { name: "", chance: 0, bonus: 0 };
+    const chance = chanceWith(mine, ROLES[0][1], best);
+    return { name: best.name, chance, bonus: expected(chance) };
+  }
+  function farmPage() {
+    DC.farm.page(main, { farm: state.farm, save, esc, icon, areas: state.areas, gardener: gardener(), say });
+  }
   function skillCards() {
     const list = friends();
     return ROLES.filter(r => state.areas.includes(r[2])).map(([role, base]) => {
       const mine = list.filter(c => state.hangouts[c.id] === role).sort(unmaxedFirst), best = mine[0];
-      const chance = c => base + mine.reduce((n, x) => n + levelOf(x), 0) + 2.5 * levelOf(c);
+      const chance = c => chanceWith(mine, base, c);
       const top = mine.slice().sort((a, b) => levelOf(b) - levelOf(a))[0];
       return `<li><b>${esc(role)}</b>${helpBox(role)}<strong>${best ? chance(best) + "%" : "–"}</strong><small>${best ? `${bonusItems(chance(best), role)}${mine.length} assigned. Best to take: ${esc(best.name)}, level ${levelOf(best)}${levelOf(best) < maxLevel(best) ? "" : " (max)"}${chance(top) > chance(best) ? `. ${esc(top.name)} gives ${chance(top)}%` : ""}` : "No one yet"}</small></li>`;
     }).join("");
@@ -577,6 +591,7 @@
       <li>Critter hours: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3231918177">Steam critter guide</a>, <a href="https://www.destructoid.com/disney-dreamlight-valley-critter-schedule/">Destructoid</a> and <a href="https://www.phoenixuprising.net/ddlv-critters-companions-guide/">Phoenix Uprising</a></li>
       <li>Recipes: <a href="https://www.videogameschronicle.com/guide/disney-dreamlight-valley-guide-recipe-list/">VGC</a> and Destructoid's lists for <a href="https://www.destructoid.com/all-disney-dreamlight-valley-wishblossom-ranch-recipes/">Wishblossom</a>, <a href="https://www.destructoid.com/all-disney-dreamlight-valley-honeyglow-woods-recipes/">Honeyglow Woods</a> and <a href="https://www.destructoid.com/all-disney-dreamlight-valley-the-keepsake-sea-recipes/">Keepsake Sea</a></li>
       <li>Crafting: <a href="https://www.mydreamlightvalley.com/en/crafting/furniture">My Dreamlight Valley</a>, <a href="https://segmentnext.com/disney-dreamlight-valley-crafting">SegmentNext</a>, <a href="https://gamerant.com/disney-dreamlight-valley-ddv-all-storybook-vale-crafting-recipes-materials/">Game Rant</a> and <a href="https://www.destructoid.com/all-the-keepsake-sea-crafting-recipes-in-disney-dreamlight-valley/">Destructoid</a>. Where they differ from the wiki, we use the wiki's amounts</li>
+      <li>Farm planner: crops from the wiki's <a href="https://dreamlightvalleywiki.com/Gardening">Gardening</a> page, meal energy from <a href="https://www.mydreamlightvalley.com/en/meal/">My Dreamlight Valley</a>, well size from the wiki's <a href="https://dreamlightvalleywiki.com/Wishing_Well">Wishing Well</a> page. Assumed, not confirmed: one crop takes one grid square, and holes need digging again after a harvest.</li>
       <li>Hangout bonus: the wiki's <a href="https://dreamlightvalleywiki.com/Roles">Roles</a> and <a href="https://dreamlightvalleywiki.com/Bonuses">Bonuses</a> pages</li>
       <li>Steps for some quests: <a href="https://www.destructoid.com/">Destructoid</a>, <a href="https://www.fdaytalk.com/">FdayTalk</a>, <a href="https://games.gg/disney-dreamlight-valley/guides/">GAMES.GG</a>, <a href="https://cozycornergaming.com/">Cozy Corner Gaming</a>, <a href="https://www.thegamer.com/">TheGamer</a>, <a href="https://gamepur.com/">Gamepur</a>, <a href="https://www.gameclubz.com/">GameClubz</a>, <a href="https://www.dexerto.com/wikis/disney-dreamlight-valley/">Dexerto</a>, <a href="https://www.theclick.gg/">The Click</a>, <a href="https://www.gameskinny.com/">GameSkinny</a>, <a href="https://progameguides.com/">Pro Game Guides</a>, <a href="https://itemlevel.net/">Item Level</a>, <a href="https://gamerant.com/">Game Rant</a>, <a href="https://dotesports.com/">Dot Esports</a>, <a href="https://twinfinite.net/">Twinfinite</a>, <a href="https://www.videogameschronicle.com/">VGC</a>, <a href="https://prodigygamers.com/">Prodigy Gamers</a>, <a href="https://guided.news/">Guided</a> and <a href="https://www.gameclubz.com/">Game Clubz</a></li>
       <li>Places of Jafar's Journal pages and Honey Bunny: <a href="https://nintendosmash.com/">Nintendo Smash</a></li>
@@ -805,7 +820,7 @@
   // ---- Routing ----
   function render() {
     const [page = "", id] = location.hash.replace(/^#\/?/, "").split("/");
-    main.ondone = null;
+    main.ondone = main.onchange = main.onclick = null;
     showCompact();
     const col = DC.findList(id), quest = DC.questLists.find(c => c.id === id), guide = DC.guides.find(g => g.id === id), event = DC.events.find(e => e.id === id);
     if (page === "now") nowPage();
@@ -823,6 +838,7 @@
     else if (page === "guides" && guide) guidePage(guide);
     else if (page === "guides") main.innerHTML = `<h1>Guides</h1><p class="lead">How each activity works, and the quests that unlock or upgrade it.</p><ul class="cards">${DC.guides.filter(owned).map(g => `<li><a href="#/guides/${g.id}"><b>${esc(g.title)}</b><small>${g.quests.filter(q => owned(DC.findQuest(q[0]))).length} quests</small></a></li>`).join("")}</ul>`;
     else if (page === "hangout") hangoutPage();
+    else if (page === "farm") farmPage();
     else if (page === "settings") settingsPage();
     else if (page === "sources") sourcesPage();
     else home();
