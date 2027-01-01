@@ -668,29 +668,29 @@ Sheriff's Jacket|Probably Scrooge's Store, where its other colors are sold
 Space Helmet|Founder's Pack: Deluxe Edition
 Space Pants|Founder's Pack: Deluxe Edition
 Space Ranger Helmet|A Space Ranger Recruit quest
-Space Ranger Watch
-Space Ranger Wings
-Space Shoes
+Space Ranger Watch|Premium Shop, Space-Time Set bundle for 850 Moonstones
+Space Ranger Wings|A Space Ranger Recruit quest
+Space Shoes|Founder's Pack: Deluxe Edition
 Sturdy Blue Jeans
-Sturdy Denim Jeans
-Toy Cowboy Watch
+Sturdy Denim Jeans|Scrooge's Store, 2,600 Star Coins
+Toy Cowboy Watch|Premium Shop, Field Day Ensemble bundle for 1,200 Moonstones
 White "There's a Boot on My Shirt" Tank Top|Probably Scrooge's Store, where its other colors are sold
-White Space Gloves
-White Space Jacket
+White Space Gloves|Founder's Pack: Deluxe Edition
+White Space Jacket|Founder's Pack: Deluxe Edition
 White Star Command Turtleneck|Probably Scrooge's Store, where its other colors are sold
 Woody's Pull-String|Friendship level 10 with Woody
 Yellow Wild West Button-Up|Probably Scrooge's Store, where its other colors are sold
 `,
 "Lilo & Stitch":`
-Blue Flip Flops
-Denim Board Shorts
+Blue Flip Flops|Premium Shop, Island Getaway House bundle for 4,000 Moonstones
+Denim Board Shorts|Premium Shop, Island Getaway House bundle for 4,000 Moonstones
 Island Drape Shorts|Friendship level 10 with Lilo
 Island Halter Top|Friendship level 10 with Lilo
-Island Leaves Crop Top
+Island Leaves Crop Top|Premium Shop, Island Getaway House bundle for 4,000 Moonstones
 Island Retro Shades|Friendship level 10 with Lilo
 Island Sun Hat|Friendship level 10 with Lilo
 Stitch Hat|Friendship level 5 with Stitch
-White Wrap Skirt
+White Wrap Skirt|Premium Shop, Beach Vibes bundle for 1,200 Moonstones
 Yellow Island Tank
 `,
 "Aladdin":`
