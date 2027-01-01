@@ -4757,4 +4757,28 @@ Craft the improvised Romance or Adventure book to match, and give it to Aurora.
 Talk to Jasmine.
 Collect 11 Forest Trash by digging in the Forest of Valor or fishing its river, and bring it to Jasmine.
 Tell Aladdin, Kristoff and Anna about Jasmine's campaign, then talk to Jasmine again.
+# Hold Your Horses: The Wishing Alps|Snow White|Wheel Big Trouble, then try to upgrade the stable|A new stable stall
+Try to upgrade the stable, talk to Snow White and choose to make a Stable Repair Kit.
+Gather 10 Reclaimed Barn Wood, 10 Pixie Dust, 5 Yellow Crocus and 2 Shiny Pyrite.
+Craft the Wishing Alps Stable Repair Kit and use it on the construction sign by the stable.
+# Hold Your Horses: Glamour Gulch|Snow White|The second stable repair of Hold Your Horses: The Wishing Alps|A third stable stall
+Check the construction sign in front of the stable.
+Gather 20 Sequin Strands, 20 Pixie Dust, 10 Green Silk Flower and 4 Shiny Jasper in Glamour Gulch.
+Craft the Glamour Gulch Stable Repair Kit and use it on the sign by the stable.
+# Hold Your Horses: Pixie Acres|Snow White|Hold Your Horses: Glamour Gulch|A fourth stable stall
+Check the construction sign in front of the stable.
+Gather 30 Copter Seeds, 30 Pixie Dust, 15 Yellow Lily of the Valley and 6 Shiny Honeycomb Stone.
+Craft the Pixie Acres Stable Repair Kit and use it on the sign by the stable.
+# You're Really Wearing THAT?|Cruella|Cruella friendship level 4, with Daisy, Donald Duck, Alice, Moana, Kristoff and Ursula unlocked|Fashionista Backdrop
+Read the Jellied Salad recipe in your Inventory.
+Gather 2 Scarlet Kale and 2 Jellied Fish (yellow ripples), and cook 2 Jellied Salads.
+Take one to Ursula and keep the other.
+Take photos of Snow White, Alice and Daisy, then talk to Ursula.
+Wear a Modern or Professional top and pants and show Cruella at Cruella's house.
+Talk to Cruella, search the house for clues and show Cruella the Fishing Lure.
+Question Moana, Donald Duck and Kristoff, then talk to Cruella and Daisy.
+Gather 10 Beady Soil, 5 Antique Clothes Iron and 5 Reclaimed Barn Wood.
+Craft the Photo Backdrop and bring it to Cruella.
+At the Heart, take 3 photos of Daisy and Cruella against the backdrop.
+Talk to Daisy, then Cruella.
 `;
