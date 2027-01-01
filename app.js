@@ -469,13 +469,20 @@
   // The chance of extra items per skill: base, plus 3.5% a level for the one hanging out and 1% a level for every other
   // with the same role. Who to take: one whose friendship can still grow comes before a maxed one, then the lowest level.
   const unmaxedFirst = (a, b) => (levelOf(a) === maxLevel(a)) - (levelOf(b) === maxLevel(b)) || levelOf(a) - levelOf(b);
+  // Bonus items from one pickup. Each full 100% guarantees the next square (1, 4, 9...) and the rest is a chance at the
+  // one after. The wiki doesn't give the odds between the steps, so above 100% they're taken to be in proportion.
+  function bonusItems(chance) {
+    const k = Math.floor(chance / 100), sure = k * k, next = (k + 1) * (k + 1), rest = chance % 100 / 100;
+    const about = +(sure + rest * (next - sure)).toFixed(2), s = n => n === 1 ? "item" : "items";
+    return `<em class="items">${k && rest ? "≈ " : ""}${about} bonus ${s(about)}</em>${!rest ? "" : k ? `${sure} sure, a chance of ${next}. ` : ""}`;
+  }
   function skillCards() {
     const list = friends();
     return ROLES.filter(r => state.areas.includes(r[2])).map(([role, base]) => {
       const mine = list.filter(c => state.hangouts[c.id] === role).sort(unmaxedFirst), best = mine[0];
       const chance = c => base + mine.reduce((n, x) => n + levelOf(x), 0) + 2.5 * levelOf(c);
       const top = mine.slice().sort((a, b) => levelOf(b) - levelOf(a))[0];
-      return `<li><b>${esc(role)}</b><strong>${best ? chance(best) + "%" : "–"}</strong><small>${best ? `${mine.length} assigned. Best to take: ${esc(best.name)}, level ${levelOf(best)}${levelOf(best) < maxLevel(best) ? "" : " (max)"}${chance(top) > chance(best) ? `. ${esc(top.name)} gives ${chance(top)}%` : ""}` : "No one yet"}</small></li>`;
+      return `<li><b>${esc(role)}</b><strong>${best ? chance(best) + "%" : "–"}</strong><small>${best ? `${bonusItems(chance(best))}${mine.length} assigned. Best to take: ${esc(best.name)}, level ${levelOf(best)}${levelOf(best) < maxLevel(best) ? "" : " (max)"}${chance(top) > chance(best) ? `. ${esc(top.name)} gives ${chance(top)}%` : ""}` : "No one yet"}</small></li>`;
     }).join("");
   }
   // Companions have no role, but their friendship grows with whatever you do, so name some that can still grow.
@@ -494,7 +501,7 @@
     main.innerHTML = `<h1>Hangout</h1>
       <h2>Bonus by skill</h2><ul class="skills" id="skills">${skillCards()}</ul>
       <p class="note" id="paltip">${palTip()}</p>
-      <p class="note">The chance of an extra item while you hang out with the villager named. Ones whose friendship can still grow come first, lowest level first. At 100% or more you get one every time. The others with the same role count even when they aren't with you.</p>
+      <p class="note">The chance of an extra item while you hang out with the villager named. Ones whose friendship can still grow come first, lowest level first. Under the percentage is the number of bonus items to expect each time: 100% is one every time, 200% four, 300% nine. Between those steps above 100%, the figure is an estimate. The others with the same role count even when they aren't with you.</p>
       <p><label class="check"><input type="checkbox" id="hidemaxed"${state.hideMaxed ? " checked" : ""}> Hide maxed friendships</label></p>
       <h2>Your villagers</h2>${list.length ? `<p class="note">The characters you've ticked in <a href="#/collect/characters">Characters</a>. Set each friendship level as it is in your game. To change a role there, craft that role's Training Manual and give it to the villager.</p>
       ${rows(list, c => `<select data-role="${esc(c.id)}" aria-label="Role of ${esc(c.name)}"><option value="">No role</option>${options(roles, state.hangouts[c.id])}</select> ${levelSelect(c)}`)}`
@@ -703,15 +710,15 @@
       <p><em class="tag">Limited</em> ${esc(d.tokens)} tokens. The Star Path ends ${day(lastDay(e))}.</p>
       <p><label><input type="checkbox" data-id="${esc(d.id)}"${isDone(d) ? " checked" : ""}> Done${on || isDone(d) ? "" : " (not on your board)"}</label> · <a href="#/events/${e.id}">All duties</a></p>${about}<p>${button}</p></section>`;
   }
-  // The pick stays through reloads and goes away once it's done, wherever it was ticked.
-  function dropFinishedPick() {
+  // The pick stays through reloads. Once it's done, wherever it was ticked, the next one is rolled.
+  function replaceFinishedPick() {
     const id = state.pick;
     if (!id) return;
     const friend = id.startsWith("level:") && every().find(x => "level:" + x.id === id);
-    if (state.done[id] || (friend && levelOf(friend) >= maxLevel(friend))) { state.pick = state.pickList = ""; save(); }
+    if (state.done[id] || (friend && levelOf(friend) >= maxLevel(friend))) { state.pick = state.pickList = ""; pickOne(); save(); }
   }
   function goAfterCard() {
-    dropFinishedPick();
+    replaceFinishedPick();
     const now = new Date(), path = starPath(now);
     const sets = path && dutiesOf(path), duty = sets && sets.regular.concat(...sets.weeks.map(w => w.list)).find(d => d.id === state.pick);
     const friend = state.pick.startsWith("level:") && friends().concat(pals()).find(x => "level:" + x.id === state.pick);
@@ -745,7 +752,7 @@
       const finished = on && id === state.pick, list = state.pickList;
       home();
       (main.querySelector(`[data-id="${CSS.escape(id)}"]`) || document.getElementById("go-after")).focus({ preventScroll: true });
-      if (finished) say("Done. Pick another when you're ready.", () => { delete state.done[id]; state.pick = id; state.pickList = list; save(); if (location.hash.length < 3) home(); });
+      if (finished) say("Done. Here's your next one.", () => { delete state.done[id]; state.pick = id; state.pickList = list; save(); if (location.hash.length < 3) home(); });
     };
     document.getElementById("go-after").onclick = () => {
       pickOne();

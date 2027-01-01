@@ -58,3 +58,4 @@ a.button{text-decoration:none}.slots img{width:3.75rem;border-radius:6px;flex:no
 .stepper{display:inline-flex;align-items:center;gap:.25rem}.stepper button{min-width:2.5rem;min-height:2.5rem;padding:0;font-size:1.25rem;line-height:1}
 .slots img.art{background:#6b90cf;width:3.25rem;height:3.25rem;object-fit:contain;padding:.25rem}
 .slots .unsure{flex-wrap:wrap}.picks{display:flex;gap:.4rem;flex-basis:100%;flex-wrap:wrap}.picks button{padding:0;background:none;border:3px solid transparent;border-radius:9px;line-height:0}.picks button[aria-pressed=true]{border-color:var(--accent)}
+.items{display:block;font-style:normal;font-weight:600;color:var(--ink);font-size:.95rem}
