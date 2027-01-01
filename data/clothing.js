@@ -620,9 +620,9 @@ Red Headphones|Probably Scrooge's Store, where its other colors are sold
 Red Mike Bag|Probably Scrooge's Store, where its other colors are sold
 Red Sweats|Probably Scrooge's Store, where its other colors are sold
 Rozian Mask|Germs Abound quest (Mike Wazowski, friendship level 2)
-Rubber Boots
-Safety Goggles
-Scarer Overalls
+Rubber Boots|Scrooge's Store, 2,000 Star Coins
+Safety Goggles|Germs Abound quest (Mike Wazowski, friendship level 2)
+Scarer Overalls|Premium Shop, Field Day Ensemble bundle for 1,200 Moonstones
 "Scarer Sulley" Slippers|Scrooge's Store
 White Goggles|Probably Scrooge's Store, where its other colors are sold
 White Mike-Inspired Crop Top|Probably Scrooge's Store, where its other colors are sold
@@ -635,9 +635,9 @@ Black Dolly Shoes|Scrooge's Store
 Black Wild West Kerchief|Scrooge's Store
 Blue Dolly Shoes|Scrooge's Store
 Blue Wild West Kerchief|Scrooge's Store
-Bo Peep Flats
-Bo Peep Onesie
-Bo Peep's Bow Hairdo
+Bo Peep Flats|Premium Shop, 1,750 Moonstones
+Bo Peep Onesie|Premium Shop, Bo Peep Ensemble bundle for 1,750 Moonstones
+Bo Peep's Bow Hairdo|Premium Shop, 1,750 Moonstones
 Bo Peep's Shepherd's Crook|Scrooge's Store
 Brown Cowboy Boots|Scrooge's Store
 Buzz Lightyear's Space Pack|Friendship level 10 with Buzz Lightyear
@@ -650,7 +650,7 @@ Dolly-Bow Ponytail|Scrooge's Store
 Frilly Blue Pants|Scrooge's Store
 Frilly Pink Pants|Scrooge's Store
 Frilly Purple Pants|Scrooge's Store
-Frilly White Top
+Frilly White Top|Premium Shop, Field Day Ensemble bundle for 1,200 Moonstones
 Gray Wild West Button-Up|Scrooge's Store
 Green Star Command Turtleneck|Scrooge's Store
 Lacy Blue Coat|Scrooge's Store
@@ -661,13 +661,13 @@ Orange "There's a Boot on My Shirt" Tank Top|Scrooge's Store
 Pink "Giddyup" T-Shirt|Scrooge's Store
 Pink Dolly Shoes|Probably Scrooge's Store, where its other colors are sold
 Pink Shepherdess Watch
-Purple Space Jacket
+Purple Space Jacket|Scrooge's Store, 20,000 Star Coins
 Red Wild West Button-Up|Probably Scrooge's Store, where its other colors are sold
 Red Wild West Kerchief|Probably Scrooge's Store, where its other colors are sold
 Sheriff's Jacket|Probably Scrooge's Store, where its other colors are sold
-Space Helmet
-Space Pants
-Space Ranger Helmet
+Space Helmet|Founder's Pack: Deluxe Edition
+Space Pants|Founder's Pack: Deluxe Edition
+Space Ranger Helmet|A Space Ranger Recruit quest
 Space Ranger Watch
 Space Ranger Wings
 Space Shoes
