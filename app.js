@@ -596,7 +596,7 @@
     DC.questLists.find(l => l.id === "friendship").items.forEach((q, n, all) => { if (n && all[n - 1].group === q.group) before.set(q.id, all[n - 1]); });
     // Longest first, so a name inside a longer one isn't counted twice. Three quest names double as places or dishes.
     const named = quests.filter(q => !places.has(q.name)).sort((a, b) => b.name.length - a.name.length);
-    return known = { chars, before, named,
+    return known = { chars, before, named, friendship: new Set(DC.questLists.find(l => l.id === "friendship").items.map(q => q.id)),
       name: new RegExp(`(?<![\\w-])(${anyName})(?![\\w-])`, "g"),
       level: new RegExp(`(${anyName})(?: and (${anyName}))?,? (?:at )?(?:friendship )?level (\\d+)`, "g"),
       levelWith: new RegExp(`(?:[Ff]riendship level|[Rr]each level|level) (\\d+) with (${anyName})`, "g"),
@@ -615,6 +615,17 @@
       && [...text.matchAll(k.levelWith)].every(m => levelled(m[2], m[1]))
       && [...text.matchAll(k.rewardOf)].every(m => levelled(m[1], m[2]));
   };
+  // Names that belong to places and shops don't call for the character themselves.
+  const PLACE_NAMES = /Chez Remy|Tiana's Palace|Goofy's Stall|Scrooge's Store|Alice in Wonderland|Beauty and the Beast|Lady and the Tramp|The Forgotten Lands/g;
+  const peopleHere = (text, giver) => [...text.replace(PLACE_NAMES, " ").matchAll(lookups().name)]
+    .every(m => isDone(lookups().chars.get(m[1])) || (m[1] === "Jack" && giver === "Captain Jack Sparrow"));
+  // Who a quest can't be done without. Story and realm quests introduce new villagers along the way, so for those only
+  // the giver counts, unless the quest is how you get them. Friendship and event quests need everyone their steps name.
+  function castHere(q) {
+    const walk = q.walk || {};
+    if (/^event:/.test(q.id) || lookups().friendship.has(q.id)) return peopleHere([walk.who, ...(walk.steps || [])].join(". "), walk.who);
+    return !walk.who || (walk.reward || "").includes(walk.who) || /realm/i.test(q.id + q.group + walk.needs) || peopleHere(walk.who, walk.who);
+  }
   function questReady(q) {
     if (isDone(q)) return true;
     const k = lookups(), previous = k.before.get(q.id), giver = /^quest:/.test(q.id) && k.chars.get(q.group);
@@ -624,7 +635,7 @@
     const exact = DC.findQuest(needs);
     if (exact && !found.includes(exact)) found.push(exact);
     const people = rest.replace(/Chez Remy|Alice in Wonderland|Beauty and the Beast|Lady and the Tramp/g, " ");
-    return found.every(x => x === q || isDone(x)) && levelsMet(people) && [...people.matchAll(k.name)].every(m => isDone(k.chars.get(m[1])));
+    return found.every(x => x === q || isDone(x)) && levelsMet(people) && peopleHere(people, q.group) && castHere(q);
   }
   // The same for one way of getting a thing: a quest reward, something found during a quest or a friendship reward.
   function wayReady(w) {
@@ -667,7 +678,7 @@
   function pickOne() {
     const now = new Date(); freshen(now);
     // With duties switched on, half of all picks are one from the board.
-    const path = state.duties && starPath(now), board = path ? boardOf(path, now).filter(d => d.id !== state.pick) : [];
+    const path = state.duties && starPath(now), board = path ? boardOf(path, now).filter(d => d.id !== state.pick && peopleHere(d.text)) : [];
     const duty = () => { state.pick = board[Math.random() * board.length | 0].id; state.pickList = path.title; };
     if (board.length && Math.random() < .5) return duty();
     const all = every().filter(i => i.id !== state.pick && canGoAfter(i, now));
@@ -710,7 +721,7 @@
     // Only called limited when every way that works now has a limit.
     const limits = open.length && open.every(x => x.limit) ? [...new Set(open.map(x => x.limit))] : [];
     const button = `<button type="button" id="go-after">${i || friend || duty ? "Give me another" : "Pick something for me to get"}</button>`;
-    const about = `<p class="note">Only things you can get right now. If one is only around for a while, it says so. Quest and friendship rewards only come up once your ticks and friendship levels meet their requirements. Shop stock and weather are left out, because the site can't know them.</p>`;
+    const about = `<p class="note">Only things you can get right now. If one is only around for a while, it says so. Quest rewards and duties only come up once the villagers they need are ticked, and rewards also wait for their quests and friendship levels. Shop stock and weather are left out, because the site can't know them.</p>`;
     const toggle = path ? `<label class="check"><input type="checkbox" id="duties-too"${state.duties ? " checked" : ""}> Make half of picks ${esc(path.title)} duties</label>` : "";
     if (duty) return dutyCard(path, duty, now, toggle, button);
     if (friend) return levelCard(friend, toggle + about, button);
