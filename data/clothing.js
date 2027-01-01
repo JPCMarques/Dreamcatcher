@@ -5,17 +5,17 @@
 window.DC = window.DC || {};
 DC.clothing = {
 "Mickey & Friends":`
-2022 Festive Snowflake Ears
+2022 Festive Snowflake Ears|Christmas Presents 2022 event, Gift of Giving
 Black and Blue Sporty Shorts|Scrooge's Store
 Black and Red Sporty Shorts|Scrooge's Store
-Black and Red Top Hat
-Black and Yellow Sporty Shorts
+Black and Red Top Hat|Friendship level 8 with Scrooge McDuck
+Black and Yellow Sporty Shorts|Scrooge's Store, 3,400 Star Coins
 Black and Yellow Top Hat|Scrooge's Store
 Black Dress Shoes|Scrooge's Store
 Black Fitness Watch|Scrooge's Store
 Black Looking-Sharp Minnie Crop Top|Scrooge's Store
 Black Mickey Ears Headband|Friendship level 2 with Mickey Mouse
-Black Minnie Backpack
+Black Minnie Backpack|Chest in Mickey's House
 Black Running Mickey Mouse T-Shirt|Scrooge's Store
 Blue and Yellow Mickey Sneakers|Scrooge's Store
 Blue Athletic Sunglasses|Scrooge's Store
@@ -30,12 +30,12 @@ Brown Mickey Zip-Collar Sweater|Scrooge's Store
 Classic Minnie Ears Headband|Friendship level 2 with Minnie Mouse
 Dark Gray Mickey-Mouse-Patch Jean Jacket|Scrooge's Store
 Dark Mickey-and-Minnie-Patch Pants|Scrooge's Store
-Dazzling Mickey Mouse Ears Headband
-Diving Helmet
-Donald Duck Mask
+Dazzling Mickey Mouse Ears Headband|Founder's Pack: Ultimate Edition
+Diving Helmet|Friendship reward from Prince Eric
+Donald Duck Mask|Olaf Presents... Dreamlight Valley
 Donald's Sailor Coat|Friendship level 10 with Donald Duck
 "Dots & Daisies" Dress|Friendship level 10 with Daisy
-Dreamlight Valley Bow Headband
+Dreamlight Valley Bow Headband|Redemption code
 Festive Candy Ears
 Festive Candy Ears with Bow
 Festive Holiday Dress|Festive Star Path
@@ -48,55 +48,55 @@ Golden Showman's Tuxedo|Scrooge's Store
 "Gone Fishing" Waders|Scrooge's Store
 Goofy's Signature Hat|Friendship level 10 with Goofy
 Gray Winter Gala Trousers|Royal Winter Star Path
-Green Fishing Waders
+Green Fishing Waders|A Fishy Dispute quest
 Light Blue Mickey-Mouse-Patch Jean Jacket|Scrooge's Store
 Light Gray Mickey-Mouse-Patch Jean Jacket|Scrooge's Store
 Loose Black Playful Pluto T-Shirt|Scrooge's Store
 Loose Curls and Mickey Buns
 Loose White Playful Pluto T-Shirt|Scrooge's Store
 Melting Platinum Mickey Mouse Ears|Centennial Star Path
-Melting Platinum Minnie Mouse Ears
-Mickey Mouse Choco Mint Donut Headband
-Mickey Mouse Cocoa Donut Headband
-Mickey Mouse Donut Headband
-Mickey Mouse Extravaganza Spirit Jersey
-Mickey Mouse Strawberry Donut Headband
+Melting Platinum Minnie Mouse Ears|Redemption code, 2,000 Star Coins
+Mickey Mouse Choco Mint Donut Headband|Premium Shop, Donut Duo bundle for 1,000 Moonstones
+Mickey Mouse Cocoa Donut Headband|Launch Week event
+Mickey Mouse Donut Headband|Premium Shop, Donut Duo bundle for 1,000 Moonstones
+Mickey Mouse Extravaganza Spirit Jersey|Founder's Pack: Standard Edition
+Mickey Mouse Strawberry Donut Headband|Premium Shop, Donut Duo bundle for 1,000 Moonstones
 Minnie's Dinner Party Jacket|Scrooge's Store
 Minnie's Dinner-Party Gown|Friendship level 10 with Minnie Mouse
-Orange Retro Mickey Mouse T-Shirt
+Orange Retro Mickey Mouse T-Shirt|Green Reward Chest in the Dream Castle
 Pale Green Fishing Hat
 Pink and Yellow Mickey Sneakers|Probably Scrooge's Store, where its other colors are sold
 Pink Bow Headband|Friendship level 2 with Daisy
 Pink Looking-Sharp Minnie Crop Top|Scrooge's Store
-Pink Peeking Mickey Mouse Pocket Sweater
+Pink Peeking Mickey Mouse Pocket Sweater|Premium Shop
 Platinum Holographic Backpack|Centennial Star Path
 Platinum Techwear Jacket|Centennial Star Path
 Platinum Techwear Pants|Centennial Star Path
-Purple Minnie Ears Headband
+Purple Minnie Ears Headband|Chest inside Minnie's house
 Red Athletic Sunglasses|Probably Scrooge's Store, where its other colors are sold
 Red Dress Shoes|Probably Scrooge's Store, where its other colors are sold
 Red Fitness Watch|Probably Scrooge's Store, where its other colors are sold
 Red Mickey Ears Headband|Probably Scrooge's Store, where its other colors are sold
-Red Mickey High-Top
-Red Pearl-Clasp Heels
+Red Mickey High-Top|Scrooge's Store, 300 Star Coins
+Red Pearl-Clasp Heels|Scrooge's Store, 10,000 Star Coins
 Red Peeking Mickey Mouse Pocket Sweater
 Red Performance Sneakers|Probably Scrooge's Store, where its other colors are sold
 Scarlet Showman's Gown|Scrooge's Store
 Scarlet Showman's Tuxedo|Scrooge's Store
-Scrooge McDuck's Store T-Shirt
+Scrooge McDuck's Store T-Shirt|Scrooge McDuck's Grand Re-opening event
 Shirt by "Dots & Daisies"
 Silver Pearl Earrings|Probably Scrooge's Store, where its other colors are sold
-Sorcerer Mickey Mouse Ears Headband
+Sorcerer Mickey Mouse Ears Headband|Founder's Pack: Standard Edition
 Steamboat Sneakers|Centennial Star Path
-Stylish Black Sweats
+Stylish Black Sweats|Scrooge's Store, 2,600 Star Coins
 Stylish White Sweats
-Summer Print Bucket Hat
-Summer Print Shirt
-Thick Curls and Mickey Buns
-Tropical Foliage Mickey Headband
+Summer Print Bucket Hat|Scrooge's Store, 4,000 Star Coins
+Summer Print Shirt|Scrooge's Store, 360 Star Coins
+Thick Curls and Mickey Buns|Scrooge's Store, 1,500 Star Coins
+Tropical Foliage Mickey Headband|Premium Shop, Island-Inspired Ensemble bundle for 1,750 Moonstones
 Vintage Mickey Bracelet|Centennial Star Path
 White and Pink Mickey Sneakers|Probably Scrooge's Store, where its other colors are sold
-White and Pink Minnie Backpack
+White and Pink Minnie Backpack|Scrooge's Store, 2,200 Star Coins
 White Mickey Zip-Collar Sweater|Probably Scrooge's Store, where its other colors are sold
 White Mickey-and-Minnie-Patch Pants|Probably Scrooge's Store, where its other colors are sold
 White Mickey-Mouse-Patch Jean Jacket|Probably Scrooge's Store, where its other colors are sold
