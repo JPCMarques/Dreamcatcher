@@ -37,7 +37,7 @@ Donald's Sailor Coat|Friendship level 10 with Donald Duck
 "Dots & Daisies" Dress|Friendship level 10 with Daisy
 Dreamlight Valley Bow Headband|Redemption code
 Festive Candy Ears
-Festive Candy Ears with Bow
+Festive Candy Ears with Bow|"Do You Wanna Build a Snowman?" special task
 Festive Holiday Dress|Festive Star Path
 Festive Holiday Suit|Festive Star Path
 Festive Holiday Vest|Festive Star Path
@@ -52,7 +52,7 @@ Green Fishing Waders|A Fishy Dispute quest
 Light Blue Mickey-Mouse-Patch Jean Jacket|Scrooge's Store
 Light Gray Mickey-Mouse-Patch Jean Jacket|Scrooge's Store
 Loose Black Playful Pluto T-Shirt|Scrooge's Store
-Loose Curls and Mickey Buns
+Loose Curls and Mickey Buns|Scrooge's Store, 1,000 Star Coins
 Loose White Playful Pluto T-Shirt|Scrooge's Store
 Melting Platinum Mickey Mouse Ears|Centennial Star Path
 Melting Platinum Minnie Mouse Ears|Redemption code, 2,000 Star Coins
@@ -79,12 +79,12 @@ Red Fitness Watch|Probably Scrooge's Store, where its other colors are sold
 Red Mickey Ears Headband|Probably Scrooge's Store, where its other colors are sold
 Red Mickey High-Top|Scrooge's Store, 300 Star Coins
 Red Pearl-Clasp Heels|Scrooge's Store, 10,000 Star Coins
-Red Peeking Mickey Mouse Pocket Sweater
+Red Peeking Mickey Mouse Pocket Sweater|Premium Shop, bundle for 1,000 Moonstones
 Red Performance Sneakers|Probably Scrooge's Store, where its other colors are sold
 Scarlet Showman's Gown|Scrooge's Store
 Scarlet Showman's Tuxedo|Scrooge's Store
 Scrooge McDuck's Store T-Shirt|Scrooge McDuck's Grand Re-opening event
-Shirt by "Dots & Daisies"
+Shirt by "Dots & Daisies"|Dots & Daisies quest
 Silver Pearl Earrings|Probably Scrooge's Store, where its other colors are sold
 Sorcerer Mickey Mouse Ears Headband|Founder's Pack: Standard Edition
 Steamboat Sneakers|Centennial Star Path
@@ -159,11 +159,11 @@ Retro-tastic Jacket|Friendship level 10 with EVE|ei
 Retro-tastic Minidress|Friendship level 10 with EVE|ei
 Robot Costume|The Flying Metal Nuisance
 Robot Hat|The Flying Metal Nuisance
-Sprout Boot Spirit Jersey
+Sprout Boot Spirit Jersey|Scrooge's Store, 1,500 Star Coins
 Sunset Retro Shades
 Turquoise Flatbottom Sneakers|Probably Scrooge's Store, where its other colors are sold
 WALL-E Companion Pack|Friendship level 10 with WALL-E
-WALL-E Trash Can Lid Hat
+WALL-E Trash Can Lid Hat|Your Sunday Best quest
 White BnL Cap|Probably Scrooge's Store, where its other colors are sold
 White Sprout Boot T-Shirt|Probably Scrooge's Store, where its other colors are sold
 Yellow Aviator Goggles|Scrooge's Store, 10,000 Star Coins
@@ -185,7 +185,7 @@ DreamSnaps Pants|Reaching Pixel Dust Level 4
 Flowering Alpine Ensemble|Event reward. The wiki list does not name the event
 Gamer Backpack|Twitch Drops
 Gamer Baseball Cap|Twitch Drops
-Gamer Basketball Sneakers
+Gamer Basketball Sneakers|Twitch Drops
 Gamer Headphones|Twitch Drops
 Gamer Mickey Ears Headband|Twitch Drops
 Nefarious Nature Antlers|Reaching Level 50
