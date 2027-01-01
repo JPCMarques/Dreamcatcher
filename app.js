@@ -580,12 +580,66 @@
     if ((w.quest && /^event:/.test(w.quest.id)) || GONE.test(text) || SHOP.test(w.text)) return null;
     return /\bdaily\b|motif bag/i.test(text) ? "Only so many a day." : "";
   }
+  // ---- Are a quest's requirements met? ----
+  // Judged from the ticks and friendship levels: the characters it names, their levels, the quests it names and, for a
+  // friendship quest, the giver's quest before it. Opened areas aren't tracked, so they can't be checked.
+  const SHORT = { Jack: "Jack Skellington", Eric: "Prince Eric", Beast: "The Beast", Scrooge: "Scrooge McDuck", Mickey: "Mickey Mouse", Minnie: "Minnie Mouse",
+    Donald: "Donald Duck", Mike: "Mike Wazowski", Buzz: "Buzz Lightyear", Pooh: "Winnie the Pooh", "Jack Sparrow": "Captain Jack Sparrow", "WALL·E": "WALL-E", "Cruella De Vil": "Cruella", "Flynn Rider": "Flynn" };
+  const literal = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  let known;
+  function lookups() {
+    if (known) return known;
+    const chars = new Map(DC.findList("characters").items.map(c => [c.name, c]));
+    for (const [short, full] of Object.entries(SHORT)) if (chars.has(full)) chars.set(short, chars.get(full));
+    const anyName = [...chars.keys()].sort((a, b) => b.length - a.length).map(literal).join("|");
+    const quests = DC.questLists.flatMap(l => l.items), before = new Map();
+    DC.questLists.find(l => l.id === "friendship").items.forEach((q, n, all) => { if (n && all[n - 1].group === q.group) before.set(q.id, all[n - 1]); });
+    // Longest first, so a name inside a longer one isn't counted twice. Three quest names double as places or dishes.
+    const named = quests.filter(q => !places.has(q.name)).sort((a, b) => b.name.length - a.name.length);
+    return known = { chars, before, named,
+      name: new RegExp(`(?<![\\w-])(${anyName})(?![\\w-])`, "g"),
+      level: new RegExp(`(${anyName})(?: and (${anyName}))?,? (?:at )?(?:friendship )?level (\\d+)`, "g"),
+      levelWith: new RegExp(`(?:[Ff]riendship level|[Rr]each level|level) (\\d+) with (${anyName})`, "g"),
+      rewardOf: new RegExp(`[Ff]riendship reward(?::| from)? (${anyName})(?:,? level (\\d+))?`, "g") };
+  }
+  const levelled = (name, n) => { const c = lookups().chars.get(name); return isDone(c) && levelOf(c) >= +(n || 1); };
+  // Takes the quest names out of a text and says which quests they were.
+  function questsIn(text) {
+    const found = [];
+    for (const q of lookups().named) if (text.includes(q.name)) { found.push(q); text = text.split(q.name).join(" "); }
+    return { found, rest: text };
+  }
+  const levelsMet = text => {
+    const k = lookups();
+    return [...text.matchAll(k.level)].every(m => levelled(m[1], m[3]) && (!m[2] || levelled(m[2], m[3])))
+      && [...text.matchAll(k.levelWith)].every(m => levelled(m[2], m[1]))
+      && [...text.matchAll(k.rewardOf)].every(m => levelled(m[1], m[2]));
+  };
+  function questReady(q) {
+    if (isDone(q)) return true;
+    const k = lookups(), previous = k.before.get(q.id), giver = /^quest:/.test(q.id) && k.chars.get(q.group);
+    if ((previous && !isDone(previous)) || (giver && !isDone(giver))) return false;
+    const needs = (q.walk && q.walk.needs) || "";
+    const { found, rest } = questsIn(needs);
+    const exact = DC.findQuest(needs);
+    if (exact && !found.includes(exact)) found.push(exact);
+    const people = rest.replace(/Chez Remy|Alice in Wonderland|Beauty and the Beast|Lady and the Tramp/g, " ");
+    return found.every(x => x === q || isDone(x)) && levelsMet(people) && [...people.matchAll(k.name)].every(m => isDone(k.chars.get(m[1])));
+  }
+  // The same for one way of getting a thing: a quest reward, something found during a quest or a friendship reward.
+  function wayReady(w) {
+    if (w.quest) return questReady(w.quest);
+    const text = w.how + " " + w.text;
+    if (!levelsMet(text)) return false;
+    const aboutQuests = /quest|finish|opened by|during|to start/i.test(text) || lookups().named.some(q => q.name === w.how);
+    return !aboutQuests || questsIn(text).found.every(questReady);
+  }
   // The ways that work right now, each with what limits it ("" for nothing).
   function openWays(f, now) {
     if (openCache.has(f.key)) return openCache.get(f.key);
     openCache.set(f.key, f.ways.map(w => ({ w, limit: "" }))); // stops a recipe that leads back to itself
     const check = w => {
-      let limit = limitOf(w, now);
+      let limit = wayReady(w) ? limitOf(w, now) : null;
       for (const part of (w.materials || "").split(", ")) {
         const m = limit !== null && finds().get(DC.slug(part.replace(/ \([^)]*\)/g, "").replace(/^[\d,]+ (× )?/, "")));
         if (!m || !m.ways.some(x => x.sure)) continue;
@@ -656,7 +710,7 @@
     // Only called limited when every way that works now has a limit.
     const limits = open.length && open.every(x => x.limit) ? [...new Set(open.map(x => x.limit))] : [];
     const button = `<button type="button" id="go-after">${i || friend || duty ? "Give me another" : "Pick something for me to get"}</button>`;
-    const about = `<p class="note">Only things you can get right now. If one is only around for a while, it says so. Shop stock and weather are left out, because the site can't know them.</p>`;
+    const about = `<p class="note">Only things you can get right now. If one is only around for a while, it says so. Quest and friendship rewards only come up once your ticks and friendship levels meet their requirements. Shop stock and weather are left out, because the site can't know them.</p>`;
     const toggle = path ? `<label class="check"><input type="checkbox" id="duties-too"${state.duties ? " checked" : ""}> Make half of picks ${esc(path.title)} duties</label>` : "";
     if (duty) return dutyCard(path, duty, now, toggle, button);
     if (friend) return levelCard(friend, toggle + about, button);
