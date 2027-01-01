@@ -933,7 +933,7 @@ Beekeeper's Work Gloves|Premium Shop, 1,750 Moonstones
 Beige Moccasins|Scrooge's Store
 Belted Jacket with Gilded Roses|Premium Shop, Royal Jacket Set bundle for 1,200 Moonstones
 Big Red Pajamas
-Bing Bong Glider
+Bing Bong Glider|Lorekeeper Tale
 Binoculars of Discovery|Scrooge's Store
 Black Activewear Headscarf|Scrooge's Store
 Black and Gray Flannel Jacket|Scrooge's Store
@@ -942,15 +942,15 @@ Black and Red Sweetheart Strapless Gown|Scrooge's Store
 Black Ankle Socks|Scrooge's Store
 Black Baseball Cap|Yours from the start
 Black Cat Ears|Villains' Star Path
-Black Court of Hearts Parasol
+Black Court of Hearts Parasol|Garden of Whimsy Star Path (bonus T2 Premium), 50 Pocket Watch tokens
 Black Creepy Boots|Friendship level 10 with Oogie Boogie
-Black Crew Socks
+Black Crew Socks|Yours from the start
 Black Cropped Cardigan|Scrooge's Store
 Black Evening Gloves|Scrooge's Store
 Black Footie Socks|Scrooge's Store
 Black Headband|Scrooge's Store
-Black Headscarf
-Black High-Waisted Jean Shorts
+Black Headscarf|Yours from the start
+Black High-Waisted Jean Shorts|Yours from the start
 Black Holographic Choker|Scrooge's Store
 Black Jean Overalls|Scrooge's Store
 Black Jean Skirt|Scrooge's Store
@@ -963,10 +963,10 @@ Black Long-Sleeved Turtleneck|Scrooge's Store
 Black Moccasins|Scrooge's Store
 Black Open-Neck Shirt|Scrooge's Store
 Black Over-the-Knee Socks|Scrooge's Store
-Black Oversized Glasses
-Black Pleated Skirt
+Black Oversized Glasses|Yours from the start
+Black Pleated Skirt|Scrooge's Store, 420 Star Coins
 Black Pleated Slacks|Scrooge's Store
-Black Polo Shirt
+Black Polo Shirt|Clothing Bag inside Player's House, 900
 Black Rectangular Glasses
 Black Sequin Dress|Premium Shop
 Black Silk Gloves|Scrooge's Store
