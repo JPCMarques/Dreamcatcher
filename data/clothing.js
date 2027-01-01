@@ -307,15 +307,15 @@ Loose Golden Button-Up Shirt|Scrooge's Store
 Loose White Button-Up Shirt|Yours from the start
 Messy Bun|Premium Shop
 Messy Bun with Sleep Mask|Premium Shop
-Ornate Blue Wristwatch
-Ornate Brown Wristwatch
-Ornate White Wristwatch
+Ornate Blue Wristwatch|Scrooge's Store, 4,800 Star Coins
+Ornate Brown Wristwatch|Scrooge's Store, 4,800 Star Coins
+Ornate White Wristwatch|Scrooge's Store, 4,800 Star Coins
 Pink "Enchanted Rose" Top|Scrooge's Store
-Pink Rose Necklace Set
-Pocket Watch Necklace
+Pink Rose Necklace Set|Scrooge's Store, 15,000 Star Coins
+Pocket Watch Necklace|Lorekeeper Tale
 Red "Turn the Page" Earrings|Probably Scrooge's Store, where its other colors are sold
 Red Open Blazer|Probably Scrooge's Store, where its other colors are sold
-Red Rose Necklace Set
+Red Rose Necklace Set|Scrooge's Store, 15,000 Star Coins
 Right Rose Eyepatch|Premium Shop
 Rose Blossom Ball Gown|Premium Shop
 Royal Bowdrop Earrings|Premium Shop
@@ -343,13 +343,13 @@ Amazing Algorithm Pompadour|Scrooge's Store
 Black BFF T-Shirt|Scrooge's Store
 Black Lace-Up Combat Boots|Scrooge's Store
 Blue Tech Bracelets|Scrooge's Store
-Brown Military Jacket
+Brown Military Jacket|Premium Shop, 1,200 Moonstones
 Candy Racer Helmet|Scrooge's Store
 Candy-Encrusted Pigtails|Scrooge's Store
 Crumbelina Racer Costume|Scrooge's Store
 Crumbelina Racer Dress|Scrooge's Store
 Dark Green Cropped Camo Hoodie|Scrooge's Store
-Dark Green Pixel Camo Pants
+Dark Green Pixel Camo Pants|Scrooge's Store, 5,200 Star Coins
 Fix-It Drafting Cap|Friendship level 10 with Ralph
 Fix-It Patched Buttondown|Friendship level 10 with Ralph
 Fix-It Tobi Trousers|Friendship level 10 with Ralph
@@ -357,17 +357,17 @@ Green "What's the Glitch" Crop Top|Scrooge's Store
 Green Cropped Camo Hoodie|Scrooge's Store
 Green Dog Tags|Scrooge's Store
 Green Lace-Up Combat Boots|Probably Scrooge's Store, where its other colors are sold
-Green Military Jacket
+Green Military Jacket|Premium Shop, 850 Moonstones
 Green Pixel Camo Pants|Scrooge's Store
 Icing Socks|Friendship level 2 with Vanellope
 Neapolitan Racing Jacket|Friendship level 5 with Vanellope
 Orange Dog Tags|Probably Scrooge's Store, where its other colors are sold
 Pink "What's the Glitch" Crop Top|Scrooge's Store
 Pink Candy-Laden Skirt|Scrooge's Store
-Pink Ita Bag
-Pixel Sword & Shield
+Pink Ita Bag|Scrooge's Store, 11,000 Star Coins
+Pixel Sword & Shield|Boss Up quest
 Purple Candy-Laden Skirt|Probably Scrooge's Store, where its other colors are sold
-Purple Ita Bag
+Purple Ita Bag|Scrooge's Store, 11,000 Star Coins
 Ralph's Sturdy Overalls|Scrooge's Store
 Shank Costume|The Night Show Star Path
 Shank's Squad Jacket
