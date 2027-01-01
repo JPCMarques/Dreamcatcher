@@ -471,10 +471,12 @@
   const unmaxedFirst = (a, b) => (levelOf(a) === maxLevel(a)) - (levelOf(b) === maxLevel(b)) || levelOf(a) - levelOf(b);
   // Bonus items from one pickup. Each full 100% guarantees the next square (1, 4, 9...) and the rest is a chance at the
   // one after. The wiki doesn't give the odds between the steps, so above 100% they're taken to be in proportion.
-  function bonusItems(chance) {
+  // A Timebending bonus can come as Mist instead: the wiki gives about 150 for one item's worth, 600 for four, 1,350 for nine.
+  function bonusItems(chance, role) {
     const k = Math.floor(chance / 100), sure = k * k, next = (k + 1) * (k + 1), rest = chance % 100 / 100;
     const about = +(sure + rest * (next - sure)).toFixed(2), s = n => n === 1 ? "item" : "items";
-    return `<em class="items">${k && rest ? "≈ " : ""}${about} bonus ${s(about)}</em>${!rest ? "" : k ? `${sure} sure, a chance of ${next}. ` : ""}`;
+    const mist = role === "Timebending" ? `<em class="items">or about ${Math.round(about * 150).toLocaleString("en-US")} Mist</em>` : "";
+    return `<em class="items">${k && rest ? "≈ " : ""}${about} bonus ${s(about)}</em>${mist}${!rest ? "" : k ? `${sure} sure, a chance of ${next}. ` : ""}`;
   }
   function skillCards() {
     const list = friends();
@@ -482,7 +484,7 @@
       const mine = list.filter(c => state.hangouts[c.id] === role).sort(unmaxedFirst), best = mine[0];
       const chance = c => base + mine.reduce((n, x) => n + levelOf(x), 0) + 2.5 * levelOf(c);
       const top = mine.slice().sort((a, b) => levelOf(b) - levelOf(a))[0];
-      return `<li><b>${esc(role)}</b><strong>${best ? chance(best) + "%" : "–"}</strong><small>${best ? `${bonusItems(chance(best))}${mine.length} assigned. Best to take: ${esc(best.name)}, level ${levelOf(best)}${levelOf(best) < maxLevel(best) ? "" : " (max)"}${chance(top) > chance(best) ? `. ${esc(top.name)} gives ${chance(top)}%` : ""}` : "No one yet"}</small></li>`;
+      return `<li><b>${esc(role)}</b><strong>${best ? chance(best) + "%" : "–"}</strong><small>${best ? `${bonusItems(chance(best), role)}${mine.length} assigned. Best to take: ${esc(best.name)}, level ${levelOf(best)}${levelOf(best) < maxLevel(best) ? "" : " (max)"}${chance(top) > chance(best) ? `. ${esc(top.name)} gives ${chance(top)}%` : ""}` : "No one yet"}</small></li>`;
     }).join("");
   }
   // Companions have no role, but their friendship grows with whatever you do, so name some that can still grow.
