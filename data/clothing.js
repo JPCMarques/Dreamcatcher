@@ -967,7 +967,7 @@ Black Oversized Glasses|Yours from the start
 Black Pleated Skirt|Scrooge's Store, 420 Star Coins
 Black Pleated Slacks|Scrooge's Store
 Black Polo Shirt|Clothing Bag inside Player's House, 900
-Black Rectangular Glasses
+Black Rectangular Glasses|Yours from the start
 Black Sequin Dress|Premium Shop
 Black Silk Gloves|Scrooge's Store
 Black Skinny Jeans|Scrooge's Store
@@ -976,13 +976,13 @@ Black Sunglasses|Scrooge's Store
 Black Sweetheart Strapless Gown|Scrooge's Store
 Black T-Shirt Dress|Scrooge's Store
 Black Tang Suit Jacket|Scrooge's Store
-Black Thigh-High Socks
-Black Turban
-Black Varsity Jacket
+Black Thigh-High Socks|Built to Destroy! quest (reward from Stitch's Sock Stash)
+Black Turban|Yours from the start
+Black Varsity Jacket|Scrooge's Store Chest in Remy's House, 1,500 Star Coins
 Black Wetsuit|Scrooge's Store
 Black Wide-Brimmed Fedora|Scrooge's Store
 Blooming Flower Wings|Premium Shop
-Blooming Knitted Cardigan
+Blooming Knitted Cardigan|Green Reward Chest in Drowsybloom Acre
 Blue Activewear Headscarf|Scrooge's Store
 Blue Adventurer Boots|Scrooge's Store
 Blue and Gold Sleeved Gown|Scrooge's Store
@@ -994,7 +994,7 @@ Blue Backpack|Scrooge's Store
 Blue Bold-Print Jacket|Scrooge's Store
 Blue Bootcut Jeans|Scrooge's Store
 Blue Creepy Boots|Scrooge's Store
-Blue Crew Socks
+Blue Crew Socks|Yours from the start
 Blue Dress Pants (2)|Scrooge's Store
 Blue Evening Gloves|Scrooge's Store
 Blue Floral Jumpsuit|Scrooge's Store
@@ -1002,8 +1002,8 @@ Blue Floral Scarf|Scrooge's Store
 Blue Footie Socks|Scrooge's Store
 Blue Headscarf|Scrooge's Store
 Blue High-Waisted Jean Shorts|Scrooge's Store
-Blue Jean Overalls
-Blue Jean Shorts
+Blue Jean Overalls|Scrooge's Catalog, 160 Star Coins
+Blue Jean Shorts|Yours from the start
 Blue Jean Skirt|Scrooge's Store
 Blue Knee-High Socks|Scrooge's Store
 Blue Knot Wrap|Scrooge's Store
