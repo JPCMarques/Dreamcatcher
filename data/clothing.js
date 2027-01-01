@@ -100,16 +100,16 @@ White and Pink Minnie Backpack|Scrooge's Store, 2,200 Star Coins
 White Mickey Zip-Collar Sweater|Probably Scrooge's Store, where its other colors are sold
 White Mickey-and-Minnie-Patch Pants|Probably Scrooge's Store, where its other colors are sold
 White Mickey-Mouse-Patch Jean Jacket|Probably Scrooge's Store, where its other colors are sold
-White Minnie Ears Headband
-White Retro Mickey Mouse T-Shirt
+White Minnie Ears Headband|Scrooge's Store, 1,800 Star Coins
+White Retro Mickey Mouse T-Shirt|Scrooge's Store, 2,400 Star Coins
 White Running Mickey Mouse T-Shirt|Probably Scrooge's Store, where its other colors are sold
 White Sailor's Cap|Probably Scrooge's Store, where its other colors are sold
 Yellow Athletic Sunglasses|Friendship level 2 with Goofy
-Yellow Fishing Hat
-Yellow Mickey High-Top
-Yellow Minnie Backpack
-Yellow Pearl-Clasp Heels
-Yellow Peeking Mickey Mouse Pocket Sweater
+Yellow Fishing Hat|Scrooge's Store, 750 Star Coins
+Yellow Mickey High-Top|Scrooge's Store, 300 Star Coins
+Yellow Minnie Backpack|Scrooge's Store, 5,200 Star Coins
+Yellow Pearl-Clasp Heels|Scrooge's Store, 1,000 Star Coins
+Yellow Peeking Mickey Mouse Pocket Sweater|Premium Shop
 Yellow Performance Sneakers|Probably Scrooge's Store, where its other colors are sold
 `,
 "The Sword in the Stone":`
@@ -130,7 +130,7 @@ Blue Work Overalls|Scrooge's Store
 Blue-Green Retro Shades|Scrooge's Store
 Brown BnL Bomber Jacket|Scrooge's Store
 Brown Combat Boots|Scrooge's Store
-Brown Safety Gloves
+Brown Safety Gloves|Scrooge's Store, 4,000 Star Coins
 Classic Aviator Goggles|Scrooge's Store
 Futuristic Blue Jumpsuit|Scrooge's Store
 Futuristic Green Jumpsuit|Scrooge's Store
@@ -157,8 +157,8 @@ Retro "Meal-in-a-Cup" T-Shirt
 Retro Statement Glasses|Friendship reward from EVE|ei
 Retro-tastic Jacket|Friendship level 10 with EVE|ei
 Retro-tastic Minidress|Friendship level 10 with EVE|ei
-Robot Costume
-Robot Hat
+Robot Costume|The Flying Metal Nuisance
+Robot Hat|The Flying Metal Nuisance
 Sprout Boot Spirit Jersey
 Sunset Retro Shades
 Turquoise Flatbottom Sneakers|Probably Scrooge's Store, where its other colors are sold
