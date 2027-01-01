@@ -438,9 +438,58 @@
   // Premium, event and special-edition items are left out, since most can't be had on demand.
   let goAfter = "", listsUsed;
   const findOf = i => finds().get(DC.slug(i.name));
-  const canGoAfter = i => owned(i) && !i.special && !isDone(i) && findOf(i) && findOf(i).ways.some(w => w.sure);
+  // The suggestion only offers what can be fetched right now. Things that are only around for a while are fine,
+  // and the card says so. Shop stock and weather can't be known from here, so those are left out.
+  const GONE = /christmas|halloween|seasonal|not available|valentines|\bevent\b|star path|premium|login|limited|while it rains/i;
+  const SHOP = /^(probably )?(scrooge's store|daisy's boutique|the boutique)/i;
+  let openCache, running;
+  function limitOf(w, now) {
+    const text = w.how + " " + w.text, i = w.item;
+    if (i && i.week) {
+      if (weather(i)) return null;
+      if (/^critters:/.test(i.id) || !DC.isAlways(i.week)) {
+        if (!DC.isOpen(i.week, now)) return null;
+        const until = DC.isAlways(i.week) ? "" : "Out now, but only " + DC.describeSchedule(i.week) + ". ";
+        return until + (/^critters:/.test(i.id) ? "You can feed it once a day." : "");
+      }
+    }
+    const e = running.find(e => (w.quest && e.items.includes(w.quest)) || text.includes(e.title.replace(/ Star Path$/, "")));
+    if (e) return e.title + " only, which ends " + day(lastDay(e)) + ".";
+    if ((w.quest && /^event:/.test(w.quest.id)) || GONE.test(text) || SHOP.test(w.text)) return null;
+    return /\bdaily\b|motif bag/i.test(text) ? "Only so many a day." : "";
+  }
+  // The ways that work right now, each with what limits it ("" for nothing).
+  function openWays(f, now) {
+    if (openCache.has(f.key)) return openCache.get(f.key);
+    openCache.set(f.key, f.ways.map(w => ({ w, limit: "" }))); // stops a recipe that leads back to itself
+    const check = w => {
+      let limit = limitOf(w, now);
+      for (const part of (w.materials || "").split(", ")) {
+        const m = limit !== null && finds().get(DC.slug(part.replace(/ \([^)]*\)/g, "").replace(/^[\d,]+ (× )?/, "")));
+        if (!m || !m.ways.some(x => x.sure)) continue;
+        const ok = openWays(m, now).filter(x => x.w.sure);
+        if (!ok.length) limit = null;
+        else if (ok.every(x => x.limit)) limit = (limit ? limit + " " : "") + m.name + ": " + ok[0].limit;
+      }
+      return { w, limit };
+    };
+    const all = f.ways.map(check), blocked = all.some(x => x.w.materials && x.limit === null);
+    // "Crafting station" on a furniture entry is the same recipe as the crafting way beside it.
+    const open = all.filter(x => x.limit !== null && !(blocked && /^crafting station$/i.test(x.w.text)));
+    openCache.set(f.key, open);
+    return open;
+  }
+  function canGoAfter(i, now) {
+    const f = i && owned(i) && !isDone(i) && findOf(i);
+    if (!f) return false;
+    const open = openWays(f, now).filter(x => x.w.sure);
+    // Premium & Limited Time items only count while the event that gives them is running.
+    return i.special ? open.some(x => running.some(e => x.limit.startsWith(e.title))) : open.length > 0;
+  }
+  const freshen = now => { openCache = new Map(); running = eventsOn(now); };
   function pickOne() {
-    const all = every().filter(i => canGoAfter(i) && i.id !== goAfter);
+    const now = new Date(); freshen(now);
+    const all = every().filter(i => i.id !== goAfter && canGoAfter(i, now));
     // A list first, then an item, so the thousands of furniture pieces don't crowd out everything else.
     const lists = DC.menu.map(c => ({ title: c.title, items: c.items.filter(i => all.includes(i)) })).filter(c => c.items.length);
     if (!lists.length) return;
@@ -449,10 +498,15 @@
   }
   function goAfterCard() {
     const i = goAfter && every().find(x => x.id === goAfter), f = i && findOf(i);
+    freshen(new Date());
+    const open = f ? openWays(f, new Date()) : [];
+    // Only called limited when every way that works now has a limit.
+    const limits = open.length && open.every(x => x.limit) ? [...new Set(open.map(x => x.limit))] : [];
     const button = `<button type="button" id="go-after">${i ? "Give me another" : "Pick something for me to get"}</button>`;
-    if (!i) return `<section class="answer goafter"><h2>Something to go after</h2><p>${button}</p></section>`;
+    const about = `<p class="note">Only things you can get right now. If one is only around for a while, it says so. Shop stock and weather are left out, because the site can't know them.</p>`;
+    if (!i) return `<section class="answer goafter"><h2>Something to go after</h2>${about}<p>${button}</p></section>`;
     return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what">${iconOf(i)}<div><h3>${esc(i.name)}</h3><p class="note">${esc(listsUsed)}</p></div></div>
-      <ul class="ways">${f.ways.map(wayRow).join("")}</ul>
+      ${limits.length ? `<p><em class="tag">Limited</em> ${esc(limits.join(" "))}</p>` : ""}<ul class="ways">${open.map(x => wayRow(x.w)).join("")}</ul>
       <p><label><input type="checkbox" data-id="${esc(i.id)}"${isDone(i) ? " checked" : ""}> Got it</label> · <a href="${whereUrl(f)}">Open in Where to get</a></p><p>${button}</p></section>`;
   }
 
@@ -469,7 +523,7 @@
     main.ondone = id => { home(); const box = main.querySelector(`[data-id="${CSS.escape(id)}"]`); if (box) box.focus(); };
     document.getElementById("go-after").onclick = () => {
       pickOne();
-      if (!goAfter || !canGoAfter(every().find(x => x.id === goAfter))) say("Nothing left to suggest in the areas you own.");
+      if (!goAfter) say("Nothing left to suggest in the areas you own.");
       home(); document.getElementById("go-after").focus({ preventScroll: true });
     };
   }
