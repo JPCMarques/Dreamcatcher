@@ -299,9 +299,9 @@
     const weeks = (e.routine || []).map(([from, lines], w) => ({ from, list: lines.map((line, n) => duty(line, `w${w + 1}-${n + 1}`, w + 1)) }));
     return { regular, weeks };
   }
-  function boardOf(e, now) {
+  function boardOf(e, now, left = d => !isDone(d)) {
     if (!e.slots || !isOn(e, now)) return [];
-    const { regular, weeks } = dutiesOf(e), left = d => !isDone(d);
+    const { regular, weeks } = dutiesOf(e);
     const [y, m, d] = [now.getFullYear(), now.getMonth() + 1, now.getDate()], today = `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
     let sets = weeks.filter(w => w.from <= today).map(w => w.list.filter(left)).filter(l => l.length);
     if (!state.premium) sets = sets.slice(0, 1);
@@ -315,7 +315,7 @@
     }
     const { regular, weeks } = dutiesOf(e), board = new Set(boardOf(e, now).map(d => d.id));
     const all = weeks.flatMap(w => w.list).concat(regular);
-    return `<details id="duties"><summary><h2>Duties</h2> <span class="count">${all.filter(isDone).length} of ${all.length}</span></summary><p class="note">${esc(e.dutyNote)} Premium is set in <a href="#/settings">Settings</a>.</p>
+    return `<details id="duties"><summary><h2>Duties</h2> <span class="count">${all.filter(isDone).length} of ${all.length}</span></summary><p class="note">${esc(e.dutyNote)} Premium is set in <a href="#/settings">Settings</a>. The <a href="#/planner">planner</a> puts these in an efficient order.</p>
       <h3>Weekly routine</h3><ul class="rows compact">${weeks.flatMap(w => w.list).map(d => dutyRow(d, board.has(d.id))).join("")}</ul>
       <h3>Regular</h3><ul class="rows compact">${regular.map(d => dutyRow(d, board.has(d.id))).join("")}</ul></details>`;
   }
@@ -334,6 +334,21 @@
       document.getElementById("duties").open = true;
       main.querySelector(`[data-id="${CSS.escape(id)}"]`).focus({ preventScroll: true });
     };
+  }
+
+  // ---- Star Path planner ----
+  function plannerPage() {
+    const now = new Date();
+    DC.planner.page(main, {
+      esc, now, isDone, event: DC.events.find(e => e.slots && isOn(e, now)), premium: state.premium,
+      duties: e => { const { regular, weeks } = dutiesOf(e); return weeks.flatMap(w => w.list).concat(regular); },
+      board: boardOf,
+      setPremium: on => { state.premium = on; save(); },
+      met: name => friends().some(c => c.name.includes(name)),
+      // The highest-level villager you've given this role on the Hangout page.
+      bestFor: role => { const best = friends().filter(c => state.hangouts[c.id] === role).sort((a, b) => levelOf(b) - levelOf(a))[0]; return best && best.name; },
+      claimed: (d, redraw) => { if (d && isDone(d)) say(`Claimed: ${d.text}.`, () => { delete state.done[d.id]; save(); if (location.hash === "#/planner") redraw(); }); }
+    });
   }
 
   // ---- Where to get ----
@@ -795,6 +810,7 @@
     const col = DC.findList(id), quest = DC.questLists.find(c => c.id === id), guide = DC.guides.find(g => g.id === id), event = DC.events.find(e => e.id === id);
     if (page === "now") nowPage();
     else if (page === "tasks") tasksPage();
+    else if (page === "planner") plannerPage();
     else if (page === "collect" && col) listPage(col.title, col.note, col.items, `<a class="back" href="#/collect">All collectibles</a>`, col.groups, col.groups && DC.scan.has(col) ? id : "");
     else if (page === "scan" && DC.menu.includes(col) && DC.scan.has(col)) DC.scan.page(main, col, { esc, isDone, tick: tickAll });
     else if (page === "collect") { if (id === "premium") filters.area = "special"; collectPage(); }
