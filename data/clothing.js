@@ -188,14 +188,14 @@ Gamer Baseball Cap|Twitch Drops
 Gamer Basketball Sneakers
 Gamer Headphones|Twitch Drops
 Gamer Mickey Ears Headband|Twitch Drops
-Nefarious Nature Antlers
+Nefarious Nature Antlers|Reaching Level 50
 Nefarious Nature Boots
-Nefarious Nature Gloves
+Nefarious Nature Gloves|Reaching Level 41
 Nefarious Nature Skirt
-Nefarious Nature Sleeveless Jacket
-Nefarious Nature Tank Top
+Nefarious Nature Sleeveless Jacket|Reaching Level 48
+Nefarious Nature Tank Top|Reaching Level 49
 Nefarious Nature Top
-Nefarious Nature Trousers
+Nefarious Nature Trousers|Reaching Level 46
 Prep & Landing Elf Costume|Holiday Vacay Star Path
 Prep & Landing Elf Costume (2)|Holiday Vacay Star Path
 Red Diving Suit|Premium Shop
@@ -205,7 +205,7 @@ Valley New Year Tee 2026|Event reward. The wiki list does not name the event
 Yellow Diving Suit|Premium Shop
 `,
 "Moana":`
-Blue Beach Shorts
+Blue Beach Shorts|Scrooge's Store Chest in the Moana Realm
 Blue Gradient Shades|Scrooge's Store
 Blue Tassel Earrings|Scrooge's Store
 Blue Woven Camisole|Scrooge's Store
@@ -219,7 +219,7 @@ Lava Pleather Jacket|Scrooge's Store
 Lush Blue Earrings
 Lush Green Earrings
 Moana Costume|Premium Shop
-Orange "Heart of Te Fiti" Camisole
+Orange "Heart of Te Fiti" Camisole|Scrooge's Store, 900 Star Coins
 Orange Gradient Shades|Probably Scrooge's Store, where its other colors are sold
 Pink Woven Camisole|Friendship level 2 with Moana
 Purple Woven Shorts|Probably Scrooge's Store, where its other colors are sold
