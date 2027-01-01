@@ -1799,7 +1799,8 @@ Cook a Gazpacho, a Vegetarian Stew and a Berry Salad, and bring them to him.
 Watch Ariel and Eric meet again, then talk to Eric.
 # Part of His World|Prince Eric|Eric at friendship level 3, Remy, and Maui|Ariel's human form
 Talk to Maui.
-Gather the ingredients he names and craft the Shapeshifting Enchantment.
+Gather 5 White Impatiens (Forgotten Lands), then craft 5 Purified Night Shards (each from 1 Dream Shard and 5 Night Shards) and 1 Empty Vial (3 Glass).
+Craft the Shapeshifting Enchantment and give it to Prince Eric. Amounts are from a 2022 guide.
 Return to Eric, take the Fish Gut Oil from him and bring it to Remy.
 Gather 4 Garlic, 4 Onion, 1 Lancetfish and 1 Crab, and bring them to Remy.
 Use the Nautilus Bait from your inventory to put it on your fishing rod.
@@ -2056,9 +2057,10 @@ Remove the 8 pieces of trash and talk to him again.
 Bring the photo of Donald to Sulley.
 # A Warm Welcome|Goofy|Progress with Mickey and Merlin|180 Friendship
 Gather 3 Basil and 3 Oregano in the Peaceful Meadow and the Plaza.
-Follow the objectives in the game to the end. The wiki's list stops here.
+Bring them to Goofy, who asks you to cook with them.
+Cook 1 Basil and 1 Oregano at an oven (the one in your house works after Foodception) and give Goofy the dish.
 # Photographic Memory|Goofy|Goofy at friendship level 4|
-Photograph the trees Goofy lists while they are full of fruit, then return to him.
+Photograph an Apple Tree, a Raspberry Bush and a Banana Tree while they are full of fruit, then return to Goofy.
 Photograph squirrels in the Plaza and rabbits in the Peaceful Meadow, then return to him.
 Photograph dandelions and falling penstemons in the Plaza, and daisies and rising penstemons in the Peaceful Meadow. Flowers you drop from your inventory count too.
 Return to Goofy.
@@ -4781,4 +4783,39 @@ Gather 10 Beady Soil, 5 Antique Clothes Iron and 5 Reclaimed Barn Wood.
 Craft the Photo Backdrop and bring it to Cruella.
 At the Heart, take 3 photos of Daisy and Cruella against the backdrop.
 Talk to Daisy, then Cruella.
+# An Unlikely Hero|Phil|Phil friendship level 4|530 Friendship. Opens the Glade of Trust and Sunlit Plateau, and unlocks Joy
+Talk to Goofy.
+Gather 15 Stone, 2 Gold Ingot, 4 Brick and 1 Citrine.
+Craft the Weight Training Set, place it and help Goofy train, then talk to Phil.
+Fish the Ornery Crocodile out of the Glade of Trust near the Giant Willow.
+Give it to Phil at Hercules' villa, then catch it when it runs loose in the house.
+Ask Goofy what to do with it, then ask Joy how to bring out Goofy's heroism.
+Wear villainous clothing (Bold, Traditional, Elegant, Purple or Black pieces) and talk to Goofy.
+Ask Hercules about an easy chair for Zeus.
+Gather 3 Olympian Clouds, 3 Cotton and 1 Iron Ingot, and craft the Olympian Easy Chair.
+Place it at Phil's house and talk to Phil.
+# Shellfish Behavior|Captain Jack Sparrow|Jack friendship level 4, with Dory unlocked|Shell Map
+Talk to Dory, as your companion or in the Underwater Crossing.
+Dive in the Underwater Crossing, surge through bubbles and collect all the Seashell Trinkets. No guide we found gives the full count.
+Give them to Jack, solve the wall puzzle in Jack's house to assemble the map, then talk to Jack.
+Assign Jack to your ship's crew and dock at the X on the map. You can read the map again in your Memories.
+Clear the heavy bushes on Hideout Island with your Pickaxe, dig up the treasure and take the Jade Skull.
+Talk to Jack, go back to Jack's house and talk to the Jade Skull.
+# Wishblossom Fair: Cooking Competition|Tiana|During The Wishblossom Fair|
+Cook Alpine Fishcakes: 1 Red Alpine Bass (gold or yellow ripples in Glamour Gulch) and 1 Dill (Wishing Alps).
+Cook Jellied Salad: 1 Jellied Fish (gold or yellow ripples in Glamour Gulch), 1 Scarlet Kale (seeds at Goofy's Stall in the Wishing Alps) and 1 Dill.
+Bring the dishes to Tiana.
+# Wishblossom Fair: Horse Beauty Contest|Daisy|During The Wishblossom Fair, with Snow White friendship level 10|
+Talk to Daisy.
+Wear 3 stylish outfit pieces and change 1 piece of your horse's gear.
+Take a photo of your styled horse with the Horse Glamour Photo in your Inventory, and bring it to Daisy.
+# Wishblossom Fair: Riding Demonstration|Mulan|During The Wishblossom Fair, with Snow White friendship level 10|
+Talk to Mulan.
+Place 5 pieces of furniture on the fairground as obstacles. Any furniture counts.
+Jump all 5 on your Wishblossom Horse, then talk to Mulan.
+# Training Treasures|Mulan|Appears once you have found all three items|Display table for the three items
+Find the Fan during A Defender's Training: break every brick; it is in the third-to-last brick of the second row.
+Fish the Snorkel out of an ordinary fishing bubble during Fishing For Precision.
+Run the training maze and pick up the circular weights in the back right corner.
+Bring all three to Mulan.
 `;
