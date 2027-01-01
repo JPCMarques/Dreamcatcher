@@ -1036,18 +1036,18 @@ Bluebird Cottager Tunic|Premium Shop
 Bo Peep Ear Headband|Scrooge's Store
 Boater Hat|Premium Shop, Floral Ensemble bundle for 1,500 Moonstones
 Bold Bow Gown|Premium Shop, 1,500 Moonstones
-Bold Bow Heels
-Bold Buccaneer (Merfolk Hand)
-Bold Buccaneer (Merfolk Torso)
-Book Glider
+Bold Bow Heels|Premium Shop, Bold Bow Ensemble bundle for 1,500 Moonstones
+Bold Buccaneer (Merfolk Hand)|Reward chest in Infernal Fortress
+Bold Buccaneer (Merfolk Torso)|Reward chest in Peddler's Post
+Book Glider|Lorekeeper Tale
 Bookish Book Bag|Scrooge's Store
 Bookish Signet Ring|Scrooge's Store
 Bookworm Glasses|Scrooge's Store
-Botanical Witch Dress
-Botanical Witch Hat
-Botanical Witch Shoes
-Bowler Hat
-Braided Floral Updo
+Botanical Witch Dress|Premium Shop, Botanical Witch Ensemble bundle for 1,500 Moonstones
+Botanical Witch Hat|Premium Shop, Botanical Witch Ensemble bundle for 1,500 Moonstones
+Botanical Witch Shoes|Premium Shop, Botanical Witch Ensemble bundle for 1,500 Moonstones
+Bowler Hat|Premium Shop, 1,500 Moonstones
+Braided Floral Updo|Strut Your Stuff quest
 Braids and Bows Hairdo
 Brassy Buckled Shoes
 Bright Ears Headband
