@@ -374,12 +374,12 @@ Shank's Squad Jacket
 Silver Tech Bracelets|Probably Scrooge's Store, where its other colors are sold
 Teal Cargo Shorts
 Turquoise Candy-Laden Skirt|Probably Scrooge's Store, where its other colors are sold
-Turquoise Ita Bag
+Turquoise Ita Bag|Scrooge's Store, 11,000 Star Coins
 White BFF T-Shirt|Probably Scrooge's Store, where its other colors are sold
-Wreck-It Drafting Cap
-Wreck-It Jean Jacket
-Wreck-It Patched Buttondown
-Wreck-It Tobi Trousers
+Wreck-It Drafting Cap|Scrooge's Store, 4,000 Star Coins
+Wreck-It Jean Jacket|Premium Shop, 1,250 Moonstones
+Wreck-It Patched Buttondown|Scrooge's Store, 4,000 Star Coins
+Wreck-It Tobi Trousers|Scrooge's Store, 2,600 Star Coins
 Yesss Visor Glasses|Pop City Star Path
 Yesss's "Run the Net" Dress|Scrooge's Store
 `,
@@ -400,12 +400,12 @@ Fancy Silver Jeweled Gloves|Scrooge's Store
 Glass Bow Heels|Friendship level 10 with Cinderella
 Gold and Scarlet Gown|Scrooge's Store
 Green Bandana|Scrooge's Store
-Green Pearls of Freedom Necklace
+Green Pearls of Freedom Necklace|Scrooge's Store, 6,000 Star Coins
 Green Silver Lock Skirt|Scrooge's Store
 Once Upon a Ball Gown|Premium Shop
-Pastel Blue Bandana
+Pastel Blue Bandana|Scrooge's Store, 750 Star Coins
 Peachy Pearlescent Gown|Scrooge's Store
-Pearl-Laced Updo
+Pearl-Laced Updo|Scrooge's Store, 2,000 Star Coins
 Pink Bandana|Probably Scrooge's Store, where its other colors are sold
 Pink Homespun Gloves|Friendship level 10 with Cinderella
 Pink Homespun Gown|Friendship level 10 with Cinderella
@@ -413,7 +413,7 @@ Pink Jewel-Collared Button-Up|Scrooge's Store
 Pink Mice-Sewn Pearl-Strung Gown|Scrooge's Store
 Pink Pearls of Freedom Necklace
 Purple Jewel-Collared Button-Up|Probably Scrooge's Store, where its other colors are sold
-Regal Printed Skirt
+Regal Printed Skirt|Scrooge's Store, 5,000 Star Coins
 Silver Pumpkin Necklace|Friendship level 10 with Cinderella
 Sturdy Blue Overalls|Scrooge's Store
 Sturdy Brown Overalls|Scrooge's Store
