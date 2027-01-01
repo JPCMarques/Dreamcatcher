@@ -729,7 +729,7 @@ Crimson Greek Chestplate|Scrooge's Store
 Crimson Greek Helmet|Scrooge's Store
 Crimson Riveted Battle Skirt|Scrooge's Store
 Emerald Greek Cloak|Scrooge's Store
-Golden Bracers
+Golden Bracers|Thunderstruck quest
 Golden Classical Muse Armlets|Friendship level 10 with Megara|ks
 Golden Classical Muse Sandals|Friendship level 10 with Megara|ks
 Golden Lightning Bolt Accessory|Godly Glamor Star Path
@@ -756,8 +756,8 @@ Silver Classical Muse Armlets|Scrooge's Store in the Keepsake Sea, 900 Star Coin
 Silver Classical Muse Sandals|Scrooge's Store in the Keepsake Sea, 750 Star Coins
 Underworld Sandals|Friendship level 5 with Hades|sv
 White Classical Chiton Shorts|Scrooge's Store in the Keepsake Sea, 5,000 Star Coins
-White Classical Chiton Top
-Winged Boots
+White Classical Chiton Top|Scrooge's Store in the Keepsake Sea, 2,400 Star Coins
+Winged Boots|Speedrun Crash Course quest (Hercules realm)
 `,
 "Lightyear":`
 Space Ranger Uniform|Scrooge's Store
@@ -773,29 +773,29 @@ Round Green Wireframe Glasses|Friendship level 2 with Mirabel
 Teal Dreamlore Ruana|Friendship level 10 with Mirabel
 `,
 "The Princess and the Frog":`
-Antique Lace-Up Boots
+Antique Lace-Up Boots|Villagers on Parade quest, or Tiana friendship level 10
 Beaded Art Deco Dress|Dapper Delights Star Path
 Dapper Boater Hat|Scrooge's Store
 Dapper Trousers|Scrooge's Store
 Embellished Gloves|Dapper Delights Star Path
 Fabulous Flapper Coat|Dapper Delights Star Path
-Feathered Flapper Hairstyle
+Feathered Flapper Hairstyle|Premium Shop, Green Flapper Ensemble bundle for 1,500 Moonstones, or Dapper Delights Star Path (T6)
 Felt Cloche Hat|Dapper Delights Star Path
 Green Feather Boa|Dapper Delights Star Path
 Green Flapper Dress|Friendship level 10 with Tiana, or Dapper Delights Star Path
-Green Flapper Dress (2)
+Green Flapper Dress (2)|Villagers on Parade quest, or Tiana friendship level 10
 Green Flapper Dress with Boa
 Green Pearled Heels
 Green Vintage Waistcoat|Friendship level 10 with Tiana
 Layered Pearls
 Maldonian Prince Hairstyle
-Marcel Waves Hairstyle
+Marcel Waves Hairstyle|Premium Shop, Beaded Art Deco Ensemble bundle for 1,200 Moonstones, or Dapper Delights Star Path (T6)
 New Orleans Feathered Headband|Friendship level 2 with Tiana
 Newsie Cap|Dapper Delights Star Path
 Newsie Pants|Dapper Delights Star Path
 Newsie Shoes|Dapper Delights Star Path
 Newsie Top|Dapper Delights Star Path
-Parade Festival Mask
+Parade Festival Mask|Villagers on Parade quest (given by Tiana)
 Striped Vintage Blazer
 Vintage Trousers
 `,
