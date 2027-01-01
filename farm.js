@@ -10,11 +10,12 @@ window.DC = window.DC || {};
   const VISITS = [[5, "every 5 minutes"], [15, "every 15 minutes"], [30, "every half hour"], [60, "every hour"], [180, "every 3 hours"], [1440, "once a day"]];
   const GOALS = { money: "Money", looks: "Looks", both: "Money and looks" };
   const PATTERNS = { blocks: "Blocks", stripes: "Stripes", checker: "Checkerboard", rings: "Rings around the well", mirror: "Mirrored quarters" };
+  const SPARE = { around: "A border around the farm", middle: "In the middle", bottom: "At the bottom" };
   // Colours that sit well side by side, used when looks matter more than money.
   const PRETTY = ["Tomato", "Carrot", "Corn", "Lettuce", "Eggplant", "Cotton", "Scarlet Kale", "Sugarcane", "Pumpkin", "Radish", "Cosmic Figs", "Wheat"];
 
   const blank = () => ({ goal: "both", mode: "auto", kinds: 4, picks: [], total: 0, visit: 60, once: false, pattern: "blocks", path: 0, every: 8,
-    square: 1, blockW: 0, blockH: 0, single: false, wellX: 0, wellY: 0, garden: false, dish: "", energy: 0 });
+    square: 1, blockW: 0, blockH: 0, single: false, spare: "around", wellX: 0, wellY: 0, garden: false, dish: "", energy: 0 });
   const int = (v, lo, hi, d) => Number.isFinite(+v) && v !== "" && v !== null ? Math.min(hi, Math.max(lo, Math.round(+v))) : d;
   // Accepts only the shapes we write, so a damaged or foreign backup can't break the page.
   function cleanPlan(raw) {
@@ -35,6 +36,7 @@ window.DC = window.DC || {};
     p.wellX = int(raw.wellX, 0, ISLAND, 0);
     p.wellY = int(raw.wellY, 0, ISLAND, 0);
     p.once = !!raw.once; p.garden = !!raw.garden; p.single = !!raw.single;
+    if (Object.hasOwn(SPARE, raw.spare)) p.spare = raw.spare;
     if (ENERGY.has(raw.dish)) p.dish = raw.dish;
     p.energy = int(raw.energy, 0, 100000, 0);
     return p;
@@ -103,38 +105,77 @@ window.DC = window.DC || {};
       }
     }
   }
-  // The roomiest clear rectangle inside a tile, no bigger than maxW × maxH, judged by how many of `want` plants it holds.
-  function clearSpot(grid, size, [x0, y0, x1, y1], maxW, maxH, want) {
-    const height = new Array(size).fill(0);
-    let best = null;
-    for (let y = y0; y < y1; y++) {
-      for (let x = x0; x < x1; x++) height[x] = grid[y * size + x] === -1 ? height[x] + 1 : 0;
-      for (let x = x0; x < x1; x++) {
-        let low = Infinity;
-        for (let end = x; end < x1 && end - x < maxW && height[end]; end++) {
-          low = Math.min(low, height[end]);
-          const w = end - x + 1, h = Math.min(low, maxH), holds = Math.min(w * h, want), odd = Math.abs(w - h);
-          if (!best || holds > best.holds || holds === best.holds && odd < best.odd) best = { x, y: y - h + 1, w, h, holds, odd };
-        }
-      }
-    }
-    return best;
+  // Where a colour sits on the rainbow. Whites, greys and browns go after the bright ones.
+  function rainbow(hex) {
+    const [r, g, b] = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255), max = Math.max(r, g, b), d = max - Math.min(r, g, b);
+    const hue = !d ? 0 : max === r ? ((g - b) / d + 6) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+    const dull = !d || d / max < 0.35 || max < 0.3;
+    return (dull ? 10 : 0) + (hue + 0.5) % 6;
   }
-  // One solid block for each crop and no more: the island is split into a tile per crop, and each block is planted in the
-  // clearest part of its tile, so the well and paths never cut one in two.
-  function oneEach(plan, size, grid, quota) {
-    const n = quota.length, cols = Math.ceil(Math.sqrt(n)), rows = Math.ceil(n / cols);
-    quota.forEach((want, k) => {
-      if (!want) return;
-      const row = Math.floor(k / cols), inRow = row === rows - 1 ? n - row * cols : cols, col = k - row * cols;
-      const tile = [Math.round(col * size / inRow), Math.round(row * size / rows), Math.round((col + 1) * size / inRow), Math.round((row + 1) * size / rows)];
-      const spot = clearSpot(grid, size, tile, plan.blockW || size, plan.blockH || size, want);
-      if (!spot) return;
-      // Trim to something close to square that still holds them all.
-      const plants = spot.holds, h = Math.min(spot.h, Math.max(Math.ceil(plants / spot.w), Math.round(Math.sqrt(plants)))), w = Math.ceil(plants / h);
-      const left = spot.x + Math.floor((spot.w - w) / 2), top = spot.y + Math.floor((spot.h - h) / 2);
-      for (let j = 0; j < plants; j++) grid[(top + Math.floor(j / w)) * size + left + j % w] = k;
+  // Positions along one side of the island for slots `len` long, with a path of `p` after every `g` slots, running both
+  // ways from `from`.
+  function run(size, from, len, p, g) {
+    const out = [];
+    for (let j = 0, at; (at = from + j * len + Math.floor(j / g) * p) + len <= size; j++) if (at >= 0) out.push(at);
+    for (let j = 1, at; (at = from - j * len - Math.ceil(j / g) * p) >= 0; j++) if (at + len <= size) out.unshift(at);
+    return out;
+  }
+  // The places a w × h block can go, depending on where the spare ground should end up.
+  function slots(plan, size, well, wx, wy, w, h) {
+    const p = plan.path, g = Math.max(1, Math.floor(plan.every / h)), notch = w * h > 4 * well * well;
+    let xs, ys;
+    if (plan.spare === "middle") {
+      // Flush with the edges and working inwards from both sides.
+      const half = (len, path, group) => { const a = []; for (let j = 0, at; (at = j * len + Math.floor(j / group) * path) + len <= size / 2; j++) a.push(at); return a.concat(a.map(at => size - len - at).reverse()); };
+      xs = half(w, 0, 1); ys = half(h, p, g);
+    } else if (plan.spare === "bottom") {
+      xs = run(size, Math.floor(size % w / 2), w, 0, 1); ys = run(size, 0, h, p, g);
+    } else {
+      // Lined up on the well, so blocks close around it; big blocks meet at its middle and give up a corner to it.
+      const from = (at, len) => notch ? at + Math.floor(well / 2) : at - Math.floor((Math.ceil(well / len) * len - well) / 2);
+      xs = run(size, from(wx, w), w, 0, 1); ys = run(size, from(wy, h), h, p, g);
+    }
+    const clear = (x, y) => notch && plan.spare === "around" || x + w <= wx || x >= wx + well || y + h <= wy || y >= wy + well;
+    return ys.flatMap((y, j) => xs.map((x, i) => ({ x, y, ring: Math.min(i, j, xs.length - 1 - i, ys.length - 1 - j), dx: x + w / 2 - wx - well / 2, dy: y + h / 2 - wy - well / 2 })).filter(s => clear(s.x, s.y)));
+  }
+  // One solid block for each crop and no more. The blocks are all the same size and sit side by side, coloured in
+  // rainbow order, and whatever ground is left over goes where the plan says.
+  function oneEach(plan, size, well, wx, wy, grid, chosen, quota) {
+    const wanted = chosen.map((c, k) => k).filter(k => quota[k]);
+    if (!wanted.length) return;
+    const maxW = Math.min(size, plan.blockW || size), maxH = Math.min(size, plan.blockH || size);
+    const most = Math.min(maxW * maxH, Math.max(...wanted.map(k => quota[k])));
+    // The smallest neat shape that holds the biggest block, then smaller until every crop has a place.
+    let w = plan.blockW ? maxW : Math.min(maxW, Math.ceil(Math.sqrt(most))), h = Math.min(maxH, plan.blockH ? maxH : Math.ceil(most / w));
+    if (!plan.blockW) w = Math.min(maxW, Math.ceil(most / h));
+    let places = slots(plan, size, well, wx, wy, w, h);
+    while (places.length < wanted.length && w * h > 1) {
+      if (w > 1 && (w >= h || h === 1)) w--; else h--;
+      places = slots(plan, size, well, wx, wy, w, h);
+    }
+    const far = s => Math.max(Math.abs(s.dx), Math.abs(s.dy));
+    // Ties are taken in mirrored sets, so the outline stays even.
+    const inward = (a, b) => far(a) - far(b) || Math.abs(a.dy) - Math.abs(b.dy) || Math.abs(a.dx) - Math.abs(b.dx) || a.dy - b.dy || a.dx - b.dx;
+    if (plan.spare === "around") places.sort(inward);
+    // An even frame: whole rings of blocks from the outside in, corners first.
+    else if (plan.spare === "middle") places.sort((a, b) => a.ring - b.ring || inward(b, a));
+    else places.sort((a, b) => a.y - b.y || Math.abs(a.dx) - Math.abs(b.dx) || a.dx - b.dx);
+    places = places.slice(0, wanted.length).sort((a, b) => a.y - b.y || a.x - b.x);
+    // Snake along the rows, so each block sits next to the colour before it.
+    const rows = [...new Set(places.map(s => s.y))];
+    places = rows.flatMap((y, n) => { const row = places.filter(s => s.y === y); return n % 2 ? row.reverse() : row; });
+    wanted.sort((a, b) => rainbow(chosen[a].crop.colour) - rainbow(chosen[b].crop.colour)).forEach((k, n) => {
+      const s = places[n];
+      if (!s) return;
+      let left = quota[k];
+      for (let y = s.y; y < s.y + h && left; y++) for (let x = s.x; x < s.x + w && left; x++) if (grid[y * size + x] !== -2) { grid[y * size + x] = k; left--; }
     });
+    // Paths run between rows of blocks, wherever there is a block beside them.
+    if (plan.path && places.length) {
+      const x0 = Math.min(...places.map(s => s.x)), x1 = Math.max(...places.map(s => s.x)) + w;
+      for (let n = 1; n < rows.length; n++) for (let y = rows[n - 1] + h; y < rows[n] && y - rows[n - 1] - h < plan.path; y++)
+        for (let x = x0; x < x1; x++) if (grid[y * size + x] === -1 && (grid[(rows[n - 1] + h - 1) * size + x] >= 0 || grid[rows[n] * size + x] >= 0)) grid[y * size + x] = -3;
+    }
   }
 
   function layout(plan, chosen) {
@@ -145,7 +186,7 @@ window.DC = window.DC || {};
     for (let y = 0; y < size; y++) for (let x = 0; x < size; x++) {
       const i = y * size + x;
       if (x >= wx && x < wx + well && y >= wy && y < wy + well) grid[i] = -2;
-      else if (plan.path && (y % span >= plan.every || x === Math.floor(size / 2))) grid[i] = -3;
+      else if (!plan.single && plan.path && (y % span >= plan.every || x === Math.floor(size / 2))) grid[i] = -3;
       else cells.push([x, y, i]);
     }
     // Each square gets a unit (a stripe, a tile, a ring...). Squares are filled unit by unit.
@@ -157,10 +198,16 @@ window.DC = window.DC || {};
       rings: (x, y) => [Math.floor((ring(x, y) - well / 2) / 3), y, x],
       mirror: (x, y) => [Math.floor(fold(y) / 12), fold(x), fold(y)]
     }[plan.pattern];
-    const order = cells.map(c => [unit(c[0], c[1]), c[2]]).sort((a, b) => a[0][0] - b[0][0] || a[0][1] - b[0][1] || a[0][2] - b[0][2]);
+    // With fewer plants than room, keep the squares that leave the spare ground where it was asked for.
+    const spread = c => Math.max(Math.abs(c[0] - wx - (well - 1) / 2), Math.abs(c[1] - wy - (well - 1) / 2));
+    const edge = c => Math.min(c[0], c[1], size - 1 - c[0], size - 1 - c[1]);
+    let use = cells;
+    if (plan.total && plan.total < cells.length && plan.spare !== "bottom")
+      use = cells.slice().sort((a, b) => plan.spare === "around" ? spread(a) - spread(b) : edge(a) - edge(b)).slice(0, plan.total).sort((a, b) => a[2] - b[2]);
+    const order = use.map(c => [unit(c[0], c[1]), c[2]]).sort((a, b) => a[0][0] - b[0][0] || a[0][1] - b[0][1] || a[0][2] - b[0][2]);
 
     // How many of each: amounts asked for first, and the rest shared equally among those left blank.
-    const room = Math.min(order.length, plan.total || order.length);
+    const room = Math.min(cells.length, plan.total || cells.length);
     let left = room;
     const quota = chosen.map(c => { const n = Math.min(c.n, left); left -= n; return n; });
     const blanks = chosen.map((c, k) => k).filter(k => !chosen[k].n);
@@ -168,10 +215,10 @@ window.DC = window.DC || {};
     const done = () => {
       const counts = chosen.map(() => 0);
       for (const v of grid) if (v >= 0) counts[v]++;
-      return { size, well, wx, wy, grid, counts, room: order.length };
+      return { size, well, wx, wy, grid, counts, room: cells.length };
     };
-    if (plan.single) { oneEach(plan, size, grid, quota); return done(); }
-    if (limited(plan)) { fillBlocks(plan, size, cells, grid, quota); return done(); }
+    if (plan.single) { oneEach(plan, size, well, wx, wy, grid, chosen, quota); return done(); }
+    if (limited(plan)) { fillBlocks(plan, size, use, grid, quota); return done(); }
     const remain = quota.slice(), repeat = ["stripes", "checker", "rings"].includes(plan.pattern);
     const next = after => {
       for (let j = 1; j <= remain.length; j++) { const k = (after + j) % remain.length; if (remain[k] > 0) return k; }
@@ -260,6 +307,7 @@ window.DC = window.DC || {};
           ${plan.single ? "" : pick("pattern", "Pattern", Object.entries(PATTERNS))}
           ${plan.single || LIMITED.includes(plan.pattern) ? numberBox("blockW", "Largest block: wide", 1, ISLAND, "no limit") + numberBox("blockH", "Largest block: deep", 1, ISLAND, "no limit") : ""}
           ${pick("path", "Paths", [[0, "None"], [1, "1 wide"], [2, "2 wide"], [3, "3 wide"], [4, "4 wide"]])}
+          ${pick("spare", "Spare ground", Object.entries(SPARE))}
           ${plan.path ? numberBox("every", "A path every … rows", 2, 40, "8") : ""}
         </div>
         <details id="island"><summary>Well position, energy and grid</summary><div class="tools">
@@ -285,7 +333,7 @@ window.DC = window.DC || {};
       return `<p class="note">${who}</p>
         ${slow.length ? `<p class="note">Not ready by your next visit: ${slow.map(x => esc(x.crop.name)).join(", ")}.</p>` : ""}
         ${short ? `<p class="note">Not all the plants you asked for fit, so some crops got fewer than you asked for.</p>` : ""}
-        ${gaps > 0 ? `<p class="note">${gaps === 1 ? "1 square is" : num(gaps) + " squares are"} left empty ${plan.single ? "with one block per crop. More kinds of crop or bigger blocks fill more of the island" : "to keep blocks apart"}.</p>` : ""}
+        ${gaps > 0 ? `<p class="note">${gaps === 1 ? "1 square is" : num(gaps) + " squares are"} spare ground, shown as grass${plan.single ? ". More kinds of crop or bigger blocks fill more of the island" : ", to keep blocks apart"}.</p>` : ""}
         <figure class="island"><canvas id="map" role="img" aria-label="Top-down map of the island. The list below gives the number of each crop."></canvas>
           <figcaption class="note" id="under">${num(r.plants)} plants on ${map.size} × ${map.size} squares. The grey block is the teleport well. Tap the map to see what is where.</figcaption></figure>
         <ul class="key">${rows.map(x => `<li><i style="background:${x.crop.colour}"></i>${esc(x.crop.name)} ${num(x.plants)}</li>`).join("")}</ul>
@@ -308,16 +356,25 @@ window.DC = window.DC || {};
       if (!canvas) return;
       const { chosen, map } = work(plan, areas, gardener.bonus), s = 6, ctx = canvas.getContext("2d");
       canvas.width = canvas.height = map.size * s;
-      const fill = { "-1": "#8a6a4a", "-2": "#8d8d99", "-3": "#d9cbb2" };
+      const fill = { "-1": "#b7cfa0", "-2": "#8d8d99", "-3": "#e6dac0" }, n = map.size;
       map.grid.forEach((v, i) => {
+        const x = i % n * s, y = Math.floor(i / n) * s;
         ctx.fillStyle = v < 0 ? fill[v] : chosen[v].crop.colour;
-        ctx.fillRect(i % map.size * s, Math.floor(i / map.size) * s, v === -2 || v === -3 ? s : s - 1, v === -2 || v === -3 ? s : s - 1);
+        ctx.fillRect(x, y, s, s);
+        if (v < 0) return;
+        // A faint line between plants and a darker one where a block ends.
+        ctx.fillStyle = "rgba(0,0,0,.08)"; ctx.fillRect(x + s - 1, y, 1, s); ctx.fillRect(x, y + s - 1, s, 1);
+        ctx.fillStyle = "rgba(0,0,0,.55)";
+        if (i % n === 0 || map.grid[i - 1] !== v) ctx.fillRect(x, y, 1, s);
+        if (i % n === n - 1 || map.grid[i + 1] !== v) ctx.fillRect(x + s - 1, y, 1, s);
+        if (map.grid[i - n] !== v) ctx.fillRect(x, y, s, 1);
+        if (map.grid[i + n] !== v) ctx.fillRect(x, y + s - 1, s, 1);
       });
       canvas.onclick = e => {
         const box = canvas.getBoundingClientRect();
         const x = Math.min(map.size - 1, Math.floor((e.clientX - box.left) / box.width * map.size)), y = Math.min(map.size - 1, Math.floor((e.clientY - box.top) / box.height * map.size));
         const v = map.grid[y * map.size + x];
-        main.querySelector("#under").textContent = `Column ${x + 1}, row ${y + 1}: ${v >= 0 ? chosen[v].crop.name : v === -2 ? "teleport well" : v === -3 ? "path" : "empty"}.`;
+        main.querySelector("#under").textContent = `Column ${x + 1}, row ${y + 1}: ${v >= 0 ? chosen[v].crop.name : v === -2 ? "teleport well" : v === -3 ? "path" : "grass"}.`;
       };
     }
 
