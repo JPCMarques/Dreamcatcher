@@ -4,14 +4,17 @@
 
   // ---- Saved progress ----
   const allAreas = Object.keys(DC.areas);
-  const blank = () => ({ done: {}, tasks: {}, areas: allAreas.slice(), hideCollected: false, compact: false });
+  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, areas: allAreas.slice(), hideCollected: false, compact: false });
   const renamed = new Map(Object.entries(DC.renamed));
+  // Hangout roles: [name, base chance, area that unlocks it].
+  const ROLES = [["Gardening", 20, "dv"], ["Fishing", 25, "dv"], ["Foraging", 25, "dv"], ["Digging", 25, "dv"], ["Mining", 25, "dv"], ["Timebending", 25, "ei"], ["Snippet Catching", 25, "sv"]];
   // Accepts only the shapes we write, so a damaged or foreign backup can't break the page.
   function clean(raw) {
     const s = blank();
     if (!raw || typeof raw !== "object") return s;
     for (const id of Object.keys(raw.done || {})) if (raw.done[id]) s.done[renamed.get(id) || id] = 1;
     for (const [id, t] of Object.entries(raw.tasks || {})) if (Number.isFinite(t)) s.tasks[id] = t;
+    for (const [id, h] of Object.entries(raw.hangouts || {})) if (Array.isArray(h) && ROLES.some(r => r[0] === h[0]) && Number.isInteger(h[1]) && h[1] >= 2 && h[1] <= 10) s.hangouts[renamed.get(id) || id] = [h[0], h[1]];
     if (Array.isArray(raw.areas)) s.areas = allAreas.filter(a => a === "dv" || raw.areas.includes(a));
     s.hideCollected = !!raw.hideCollected;
     s.compact = !!raw.compact;
@@ -401,10 +404,44 @@
         const add = clean(raw);
         Object.assign(state.done, add.done);
         for (const [id, t] of Object.entries(add.tasks)) state.tasks[id] = Math.max(t, state.tasks[id] || 0);
+        Object.assign(state.hangouts, add.hangouts);
         state.areas = add.areas; state.hideCollected = add.hideCollected;
         save(); settingsPage(); say(`Imported ${Object.keys(add.done).length} ticks.`);
       } catch (err) { say("That file isn't a Dreamcatcher export. Nothing was changed."); e.target.value = ""; }
     };
+  }
+
+  // ---- Hangout ----
+  const friends = () => DC.findList("characters").items.filter(i => owned(i) && isDone(i)).sort((a, b) => a.name.localeCompare(b.name));
+  // The chance of extra items per skill: base, plus 3.5% a level for the one hanging out and 1% a level for every other
+  // with the same role. The highest level is the best one to take along.
+  function skillCards() {
+    const list = friends();
+    return ROLES.filter(r => state.areas.includes(r[2])).map(([role, base]) => {
+      const mine = list.filter(c => (state.hangouts[c.id] || [])[0] === role).sort((a, b) => state.hangouts[b.id][1] - state.hangouts[a.id][1]);
+      const chance = mine.length && base + mine.reduce((n, c) => n + state.hangouts[c.id][1], 0) + 2.5 * state.hangouts[mine[0].id][1];
+      return `<li><b>${esc(role)}</b><strong>${mine.length ? chance + "%" : "–"}</strong><small>${mine.length ? `${mine.length} assigned. Best to take: ${esc(mine[0].name)}` : "No one yet"}</small></li>`;
+    }).join("");
+  }
+  const options = (values, picked, label) => values.map(v => `<option value="${esc(v)}"${v === picked ? " selected" : ""}>${esc(label ? label(v) : v)}</option>`).join("");
+  function hangoutPage() {
+    const list = friends(), roles = ROLES.filter(r => state.areas.includes(r[2])).map(r => r[0]);
+    const levels = [2, 3, 4, 5, 6, 7, 8, 9, 10];
+    main.innerHTML = `<h1>Hangout</h1>
+      <h2>Bonus by skill</h2><ul class="skills" id="skills">${skillCards()}</ul>
+      <p class="note">The chance of an extra item while you hang out with the best villager for that skill. At 100% or more you get one every time. The others with the same role count even when they aren't with you.</p>
+      <h2>Your villagers</h2>${list.length ? `<p class="note">The characters you've ticked in <a href="#/collect/characters">Characters</a>. A new role starts at level 10, so lower it where your friendship isn't there yet. To change a role in the game, craft that role's Training Manual and give it to the villager.</p>
+      <ul class="rows hang">${list.map(c => { const [role, level] = state.hangouts[c.id] || ["", 10]; return `<li>${iconOf(c)}<b>${esc(c.name)}</b>
+        <select data-role="${esc(c.id)}" aria-label="Role of ${esc(c.name)}"><option value="">No role</option>${options(roles, role)}</select>
+        <select data-level="${esc(c.id)}" aria-label="Friendship level of ${esc(c.name)}"${role ? "" : " disabled"}>${options(levels, level, v => "Level " + v)}</select></li>`; }).join("")}</ul>`
+      : `<p class="empty">Tick the characters you've unlocked in <a href="#/collect/characters">Characters</a> and they'll appear here.</p>`}`;
+  }
+  function setHangout(select) {
+    const id = select.dataset.role || select.dataset.level, row = select.closest("li");
+    const role = row.querySelector("[data-role]").value, level = row.querySelector("[data-level]");
+    level.disabled = !role;
+    if (role) state.hangouts[id] = [role, +level.value]; else delete state.hangouts[id];
+    save(); document.getElementById("skills").innerHTML = skillCards();
   }
 
   function sourcesPage() {
@@ -416,6 +453,7 @@
       <li>Critter hours: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3231918177">Steam critter guide</a>, <a href="https://www.destructoid.com/disney-dreamlight-valley-critter-schedule/">Destructoid</a> and <a href="https://www.phoenixuprising.net/ddlv-critters-companions-guide/">Phoenix Uprising</a></li>
       <li>Recipes: <a href="https://www.videogameschronicle.com/guide/disney-dreamlight-valley-guide-recipe-list/">VGC</a> and Destructoid's lists for <a href="https://www.destructoid.com/all-disney-dreamlight-valley-wishblossom-ranch-recipes/">Wishblossom</a>, <a href="https://www.destructoid.com/all-disney-dreamlight-valley-honeyglow-woods-recipes/">Honeyglow Woods</a> and <a href="https://www.destructoid.com/all-disney-dreamlight-valley-the-keepsake-sea-recipes/">Keepsake Sea</a></li>
       <li>Crafting: <a href="https://www.mydreamlightvalley.com/en/crafting/furniture">My Dreamlight Valley</a>, <a href="https://segmentnext.com/disney-dreamlight-valley-crafting">SegmentNext</a>, <a href="https://gamerant.com/disney-dreamlight-valley-ddv-all-storybook-vale-crafting-recipes-materials/">Game Rant</a> and <a href="https://www.destructoid.com/all-the-keepsake-sea-crafting-recipes-in-disney-dreamlight-valley/">Destructoid</a>. Where they differ from the wiki, we use the wiki's amounts</li>
+      <li>Hangout bonus: the wiki's <a href="https://dreamlightvalleywiki.com/Roles">Roles</a> and <a href="https://dreamlightvalleywiki.com/Bonuses">Bonuses</a> pages</li>
       <li>Steps for some quests: <a href="https://www.destructoid.com/">Destructoid</a>, <a href="https://www.fdaytalk.com/">FdayTalk</a>, <a href="https://games.gg/disney-dreamlight-valley/guides/">GAMES.GG</a>, <a href="https://cozycornergaming.com/">Cozy Corner Gaming</a>, <a href="https://www.thegamer.com/">TheGamer</a>, <a href="https://gamepur.com/">Gamepur</a>, <a href="https://www.gameclubz.com/">GameClubz</a>, <a href="https://www.dexerto.com/wikis/disney-dreamlight-valley/">Dexerto</a>, <a href="https://www.theclick.gg/">The Click</a>, <a href="https://www.gameskinny.com/">GameSkinny</a>, <a href="https://progameguides.com/">Pro Game Guides</a>, <a href="https://itemlevel.net/">Item Level</a>, <a href="https://gamerant.com/">Game Rant</a>, <a href="https://dotesports.com/">Dot Esports</a>, <a href="https://twinfinite.net/">Twinfinite</a>, <a href="https://www.videogameschronicle.com/">VGC</a>, <a href="https://prodigygamers.com/">Prodigy Gamers</a>, <a href="https://guided.news/">Guided</a> and <a href="https://www.gameclubz.com/">Game Clubz</a></li>
       <li>Places of Jafar's Journal pages and Honey Bunny: <a href="https://nintendosmash.com/">Nintendo Smash</a></li>
       <li>Places of pages 2 to 4 of Cruella's Journals: <a href="https://www.destructoid.com/">Destructoid</a></li>
@@ -555,6 +593,7 @@
     else if (page === "events") eventsPage();
     else if (page === "guides" && guide) guidePage(guide);
     else if (page === "guides") main.innerHTML = `<h1>Guides</h1><p class="lead">How each activity works, and the quests that unlock or upgrade it.</p><ul class="cards">${DC.guides.filter(owned).map(g => `<li><a href="#/guides/${g.id}"><b>${esc(g.title)}</b><small>${g.quests.filter(q => owned(DC.findQuest(q[0]))).length} quests</small></a></li>`).join("")}</ul>`;
+    else if (page === "hangout") hangoutPage();
     else if (page === "settings") settingsPage();
     else if (page === "sources") sourcesPage();
     else home();
@@ -565,6 +604,7 @@
   }
   main.addEventListener("change", e => {
     const { id, task } = e.target.dataset, on = e.target.checked;
+    if (e.target.dataset.role || e.target.dataset.level) setHangout(e.target);
     if (e.target.id === "compact") { state.compact = on; save(); showCompact(); }
     if (id) { if (on) state.done[id] = 1; else delete state.done[id]; save(); if (main.ondone) main.ondone(id, on); }
     if (task) { if (on) state.tasks[task] = Date.now(); else delete state.tasks[task]; save(); }
