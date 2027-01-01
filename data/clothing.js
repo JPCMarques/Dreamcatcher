@@ -788,7 +788,7 @@ Green Flapper Dress with Boa
 Green Pearled Heels
 Green Vintage Waistcoat|Friendship level 10 with Tiana
 Layered Pearls
-Maldonian Prince Hairstyle
+Maldonian Prince Hairstyle|Dapper Delights Star Path (T4 Premium), or Premium Shop
 Marcel Waves Hairstyle|Premium Shop, Beaded Art Deco Ensemble bundle for 1,200 Moonstones, or Dapper Delights Star Path (T6)
 New Orleans Feathered Headband|Friendship level 2 with Tiana
 Newsie Cap|Dapper Delights Star Path
@@ -796,19 +796,19 @@ Newsie Pants|Dapper Delights Star Path
 Newsie Shoes|Dapper Delights Star Path
 Newsie Top|Dapper Delights Star Path
 Parade Festival Mask|Villagers on Parade quest (given by Tiana)
-Striped Vintage Blazer
+Striped Vintage Blazer|Scrooge's Store, 800 Star Coins
 Vintage Trousers
 `,
 "Tim Burton's The Nightmare Before Christmas":`
-Barrel Mask
+Barrel Mask|A Halloween Invasion (Oogie Boogie reward)
 Black Rose Choker
 Ghastly Backpack|Haunted Holiday Star Path
-Lock Mask
+Lock Mask|A Halloween Invasion (Oogie Boogie reward)
 Oogie Boogie Outfit|Haunted Holiday Star Path
-Oogie Boogie T-Shirt
+Oogie Boogie T-Shirt|Dreamlight Day (Jack Skellington, friendship level 10)
 Patchwork Dress|Premium Shop
 Patchwork Elegance Gown|Friendship level 10 with Sally
-Patchwork Elegance Shoes
+Patchwork Elegance Shoes|Preposterous Premonitions quest, or Sally friendship level 10
 Pumpkin King Costume|Haunted Holiday Star Path
 Ragdoll Patchwork Wings|Premium Shop
 Shock Mask
@@ -817,13 +817,13 @@ Web Lace Gloves|Friendship level 10 with Sally
 `,
 "Oswald":`
 3D Glasses|Scrooge's Store|ei
-Oswaldian Black and White Fedora||ei
+Oswaldian Black and White Fedora|Oswald's Many Dimensions (given by Oswald)|ei
 Oswaldian Fedora|Friendship level 2 with Oswald|ei
 Oswaldian Zoot Suit|Friendship level 10 with Oswald|ei
-Trolley Conductor Hat||ei
+Trolley Conductor Hat|Erratic Transportation (given by Oswald)|ei
 `,
 "Brave":`
-Merida's Curls
+Merida's Curls|Merida Level 5
 Tartan Celebration Outfit|Friendship level 10 with Merida|sv
 `,
 "Mulan":`
