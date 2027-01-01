@@ -166,7 +166,7 @@ WALL-E Companion Pack|Friendship level 10 with WALL-E
 WALL-E Trash Can Lid Hat
 White BnL Cap|Probably Scrooge's Store, where its other colors are sold
 White Sprout Boot T-Shirt|Probably Scrooge's Store, where its other colors are sold
-Yellow Aviator Goggles
+Yellow Aviator Goggles|Scrooge's Store, 10,000 Star Coins
 Yellow Combat Boots|Probably Scrooge's Store, where its other colors are sold
 Yellow Safety Gloves|Probably Scrooge's Store, where its other colors are sold
 Yellow Work Overalls|Scrooge's Store
@@ -174,20 +174,20 @@ Yellow Work Overalls|Scrooge's Store
 "Dreamlight Valley":`
 Birding Top|Event reward. The wiki list does not name the event
 Blue Diving Suit|Premium Shop
-Celebration Backpack
-Celebration Mickey Mouse Ears
-Celebration Minnie Mouse Ears
-Comfy Gamer Hoodie
-Dreamlight Valley Spirit Jersey
+Celebration Backpack|Redemption code
+Celebration Mickey Mouse Ears|Redemption code
+Celebration Minnie Mouse Ears|Redemption code
+Comfy Gamer Hoodie|Twitch Drops
+Dreamlight Valley Spirit Jersey|Disney+ Reward event
 Dreamlight Valley's Savior Jacket|Event reward. The wiki list does not name the event
-DreamSnaps Long Sleeve Shirt
-DreamSnaps Pants
+DreamSnaps Long Sleeve Shirt|Reaching Pixel Dust Level 7
+DreamSnaps Pants|Reaching Pixel Dust Level 4
 Flowering Alpine Ensemble|Event reward. The wiki list does not name the event
-Gamer Backpack
-Gamer Baseball Cap
+Gamer Backpack|Twitch Drops
+Gamer Baseball Cap|Twitch Drops
 Gamer Basketball Sneakers
-Gamer Headphones
-Gamer Mickey Ears Headband
+Gamer Headphones|Twitch Drops
+Gamer Mickey Ears Headband|Twitch Drops
 Nefarious Nature Antlers
 Nefarious Nature Boots
 Nefarious Nature Gloves
