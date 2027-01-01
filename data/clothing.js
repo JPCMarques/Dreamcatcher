@@ -917,21 +917,21 @@ Basic Silk Gloves|The Boutique, 100 Daisy Coins
 Basic Spirit Jersey|Touch of Magic base design
 Basic Sweater|Christmas Day Gift (2024)
 Basic Sweetheart Strapless Gown
-Basic T-Shirt Dress
+Basic T-Shirt Dress|Touch of Magic base design
 Basic Tank Top
 Basic Toga Dress|Godly Glamor Star Path
-Basic Vertical Mermaid
-Bat Wing Ears
+Basic Vertical Mermaid|Merfolk form default option
+Bat Wing Ears|Escape Claws quest
 Bat Wings|Premium Shop
 Beachy Holidays Skirt|Holiday Vacay Star Path
 Beachy Holidays Top|Holiday Vacay Star Path
-Beekeeper's Cargo Trousers
-Beekeeper's Honeycomb Jacket
-Beekeeper's Veiled Hat
-Beekeeper's Work Boots
-Beekeeper's Work Gloves
+Beekeeper's Cargo Trousers|Premium Shop, 1,750 Moonstones
+Beekeeper's Honeycomb Jacket|Premium Shop, 1,750 Moonstones
+Beekeeper's Veiled Hat|Premium Shop, 1,750 Moonstones
+Beekeeper's Work Boots|Premium Shop, 1,750 Moonstones
+Beekeeper's Work Gloves|Premium Shop, 1,750 Moonstones
 Beige Moccasins|Scrooge's Store
-Belted Jacket with Gilded Roses
+Belted Jacket with Gilded Roses|Premium Shop, Royal Jacket Set bundle for 1,200 Moonstones
 Big Red Pajamas
 Bing Bong Glider
 Binoculars of Discovery|Scrooge's Store
