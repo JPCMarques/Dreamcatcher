@@ -478,13 +478,28 @@
     const mist = role === "Timebending" ? `<em class="items">or about ${Math.round(about * 150).toLocaleString("en-US")} Mist</em>` : "";
     return `<em class="items">${k && rest ? "≈ " : ""}${about} bonus ${s(about)}</em>${mist}${!rest ? "" : k ? `${sure} sure, a chance of ${next}. ` : ""}`;
   }
+  // What each role's bonus gives, and the friendship the villager with you earns, from the wiki's Roles and Bonuses pages.
+  const ROLE_HELP = {
+    Gardening: ["Extra crops when you harvest what you grew. This skill starts at a 20% chance, the others at 25%.", "30 friendship for each harvest instead of 15."],
+    Fishing: ["Extra fish when you catch one.", "300 friendship for each catch instead of 150."],
+    Foraging: ["Extra items when you harvest wild fruit and plants.", "60 friendship for each harvest instead of 30."],
+    Digging: ["Extra items when you dig. Green reward chests only ever give one extra.", "40 friendship for each hole instead of 20."],
+    Mining: ["Extra gems, ore and other finds from rock spots. Clearing small rocks gives no extra.", "300 friendship for each rock spot instead of 150."],
+    Timebending: ["Extra treasures from the Royal Hourglass, or Mist.", "100 friendship for each treasure instead of 50."],
+    "Snippet Catching": ["Extra snippets when you catch them with the Royal Net."]
+  };
+  const helpOpen = new Set();
+  const helpBox = role => {
+    const [gives, xp] = ROLE_HELP[role];
+    return `<details class="help" data-role-help="${esc(role)}"${helpOpen.has(role) ? " open" : ""}><summary aria-label="What the ${esc(role)} bonus gives" title="What this bonus gives">?</summary><p>${esc(gives)} It works while you hang out with a villager who has this role.${xp ? " The one with you earns " + esc(xp) : ""}</p></details>`;
+  };
   function skillCards() {
     const list = friends();
     return ROLES.filter(r => state.areas.includes(r[2])).map(([role, base]) => {
       const mine = list.filter(c => state.hangouts[c.id] === role).sort(unmaxedFirst), best = mine[0];
       const chance = c => base + mine.reduce((n, x) => n + levelOf(x), 0) + 2.5 * levelOf(c);
       const top = mine.slice().sort((a, b) => levelOf(b) - levelOf(a))[0];
-      return `<li><b>${esc(role)}</b><strong>${best ? chance(best) + "%" : "–"}</strong><small>${best ? `${bonusItems(chance(best), role)}${mine.length} assigned. Best to take: ${esc(best.name)}, level ${levelOf(best)}${levelOf(best) < maxLevel(best) ? "" : " (max)"}${chance(top) > chance(best) ? `. ${esc(top.name)} gives ${chance(top)}%` : ""}` : "No one yet"}</small></li>`;
+      return `<li><b>${esc(role)}</b>${helpBox(role)}<strong>${best ? chance(best) + "%" : "–"}</strong><small>${best ? `${bonusItems(chance(best), role)}${mine.length} assigned. Best to take: ${esc(best.name)}, level ${levelOf(best)}${levelOf(best) < maxLevel(best) ? "" : " (max)"}${chance(top) > chance(best) ? `. ${esc(top.name)} gives ${chance(top)}%` : ""}` : "No one yet"}</small></li>`;
     }).join("");
   }
   // Companions have no role, but their friendship grows with whatever you do, so name some that can still grow.
@@ -810,6 +825,8 @@
     if (id) { if (on) state.done[id] = 1; else delete state.done[id]; save(); if (main.ondone) main.ondone(id, on); }
     if (task) { if (on) state.tasks[task] = Date.now(); else delete state.tasks[task]; save(); }
   });
+  // Remember which explanations are open, so changing a level doesn't close them.
+  main.addEventListener("toggle", e => { const role = e.target.dataset.roleHelp; if (role) helpOpen[e.target.open ? "add" : "delete"](role); }, true);
   main.addEventListener("click", e => {
     const button = e.target.closest("button[data-step]");
     if (!button) return;
