@@ -424,7 +424,7 @@ Sunflower Crochet Skirt|Premium Shop
 Sunflower Crochet Top|Premium Shop
 Sunflower Crochet Wings|Premium Shop
 Till the Stroke of Midnight Ensemble|Premium Shop
-White Pearls of Freedom Necklace
+White Pearls of Freedom Necklace|Scrooge's Store, 6,000 Star Coins
 `,
 "The Lion King":`
 Bejeweled Insect Necklace|Friendship level 5 with Pumbaa
@@ -435,35 +435,35 @@ Blue Baby-Simba Crop Top|Scrooge's Store
 Blue Earrings|Scrooge's Store
 Blue Silk Shirt|Scrooge's Store
 Blue Sunrise Bracelet|Scrooge's Store
-Brown Faux Trim Jacket
+Brown Faux Trim Jacket|Friends Aren't Food quest (Scar, friendship level 2)
 Brown Rebel-lion Gloves|Scrooge's Store
-Cheerful Baboon Backpack
+Cheerful Baboon Backpack|Premium Shop, 1,500 Moonstones
 Classy Blue Dress Shoes|Scrooge's Store
-Classy Purple Dress Shoes
+Classy Purple Dress Shoes|Scrooge's Store, 4,000 Star Coins
 Colorful Collar Button-Down|Scrooge's Store
 Colorful Giraffe Shirt|Scrooge's Store
 Geometric Cuffed Pants|Friendship level 5 with Simba
 Gold and Purple Watch|Scrooge's Store
 Gray Claw Top|Scrooge's Store
 Green Claw Top|Scrooge's Store
-Grinning Hyena Backpack
-Happy Meerkat Backpack
+Grinning Hyena Backpack|Premium Shop, Pride Lands Backpack Set 2 bundle
+Happy Meerkat Backpack|Premium Shop, 2,250 Moonstones
 Jungle Couture Ensemble|Friendship level 10 with Pumbaa
 Jungle Couture Gown|Friendship level 10 with Timon
 Jungle Gladiator Sandals|Friendship level 2 with Timon
 "King of the Pride" Mane
 Lion Cub Backpack
-Merry Warthog Backpack
-Night Mite Wings
+Merry Warthog Backpack|Premium Shop, Pride Lands Backpack Set 1 bundle
+Night Mite Wings|The Infestation Part 1 quest (Timon, friendship level 9)
 Orange "Time Flies" Top|Scrooge's Store
 Orange Earrings|Probably Scrooge's Store, where its other colors are sold
-Orange Headwrap
+Orange Headwrap|Scrooge's Store
 Orange Sunrise Bracelet|Probably Scrooge's Store, where its other colors are sold
 Purple and Gray Silk Shirt|Probably Scrooge's Store, where its other colors are sold
 Purple Baby-Simba Crop Top|Probably Scrooge's Store, where its other colors are sold
 Purple Silk Shirt|Probably Scrooge's Store, where its other colors are sold
-Red Faux Trim Jacket
-Red Leafy Mane
+Red Faux Trim Jacket|Scrooge's Store, 8,000 Star Coins
+Red Leafy Mane|Finding Old Friends quest (Simba, The Lion King)
 Silver and Purple Watch|Probably Scrooge's Store, where its other colors are sold
 Tan Sunny Slacks
 White Sunny Slacks
