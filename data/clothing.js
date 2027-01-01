@@ -214,7 +214,7 @@ Green Gradient Shades|Scrooge's Store
 Green Tassel Earrings|Probably Scrooge's Store, where its other colors are sold
 Green Woven Camisole|Scrooge's Store
 Green Woven Shorts|Scrooge's Store
-Hooked Curly Topknot
+Hooked Curly Topknot|Scrooge's Store, 1,000 Star Coins
 Lava Pleather Jacket|Scrooge's Store
 Lush Blue Earrings
 Lush Green Earrings
