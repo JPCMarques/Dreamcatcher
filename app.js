@@ -4,10 +4,13 @@
 
   // ---- Saved progress ----
   const allAreas = Object.keys(DC.areas);
-  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, levels: {}, areas: allAreas.slice(), hideCollected: false, compact: false, premium: false, duties: false, hideMaxed: false, pick: "", pickList: "", farm: DC.farm.cleanFarm() });
+  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, levels: {}, areas: allAreas.slice(), hideCollected: false, compact: false, premium: false, duties: false, hideMaxed: false, pick: "", pickList: "", chooseRoll: false, rollOff: {}, farm: DC.farm.cleanFarm() });
   const renamed = new Map(Object.entries(DC.renamed));
   // Hangout roles: [name, base chance, area that unlocks it].
   const ROLES = [["Gardening", 20, "dv"], ["Fishing", 25, "dv"], ["Foraging", 25, "dv"], ["Digging", 25, "dv"], ["Mining", 25, "dv"], ["Timebending", 25, "ei"], ["Snippet Catching", 25, "sv"]];
+  // What the random pick can roll, when you choose it in Settings.
+  const ROLLS = [["quests", "Quests"], ["starpath", "Star Path duties"], ["friendship", "Friendship levels"]];
+  const rollKeys = () => ROLLS.map(r => r[0]).concat(DC.menu.map(c => "c:" + c.id));
   // Accepts only the shapes we write, so a damaged or foreign backup can't break the page.
   function clean(raw) {
     const s = blank();
@@ -27,6 +30,9 @@
     s.premium = !!raw.premium;
     s.duties = !!raw.duties;
     s.hideMaxed = !!raw.hideMaxed;
+    s.chooseRoll = !!raw.chooseRoll;
+    // What's unticked is what gets saved, so a type added later starts out ticked.
+    for (const key of rollKeys()) if (raw.rollOff && raw.rollOff[key]) s.rollOff[key] = 1;
     if (typeof raw.pick === "string") { s.pick = renamed.get(raw.pick) || raw.pick; s.pickList = String(raw.pickList || ""); }
     s.farm = DC.farm.cleanFarm(raw.farm);
     return s;
@@ -444,13 +450,45 @@
       <p><a href="${wiki(g.link)}">More on the wiki</a></p>`;
   }
 
+  let rollOpen = false;
+  function rollSettings() {
+    const box = (key, name, small) => `<li><label><input type="checkbox" data-roll="${esc(key)}"${state.rollOff[key] ? "" : " checked"}><span><b>${esc(name)}</b>${small ? `<small>${small}</small>` : ""}</span></label></li>`;
+    const on = DC.menu.filter(c => !state.rollOff["c:" + c.id]).length;
+    const small = { quests: "Story, realm, friendship and event quests you can start now", starpath: "Duties on your board, while a Star Path is on", friendship: "Characters and companions you've ticked that aren't maxed" };
+    return `<h2>Random pick</h2><ul class="rows opts"><li><label><input type="checkbox" id="chooseroll"${state.chooseRoll ? " checked" : ""}><span><b>Choose what gets rolled</b><small>For "Something to go after" on the home page</small></span></label></li></ul>
+      ${state.chooseRoll ? `<p class="note">Each ticked type is equally likely, as long as it has something left for you.</p>
+      <ul class="rows opts">${ROLLS.map(([key, name]) => box(key, name, small[key])).join("")}<li><label><input type="checkbox" id="rollall"${on ? " checked" : ""}><span><b>Collections</b><small>${on} of ${DC.menu.length} ticked</small></span></label></li></ul>
+      <details id="rollmenu"${rollOpen ? " open" : ""}><summary>Choose which collections</summary><ul class="rows opts">${DC.menu.map(c => box("c:" + c.id, c.title)).join("")}</ul></details>` : ""}`;
+  }
+  // Saves a change to those ticks, drops a pick whose type was just turned off, and keeps your place on the page.
+  function setRoll(box) {
+    if (box.id === "chooseroll") state.chooseRoll = box.checked;
+    else for (const key of box.id === "rollall" ? DC.menu.map(c => "c:" + c.id) : [box.dataset.roll]) { if (box.checked) delete state.rollOff[key]; else state.rollOff[key] = 1; }
+    if (state.chooseRoll && state.pick && state.rollOff[kindOfPick()]) state.pick = state.pickList = "";
+    save();
+    const y = window.scrollY, at = box.id ? "#" + box.id : `[data-roll="${CSS.escape(box.dataset.roll)}"]`, menu = document.getElementById("rollmenu");
+    rollOpen = !!menu && menu.open;
+    settingsPage(); window.scrollTo(0, y); main.querySelector(at).focus({ preventScroll: true });
+  }
+  function kindOfPick() {
+    const id = state.pick;
+    if (/^level:/.test(id)) return "friendship";
+    if (/^duty:/.test(id)) return "starpath";
+    if (linkable.some(q => q.id === id)) return "quests";
+    const list = DC.menu.find(c => c.title === state.pickList && c.items.some(i => i.id === id));
+    return list ? "c:" + list.id : "";
+  }
+
   function settingsPage() {
     main.innerHTML = `<h1>Settings</h1>
       <h2>Areas you own</h2><p class="note">Hidden areas disappear from every list and total. Your ticks are kept.</p>
-      <ul class="rows">${allAreas.map(a => `<li><label><input type="checkbox" data-area="${a}"${state.areas.includes(a) ? " checked" : ""}${a === "dv" ? " disabled" : ""}><span><b>${esc(DC.areas[a])}</b>${a === "dv" ? "<small>Base game</small>" : ""}</span></label></li>`).join("")}</ul>
-      <h2>Star Path</h2><ul class="rows"><li><label><input type="checkbox" id="premium"${state.premium ? " checked" : ""}><span><b>I have the Premium Star Path</b><small>6 duties on the board instead of 3, and any open routine set</small></span></label></li></ul>
+      <ul class="rows opts">${allAreas.map(a => `<li><label><input type="checkbox" data-area="${a}"${state.areas.includes(a) ? " checked" : ""}${a === "dv" ? " disabled" : ""}><span><b>${esc(DC.areas[a])}</b>${a === "dv" ? "<small>Base game</small>" : ""}</span></label></li>`).join("")}</ul>
+      <h2>Star Path</h2><ul class="rows opts"><li><label><input type="checkbox" id="premium"${state.premium ? " checked" : ""}><span><b>I have the Premium Star Path</b><small>6 duties on the board instead of 3, and any open routine set</small></span></label></li></ul>
+      ${rollSettings()}
       <h2>Move your progress</h2><p>Progress is saved in this browser only. Export a file here, then import it on your other device. Importing adds to the ticks already there.</p>
       <p class="buttons"><button id="export">Export progress</button> <label class="button">Import progress<input type="file" id="import" accept="application/json,.json"></label></p>`;
+    const all = document.getElementById("rollall"), ticked = DC.menu.filter(c => !state.rollOff["c:" + c.id]).length;
+    if (all) all.indeterminate = ticked > 0 && ticked < DC.menu.length;
     main.querySelectorAll("[data-area]").forEach(b => b.onchange = () => { state.areas = allAreas.filter(a => a === "dv" || main.querySelector(`[data-area="${a}"]`).checked); save(); });
     document.getElementById("export").onclick = () => {
       const a = document.createElement("a");
@@ -467,6 +505,7 @@
         for (const [id, t] of Object.entries(add.tasks)) state.tasks[id] = Math.max(t, state.tasks[id] || 0);
         Object.assign(state.hangouts, add.hangouts); Object.assign(state.levels, add.levels); Object.assign(state.farm.plans, add.farm.plans);
         state.areas = add.areas; state.hideCollected = add.hideCollected; state.premium = state.premium || add.premium;
+        state.chooseRoll = add.chooseRoll; state.rollOff = add.rollOff;
         save(); settingsPage(); say(`Imported ${Object.keys(add.done).length} ticks.`);
       } catch (err) { say("That file isn't a Dreamcatcher export. Nothing was changed."); e.target.value = ""; }
     };
@@ -729,20 +768,39 @@
   }
   const freshen = now => { openCache = new Map(); running = eventsOn(now); };
   const starPath = now => DC.events.find(e => e.slots && isOn(e, now));
+  // Quests that can be started now: story, realm and friendship quests, and those of events that are on.
+  const openQuests = () => [...new Set(DC.questLists.flatMap(l => l.items).concat(running.flatMap(e => e.items.filter(i => i.walk.who))))]
+    .filter(q => q.id !== state.pick && !isDone(q) && owned(q) && (!/^event:/.test(q.id) || running.some(e => e.items.includes(q))) && questReady(q));
+  const oneOf = list => list[Math.random() * list.length | 0];
   function pickOne() {
     const now = new Date(); freshen(now);
-    // With duties switched on, half of all picks are one from the board.
-    const path = state.duties && starPath(now), board = path ? boardOf(path, now).filter(d => d.id !== state.pick && peopleHere(d.text)) : [];
-    const duty = () => { state.pick = board[Math.random() * board.length | 0].id; state.pickList = path.title; };
-    if (board.length && Math.random() < .5) return duty();
+    const choose = state.chooseRoll, wanted = key => !choose || !state.rollOff[key];
+    const path = (choose ? wanted("starpath") : state.duties) && starPath(now), board = path ? boardOf(path, now).filter(d => d.id !== state.pick && peopleHere(d.text)) : [];
+    const take = (id, title) => { state.pick = id; state.pickList = title; };
+    const duty = () => take(oneOf(board).id, path.title);
+    // With duties switched on, and no choosing in Settings, half of all picks are one from the board.
+    if (!choose && board.length && Math.random() < .5) return duty();
     const all = every().filter(i => i.id !== state.pick && canGoAfter(i, now));
     // A list first, then an item, so the thousands of furniture pieces don't crowd out everything else.
-    const lists = DC.menu.map(c => ({ title: c.title, items: c.items.filter(i => all.includes(i)) }))
-      .concat([["Character friendship", friends()], ["Companion friendship", pals()]].map(([title, who]) => ({ title, items: who.filter(i => levelOf(i) < maxLevel(i)).map(i => ({ id: "level:" + i.id })).filter(i => i.id !== state.pick) })))
-      .filter(c => c.items.length);
-    if (!lists.length) return board.length ? duty() : undefined;
-    const list = lists[Math.random() * lists.length | 0];
-    state.pick = list.items[Math.random() * list.items.length | 0].id; state.pickList = list.title;
+    const collections = DC.menu.filter(c => wanted("c:" + c.id)).map(c => ({ title: c.title, items: c.items.filter(i => all.includes(i)) })).filter(c => c.items.length);
+    const levels = !wanted("friendship") ? [] : [["Character friendship", friends()], ["Companion friendship", pals()]]
+      .map(([title, who]) => ({ title, items: who.filter(i => levelOf(i) < maxLevel(i)).map(i => ({ id: "level:" + i.id })).filter(i => i.id !== state.pick) })).filter(c => c.items.length);
+    const fromList = lists => () => { const list = oneOf(lists); take(oneOf(list.items).id, list.title); };
+    if (!choose) {
+      const lists = collections.concat(levels);
+      return lists.length ? fromList(lists)() : board.length ? duty() : undefined;
+    }
+    // Chosen in Settings: a type first, each as likely as the others.
+    const quests = wanted("quests") ? openQuests() : [];
+    const types = [collections.length && fromList(collections), levels.length && fromList(levels), board.length && duty,
+      quests.length && (() => { const q = oneOf(quests); take(q.id, /^event:/.test(q.id) ? "Event quest" : "Quest"); })].filter(Boolean);
+    if (types.length) oneOf(types)();
+  }
+  function questCard(q, about, button) {
+    const walk = q.walk || {}, e = /^event:/.test(q.id) && DC.events.find(e => e.items.includes(q));
+    return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what"><div><h3>${esc(q.name)}</h3><p class="note">${esc(state.pickList)}${walk.who ? " · " + esc(walk.who) : ""}</p></div></div>
+      ${e ? `<p><em class="tag">Limited</em> ${esc(e.title)} only, which ends ${day(lastDay(e))}.</p>` : ""}${walk.needs ? `<p>Needs: ${esc(walk.needs)}</p>` : ""}
+      <p><label><input type="checkbox" data-id="${esc(q.id)}"${isDone(q) ? " checked" : ""}> Done</label> · <a href="#/quest/${encodeURIComponent(q.id)}">Steps</a></p><p>${button}</p>${about}</section>`;
   }
   function levelCard(i, about, button) {
     const character = /^characters:/.test(i.id), left = maxLevel(i) - levelOf(i);
@@ -774,11 +832,13 @@
     const open = f ? openWays(f, new Date()) : [];
     // Only called limited when every way that works now has a limit.
     const limits = open.length && open.every(x => x.limit) ? [...new Set(open.map(x => x.limit))] : [];
-    const button = `<button type="button" id="go-after">${i || friend || duty ? "Give me another" : "Pick something for me to get"}</button>`;
-    const about = `<p class="note">Only things you can get right now. If one is only around for a while, it says so. Quest rewards and duties only come up once the villagers they need are ticked, and rewards also wait for their quests and friendship levels. Shop stock and weather are left out, because the site can't know them.</p>`;
-    const toggle = path ? `<label class="check"><input type="checkbox" id="duties-too"${state.duties ? " checked" : ""}> Make half of picks ${esc(path.title)} duties</label>` : "";
+    const button = `<button type="button" id="go-after">${i || friend || duty || linkable.some(q => q.id === state.pick) ? "Give me another" : "Pick something for me to get"}</button>`;
+    const about = `<p class="note">Only things you can get right now. If one is only around for a while, it says so. Quests, quest rewards and duties only come up once the villagers they need are ticked, and quests and rewards also wait for their earlier quests and friendship levels. Opened areas and realms aren't tracked. Shop stock and weather are left out, because the site can't know them. <a href="#/settings">Choose what gets rolled</a></p>`;
+    const quest = linkable.find(q => q.id === state.pick);
+    const toggle = path && !state.chooseRoll ? `<label class="check"><input type="checkbox" id="duties-too"${state.duties ? " checked" : ""}> Make half of picks ${esc(path.title)} duties</label>` : "";
     if (duty) return dutyCard(path, duty, now, toggle, button);
     if (friend) return levelCard(friend, toggle + about, button);
+    if (quest) return questCard(quest, toggle + about, button);
     if (!i) return `<section class="answer goafter"><h2>Something to go after</h2>${toggle}${about}<p>${button}</p></section>`;
     return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what">${iconOf(i)}<div><h3>${esc(i.name)}</h3><p class="note">${esc(state.pickList)}</p></div></div>
       ${limits.length ? `<p><em class="tag">Limited</em> ${esc(limits.join(" "))}</p>` : ""}${open.length ? `<ul class="ways">${open.map(x => wayRow(x.w)).join("")}</ul>` : `<p class="empty">Not obtainable right now. Keep it for later or ask for another.</p>`}
@@ -804,7 +864,7 @@
     document.getElementById("go-after").onclick = () => {
       pickOne();
       save();
-      if (!state.pick) say("Nothing left to suggest in the areas you own.");
+      if (!state.pick) say(state.chooseRoll ? "Nothing left to suggest for what you ticked in Settings." : "Nothing left to suggest in the areas you own.");
       home(); document.getElementById("go-after").focus({ preventScroll: true });
     };
   }
@@ -839,7 +899,7 @@
     else if (page === "guides") main.innerHTML = `<h1>Guides</h1><p class="lead">How each activity works, and the quests that unlock or upgrade it.</p><ul class="cards">${DC.guides.filter(owned).map(g => `<li><a href="#/guides/${g.id}"><b>${esc(g.title)}</b><small>${g.quests.filter(q => owned(DC.findQuest(q[0]))).length} quests</small></a></li>`).join("")}</ul>`;
     else if (page === "hangout") hangoutPage();
     else if (page === "farm") farmPage();
-    else if (page === "settings") settingsPage();
+    else if (page === "settings") { rollOpen = false; settingsPage(); }
     else if (page === "sources") sourcesPage();
     else home();
     document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#/" + (page === "quest" ? "quests" : page === "scan" ? "collect" : page) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
@@ -853,6 +913,7 @@
     if (e.target.id === "compact") { state.compact = on; save(); showCompact(); }
     if (e.target.id === "duties-too") { state.duties = on; save(); }
     if (e.target.id === "premium") { state.premium = on; save(); }
+    if (e.target.dataset.roll || e.target.id === "chooseroll" || e.target.id === "rollall") setRoll(e.target);
     if (e.target.id === "hidemaxed") { state.hideMaxed = on; save(); hangoutPage(); document.getElementById("hidemaxed").focus(); }
     if (id) { if (on) state.done[id] = 1; else delete state.done[id]; save(); if (main.ondone) main.ondone(id, on); }
     if (task) { if (on) state.tasks[task] = Date.now(); else delete state.tasks[task]; save(); }
