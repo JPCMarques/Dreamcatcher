@@ -215,7 +215,7 @@
   DC.questLists = [
     { id: "story", title: "Story quests", items: grouped("quest", DC.quests.story, true) },
     { id: "realm", title: "Realm quests", items: grouped("quest", DC.quests.realm, true) },
-    { id: "friendship", title: "Friendship quests", items: grouped("quest", DC.quests.friendship, true) }
+    { id: "friendship", title: "Friendship quests", items: grouped("quest", DC.quests.friendship, true).sort((x, y) => x.group.localeCompare(y.group)) }
   ];
   const quests = DC.questLists.flatMap(q => q.items);
   // Walkthrough text becomes `walk` on the quest it names.
