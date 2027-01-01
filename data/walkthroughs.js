@@ -4659,4 +4659,18 @@ Dig up 3 Greek Clay, pick 3 Greek Flowers and shovel 3 Sylvan Wood from stumps, 
 Wear the headband and remove the dark thorns.
 In the arena, run the obstacle course and light the moonlight beacons. Getting all coins within 2 minutes is optional.
 Clear the Dark Woods with more beacons and find Hercules at the cliffs.
+# A Defender's Training|Mulan|The Mulan Realm open|
+Catch 10 Salmon just outside the camp and put them in the cauldron. This is Fishing for Precision.
+Smash the 8 training bricks by the tents with your Pickaxe. This is Brick Breaking.
+Put on Mulan's training weights and collect the 8 pebbles in the maze. This is Orienteering.
+Return to Mulan.
+# Speedrun Crash Course|Phil|Moonlighting as a Hero|
+Talk to Phil in the dark woods.
+Catch 5 Pegasus Feathers (golden sparkles) and break the Winged Boots out of the marble pile at the back of the woods.
+Follow Phil to the Arena and put them on the Hermes Pedestal.
+Find one each: Aegean Delights and Legendary Goldfish (the pond below the big waterfall), Greek Cheese (behind a rock by the entrance to the woods), and Greek Fruits and Veggies and Giant Lettuce (by the long lounge chair).
+Cook the Legendary Meal at the fire pit by the Arena, clearing the coals with your Shovel. Put the meal on the pedestal and wear the Winged Boots.
+Run the Hermes obstacle course in under 5 minutes.
+Go back to the dark woods with the wing symbol, talk to Hercules and use the Hermes point at the cliff edge.
+Talk to Hercules on the other side.
 `;
