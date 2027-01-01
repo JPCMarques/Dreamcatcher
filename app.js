@@ -427,21 +427,29 @@
   const options = (values, picked, label) => values.map(v => `<option value="${esc(v)}"${v === picked ? " selected" : ""}>${esc(label ? label(v) : v)}</option>`).join("");
   const levelSelect = i => `<select data-level="${esc(i.id)}" aria-label="Friendship level of ${esc(i.name)}">${options(Array.from({ length: maxLevel(i) }, (x, n) => n + 1), levelOf(i), v => "Level " + v + (v === maxLevel(i) ? " (max)" : ""))}</select>`;
   // The chance of extra items per skill: base, plus 3.5% a level for the one hanging out and 1% a level for every other
-  // with the same role. The highest level is the best one to take along.
+  // with the same role. Who to take: one whose friendship can still grow comes before a maxed one, then the highest level.
+  const unmaxedFirst = (a, b) => (levelOf(a) === maxLevel(a)) - (levelOf(b) === maxLevel(b)) || levelOf(b) - levelOf(a);
   function skillCards() {
     const list = friends();
     return ROLES.filter(r => state.areas.includes(r[2])).map(([role, base]) => {
-      const mine = list.filter(c => state.hangouts[c.id] === role).sort((a, b) => levelOf(b) - levelOf(a));
-      const chance = mine.length && base + mine.reduce((n, c) => n + levelOf(c), 0) + 2.5 * levelOf(mine[0]);
-      return `<li><b>${esc(role)}</b><strong>${mine.length ? chance + "%" : "–"}</strong><small>${mine.length ? `${mine.length} assigned. Best to take: ${esc(mine[0].name)}` : "No one yet"}</small></li>`;
+      const mine = list.filter(c => state.hangouts[c.id] === role).sort(unmaxedFirst), best = mine[0];
+      const chance = c => base + mine.reduce((n, x) => n + levelOf(x), 0) + 2.5 * levelOf(c);
+      const top = mine.slice().sort((a, b) => levelOf(b) - levelOf(a))[0];
+      return `<li><b>${esc(role)}</b><strong>${best ? chance(best) + "%" : "–"}</strong><small>${best ? `${mine.length} assigned. Best to take: ${esc(best.name)}, level ${levelOf(best)}${levelOf(best) < maxLevel(best) ? "" : " (max)"}${chance(top) > chance(best) ? `. ${esc(top.name)} gives ${chance(top)}%` : ""}` : "No one yet"}</small></li>`;
     }).join("");
+  }
+  // Companions have no role, but their friendship grows with whatever you do, so name some that can still grow.
+  function palTip() {
+    const grow = pals().filter(c => levelOf(c) < maxLevel(c)).sort(unmaxedFirst);
+    return grow.length ? `Also take a companion that isn't maxed: ${grow.slice(0, 3).map(c => `${esc(c.name)}, level ${levelOf(c)}`).join("; ")}${grow.length > 3 ? `, or ${grow.length - 3} more below` : ""}.` : "";
   }
   function hangoutPage() {
     const list = friends(), others = pals(), roles = ROLES.filter(r => state.areas.includes(r[2])).map(r => r[0]);
     const who = (i, controls) => `<li>${iconOf(i)}<b>${esc(i.name)}</b>${controls}</li>`;
     main.innerHTML = `<h1>Hangout</h1>
       <h2>Bonus by skill</h2><ul class="skills" id="skills">${skillCards()}</ul>
-      <p class="note">The chance of an extra item while you hang out with the best villager for that skill. At 100% or more you get one every time. The others with the same role count even when they aren't with you.</p>
+      <p class="note" id="paltip">${palTip()}</p>
+      <p class="note">The chance of an extra item while you hang out with the villager named. Ones whose friendship can still grow come first. At 100% or more you get one every time. The others with the same role count even when they aren't with you.</p>
       <h2>Your villagers</h2>${list.length ? `<p class="note">The characters you've ticked in <a href="#/collect/characters">Characters</a>. Set each friendship level as it is in your game. To change a role there, craft that role's Training Manual and give it to the villager.</p>
       <ul class="rows hang">${list.map(c => who(c, `<select data-role="${esc(c.id)}" aria-label="Role of ${esc(c.name)}"><option value="">No role</option>${options(roles, state.hangouts[c.id])}</select> ${levelSelect(c)}`)).join("")}</ul>`
       : `<p class="empty">Tick the characters you've unlocked in <a href="#/collect/characters">Characters</a> and they'll appear here.</p>`}
@@ -460,7 +468,7 @@
     }
     save();
     const skills = document.getElementById("skills");
-    if (skills) skills.innerHTML = skillCards();
+    if (skills) { skills.innerHTML = skillCards(); document.getElementById("paltip").innerHTML = palTip(); }
     if (select.closest(".goafter")) { home(); main.querySelector(".goafter [data-level]").focus({ preventScroll: true }); }
   }
 
