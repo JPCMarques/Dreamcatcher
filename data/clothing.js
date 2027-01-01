@@ -902,20 +902,20 @@ Basic Baseball Cap
 Basic Blazer|The Boutique, 300 Daisy Coins
 Basic Chelsea Boots|The Boutique, 100 Daisy Coins
 Basic Circle Scarf|The Boutique, 100 Daisy Coins
-Basic Cottage Dress
-Basic Cropped Cardigan
+Basic Cottage Dress|Touch of Magic base design
+Basic Cropped Cardigan|Touch of Magic base design
 Basic Dress Shoes|The Boutique, 100 Daisy Coins
 Basic Fashion Jacket|The Boutique, 1,000 Daisy Coins
 Basic Fedora|The Boutique, 300 Daisy Coins
 Basic Headphones|The Boutique, 300 Daisy Coins
-Basic Hoodie
+Basic Hoodie|Touch of Magic base design
 Basic Hoodie (2)|The Boutique, 300 Daisy Coins
-Basic Horizontal Mermaid
-Basic Long-Sleeved Gown
-Basic Mickey Hat
+Basic Horizontal Mermaid|Merfolk form default option
+Basic Long-Sleeved Gown|Touch of Magic base design
+Basic Mickey Hat|Touch of Magic base design
 Basic Silk Gloves|The Boutique, 100 Daisy Coins
-Basic Spirit Jersey
-Basic Sweater
+Basic Spirit Jersey|Touch of Magic base design
+Basic Sweater|Christmas Day Gift (2024)
 Basic Sweetheart Strapless Gown
 Basic T-Shirt Dress
 Basic Tank Top
