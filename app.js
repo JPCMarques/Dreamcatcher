@@ -4,7 +4,7 @@
 
   // ---- Saved progress ----
   const allAreas = Object.keys(DC.areas);
-  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, areas: allAreas.slice(), hideCollected: false, compact: false });
+  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, levels: {}, areas: allAreas.slice(), hideCollected: false, compact: false });
   const renamed = new Map(Object.entries(DC.renamed));
   // Hangout roles: [name, base chance, area that unlocks it].
   const ROLES = [["Gardening", 20, "dv"], ["Fishing", 25, "dv"], ["Foraging", 25, "dv"], ["Digging", 25, "dv"], ["Mining", 25, "dv"], ["Timebending", 25, "ei"], ["Snippet Catching", 25, "sv"]];
@@ -14,7 +14,13 @@
     if (!raw || typeof raw !== "object") return s;
     for (const id of Object.keys(raw.done || {})) if (raw.done[id]) s.done[renamed.get(id) || id] = 1;
     for (const [id, t] of Object.entries(raw.tasks || {})) if (Number.isFinite(t)) s.tasks[id] = t;
-    for (const [id, h] of Object.entries(raw.hangouts || {})) if (Array.isArray(h) && ROLES.some(r => r[0] === h[0]) && Number.isInteger(h[1]) && h[1] >= 2 && h[1] <= 10) s.hangouts[renamed.get(id) || id] = [h[0], h[1]];
+    const level = (id, n, min) => { if (Number.isInteger(n) && n >= min && n <= 10) s.levels[renamed.get(id) || id] = n; };
+    // Older saves kept the level beside the role, as [role, level].
+    for (const [id, h] of Object.entries(raw.hangouts || {})) {
+      const [role, n] = Array.isArray(h) ? h : [h];
+      if (ROLES.some(r => r[0] === role)) { s.hangouts[renamed.get(id) || id] = role; level(id, n, 2); }
+    }
+    for (const [id, n] of Object.entries(raw.levels || {})) level(id, n, 1);
     if (Array.isArray(raw.areas)) s.areas = allAreas.filter(a => a === "dv" || raw.areas.includes(a));
     s.hideCollected = !!raw.hideCollected;
     s.compact = !!raw.compact;
@@ -404,44 +410,58 @@
         const add = clean(raw);
         Object.assign(state.done, add.done);
         for (const [id, t] of Object.entries(add.tasks)) state.tasks[id] = Math.max(t, state.tasks[id] || 0);
-        Object.assign(state.hangouts, add.hangouts);
+        Object.assign(state.hangouts, add.hangouts); Object.assign(state.levels, add.levels);
         state.areas = add.areas; state.hideCollected = add.hideCollected;
         save(); settingsPage(); say(`Imported ${Object.keys(add.done).length} ticks.`);
       } catch (err) { say("That file isn't a Dreamcatcher export. Nothing was changed."); e.target.value = ""; }
     };
   }
 
-  // ---- Hangout ----
-  const friends = () => DC.findList("characters").items.filter(i => owned(i) && isDone(i)).sort((a, b) => a.name.localeCompare(b.name));
+  // ---- Friendship and hangouts ----
+  const inList = id => DC.findList(id).items.filter(i => owned(i) && isDone(i));
+  const byName = (a, b) => a.name.localeCompare(b.name);
+  const friends = () => inList("characters").sort(byName);
+  const pals = () => [...new Map(inList("adventure").concat(inList("companions")).map(i => [i.id, i])).values()].sort(byName);
+  const maxLevel = i => /^characters:/.test(i.id) ? 10 : 5;
+  const levelOf = i => Math.min(state.levels[i.id] || 1, maxLevel(i));
+  const options = (values, picked, label) => values.map(v => `<option value="${esc(v)}"${v === picked ? " selected" : ""}>${esc(label ? label(v) : v)}</option>`).join("");
+  const levelSelect = i => `<select data-level="${esc(i.id)}" aria-label="Friendship level of ${esc(i.name)}">${options(Array.from({ length: maxLevel(i) }, (x, n) => n + 1), levelOf(i), v => "Level " + v + (v === maxLevel(i) ? " (max)" : ""))}</select>`;
   // The chance of extra items per skill: base, plus 3.5% a level for the one hanging out and 1% a level for every other
   // with the same role. The highest level is the best one to take along.
   function skillCards() {
     const list = friends();
     return ROLES.filter(r => state.areas.includes(r[2])).map(([role, base]) => {
-      const mine = list.filter(c => (state.hangouts[c.id] || [])[0] === role).sort((a, b) => state.hangouts[b.id][1] - state.hangouts[a.id][1]);
-      const chance = mine.length && base + mine.reduce((n, c) => n + state.hangouts[c.id][1], 0) + 2.5 * state.hangouts[mine[0].id][1];
+      const mine = list.filter(c => state.hangouts[c.id] === role).sort((a, b) => levelOf(b) - levelOf(a));
+      const chance = mine.length && base + mine.reduce((n, c) => n + levelOf(c), 0) + 2.5 * levelOf(mine[0]);
       return `<li><b>${esc(role)}</b><strong>${mine.length ? chance + "%" : "–"}</strong><small>${mine.length ? `${mine.length} assigned. Best to take: ${esc(mine[0].name)}` : "No one yet"}</small></li>`;
     }).join("");
   }
-  const options = (values, picked, label) => values.map(v => `<option value="${esc(v)}"${v === picked ? " selected" : ""}>${esc(label ? label(v) : v)}</option>`).join("");
   function hangoutPage() {
-    const list = friends(), roles = ROLES.filter(r => state.areas.includes(r[2])).map(r => r[0]);
-    const levels = [2, 3, 4, 5, 6, 7, 8, 9, 10];
+    const list = friends(), others = pals(), roles = ROLES.filter(r => state.areas.includes(r[2])).map(r => r[0]);
+    const who = (i, controls) => `<li>${iconOf(i)}<b>${esc(i.name)}</b>${controls}</li>`;
     main.innerHTML = `<h1>Hangout</h1>
       <h2>Bonus by skill</h2><ul class="skills" id="skills">${skillCards()}</ul>
       <p class="note">The chance of an extra item while you hang out with the best villager for that skill. At 100% or more you get one every time. The others with the same role count even when they aren't with you.</p>
-      <h2>Your villagers</h2>${list.length ? `<p class="note">The characters you've ticked in <a href="#/collect/characters">Characters</a>. A new role starts at level 10, so lower it where your friendship isn't there yet. To change a role in the game, craft that role's Training Manual and give it to the villager.</p>
-      <ul class="rows hang">${list.map(c => { const [role, level] = state.hangouts[c.id] || ["", 10]; return `<li>${iconOf(c)}<b>${esc(c.name)}</b>
-        <select data-role="${esc(c.id)}" aria-label="Role of ${esc(c.name)}"><option value="">No role</option>${options(roles, role)}</select>
-        <select data-level="${esc(c.id)}" aria-label="Friendship level of ${esc(c.name)}"${role ? "" : " disabled"}>${options(levels, level, v => "Level " + v)}</select></li>`; }).join("")}</ul>`
-      : `<p class="empty">Tick the characters you've unlocked in <a href="#/collect/characters">Characters</a> and they'll appear here.</p>`}`;
+      <h2>Your villagers</h2>${list.length ? `<p class="note">The characters you've ticked in <a href="#/collect/characters">Characters</a>. Set each friendship level as it is in your game. To change a role there, craft that role's Training Manual and give it to the villager.</p>
+      <ul class="rows hang">${list.map(c => who(c, `<select data-role="${esc(c.id)}" aria-label="Role of ${esc(c.name)}"><option value="">No role</option>${options(roles, state.hangouts[c.id])}</select> ${levelSelect(c)}`)).join("")}</ul>`
+      : `<p class="empty">Tick the characters you've unlocked in <a href="#/collect/characters">Characters</a> and they'll appear here.</p>`}
+      <h2>Your companions</h2>${others.length ? `<p class="note">The companions you've ticked in <a href="#/collect/companions">Companions</a> and <a href="#/collect/adventure">Adventure Companions</a>. They max out at level 5.</p>
+      <ul class="rows hang">${others.map(c => who(c, levelSelect(c))).join("")}</ul>`
+      : `<p class="empty">Tick the companions you have in <a href="#/collect/companions">Companions</a> and they'll appear here.</p>`}`;
   }
-  function setHangout(select) {
-    const id = select.dataset.role || select.dataset.level, row = select.closest("li");
-    const role = row.querySelector("[data-role]").value, level = row.querySelector("[data-level]");
-    level.disabled = !role;
-    if (role) state.hangouts[id] = [role, +level.value]; else delete state.hangouts[id];
-    save(); document.getElementById("skills").innerHTML = skillCards();
+  function setFriendship(select) {
+    const { role, level } = select.dataset, id = role || level;
+    if (role) { if (select.value) state.hangouts[id] = select.value; else delete state.hangouts[id]; }
+    else state.levels[id] = +select.value;
+    // Only villagers at level 2 or more can hang out, so one with a role is at least that.
+    if (state.hangouts[id] && !(state.levels[id] >= 2)) {
+      state.levels[id] = 2;
+      const box = main.querySelector(`[data-level="${CSS.escape(id)}"]`); if (box) box.value = "2";
+    }
+    save();
+    const skills = document.getElementById("skills");
+    if (skills) skills.innerHTML = skillCards();
+    if (select.closest(".goafter")) { home(); main.querySelector(".goafter [data-level]").focus({ preventScroll: true }); }
   }
 
   function sourcesPage() {
@@ -529,19 +549,30 @@
     const now = new Date(); freshen(now);
     const all = every().filter(i => i.id !== goAfter && canGoAfter(i, now));
     // A list first, then an item, so the thousands of furniture pieces don't crowd out everything else.
-    const lists = DC.menu.map(c => ({ title: c.title, items: c.items.filter(i => all.includes(i)) })).filter(c => c.items.length);
+    const lists = DC.menu.map(c => ({ title: c.title, items: c.items.filter(i => all.includes(i)) }))
+      .concat([["Character friendship", friends()], ["Companion friendship", pals()]].map(([title, who]) => ({ title, items: who.filter(i => levelOf(i) < maxLevel(i)).map(i => ({ id: "level:" + i.id })).filter(i => i.id !== goAfter) })))
+      .filter(c => c.items.length);
     if (!lists.length) return;
     const list = lists[Math.random() * lists.length | 0];
     goAfter = list.items[Math.random() * list.items.length | 0].id; listsUsed = list.title;
   }
+  function levelCard(i, about, button) {
+    const character = /^characters:/.test(i.id), left = maxLevel(i) - levelOf(i);
+    return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what">${iconOf(i)}<div><h3>Raise friendship with ${esc(i.name)}</h3><p class="note">${esc(listsUsed)}</p></div></div>
+      <p>${left ? `Level ${levelOf(i)} of ${maxLevel(i)}, ${left} to go.` : "Maxed out."}</p>
+      <p>${character ? "Talk to them for the daily discussion, give gifts (their favorite things of the day count most), hang out together while you gather, and do their quests." : "Take them with you while you mine, fish, dig, forage or garden. Petting them and taking a selfie help too, a limited number of times."}</p>
+      <p><label>Now at ${levelSelect(i)}</label></p><p>${button}</p></section>`;
+  }
   function goAfterCard() {
+    const friend = goAfter.startsWith("level:") && friends().concat(pals()).find(x => "level:" + x.id === goAfter);
     const i = goAfter && every().find(x => x.id === goAfter), f = i && findOf(i);
     freshen(new Date());
     const open = f ? openWays(f, new Date()) : [];
     // Only called limited when every way that works now has a limit.
     const limits = open.length && open.every(x => x.limit) ? [...new Set(open.map(x => x.limit))] : [];
-    const button = `<button type="button" id="go-after">${i ? "Give me another" : "Pick something for me to get"}</button>`;
+    const button = `<button type="button" id="go-after">${i || friend ? "Give me another" : "Pick something for me to get"}</button>`;
     const about = `<p class="note">Only things you can get right now. If one is only around for a while, it says so. Shop stock and weather are left out, because the site can't know them.</p>`;
+    if (friend) return levelCard(friend, about, button);
     if (!i) return `<section class="answer goafter"><h2>Something to go after</h2>${about}<p>${button}</p></section>`;
     return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what">${iconOf(i)}<div><h3>${esc(i.name)}</h3><p class="note">${esc(listsUsed)}</p></div></div>
       ${limits.length ? `<p><em class="tag">Limited</em> ${esc(limits.join(" "))}</p>` : ""}<ul class="ways">${open.map(x => wayRow(x.w)).join("")}</ul>
@@ -604,7 +635,7 @@
   }
   main.addEventListener("change", e => {
     const { id, task } = e.target.dataset, on = e.target.checked;
-    if (e.target.dataset.role || e.target.dataset.level) setHangout(e.target);
+    if (e.target.dataset.role || e.target.dataset.level) setFriendship(e.target);
     if (e.target.id === "compact") { state.compact = on; save(); showCompact(); }
     if (id) { if (on) state.done[id] = 1; else delete state.done[id]; save(); if (main.ondone) main.ondone(id, on); }
     if (task) { if (on) state.tasks[task] = Date.now(); else delete state.tasks[task]; save(); }
