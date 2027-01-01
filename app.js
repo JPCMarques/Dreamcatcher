@@ -4,7 +4,7 @@
 
   // ---- Saved progress ----
   const allAreas = Object.keys(DC.areas);
-  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, levels: {}, areas: allAreas.slice(), hideCollected: false, compact: false });
+  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, levels: {}, areas: allAreas.slice(), hideCollected: false, compact: false, premium: false, duties: false, pick: "", pickList: "" });
   const renamed = new Map(Object.entries(DC.renamed));
   // Hangout roles: [name, base chance, area that unlocks it].
   const ROLES = [["Gardening", 20, "dv"], ["Fishing", 25, "dv"], ["Foraging", 25, "dv"], ["Digging", 25, "dv"], ["Mining", 25, "dv"], ["Timebending", 25, "ei"], ["Snippet Catching", 25, "sv"]];
@@ -24,6 +24,9 @@
     if (Array.isArray(raw.areas)) s.areas = allAreas.filter(a => a === "dv" || raw.areas.includes(a));
     s.hideCollected = !!raw.hideCollected;
     s.compact = !!raw.compact;
+    s.premium = !!raw.premium;
+    s.duties = !!raw.duties;
+    if (typeof raw.pick === "string") { s.pick = renamed.get(raw.pick) || raw.pick; s.pickList = String(raw.pickList || ""); }
     return s;
   }
   let state = blank(), saveFailed = false;
@@ -286,16 +289,50 @@
     main.innerHTML = `<h1>Events</h1><h2>On now</h2>${on.length ? list(on, e => ends(e, now)) : `<p class="empty">No events in this guide are running today.</p>`}
       ${past.length ? `<h2>Earlier events</h2><p class="note">These dates have passed. Seasonal events may come back, but no return is confirmed. Use the guides to prepare.</p>${list(past, ran)}` : ""}`;
   }
+  // ---- Star Path duties ----
+  // The board holds 3 duties (6 with Premium) and refills in list order. Routine sets open weekly: Premium may work on
+  // any open set, the free track only on the oldest unfinished one.
+  function dutiesOf(e) {
+    const duty = (line, id, routine) => { const [text, tokens] = line.split("|"); return { id: `duty:${e.id}:${id}`, text, tokens, routine }; };
+    const regular = e.duties.split("; ").map((line, n) => duty(line, n + 1));
+    const weeks = (e.routine || []).map(([from, lines], w) => ({ from, list: lines.map((line, n) => duty(line, `w${w + 1}-${n + 1}`, w + 1)) }));
+    return { regular, weeks };
+  }
+  function boardOf(e, now) {
+    if (!e.slots || !isOn(e, now)) return [];
+    const { regular, weeks } = dutiesOf(e), left = d => !isDone(d);
+    const [y, m, d] = [now.getFullYear(), now.getMonth() + 1, now.getDate()], today = `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+    let sets = weeks.filter(w => w.from <= today).map(w => w.list.filter(left)).filter(l => l.length);
+    if (!state.premium) sets = sets.slice(0, 1);
+    return regular.filter(left).slice(0, e.slots[state.premium ? 1 : 0]).concat(...sets);
+  }
+  const dutyRow = (d, on) => row({ id: d.id, name: d.text }, `${d.routine ? `Week ${d.routine} routine. ` : ""}${d.tokens} tokens`, on ? "On your board" : "");
+  function dutySection(e, now) {
+    if (!e.slots) {
+      const list = e.duties.split("; ").map(d => d.split("|"));
+      return `<details><summary><h2>Duties</h2> <span class="count">${list.length}</span></summary><p class="note">${esc(e.dutyNote)}</p><ol class="prose">${list.map(([t, n]) => `<li>${esc(t)} <span class="count">${n} tokens</span></li>`).join("")}</ol></details>`;
+    }
+    const { regular, weeks } = dutiesOf(e), board = new Set(boardOf(e, now).map(d => d.id));
+    const all = weeks.flatMap(w => w.list).concat(regular);
+    return `<details id="duties"><summary><h2>Duties</h2> <span class="count">${all.filter(isDone).length} of ${all.length}</span></summary><p class="note">${esc(e.dutyNote)} Premium is set in <a href="#/settings">Settings</a>.</p>
+      <h3>Weekly routine</h3><ul class="rows compact">${weeks.flatMap(w => w.list).map(d => dutyRow(d, board.has(d.id))).join("")}</ul>
+      <h3>Regular</h3><ul class="rows compact">${regular.map(d => dutyRow(d, board.has(d.id))).join("")}</ul></details>`;
+  }
   function eventPage(e) {
     const now = new Date(), prose = a => `<ol class="prose">${a.map(t => `<li>${esc(t)}</li>`).join("")}</ol>`;
-    const duties = e.duties ? e.duties.split("; ").map(d => d.split("|")) : [];
     main.innerHTML = `<a class="back" href="#/events">All events</a><h1>${esc(e.title)}</h1>
       <p class="lead">${isOn(e, now) ? ends(e, now) : now < e.opens ? "Starts " + day(e.opens) : ran(e) + ". A return isn't confirmed."}</p><p class="total" id="total">${bar(count(e.items))}</p>
       <p>${esc(e.intro)}</p>${e.how ? `<h2>How to take part</h2>${prose(e.how)}` : ""}
       ${[["Quests", i => i.walk.who], ["Checklist", i => !i.walk.who]].map(([title, test]) => [title, e.items.filter(test)]).filter(x => x[1].length).map(([title, list]) => `<h2>${title}</h2><ul class="rows">${list.map(i => walkRow(i, "")).join("")}</ul>`).join("")}
-      ${duties.length ? `<details><summary><h2>Duties</h2> <span class="count">${duties.length}</span></summary><p class="note">${esc(e.dutyNote)}</p><ol class="prose">${duties.map(([t, n]) => `<li>${esc(t)} <span class="count">${n} tokens</span></li>`).join("")}</ol></details>` : ""}
+      ${e.duties ? dutySection(e, now) : ""}
       <p><a href="${wiki(e.link)}">More on the wiki</a></p>`;
-    main.ondone = () => { document.getElementById("total").innerHTML = bar(count(e.items)); };
+    main.ondone = id => {
+      document.getElementById("total").innerHTML = bar(count(e.items));
+      if (!id.startsWith("duty:")) return;
+      eventPage(e);
+      document.getElementById("duties").open = true;
+      main.querySelector(`[data-id="${CSS.escape(id)}"]`).focus({ preventScroll: true });
+    };
   }
 
   // ---- Where to get ----
@@ -394,6 +431,7 @@
     main.innerHTML = `<h1>Settings</h1>
       <h2>Areas you own</h2><p class="note">Hidden areas disappear from every list and total. Your ticks are kept.</p>
       <ul class="rows">${allAreas.map(a => `<li><label><input type="checkbox" data-area="${a}"${state.areas.includes(a) ? " checked" : ""}${a === "dv" ? " disabled" : ""}><span><b>${esc(DC.areas[a])}</b>${a === "dv" ? "<small>Base game</small>" : ""}</span></label></li>`).join("")}</ul>
+      <h2>Star Path</h2><ul class="rows"><li><label><input type="checkbox" id="premium"${state.premium ? " checked" : ""}><span><b>I have the Premium Star Path</b><small>6 duties on the board instead of 3, and any open routine set</small></span></label></li></ul>
       <h2>Move your progress</h2><p>Progress is saved in this browser only. Export a file here, then import it on your other device. Importing adds to the ticks already there.</p>
       <p class="buttons"><button id="export">Export progress</button> <label class="button">Import progress<input type="file" id="import" accept="application/json,.json"></label></p>`;
     main.querySelectorAll("[data-area]").forEach(b => b.onchange = () => { state.areas = allAreas.filter(a => a === "dv" || main.querySelector(`[data-area="${a}"]`).checked); save(); });
@@ -411,7 +449,7 @@
         Object.assign(state.done, add.done);
         for (const [id, t] of Object.entries(add.tasks)) state.tasks[id] = Math.max(t, state.tasks[id] || 0);
         Object.assign(state.hangouts, add.hangouts); Object.assign(state.levels, add.levels);
-        state.areas = add.areas; state.hideCollected = add.hideCollected;
+        state.areas = add.areas; state.hideCollected = add.hideCollected; state.premium = state.premium || add.premium;
         save(); settingsPage(); say(`Imported ${Object.keys(add.done).length} ticks.`);
       } catch (err) { say("That file isn't a Dreamcatcher export. Nothing was changed."); e.target.value = ""; }
     };
@@ -469,7 +507,7 @@
     save();
     const skills = document.getElementById("skills");
     if (skills) { skills.innerHTML = skillCards(); document.getElementById("paltip").innerHTML = palTip(); }
-    if (select.closest(".goafter")) { home(); main.querySelector(".goafter [data-level]").focus({ preventScroll: true }); }
+    if (select.closest(".goafter")) { home(); (main.querySelector(".goafter [data-level]") || document.getElementById("go-after")).focus({ preventScroll: true }); }
   }
 
   function sourcesPage() {
@@ -502,8 +540,7 @@
 
   // "What should I go after?": one collectible you're missing, in an area you own, that we can say how to get.
   // Premium, event and special-edition items are left out, since most can't be had on demand.
-  let goAfter = "", listsUsed;
-  const findOf = i => finds().get(DC.slug(i.name));
+    const findOf = i => finds().get(DC.slug(i.name));
   // The suggestion only offers what can be fetched right now. Things that are only around for a while are fine,
   // and the card says so. Shop stock and weather can't be known from here, so those are left out.
   const GONE = /christmas|halloween|seasonal|not available|valentines|\bevent\b|star path|premium|login|limited|while it rains/i;
@@ -553,38 +590,61 @@
     return i.special ? open.some(x => running.some(e => x.limit.startsWith(e.title))) : open.length > 0;
   }
   const freshen = now => { openCache = new Map(); running = eventsOn(now); };
+  const starPath = now => DC.events.find(e => e.slots && isOn(e, now));
   function pickOne() {
     const now = new Date(); freshen(now);
-    const all = every().filter(i => i.id !== goAfter && canGoAfter(i, now));
+    // With duties switched on, half of all picks are one from the board.
+    const path = state.duties && starPath(now), board = path ? boardOf(path, now).filter(d => d.id !== state.pick) : [];
+    const duty = () => { state.pick = board[Math.random() * board.length | 0].id; state.pickList = path.title; };
+    if (board.length && Math.random() < .5) return duty();
+    const all = every().filter(i => i.id !== state.pick && canGoAfter(i, now));
     // A list first, then an item, so the thousands of furniture pieces don't crowd out everything else.
     const lists = DC.menu.map(c => ({ title: c.title, items: c.items.filter(i => all.includes(i)) }))
-      .concat([["Character friendship", friends()], ["Companion friendship", pals()]].map(([title, who]) => ({ title, items: who.filter(i => levelOf(i) < maxLevel(i)).map(i => ({ id: "level:" + i.id })).filter(i => i.id !== goAfter) })))
+      .concat([["Character friendship", friends()], ["Companion friendship", pals()]].map(([title, who]) => ({ title, items: who.filter(i => levelOf(i) < maxLevel(i)).map(i => ({ id: "level:" + i.id })).filter(i => i.id !== state.pick) })))
       .filter(c => c.items.length);
-    if (!lists.length) return;
+    if (!lists.length) return board.length ? duty() : undefined;
     const list = lists[Math.random() * lists.length | 0];
-    goAfter = list.items[Math.random() * list.items.length | 0].id; listsUsed = list.title;
+    state.pick = list.items[Math.random() * list.items.length | 0].id; state.pickList = list.title;
   }
   function levelCard(i, about, button) {
     const character = /^characters:/.test(i.id), left = maxLevel(i) - levelOf(i);
-    return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what">${iconOf(i)}<div><h3>Raise friendship with ${esc(i.name)}</h3><p class="note">${esc(listsUsed)}</p></div></div>
+    return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what">${iconOf(i)}<div><h3>Raise friendship with ${esc(i.name)}</h3><p class="note">${esc(state.pickList)}</p></div></div>
       <p>${left ? `Level ${levelOf(i)} of ${maxLevel(i)}, ${left} to go.` : "Maxed out."}</p>
       <p>${character ? "Talk to them for the daily discussion, give gifts (their favorite things of the day count most), hang out together while you gather, and do their quests." : "Take them with you while you mine, fish, dig, forage or garden. Petting them and taking a selfie help too, a limited number of times."}</p>
       <p><label>Now at ${levelSelect(i)}</label></p><p>${button}</p></section>`;
   }
+  function dutyCard(e, d, now, about, button) {
+    const on = boardOf(e, now).some(x => x.id === d.id);
+    return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what"><div><h3>${esc(d.text)}</h3><p class="note">${esc(e.title)} ${d.routine ? `routine duty, week ${d.routine}` : "duty"}</p></div></div>
+      <p><em class="tag">Limited</em> ${esc(d.tokens)} tokens. The Star Path ends ${day(lastDay(e))}.</p>
+      <p><label><input type="checkbox" data-id="${esc(d.id)}"${isDone(d) ? " checked" : ""}> Done${on || isDone(d) ? "" : " (not on your board)"}</label> · <a href="#/events/${e.id}">All duties</a></p>${about}<p>${button}</p></section>`;
+  }
+  // The pick stays through reloads and goes away once it's done, wherever it was ticked.
+  function dropFinishedPick() {
+    const id = state.pick;
+    if (!id) return;
+    const friend = id.startsWith("level:") && every().find(x => "level:" + x.id === id);
+    if (state.done[id] || (friend && levelOf(friend) >= maxLevel(friend))) { state.pick = state.pickList = ""; save(); }
+  }
   function goAfterCard() {
-    const friend = goAfter.startsWith("level:") && friends().concat(pals()).find(x => "level:" + x.id === goAfter);
-    const i = goAfter && every().find(x => x.id === goAfter), f = i && findOf(i);
+    dropFinishedPick();
+    const now = new Date(), path = starPath(now);
+    const sets = path && dutiesOf(path), duty = sets && sets.regular.concat(...sets.weeks.map(w => w.list)).find(d => d.id === state.pick);
+    const friend = state.pick.startsWith("level:") && friends().concat(pals()).find(x => "level:" + x.id === state.pick);
+    const i = state.pick && every().find(x => x.id === state.pick), f = i && findOf(i);
     freshen(new Date());
     const open = f ? openWays(f, new Date()) : [];
     // Only called limited when every way that works now has a limit.
     const limits = open.length && open.every(x => x.limit) ? [...new Set(open.map(x => x.limit))] : [];
-    const button = `<button type="button" id="go-after">${i || friend ? "Give me another" : "Pick something for me to get"}</button>`;
+    const button = `<button type="button" id="go-after">${i || friend || duty ? "Give me another" : "Pick something for me to get"}</button>`;
     const about = `<p class="note">Only things you can get right now. If one is only around for a while, it says so. Shop stock and weather are left out, because the site can't know them.</p>`;
-    if (friend) return levelCard(friend, about, button);
-    if (!i) return `<section class="answer goafter"><h2>Something to go after</h2>${about}<p>${button}</p></section>`;
-    return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what">${iconOf(i)}<div><h3>${esc(i.name)}</h3><p class="note">${esc(listsUsed)}</p></div></div>
-      ${limits.length ? `<p><em class="tag">Limited</em> ${esc(limits.join(" "))}</p>` : ""}<ul class="ways">${open.map(x => wayRow(x.w)).join("")}</ul>
-      <p><label><input type="checkbox" data-id="${esc(i.id)}"${isDone(i) ? " checked" : ""}> Got it</label> · <a href="${whereUrl(f)}">Open in Where to get</a></p><p>${button}</p></section>`;
+    const toggle = path ? `<label class="check"><input type="checkbox" id="duties-too"${state.duties ? " checked" : ""}> Make half of picks ${esc(path.title)} duties</label>` : "";
+    if (duty) return dutyCard(path, duty, now, toggle, button);
+    if (friend) return levelCard(friend, toggle + about, button);
+    if (!i) return `<section class="answer goafter"><h2>Something to go after</h2>${toggle}${about}<p>${button}</p></section>`;
+    return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what">${iconOf(i)}<div><h3>${esc(i.name)}</h3><p class="note">${esc(state.pickList)}</p></div></div>
+      ${limits.length ? `<p><em class="tag">Limited</em> ${esc(limits.join(" "))}</p>` : ""}${open.length ? `<ul class="ways">${open.map(x => wayRow(x.w)).join("")}</ul>` : `<p class="empty">Not obtainable right now. Keep it for later or ask for another.</p>`}
+      <p><label><input type="checkbox" data-id="${esc(i.id)}"${isDone(i) ? " checked" : ""}> Got it</label> · <a href="${whereUrl(f)}">Open in Where to get</a></p><p>${button}</p>${toggle}</section>`;
   }
 
   function home() {
@@ -597,10 +657,16 @@
       ${goAfterCard()}
       <h2>Collectibles</h2>${cards(DC.menu, "collect")}${specialCard()}<h2>Quests</h2>${cards(DC.questLists, "quests")}
       <p class="note">Don't own every expansion? <a href="#/settings">Hide the areas you don't have</a></p>`;
-    main.ondone = id => { home(); const box = main.querySelector(`[data-id="${CSS.escape(id)}"]`); if (box) box.focus(); };
+    main.ondone = (id, on) => {
+      const finished = on && id === state.pick, list = state.pickList;
+      home();
+      (main.querySelector(`[data-id="${CSS.escape(id)}"]`) || document.getElementById("go-after")).focus({ preventScroll: true });
+      if (finished) say("Done. Pick another when you're ready.", () => { delete state.done[id]; state.pick = id; state.pickList = list; save(); if (location.hash.length < 3) home(); });
+    };
     document.getElementById("go-after").onclick = () => {
       pickOne();
-      if (!goAfter) say("Nothing left to suggest in the areas you own.");
+      save();
+      if (!state.pick) say("Nothing left to suggest in the areas you own.");
       home(); document.getElementById("go-after").focus({ preventScroll: true });
     };
   }
@@ -645,6 +711,8 @@
     const { id, task } = e.target.dataset, on = e.target.checked;
     if (e.target.dataset.role || e.target.dataset.level) setFriendship(e.target);
     if (e.target.id === "compact") { state.compact = on; save(); showCompact(); }
+    if (e.target.id === "duties-too") { state.duties = on; save(); }
+    if (e.target.id === "premium") { state.premium = on; save(); }
     if (id) { if (on) state.done[id] = 1; else delete state.done[id]; save(); if (main.ondone) main.ondone(id, on); }
     if (task) { if (on) state.tasks[task] = Date.now(); else delete state.tasks[task]; save(); }
   });
