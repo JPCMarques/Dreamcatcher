@@ -14,7 +14,7 @@ window.DC = window.DC || {};
   const PRETTY = ["Tomato", "Carrot", "Corn", "Lettuce", "Eggplant", "Cotton", "Scarlet Kale", "Sugarcane", "Pumpkin", "Radish", "Cosmic Figs", "Wheat"];
 
   const blank = () => ({ goal: "both", mode: "auto", kinds: 4, picks: [], total: 0, visit: 60, once: false, pattern: "blocks", path: 0, every: 8,
-    square: 1, wellX: 0, wellY: 0, redig: true, garden: false, dish: "", energy: 0 });
+    square: 1, wellX: 0, wellY: 0, garden: false, dish: "", energy: 0 });
   const int = (v, lo, hi, d) => Number.isFinite(+v) && v !== "" && v !== null ? Math.min(hi, Math.max(lo, Math.round(+v))) : d;
   // Accepts only the shapes we write, so a damaged or foreign backup can't break the page.
   function cleanPlan(raw) {
@@ -22,7 +22,7 @@ window.DC = window.DC || {};
     if (!raw || typeof raw !== "object") return p;
     if (Object.hasOwn(GOALS, raw.goal)) p.goal = raw.goal;
     if (Object.hasOwn(PATTERNS, raw.pattern)) p.pattern = raw.pattern;
-    if (raw.mode === "mine") p.mode = "mine";
+    if (["mine", "all"].includes(raw.mode)) p.mode = raw.mode;
     if (Array.isArray(raw.picks)) p.picks = raw.picks.filter(x => x && BY.has(x.crop)).slice(0, CROPS.length).map(x => ({ crop: x.crop, n: int(x.n, 0, ISLAND * ISLAND, 0) }));
     p.kinds = int(raw.kinds, 1, 12, p.kinds);
     p.total = int(raw.total, 0, ISLAND * ISLAND, 0);
@@ -32,7 +32,7 @@ window.DC = window.DC || {};
     p.square = raw.square === 2 ? 2 : 1;
     p.wellX = int(raw.wellX, 0, ISLAND, 0);
     p.wellY = int(raw.wellY, 0, ISLAND, 0);
-    p.once = !!raw.once; p.garden = !!raw.garden; p.redig = raw.redig !== false;
+    p.once = !!raw.once; p.garden = !!raw.garden;
     if (ENERGY.has(raw.dish)) p.dish = raw.dish;
     p.energy = int(raw.energy, 0, 100000, 0);
     return p;
@@ -48,7 +48,9 @@ window.DC = window.DC || {};
   const perHour = (c, visit, bonus) => perHarvest(c, bonus) * 60 / (Math.ceil(c.min / visit) * visit);
   function choose(plan, areas, bonus) {
     if (plan.mode === "mine") return plan.picks.map(x => ({ crop: BY.get(x.crop), n: x.n }));
-    const open = CROPS.filter(c => areas.includes(c.area) && (!plan.once || c.water === 1));
+    const have = CROPS.filter(c => areas.includes(c.area));
+    if (plan.mode === "all") return have.map(crop => ({ crop, n: 0 }));
+    const open = have.filter(c => !plan.once || c.water === 1);
     let found;
     if (plan.goal === "looks") found = PRETTY.map(n => BY.get(n)).filter(c => open.includes(c));
     else {
@@ -143,9 +145,10 @@ window.DC = window.DC || {};
     });
     const plants = rows.reduce((n, r) => n + r.plants, 0);
     const dig = plan.garden ? 40 : 50, sow = plan.garden ? 20 : 25;
-    const replant = plants * (sow + (plan.redig ? dig : 0));
+    // Holes stay dug after a harvest, so digging is only for a new farm or one left so long that they filled in.
+    const replant = plants * sow, digging = plants * dig;
     const patches = PATCHES.map(([w, h]) => { const times = waterings(map, chosen, w, h); return { name: w + " × " + h, times, water: times * 25 }; });
-    return { chosen, map, rows, plants, replant, patches };
+    return { chosen, map, rows, plants, replant, digging, patches };
   }
   DC.farm = { CROPS, cleanFarm, cleanPlan, work };
 
@@ -163,16 +166,17 @@ window.DC = window.DC || {};
     const tickBox = (key, label) => `<label class="check"><input type="checkbox" data-plan="${key}"${plan[key] ? " checked" : ""}> ${label}</label>`;
 
     function settings() {
-      const mine = plan.mode === "mine";
+      const mine = plan.mode === "mine", auto = plan.mode === "auto";
       const free = CROPS.filter(c => !plan.picks.some(p => p.crop === c.name));
       return `<div class="tools">
-          ${pick("goal", "Purpose", Object.entries(GOALS))}
-          ${pick("mode", "Crops", [["auto", "Suggest them for me"], ["mine", "I choose them"]])}
-          ${mine ? "" : numberBox("kinds", "Kinds of crop", 1, 12, "4")}
+          ${auto ? pick("goal", "Purpose", Object.entries(GOALS)) : ""}
+          ${pick("mode", "Crops", [["auto", "Suggest them for me"], ["mine", "I choose them"], ["all", "All the crops I have"]])}
+          ${auto ? numberBox("kinds", "Kinds of crop", 1, 12, "4") : ""}
           ${numberBox("total", "Plants in total", 1, ISLAND * ISLAND, "fill the island")}
           ${pick("visit", "I harvest", VISITS)}
-          ${mine ? "" : tickBox("once", "Only crops watered once")}
+          ${auto ? tickBox("once", "Only crops watered once") : ""}
         </div>
+        ${plan.mode === "all" ? `<p class="note">Every crop from the areas you own, in equal shares. Change your areas in <a href="#/settings">Settings</a>.</p>` : ""}
         ${mine ? `<ul class="picks">${plan.picks.map((p, k) => `<li>${icon(p.crop)}<b>${esc(p.crop)}</b>
             <label>Plants <input type="number" inputmode="numeric" min="1" data-pick="${k}" value="${p.n || ""}" placeholder="equal share"></label>
             <button type="button" data-drop="${k}" aria-label="Remove ${esc(p.crop)}">Remove</button></li>`).join("")}</ul>
@@ -186,7 +190,6 @@ window.DC = window.DC || {};
           ${numberBox("wellX", "Well: squares from the left, plus 1", 1, ISLAND, "centre")}
           ${numberBox("wellY", "Well: squares from the top, plus 1", 1, ISLAND, "centre")}
           ${pick("square", "One crop takes", [[1, "1 × 1 grid square"], [2, "2 × 2 grid squares"]])}
-          ${tickBox("redig", "I dig each hole again after harvesting")}
           ${tickBox("garden", "WALL-E's Garden fully upgraded (cheaper digging and planting)")}
         </div></details>`;
     }
@@ -201,7 +204,7 @@ window.DC = window.DC || {};
       const short = plan.mode === "mine" && rows.some(x => x.asked > x.plants);
       const energy = plan.energy || ENERGY.get(plan.dish) || 0;
       const dishes = e => energy ? `<b>${num(Math.ceil(e / energy))}</b> ${Math.ceil(e / energy) === 1 ? "dish" : "dishes"}` : "";
-      const jobs = [["Harvest", () => 0], ["Replant", () => r.replant], ["Water", p => p.water], ["All of the above", p => r.replant + p.water]];
+      const jobs = [["Harvest", () => 0], ["Replant", () => r.replant], ["Water", p => p.water], ["All of the above", p => r.replant + p.water], ["Dig the holes (new farm only)", () => r.digging], ["First-time setup: dig, plant, water", p => r.digging + r.replant + p.water]];
       return `<p class="note">${who}</p>
         ${slow.length ? `<p class="note">Not ready by your next visit: ${slow.map(x => esc(x.crop.name)).join(", ")}.</p>` : ""}
         ${short ? `<p class="note">You asked for more plants than fit, so the later crops on your list got fewer.</p>` : ""}
@@ -219,7 +222,7 @@ window.DC = window.DC || {};
           ${numberBox("energy", "or energy per dish", 1, 100000, plan.dish ? String(ENERGY.get(plan.dish)) : "number")}</div>
         <div class="scroll"><table><thead><tr><th>Job</th>${r.patches.map(p => `<th>Watering ${p.name}</th>`).join("")}</tr></thead>
           <tbody>${jobs.map(([name, f]) => `<tr><th>${name}</th>${r.patches.map(p => `<td>${num(f(p))} energy<small>${dishes(f(p))}</small></td>`).join("")}</tr>`).join("")}</tbody></table></div>
-        <p class="note">${r.patches.map(p => `${num(p.times)} waterings at ${p.name}`).join(", ")}. Harvesting costs no energy. Replanting is ${plan.redig ? "digging and planting" : "planting"}. Dish counts are rounded up.</p>`;
+        <p class="note">${r.patches.map(p => `${num(p.times)} waterings at ${p.name}`).join(", ")}. Harvesting costs no energy. Holes stay dug after a harvest, so “All of the above” leaves digging out. Dig again only if you leave the farm so long that the holes fill in. Dish counts are rounded up.</p>`;
     }
 
     function draw() {
