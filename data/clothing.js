@@ -572,14 +572,14 @@ Rapunzel's Summer Sundrop Gown|Scrooge's Store
 Sharp Heels|Scrooge's Store, 2,000 Star Coins
 Silver "Dagger of Betrayal" Earrings|Probably Scrooge's Store, where its other colors are sold
 Silver Dagger-Sharp Nails
-Silver Tower Necklace
+Silver Tower Necklace|Scrooge's Store, 6,000 Star Coins
 Tan Jodhpurs|Probably Scrooge's Store, where its other colors are sold
 Trusty Blue Satchel
-Trusty Brown Satchel
+Trusty Brown Satchel|Scrooge's Store, 2,200 Star Coins
 `,
 "Monsters, Inc.":`
-A-Door-able Jacket
-A-Door-able Skirt
+A-Door-able Jacket|Lovely Monsters Star Path (T1 Premium), or Premium Shop, A-Door-able Ensemble bundle
+A-Door-able Skirt|Lovely Monsters Star Path (T5 Premium), or Premium Shop, A-Door-able Ensemble bundle
 Black and Yellow Rubber Gloves|Scrooge's Store
 Black Goggles|Scrooge's Store
 Black Mike-Inspired Crop Top|Scrooge's Store
@@ -594,7 +594,7 @@ Blue Monsters University T-Shirt|Scrooge's Store
 Blue Rain Jacket|Scrooge's Store
 Blue Sweats|Scrooge's Store
 Boo Onesie|Premium Shop
-Celia's Hair
+Celia's Hair|Lovely Monsters Star Path (T5 Premium), 20 Scream Canister tokens
 Chunky Sneakers With Blue Highlights|Scrooge's Store
 Chunky Sneakers With Green Highlights|Scrooge's Store
 Chunky Sneakers With Red Highlights|Scrooge's Store
@@ -605,8 +605,8 @@ Green Mike Bag|Probably Scrooge's Store, where its other colors are sold
 Green Tufted Horns
 Hazmat Suit Pants|Scrooge's Store
 Knitted Mike Hat|Friendship level 5 with Mike Wazowski
-Monsters, Inc. Door Ensemble
-Monsters, Inc. Hard Hat
+Monsters, Inc. Door Ensemble|Lovely Monsters Star Path (T3 Premium), or Premium Shop, Monsters, Inc. Door Outfit bundle
+Monsters, Inc. Hard Hat|Escape Claws quest
 Monstrous Mini Dress|Friendship level 10 with Mike Wazowski
 Navy Blue Jean Jacket With Patches|Scrooge's Store
 Pale Blue Jean Jacket With Patches|Scrooge's Store
@@ -614,12 +614,12 @@ Puffy Blue Jacket|Scrooge's Store
 Puffy Green Jacket|Scrooge's Store
 Puffy Red Jacket|Scrooge's Store
 Purple Monsters University T-Shirt|Probably Scrooge's Store, where its other colors are sold
-Purple Tufted Horns
+Purple Tufted Horns|Scrooge's Store, 4,000 Star Coins
 Red and White Goggles|Probably Scrooge's Store, where its other colors are sold
 Red Headphones|Probably Scrooge's Store, where its other colors are sold
 Red Mike Bag|Probably Scrooge's Store, where its other colors are sold
 Red Sweats|Probably Scrooge's Store, where its other colors are sold
-Rozian Mask
+Rozian Mask|Germs Abound quest (Mike Wazowski, friendship level 2)
 Rubber Boots
 Safety Goggles
 Scarer Overalls
