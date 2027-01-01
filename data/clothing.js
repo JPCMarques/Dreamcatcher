@@ -696,7 +696,7 @@ Yellow Island Tank
 "Aladdin":`
 Celebration Jasmine Costume|Premium Shop
 Celebration Jasmine Hairstyle|Premium Shop
-Cozy Tiger Pajama Hat
+Cozy Tiger Pajama Hat|Premium Shop, 4,000 Moonstones
 Cozy Tiger Pajama Pants|Premium Shop
 Cozy Tiger Pajama Slippers|Premium Shop
 Cozy Tiger Pajama Top|Premium Shop
@@ -704,7 +704,7 @@ Desert Bloom Necklace|Friendship level 10 with Jasmine
 Desert Bloom Slip-Ons|Friendship level 10 with Jasmine
 Desert Bloom Top|Friendship level 10 with Jasmine
 Desert Bloom Trousers|Friendship level 10 with Jasmine
-Desert Protection Amulet
+Desert Protection Amulet|Monkey Business quest (Aladdin)
 Diamond in the Rough Loafers|Friendship level 10 with Aladdin
 Diamond in the Rough Top|Friendship level 10 with Aladdin
 Diamond in the Rough Trousers|Friendship level 10 with Aladdin
@@ -733,29 +733,29 @@ Golden Bracers
 Golden Classical Muse Armlets|Friendship level 10 with Megara|ks
 Golden Classical Muse Sandals|Friendship level 10 with Megara|ks
 Golden Lightning Bolt Accessory|Godly Glamor Star Path
-Hades Merch Tee
+Hades Merch Tee|Your Own Personal Hades quest
 Hera Costume Dress|Godly Glamor Star Path
 Hera Headpiece|Godly Glamor Star Path
 Hera's Hairstyle|Godly Glamor Star Path
 Hercules' Shield|Godly Glamor Star Path
 Ivory and Gold Toga Dress|Godly Glamor Star Path
 Megara Costume Dress|Premium Shop
-Moon Headband
+Moon Headband|Moonlighting as a Hero quest (Phil)
 Mythical Cloud Glider|Godly Glamor Star Path
 Purple Classical Chiton Shorts|Friendship level 10 with Megara|ks
 Purple Classical Chiton Top|Friendship level 10 with Megara|ks
-Sartorial Satyr Blue Horns
+Sartorial Satyr Blue Horns|Scrooge's Store, 4,000 Star Coins
 Sartorial Satyr Blue Outfit|Scrooge's Store
-Sartorial Satyr Brown Armbands
-Sartorial Satyr Gold Sandals
+Sartorial Satyr Brown Armbands|Scrooge's Store, 8,000 Star Coins
+Sartorial Satyr Gold Sandals|Scrooge's Store, 4,000 Star Coins
 Sartorial Satyr Horns|Friendship level 10 with Phil
 Sartorial Satyr Outfit|Friendship level 10 with Phil
 Sartorial Satyr Sandals|Friendship level 10 with Phil
 Sartorial Satyr Tan Armbands|Friendship level 10 with Phil
-Silver Classical Muse Armlets
-Silver Classical Muse Sandals
+Silver Classical Muse Armlets|Scrooge's Store in the Keepsake Sea, 900 Star Coins
+Silver Classical Muse Sandals|Scrooge's Store in the Keepsake Sea, 750 Star Coins
 Underworld Sandals|Friendship level 5 with Hades|sv
-White Classical Chiton Shorts
+White Classical Chiton Shorts|Scrooge's Store in the Keepsake Sea, 5,000 Star Coins
 White Classical Chiton Top
 Winged Boots
 `,
