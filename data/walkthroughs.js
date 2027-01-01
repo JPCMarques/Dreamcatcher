@@ -4404,4 +4404,259 @@ Do the same in Scrooge's store, then Piglet's house, then Daisy's house, talking
 Craft a Bubble Party Sign and Honey Soap.
 Place the sign on the riverbank in Drowsybloom Acre, between the bridge and the way to the Gloommeadow, and add the soap to the river there.
 Have the bubble party and talk to Pooh.
+# The Great Maui|Moana|The Moana Realm open|Pickaxe upgrade
+Talk to Moana about Maui.
+Talk to Maui and answer his quiz about himself: his title is shapeshifter, demigod of the wind and sea, hero to all; he buried an eel to grow coconut trees; and his hook gives him shapeshifting. Two right answers are enough.
+Ask Maui for help with the debris. He upgrades your Pickaxe.
+Clear the 8 small pieces of sea debris behind Moana's canoe.
+Tell Maui.
+# How Far You'll Go|Moana|After the Storm and The Great Maui|Unlocks Moana; Moana's Fale
+Talk to Moana about what she found and look at the map, which turns into a memory.
+Find the torch in the sea areas and bring it to her.
+Cross the mist with her and catch the creature in the water. Show her the Albino Tuna.
+Place Moana's Fale in the Village and pay at the Scrooge McDuck sign.
+Welcome Moana and talk to her.
+# A Feast Worthy Of A Demigod|Maui|How Far You'll Go|Unlocks Maui and the Peaceful Grotto
+Bring Maui 3 meals of at least 3 stars each.
+Place Maui's House and pay for it at the Scrooge McDuck sign.
+Welcome Maui in the Valley.
+# An Important Night at the Restaurant|Remy|The Ratatouille Realm open. All ingredients are in the restaurant kitchen|Unlocks Remy
+Wash 3 dirty dishes with your Watering Can and tell Remy.
+Cook any meal with a fish, such as Grilled Fish, then any meal with a fruit, such as a Fruit Salad, and show Remy each.
+Cook a Hearty Salad (Lettuce and 2 vegetables) or Bell Pepper Puffs (Bell Pepper, Egg, Cheese) and bring it to him.
+Find the cookbook in the kitchen.
+Cook a Margherita Pizza (a spice or herb, Tomato, Cheese, Wheat) or a Veggie Casserole (2 vegetables, Cheese, a spice or herb) and bring it to him.
+Cook an Apple Pie or a Banana Pie (the fruit, Wheat, Butter) and present it.
+Cook 1 Ranch Salad (Lettuce, Bell Pepper, Corn, Tomato, Onion), put it on the serving hatch and talk to Remy.
+Cook a Ratatouille (Tomato, Eggplant, Onion, Zucchini, a spice or herb) for the critic. Talk to Remy before and after the review.
+Place Remy's House in the Village, welcome him and talk to him.
+# The Shy Little Robot|WALL-E|The WALL-E Realm open|Unlocks WALL-E; WALL-E's House
+Explore the realm, find the Fridge Door Handle and WALL-E's track, and bring the track to him.
+Clear trash piles until you have 60 useless trash, and craft trash cubes from it. Bring them to WALL-E.
+Plant his 8 garden seeds and grow them, then see WALL-E.
+Ask Merlin for help, then talk to Scrooge.
+Mine 2 Garnet in the Valley and bring them to Scrooge for the Fire Extinguisher.
+Talk to Mickey and Goofy. Get the ball in Mickey's House and fish a Sprout Boot out of a pond in the Peaceful Meadow.
+Bring the extinguisher, ball and boot to WALL-E.
+Place WALL-E's House, pay at the Scrooge McDuck sign and welcome him.
+# The Spirits of Nature|Anna|The Frozen Realm open|
+Find Bruni, the fire spirit, in the woods. Clear a path through the fire with your Watering Can and catch him.
+Bring him to Anna near the realm entrance and talk to her.
+Gather 3 craggy rocks, Basil and Oregano, cook Stone Soup and put it on the rocks by the Earth Giant's foot.
+Talk to Anna, go deeper into the forest and find Elsa, clearing the way with your Shovel and Pickaxe.
+Talk to Anna about the flooded bridge and follow her to the calm pond.
+Fish out the engagement ring and give it to Anna.
+# Chasing The Wind|Elsa|The Spirits of Nature|
+Meet Elsa across the bridge.
+Gather 15 Softwood, 3 Iron Ingot and 3 Twine, and craft 3 Wind Chimes.
+Hang them in three different trees near Elsa and talk to her.
+# Welcoming Anna|Anna|Chasing The Wind|Unlocks Anna
+In the Frozen Realm, invite Anna to the Valley.
+Go back to the Valley, welcome her and talk to her.
+# A Secret Mission in Uncharted Space|Buzz Lightyear|The Toy Story Realm open|Unlocks Buzz Lightyear; Buzz's RV
+Find 2 batteries in the room and bring them to Buzz.
+Bring him 10 pieces of race car track.
+Gather 5 magic growing cactuses, put them under the track on the floor and water them.
+Talk to Buzz, go to the ladder by the toy oven, then talk to Woody near the window and to Buzz again.
+Take pictures of 4 of Bonnie's drawings (colored paper with gold stars) and report to Buzz.
+Place Buzz's RV in the Valley, pay at the Scrooge McDuck sign and talk to Buzz.
+# You're My Favorite Deputy|Woody|A Secret Mission in Uncharted Space|Unlocks Woody; Woody's Carousel
+Talk to Woody. Gather 8 ice pop sticks and 5 pipe cleaners in the realm and bring them to him.
+Pick 2 Yellow Daisy in the Valley and get the Adhesive Bonding Agent from Buzz. Bring both to Woody.
+Talk to him at Bonnie's farm by the bed.
+Find 5 origami animals in the room and bring them to him.
+Place Woody's Carousel in the Valley, pay at the Scrooge McDuck sign and welcome Woody.
+# Eyes in the Dark|Nala|The Lion King Realm open|Unlocks Nala; Pride Rock
+Dig up dried thorn bushes for 5 seeds, plant them by the ledge in the dry oasis and water them until they grow. Then water the seeds by the far ledge.
+Talk to Nala, dig a way into the cave and talk to her again.
+Mine the way to lower the log by the waterfall, cross the river and talk to Simba. Follow him to Nala.
+Collect 6 colorful bugs in the dry oasis and fish 3 slimy bugs from the river for Simba.
+Remove the stump deeper in the jungle and catch 6 red bugs. Cook 3 Bug Platters and bring them to Nala.
+Talk to Scrooge in the Valley. Gather 10 Softwood, 5 Hardwood and 2 Iron Ingot, repair the sound system and bring it to Nala.
+Place Pride Rock, pay at the Scrooge McDuck sign, welcome Nala and talk to her.
+# Stars to Guide Us|Simba|Eyes in the Dark|Unlocks Simba
+Follow Simba into the jungle and talk to him. Then talk to Merlin in the Valley.
+Gather 5 Softwood, 5 Fiber and 2 Purified Night Shard, craft Rafiki's walking stick and bring it to Simba.
+Put the stick on the stone mound and follow Simba to the dry oasis.
+Dig up 3 Jungle Fern Seed, 3 Waterfall Plant Seeds and 3 Clearing Tree Seeds near the river ferns, the waterfall plant and the trees in the clearing.
+Plant all 9 around the oasis and free the water with your Pickaxe.
+Welcome Simba in the Valley and talk to him.
+# Finding Old Friends|Simba|Simba and Nala at friendship level 10|
+Find Timon in the Lion King Realm. Gather 4 Jungle Stones, 4 Jungle Wood and 4 Red Jungle Leaves.
+Give Timon the stones and wood, craft the Red Jungle Mane from the leaves and put it on.
+Talk to Timon, follow him and Pumbaa into the jungle and talk to Timon at the camp.
+Craft an Empty Vial, fish the Lost Crown out of the water and bring both to Timon.
+Break the crown with your Pickaxe, follow Timon to the river and put the Bottle of Worries in it.
+Back at camp, prepare three leaf beds with your Shovel, say goodnight and lie down.
+# Relax!|Pumbaa|Finding Old Friends|
+Visit the camp, the river and the oasis, and report to Pumbaa.
+Pick a napping spot, rest there and talk to Pumbaa.
+Water the 3 dry mud piles and run through them with Pumbaa.
+Visit the camp, river and oasis again.
+Collect fireflies and cook them at camp for Timon and Pumbaa.
+# Where's Pumbaa?|Timon|Relax!|Unlocks Timon and Pumbaa
+Search the jungle for Pumbaa, check the log and take a picture of it. Talk to Timon.
+Break rocks for 2 Yellow Oily Bugs, 1 Blue Oily Bug and 1 Red Oily Bug.
+Cook Green Bug Oil and Orange Bug Oil, then combine them into Super Slippery Bug Oil. The wiki doesn't say which bugs make which color.
+Give the oil to Timon. Pumbaa is still stuck, so ask Goofy in the Valley for help.
+Gather 10 Iron Ingot, 10 Rope, 5 Tourmaline and 15 Hardwood and craft the Reinforced Plunger.
+Use it on Pumbaa and follow them back to camp.
+Welcome Pumbaa and Timon in the Valley.
+# Into the West Wing!|Belle|The Beauty and the Beast Realm open|
+Follow the flying book to the library and talk to Belle. Catch 5 flying books for her.
+Fix the rolling ladder with 4 broken steps and 2 missing wheels from around the library. The bookshelf reveals a passage.
+Bring Belle 4 Castle Candles, 1 candle holder and 1 golden curtain. Put on the Candle Hat and the Candlestick Disguise.
+Go through the passage and talk to the Beast and Belle.
+Talk to Merlin in the Valley. Gather 12 Softwood, 8 Fiber, 4 Dream Shard, 3 White Daisy and 2 Garnet and craft an Enchanted Canvas.
+Bring it to Belle, follow her into the West Wing and talk to her and the Beast.
+# A Prince in Disguise|The Beast|Into the West Wing!|Unlocks Belle and the Beast; Beast's Castle
+Talk to the Beast. Find 3 key pieces with Lumiere's clues: somewhere hot, somewhere silence roars and somewhere thorny.
+Open the chest and bring him the Enchanted Mirror.
+Gather 20 Fiber, 3 Purple Falling Penstemon and 1 Empty Vial, get a feather from Scrooge, and craft the Book Kit. Bring it to the Beast.
+Find Beast's Brush, Princely Cologne and Princely Shampoo in his room.
+Listen to him in the garden and talk to Belle.
+Place Beast's Castle in the Valley and pay at the Scrooge McDuck sign.
+Bring Belle's note to the Beast, unlock him and talk to him.
+# Escape Claws|Sulley|The Monsters, Inc. Realm open|Monsters, Inc. Hard Hat, Bat Wing Ears, Pointed Monster Ears
+Open the bag of monstrous accessories by the Laugh Floor door, put on the hat and ears, take a selfie and unlock the door.
+Talk to Sulley. Clean 4 slime puddles and 8 pieces of party trash.
+Make The Wazowski Special and Sulley's Coffee at the coffee station in Reception, bring them to Mike and talk to Sulley.
+Find the Emergency Manual and bring it to Sulley.
+Fix the power: 3 electrical panels and 10 power lines.
+Talk to Mike, then Sulley.
+# Eye on the Prize|Mike Wazowski|Escape Claws|Unlocks Mike Wazowski and Sulley
+Talk to Mike. Force the door in Reception and bring him the keycards.
+Find 3 drawings in room F2: two on the wall and one behind the curtains.
+Photograph the wall print, the ceiling stars and the small book in room F3.
+Bring the whoopee cushion from under the sock pile by the door in F4.
+Get three sodas from the machines by Reception: red with a token, blue after using the light switch and a token, green with your Pickaxe.
+Place Mike and Sulley's House in the Valley and talk to Sulley.
+Take a selfie with Mike in the realm, show it to him, and talk to him in the Valley.
+# A New Recruit|Mushu|The Mulan Realm open|
+Break 8 rocks, dig out 12 rice spills and turn over the cauldron at the camp.
+Find the training uniform: pants in a tree left of the bridge, shirt in a medium tent on the right, shoes on a rock by the river path and socks in a small tent on the left.
+Bring the pieces to Mushu and put the uniform on.
+Cook Mushu's Congee from the ingredients by the cauldron.
+Ring the gong by Mulan's tent and give her the congee.
+# The Dragon Army|Mushu|A New Recruit|
+Talk to Mushu. Gather 50 Camp Mud, 3 buckets of water, 10 Firewood, 10 Red Spider Lily, 5 Chrysanthemum and 10 Dream Shard.
+Take a picture of Mushu and craft the unfired dragon statues.
+Put a statue and firewood in the kiln and talk to Mushu.
+Do Mulan's training, A Defender's Training.
+Wait about 25 minutes for the statues to fire and return to Mushu.
+# Orienteering|Mulan|Part of A Defender's Training|
+Follow Mulan to the training maze and put on the training weights.
+Find the 8 pebbles hidden in the maze.
+Bring them to Mulan at the flag inside.
+# Fishing for Precision|Mulan|Part of A Defender's Training|
+Catch 10 Salmon in Mulan's realm.
+Return to Mulan and put a fish in the camp's cauldron.
+# Brick Breaking|Mulan|Part of A Defender's Training|
+Break 8 training bricks.
+# Clearing the Road|Mushu|The Dragon Army|Mushu, the Dragon Statue and Mulan's Surprise
+Look at the landslide with Mushu and Mulan and talk to them.
+Gather 25 wooden logs, craft the fence and place it at the foot of the mountain.
+Follow Mushu to the bridge and watch the signal. Train with Mulan while he waits for the wagon.
+Find Mulan's key in the realm and open Mulan's Surprise. It holds the Defender's Sword.
+Talk to Mushu in the Valley.
+# Protecting the Camp|Mulan|The Dragon Army|Unlocks Mulan; Mulan's House
+Gather and fish out 10 broken logs. Remove 8 sand piles and 7 rocks and talk to Mulan.
+Water and plant 10 tree seeds.
+Gather 40 Brown Sand and 15 Fiber, craft 20 Sandbags and bring them to Mulan.
+Follow her to the tents and check on Mushu.
+Place Mulan and Mushu's House in the Valley, welcome Mulan and talk to her.
+# The Ancient Revealed|Jasmine|The Aladdin Realm open|
+Cross the rooftops and back alleys. Keep away from the dust devils, which send you back.
+Follow Jasmine to the Artisans' District and use planks to get onto the roofs.
+Find pieces of Artisans' Alloy in the market chests and use them to upgrade your Pickaxe.
+Make your way to Aladdin in the South Alley and talk to everyone.
+# Brave the Storm|Aladdin|The Ancient Revealed|Broken Protection Amulet
+Talk to Aladdin on the roofs. Gather planks, rope and timber on the southeast roofs and build a bridge.
+Cross to the South Market and use the Rose Water.
+Search the wreckage for 3 sticky fouled fruit sugars, 3 fine rope, 3 timber stacks and 3 bolts of silk.
+Craft 3 Stall Repair Kits beside Aladdin and repair the 3 stalls.
+Talk to Aladdin.
+# Monkey Business|Aladdin|Brave the Storm|
+Talk to Jasmine in the South Market about the amulet.
+Find the Enchanted Gemstones on the nearby roofs. The monkeys won't give them up, so talk to Aladdin.
+Find Golden Bananas and trade them for the three gems.
+Bring the gems to Aladdin, wear the amulet and search the sandstorms for the old book.
+Return to Aladdin.
+# Breaking Through|Jasmine|Monkey Business|
+Bring the Ancient Tome to Jasmine in the Central Market and talk to Aladdin.
+Find the pieces of the Alchemy Table in the desert and put them together near Aladdin in the Artisans' District.
+Gather fuel and coals for the left and right braziers.
+Talk to Aladdin and Jasmine, then gather the materials for the Gold Lamp. The wiki doesn't list them.
+# Wish Magic|Jasmine|Breaking Through|
+Talk to Aladdin about his wishes and find the first remnant in the desert oasis. If you can't reach it, leave the realm and come back.
+Return to Jasmine. Gather 40 Gold Shard from sandstone and 3 Quicksand Mud.
+Craft the Fountain Pipes, place them and turn the tiles so water reaches the fountain.
+Collect the second remnant and ask Jasmine about Genie.
+Find Genie's sparkles and a spot with a view of the palace.
+Make the Lamp Enchantment and Gold Lamp at the Alchemy Table and bring them to Jasmine.
+# Carpet Diem|Aladdin|Wish Magic|Magic Carpet; unlocks Aladdin and Jasmine and their house
+Fly up to the Windcaller on the Magic Carpet.
+Break the red, yellow, blue and green crystals with your Pickaxe.
+Talk to Aladdin and Jasmine in the Central Market.
+Place their house in the Valley, pay at the Scrooge McDuck sign and welcome Jasmine.
+Bring Aladdin back to the Valley and welcome him.
+Take out the Magic Carpet from your companions and take a picture with it.
+# Wonders of Wonderland|Cheshire Cat|The Alice in Wonderland Realm open|
+Talk to Merlin about the tiny door. Follow the White Rabbit and pick up the pocket watch.
+Look at the rabbit hole on the slope from the Plaza to the Forest of Valor.
+Follow Alice in the forest, check the footprints and the red tree.
+Talk to the Cheshire Cat and find his 3 smiles.
+Find the ingredients in the hidden chests, which look like ordinary things: salt, sugar, tea, 2 butter, raspberry jam and lemon.
+Cook a Spicy Moment and a Sweet Moment, then More Time in the forest. Eat the More Time.
+Follow the arrows out and take the portal in the tree.
+# Emotional Rescue|Joy|The Inside Out Realm, which costs 15,000 Dreamlight|
+Pick up the memory by the realm door and talk to Merlin.
+Cook a dish that makes you happy, and take a picture of a Night Thorn in the Valley.
+Put the finished memory back at the door and go in.
+Talk to Joy and reinstall the console parts, crafting some.
+Use the red buttons to lay the flippers flat, put on the Mind Worker Helmet and Gloves and take the elevator down to Long Term Memory.
+# Out of the Blue|Sadness|Emotional Rescue|
+Find Sadness in Long Term Memory and collect 4 Piano Lesson Musical Memories.
+Follow her back to the entrance, put the memories in the recall tube and send them to Headquarters.
+Return with Sadness.
+# Dream On!|Joy|Out of the Blue|
+Follow Joy to her Dream Productions studio.
+Decorate the stage with 3 classy, gold-trimmed pieces from the platform.
+Put on 3 elegant pieces of clothing and play the piano to start the dream.
+Check on Joy the next day.
+Place Emotions' Headquarters in the Valley and welcome Joy.
+Bring her Topaz, Apple, Seaweed, Blue Falling Penstemon, Carrot and Onyx for the light stick.
+# Get Up and Glow!|Sadness|Dream On!|Go Go Glow Light Stick; Sadness joins the Valley
+Talk to Sadness in Headquarters and go with her to Long Term Memory.
+Collect 4 Pop Concert Musical Memories and send them to Headquarters from the recall tube.
+Decorate the stage with 6 pop concert pieces and put on 3 bold pieces of clothing.
+Give Sadness the light stick and use the microphone to start the dream.
+Check on her the next day, welcome her to the Valley and talk to her.
+# Canine Courtship|Tramp|The Lady and the Tramp Realm open|Tony's Apron, Tony's Shirt
+Talk to Tramp. Search the garbage cans and alleys for 4 Old Stuffing, 4 Old Paper and 4 Fabric.
+Craft Tony's Shirt and Apron at the station in the back alley, wear them and show Tramp.
+Open the gate right of Tony's, follow Tramp and talk to Lady.
+Cook Spaghetti Especialle with the ingredients on the rack by the oven.
+Put it on the table with the tablecloth and candles, light them and take a picture of the couple.
+Follow Tramp to the dog pound, switch off the spotlights and climb in through the window with the ladder.
+# The Jailbreak|Lady|Canine Courtship|Substitute Snout
+Talk to Lady in the pound and find the tunnel behind your kennel.
+Make a grappling hook from old rope and a coat hook, take the Kennel Key and unlock the kennel.
+Follow Lady out and search behind Tony's. Talk to Merlin.
+Gather 6 Raspberry, 4 Blue Falling Penstemon, 4 Purple Falling Penstemon, 10 Soil, Topaz and 12 Saucery Extract, and craft the Substitute Snout.
+Put it on, follow the scent to Tramp and dig him out with your Shovel.
+# Critters and Compassion|Lady|Meatballs|Unlocks Lady
+Talk to Lady behind Tony's and solve the memory puzzle orb.
+Go back into the pound, take a picture of the lock and show it to her.
+Collect 5 Giant Cheeses: Mozzarella, Gorgonzola, Parmesan, Fontina and Asiago. Cook Magical Melted Cheese.
+Craft the Cheese Key and open the kennel.
+Check the dog bed at the back and talk to Lady.
+Break through to the realm exit with your Pickaxe and talk to Lady in the Valley.
+# Moonlighting as a Hero|Phil|The Hercules Realm open|Moon Headband
+Explore the realm and return to Phil at the Artemis Pedestal.
+Fish the Moon Headband out of the pool and put it on the pedestal.
+Dig up 3 Greek Clay, pick 3 Greek Flowers and shovel 3 Sylvan Wood from stumps, and place them on the pedestal.
+Wear the headband and remove the dark thorns.
+In the arena, run the obstacle course and light the moonlight beacons. Getting all coins within 2 minutes is optional.
+Clear the Dark Woods with more beacons and find Hercules at the cliffs.
 `;
