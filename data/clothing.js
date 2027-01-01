@@ -223,8 +223,8 @@ Orange "Heart of Te Fiti" Camisole|Scrooge's Store, 900 Star Coins
 Orange Gradient Shades|Probably Scrooge's Store, where its other colors are sold
 Pink Woven Camisole|Friendship level 2 with Moana
 Purple Woven Shorts|Probably Scrooge's Store, where its other colors are sold
-Straw Sunhat with Orange Band
-Tan "Heart of Te Fiti" Camisole
+Straw Sunhat with Orange Band|Remembering Old Times quest
+Tan "Heart of Te Fiti" Camisole|Scrooge's Store, 900 Star Coins
 Tan Beach Shorts|Friendship level 2 with Maui
 Turquoise Woven Shorts|Probably Scrooge's Store, where its other colors are sold
 `,
@@ -232,7 +232,7 @@ Turquoise Woven Shorts|Probably Scrooge's Store, where its other colors are sold
 Black Checkered Chef Pants|Scrooge's Store
 Black Chef's Top|Scrooge's Store
 Black Foodie Loafers|Scrooge's Store
-Black Slacks
+Black Slacks|Green Reward Chest in the Ratatouille Realm
 Black Squeaker Sneakers|Scrooge's Store
 Black Statement Pants|Scrooge's Store
 Blue "Little Chef" Top|Scrooge's Store
@@ -256,7 +256,7 @@ Off-Shoulder Bag|Friendship level 8 with Remy
 Red Cardigan|Probably Scrooge's Store, where its other colors are sold
 Red Squeaker Sneakers|Probably Scrooge's Store, where its other colors are sold
 Remy's Black Chef Hat
-Remy's White Chef Hat
+Remy's White Chef Hat|The Price of Fame quest (Remy, friendship level 7)
 Silver Cocorico Rings|Probably Scrooge's Store, where its other colors are sold
 Silver French Watch|Probably Scrooge's Store, where its other colors are sold
 White "Little Chef" Top|Probably Scrooge's Store, where its other colors are sold
@@ -279,10 +279,10 @@ Blue Rose-Embroidered Shirt|Scrooge's Store
 Brown Dress Pants|Scrooge's Store
 Brown Oxford Shoes|Scrooge's Store
 Brown Rose-Embroidered Shirt|Scrooge's Store
-Candle Hat
-Candlestick Disguise
+Candle Hat|Into the West Wing! quest
+Candlestick Disguise|Into the West Wing! quest
 Chipped Slippers|Premium Shop
-Clockwork Admiral Hat
+Clockwork Admiral Hat|Friendship reward from Cogsworth
 Clockwork Coat|Friendship level 10 with Cogsworth
 Cream Oxford Shoes|Scrooge's Store
 Cucumber Eye Mask|Premium Shop
@@ -299,12 +299,12 @@ Golden Rose-Embroidered Shirt|Scrooge's Store
 Golden White Formal Suit|Scrooge's Store
 "Good Boy!" T-Shirt
 Gray Open Blazer|Scrooge's Store
-Intricate Golden Floral Heels
-Intricate Pink Floral Heels
+Intricate Golden Floral Heels|Scrooge's Store, 10,000 Star Coins
+Intricate Pink Floral Heels|Scrooge's Store, 10,000 Star Coins
 Left Rose Eyepatch|Premium Shop
-Loose Blue Button-Up Shirt
+Loose Blue Button-Up Shirt|Green Reward Chest in Scrooge's Store
 Loose Golden Button-Up Shirt|Scrooge's Store
-Loose White Button-Up Shirt
+Loose White Button-Up Shirt|Yours from the start
 Messy Bun|Premium Shop
 Messy Bun with Sleep Mask|Premium Shop
 Ornate Blue Wristwatch
