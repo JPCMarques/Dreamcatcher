@@ -827,20 +827,20 @@ Merida's Curls|Merida Level 5
 Tartan Celebration Outfit|Friendship level 10 with Merida|sv
 `,
 "Mulan":`
-Beaded Teal Backpack
+Beaded Teal Backpack|Majesty and Magnolias Star Path (T6 Premium), or Premium Shop, Blossom Ensembles bundle for 1,750 Moonstones
 Black Hanfu Shoes|Scrooge's Store
-Blooming Lotus Updo
-Carved Dragon Mask
+Blooming Lotus Updo|Majesty and Magnolias Star Path (T5 Premium), 10 Magnolia tokens
+Carved Dragon Mask|Majesty and Magnolias Star Path (T5), 10 Magnolia tokens
 Carved Jade Bracelet|Friendship level 5 with Mulan
 Complete Training Uniform
 Cri-Kee Costume Onesie|Majesty and Magnolias Star Path
 Green and White Ensemble|Majesty and Magnolias Star Path
-Green Armor Costume
+Green Armor Costume|Premium Shop, 1,750 Moonstones
 Guardian Track Jacket|Friendship level 10 with Mushu
 Guardian Track Pants|Friendship level 5 with Mushu
-Hanfu Bun
+Hanfu Bun|Majesty and Magnolias Star Path (T6), 10 Magnolia tokens
 Imperial Silk Ensemble|Friendship level 10 with Mulan
-Imperial Updo
+Imperial Updo|Majesty and Magnolias Star Path (T1 Premium), 10 Magnolia tokens
 Mulan Costume Dress|Premium Shop
 Parade Lion Costume|Premium Shop
 Teal Hanfu Bottom|Majesty and Magnolias Star Path
@@ -848,7 +848,7 @@ Teal Hanfu Top|Majesty and Magnolias Star Path
 Teal Hanfu Wedges|Majesty and Magnolias Star Path
 Traditional Magnolia Dress|Majesty and Magnolias Star Path
 Traditional Red Smoke Ensemble|Majesty and Magnolias Star Path
-Training Updo
+Training Updo|Premium Shop, 1,750 Moonstones
 `,
 "Atlantis":`
 Audrey Mechanic Costume|Scrooge's Store
@@ -865,12 +865,12 @@ Activewear Headscarf
 Aladdin Magic Band|A Day at Disney Star Path
 Alien Character Backpack|A Day at Disney Star Path
 Alien Ear Headband|A Day at Disney Star Path
-Ambition Bracelet
-Amphibian Ears
+Ambition Bracelet|The Decay quest (Tinker Bell)
+Amphibian Ears|Salvage Treasure Daily achievement (7)
 Anakin Skywalker's Lightsaber|Premium Shop
 Ancient Glass Wings|Scrooge's Store
 Angelic Wings|Premium Shop
-Arctic (Fin)
+Arctic (Fin)|DreamSnaps outfit reward
 Arctic (Merfolk Torso)
 Art Nouveau Boater Hat
 Artist's Overalls|Scrooge's Store
