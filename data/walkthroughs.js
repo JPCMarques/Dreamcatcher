@@ -4673,4 +4673,88 @@ Cook the Legendary Meal at the fire pit by the Arena, clearing the coals with yo
 Run the Hermes obstacle course in under 5 minutes.
 Go back to the dark woods with the wing symbol, talk to Hercules and use the Hermes point at the cliff edge.
 Talk to Hercules on the other side.
+# Piglet the Caretaker|Piglet|Piglet friendship level 10, with Kristoff, Pocahontas and Scar unlocked|Green Brave Scarf and the Blush-Pink Brave clothing set
+Visit Piglet's House and start planning.
+Talk to Piglet and friends inside the house.
+Gather critter treats: Peanut, Carrot and Blueberry.
+With Piglet, feed a Rabbit, a Squirrel and a Raccoon their favorite treats, then talk to Piglet and friends.
+Gather 3 Golden Honey, 3 Sweet Jelly, 3 of any grain and 3 Sweet Chestnut.
+Cook 3 Honey Macarons (Golden Honey, Sweet Jelly, any grain, Sweet Chestnut).
+Share them with Pocahontas, Kristoff and Scar to invite them, then talk to Piglet.
+Gather 5 Hardwood, 4 Driftwood, 10 Soft Limestone, 2 Purple Thistle and 2 White Thistle.
+Craft the Club Meeting Podium and place it in Honeyglow Woods.
+Take a group photo at the first meeting, then talk to Piglet.
+# Mushu's Piñata Extravaganza|Mushu|Started during The Guardian Party|500 Friendship
+Break open 3 of Mushu's piñatas in the Vitalys Mines with your Pickaxe.
+Collect 10 Dragon Candy from them. Eating some is optional.
+# After the Rain|Piglet|Piglet friendship level 4|
+Craft a Floating Umbrella with 1 Driftwood, 2 Tree Resin and 4 Oak Leaves, give it to Piglet, then talk to WALL·E.
+Buy 5 each of Pufflebud Pods, Parsnip and Golden Pattypan from the stall in Drowsybloom Acre.
+Plant the Pufflebud Pods in Drowsybloom Acre, the Parsnip in Gloommeadow and the Golden Pattypan in Braveheart Grove.
+Talk to Moana, then craft a Rainy Day Safety Kit: 8 Driftwood, 5 Parsnip and one each of Purple & White, Rose & Cream, White & Pink and Yellow & Orange Foxglove.
+Give the kit to Piglet and talk to Pooh.
+Cook a Foresty Quiche (any fish, any dairy or oil, Juniper Berry, Truffle, Golden Pattypan).
+Bring it to Moana and WALL·E, then talk to Piglet.
+# Pooh's Grown-Up Job|Winnie the Pooh|Winnie the Pooh friendship level 7|
+Gather 1 Soft Limestone, 1 Honey Agate and 1 Driftwood, and bring them to Pooh.
+In Pooh's house, sort the rocks and sticks onto the matching labelled shelves, then talk to Pooh.
+Get Golden Honey from Pooh and cook Pooh's Honey Garden Pie with it, Golden Pattypan, Parsnip, Carrot and any grain.
+Give the pie to Remy, then talk to Pooh.
+Talk to Aladdin, mine three rocks with Pooh nearby, pick up the Fossil and give it to Pooh.
+Craft a Cheerful Bouquet with one each of Purple, Red, White and Yellow Thistle, and give it to Minnie Mouse.
+Play Poohsticks with Pooh at Honeyglow Bridge in Gloommeadow, then talk to Pooh.
+# A Gloomy Goofy Adventure|Eeyore|Eeyore living in your Valley|Eeyore Picnic Set
+Talk to Eeyore at the waterfall near the southern entrance of Gloommeadow.
+Follow the three sets of golden-brown footprints, talking to Eeyore when each one stops. The last leads into Drowsybloom Acre.
+Inside the Everoak Tree, pick up Goofy's Present and give it to Goofy.
+Bring Goofy 4 Driftwood, 3 Oak Leaves and 2 White & Pink Foxglove.
+Gather 3 Golden Honey, 2 Purple Thistle, 1 Plush Fish and 1 of any vegetable.
+Cook Honey-Glazed Plush Fish (Plush Fish, any vegetable, Golden Honey) and bring it and the supplies to Eeyore.
+Place the Eeyore Picnic Set, take a photo there with Eeyore, Goofy, Winnie the Pooh and Tigger, then talk to Eeyore.
+# Eeyore's Lost and Found|Eeyore|Eeyore friendship level 10|Ice cream stand
+Craft the Lost-and-Found Kiosk: 10 Hardwood, 6 Driftwood, 5 Oak Leaves and 3 Honey Agate.
+Place it near the Gloommeadow bridge and talk to Eeyore.
+Check the kiosk, catch the snowflake that flies out, talk to Eeyore and Piglet, then return it to Olaf.
+Check the kiosk again, take the paper to Winnie the Pooh after talking to Eeyore.
+Wear an outfit that meets the Sporty requirement and work out with Winnie the Pooh and Eeyore.
+Check the empty kiosk and talk to Eeyore to get the ice cream stand.
+Place the stand and take a photo with it.
+# Automotive Appeal|Cruella|The Skunk Rebellion|Cruella's Car furniture
+Talk to Goofy.
+Wear a Rustic or Casual top, pants and shoes.
+Craft the Automobile Mechanic's Toolbox: 20 Antique Clothes Irons (mine in Glamour Gulch), 5 Rusty Hinges (dig in the Wishing Alps), 3 Wire Coat Hangers (fish in Glamour Gulch water without bubbles) and 2 Jasper (mine in Glamour Gulch).
+Give the toolbox to Goofy.
+Ride Maximus to Cruella's Car in the Quarry north of Paisley Park, touch the red smoke and follow the scent to Cruella's estate.
+Pick up the Upholstery Fabric at the far east side and return it to Goofy.
+At the Quarry, place one Purple, one Modern and one Traditional furniture piece around the car, plus decorations.
+Take a photo of the display, then talk to Cruella.
+# Time to Fly|Tinker Bell||
+Tell Peter Pan that Tink wants to see him, go to the Wishblossom Heart, watch the reunion and stand quietly nearby until they finish.
+Collect 3 Happy Thoughts crystals: across the bridge at the Wishblossom Ranch entrance, on the Sundae Shores beach where you freed the Red Balloon, and in the fortress from The Skunk Rebellion.
+Give them to Tink and equip both items she makes: the Pixie Dust Horse Wings Saddle and the Pixie Magic Gallop Effect.
+Gallop 100 steps with the saddle on, then return to Tink.
+# Uneasy Neighbors|Tinker Bell|After Home Is Where the Heart Is|
+Repair the Pixie Village Terrarium: 20 Pixie Dust, 15 Grassy Ore, 10 Copter Seeds, 10 Balloon Fish and 5 Honeycomb Stone.
+Use Scrooge's sign by the terrarium to finish every blueprint step, then talk to Tinker Bell.
+Fish 1 Honey Coral from white ripples at the Honey Waterfall in Pixie Acres, give it to Tinker Bell, then talk to Tigger.
+Cook any three of Honey-Glazed Carrots (Honey Coral, Carrot, Dill), Honey Pancakes (Honey Coral, Wheat, Egg) and Fairy Boot Cake (Fairy Kamut, Honey Coral, Egg, Butter, Dark Chocolate Coffee Beans).
+Give them to Tigger, then talk to Tinker Bell.
+# The Adventures of Flynn Rider|Flynn|Flynn friendship level 10, Belle in your village and Mount Olympus unlocked|Legendary Rogue Outfit
+Talk to Flynn about writing a book.
+Follow Flynn and take photos around Storybook Vale. If a photo does not count, take it with him by the area's main landmark.
+Talk to Flynn, collect Scrooge's Business Card and Goofy's Business Card from your mailbox and show them to him.
+Talk to Scrooge about a book signing table, buy the Ink and Quill from Scrooge's store and gather the other materials it lists.
+Craft the Book Signing Table, place it and take a group photo.
+Talk to Flynn, follow him to the Lorekeeper and watch, then talk to Flynn again.
+# Redeeming Literature|Aurora|Aurora friendship level 3, with Belle and Stitch unlocked|
+Talk to Aurora, who asks you to check on the Lorekeeper.
+Find the slime-covered book in the north half of the Library of Lore's West Wing.
+Pick an ending. Romance: gather yellow Tale Cone flowers in The Bind and roses from Everafter, then visit Belle.
+Or Adventure: gather olive green Tale Cone flowers in The Bind, Lightning Spice and Magma, then visit Belle. No guide we found gives the exact amounts.
+Fish for Artisanal Book Glue in the northern pool of Mythopia.
+Craft the improvised Romance or Adventure book to match, and give it to Aurora.
+# Jasmine's Campaign: Forest Beautification|Jasmine|Vote for Cogsworth!, with Cogsworth at friendship level 10|
+Talk to Jasmine.
+Collect 11 Forest Trash by digging in the Forest of Valor or fishing its river, and bring it to Jasmine.
+Tell Aladdin, Kristoff and Anna about Jasmine's campaign, then talk to Jasmine again.
 `;

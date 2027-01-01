@@ -282,7 +282,7 @@
     const duties = e.duties ? e.duties.split("; ").map(d => d.split("|")) : [];
     main.innerHTML = `<a class="back" href="#/events">All events</a><h1>${esc(e.title)}</h1>
       <p class="lead">${isOn(e, now) ? ends(e, now) : now < e.opens ? "Starts " + day(e.opens) : ran(e) + ". A return isn't confirmed."}</p><p class="total" id="total">${bar(count(e.items))}</p>
-      <p>${esc(e.intro)}</p><h2>How to take part</h2>${prose(e.how)}
+      <p>${esc(e.intro)}</p>${e.how ? `<h2>How to take part</h2>${prose(e.how)}` : ""}
       ${[["Quests", i => i.walk.who], ["Checklist", i => !i.walk.who]].map(([title, test]) => [title, e.items.filter(test)]).filter(x => x[1].length).map(([title, list]) => `<h2>${title}</h2><ul class="rows">${list.map(i => walkRow(i, "")).join("")}</ul>`).join("")}
       ${duties.length ? `<details><summary><h2>Duties</h2> <span class="count">${duties.length}</span></summary><p class="note">${esc(e.dutyNote)}</p><ol class="prose">${duties.map(([t, n]) => `<li>${esc(t)} <span class="count">${n} tokens</span></li>`).join("")}</ol></details>` : ""}
       <p><a href="${wiki(e.link)}">More on the wiki</a></p>`;
