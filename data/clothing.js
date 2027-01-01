@@ -871,30 +871,30 @@ Anakin Skywalker's Lightsaber|Premium Shop
 Ancient Glass Wings|Scrooge's Store
 Angelic Wings|Premium Shop
 Arctic (Fin)|DreamSnaps outfit reward
-Arctic (Merfolk Torso)
-Art Nouveau Boater Hat
+Arctic (Merfolk Torso)|Salvaging in Shipwreck Shores
+Art Nouveau Boater Hat|Scrooge's Store, 2,000 Star Coins
 Artist's Overalls|Scrooge's Store
 Assorted Bronze Rings|Scrooge's Store
 Assorted Gold Rings|Scrooge's Store
 Assorted Silver Rings|Scrooge's Store
-Astral Boots
+Astral Boots|Reaching Level 8
 Astronomer's Apprentice Backpack|Astronomer's Journey Star Path
 Astronomer's Apprentice Boots|Astronomer's Journey Star Path
 Astronomer's Apprentice Glasses|Astronomer's Journey Star Path
 Astronomer's Apprentice Outfit|Astronomer's Journey Star Path
 Athletic T-Shirt|Scrooge's Store
 Aurora Borealis Glider|Premium Shop
-Axolotl (Merfolk Hand)
-Axolotl Criss-Cross Wrap
-Axolotl Ears
-Axolotl Wrap
+Axolotl (Merfolk Hand)|"Add Decorations to the Coral Depths" achievement
+Axolotl Criss-Cross Wrap|Reward Chest on Donut Island
+Axolotl Ears|"Add Decorations to the Dessert Depths" achievement
+Axolotl Wrap|Salvaging in Candy Cove
 Backpack of Discovery|Scrooge's Store
 Baggy Y2K Jeans|Pop City Star Path
 Bald|Yours from the start
-Ballerina Dress
-Ballerina Shoes
-Ballerina Tiara
-Bare Feet
+Ballerina Dress|Premium Shop, Ballerina Ensemble bundle for 1,750 Moonstones
+Ballerina Shoes|Premium Shop, Ballerina Ensemble bundle for 1,750 Moonstones
+Ballerina Tiara|Premium Shop, Ballerina Ensemble bundle for 1,750 Moonstones
+Bare Feet|Yours from the start
 Basic Asymmetrical Gown|The Boutique, 1,000 Daisy Coins
 Basic Backpack
 Basic Bandana|The Boutique, 100 Daisy Coins
