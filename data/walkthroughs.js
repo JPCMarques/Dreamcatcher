@@ -4818,4 +4818,20 @@ Find the Fan during A Defender's Training: break every brick; it is in the third
 Fish the Snorkel out of an ordinary fishing bubble during Fishing For Precision.
 Run the training maze and pick up the circular weights in the back right corner.
 Bring all three to Mulan.
+# Cogsworth's Campaign: No Substitute for Hard Work|Cogsworth|During Vote for Cogsworth!, with Cogsworth at friendship level 10|
+Talk to Cogsworth and start hanging out with Cogsworth.
+Complete 5 Dreamlight Duties while hanging out together.
+Talk to Cogsworth.
+Ask Belle, Merlin and Mushu to help the campaign, then talk to Cogsworth.
+# Worst! Pirates! Ever!|Megara|Megara friendship level 10, with Tiana unlocked|Purple Classical Chiton Top, Golden Classical Muse Armlets, Purple Classical Chiton Shorts and Golden Classical Muse Sandals
+Talk to Megara about Hook's order to dress like proper pirates.
+Wear 3 cute or quirky clothing pieces plus the Starfish Choker Megara gives you, then go back to Captain Hook.
+Talk to Megara about the food and read the Cute Sugar Cookies recipe in your Inventory.
+Gather Sherbet Cane Straw and Butter, cook Cute Sugar Cookies and bring them to Captain Hook.
+Talk to Megara about the crocodile traps and ask Tiana how to bait crocodiles.
+Gather 3 Crocodile Traps, 6 Anchovy, 6 Mermaid's Purse and 6 Shipwreck Parts.
+Craft 3 Friendly Crocodile Lures and bring them to Megara.
+Talk to Captain Hook while Megara sets them, then go into Hook's house and catch the 2 crocodiles.
+Talk to Captain Hook, then tell Wendy the contract is broken.
+Place the Romantic Date Setting anywhere on the Keepsake Sea, celebrate with Megara and Hercules, then talk to Megara.
 `;

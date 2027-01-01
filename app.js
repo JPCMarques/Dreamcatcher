@@ -553,7 +553,7 @@
       <li>Materials for a few crafting recipes, and possibly some event recipes</li>
       <li>${(n => `Where ${n[0]} things come from. For ${n[1]} more we only know part of it, such as the area or that it was an event reward`)([...finds().values()].reduce((n, f) => { if (!f.sure) n[f.ways.length ? 1 : 0]++; return n; }, [0, 0]))}</li>
       <li>Steps for most quests. ${quests.filter(q => q.walk).length} of ${quests.length} have them, and more are added in batches</li>
-      <li>The last Holiday Vacay duties, Picture Pursuit, and the quests of Dreamlight Parks Fest</li></ul>
+      <li>Holiday Vacay routine duties for weeks 4 to 7, and the quests of Dreamlight Parks Fest</li></ul>
       <h2>Where sources disagree</h2><p>A few critter schedules differ between guides, mostly in Storybook Vale and Wishblossom Mountains. Those critters carry a note. For the rarest base-game colors we use the six-hour windows given by two guides, although the wiki lists the whole day.</p>`;
   }
 

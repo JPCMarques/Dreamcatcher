@@ -153,6 +153,17 @@ DC.events = [
   ["Share Some Sweetness",["Gift 25 Roasted Marshmallows to villagers."],"Birding Top"],
   ["Savor Some Sweetness",["Eat 25 S'mores."],"Hiking Backpack"],
   ["Deliver Some Sweetness",["Complete 1, 2, 4 and then about 8 daily event quests."],"Decorative Picnic Basket; Lake Dock recipe"]]},
+{id:"picture-pursuit", title:"Picture Pursuit", start:"2026-07-15", end:"2026-07-28", link:"Picture_Pursuit",
+ intro:"A photo hunt for hidden motifs, with one new quest a day for seven days.",
+ how:["Talk to the villager whose quest appears that day. You need that villager unlocked.","Finish at least 5 of the 7 quests for the Pure Cinema Photo Frame."],
+ quests:[
+  ["Picture Pursuit: Merlin",["Talk to Merlin.","Find the 4 Walrus motifs in and around the Dream Castle and photograph each with your phone.","Return to Merlin."],"Walrus motif","Merlin","Merlin unlocked"],
+  ["Picture Pursuit: Mickey",["Talk to Mickey Mouse.","Find the 4 Pete motifs around Mickey's and Goofy's houses and photograph each with your phone.","Return to Mickey Mouse."],"Pete motif","Mickey Mouse","Mickey Mouse unlocked"],
+  ["Picture Pursuit: Moana",["Talk to Moana.","Find the 4 Kakamora motifs in the Moana Realm and photograph each with your phone.","Return to Moana."],"Kakamora motif","Moana","Moana unlocked"],
+  ["Picture Pursuit: Buzz",["Talk to Buzz Lightyear.","Find the 4 Hamm motifs in the Toy Story Realm and photograph each with your phone.","Return to Buzz Lightyear."],"Hamm motif","Buzz Lightyear","Buzz Lightyear unlocked"],
+  ["Picture Pursuit: Alice",["Talk to Alice.","Find the 4 Tweedle Dee and Tweedle Dum motifs in the Alice in Wonderland Realm and photograph each with your phone.","Return to Alice."],"Tweedle Dee and Tweedle Dum motif","Alice","Alice unlocked"],
+  ["Picture Pursuit: Peter Pan",["Talk to Peter Pan.","Find the 4 Lost Boy motifs at Skull Rock and photograph each with your phone.","Return to Peter Pan."],"Lost Boy motif","Peter Pan","Peter Pan unlocked"],
+  ["Picture Pursuit: Cinderella",["Talk to Cinderella.","Find the 4 Gus motifs in the Vitalys Mine and photograph each with your phone.","Return to Cinderella."],"Gus motif","Cinderella","Cinderella unlocked"]]},
 {id:"dreamlight-parks-fest", title:"Dreamlight Parks Fest", start:"2026-06-10", end:"2026-06-30", link:"Dreamlight_Parks_Fest",
  intro:"Popcorn buckets, cupcakes and park decorations. Scrooge, Mirabel, Woody and Buzz also have quests, and cupcake requests come daily.",
  parts:[
