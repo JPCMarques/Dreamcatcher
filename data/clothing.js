@@ -1019,23 +1019,23 @@ Blue Royal Roses Gown|Scrooge's Store
 Blue Silk Ruffle Heels|The Oasis Retreat Star Path
 Blue Silk Ruffle Skirt|The Oasis Retreat Star Path
 Blue Silk Ruffle Top|The Oasis Retreat Star Path
-Blue Skinny Jeans
+Blue Skinny Jeans|Yours from the start
 Blue Tang Suit Jacket|Scrooge's Store
-Blue Thigh-High Socks
+Blue Thigh-High Socks|Built to Destroy! quest (reward from Stitch's Sock Stash)
 Blue Turban|Scrooge's Store
 Blue Wetsuit|Scrooge's Store
 Blue Wide-Brimmed Fedora|Scrooge's Store
-Blue Winter Hat
+Blue Winter Hat|Scrooge's Store, 750 Star Coins
 Blue Zip-up Hoodie|Scrooge's Store
 Blue-Green Cropped Cardigan|Scrooge's Store
 Bluebird Cottager Aviator Cap
-Bluebird Cottager Boots
-Bluebird Cottager Capelet
-Bluebird Cottager Dress
-Bluebird Cottager Tunic
+Bluebird Cottager Boots|Premium Shop
+Bluebird Cottager Capelet|Premium Shop
+Bluebird Cottager Dress|Premium Shop
+Bluebird Cottager Tunic|Premium Shop
 Bo Peep Ear Headband|Scrooge's Store
-Boater Hat
-Bold Bow Gown
+Boater Hat|Premium Shop, Floral Ensemble bundle for 1,500 Moonstones
+Bold Bow Gown|Premium Shop, 1,500 Moonstones
 Bold Bow Heels
 Bold Buccaneer (Merfolk Hand)
 Bold Buccaneer (Merfolk Torso)
