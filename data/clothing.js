@@ -1572,19 +1572,19 @@ Renaissance Faire Dress|Premium Shop, Renaissance Faire Ensemble bundle for 1,75
 Renaissance Faire Quiver|Premium Shop, Renaissance Faire Ensemble bundle for 1,750 Moonstones
 Retro Summer Dress|Retro Roadtrip Star Path
 Rock Star Combat Boots|The Night Show Star Path
-Rock Star Moto Jacket
+Rock Star Moto Jacket|Pop City Star Path (Premium Vault Reward)
 Rock Star Pants|The Night Show Star Path
-Rock Star Plaid Skirt
+Rock Star Plaid Skirt|Pop City Star Path (Premium Vault Reward)
 Rock Star Top|The Night Show Star Path
-Rose Pearl Earrings
+Rose Pearl Earrings|Premium Shop, Floral Ensemble bundle for 1,500 Moonstones
 Rosy Maple Moth Wings|Premium Shop
 Rosy Pet Care Purse|Paw-fect Romance Star Path
 Round
 Royal Guard
 Royal Winter Cloak|Holiday Vacay Star Path
 Ruffled
-Rúna Handheld Purse
-Sage Button-Down Shirt
+Rúna Handheld Purse|Redemption codes
+Sage Button-Down Shirt|Scrooge's Store, 900 Star Coins
 Sally's Nightmarish Witch Hat
 Sanguine Evening Ensemble
 Seashell Backpack|Adventures in Never Land Star Path
