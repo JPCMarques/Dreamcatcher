@@ -1178,9 +1178,9 @@ Elegant Scarlet Holiday Ankle Boots|Holiday Vacay Star Path
 Elegant Scarlet Holiday Gown|Holiday Vacay Star Path
 Elegant Scarlet Holiday Hat|Holiday Vacay Star Path
 Elliott's Electric Dragon Wings|Premium Shop
-Emerald Firefly Dress
+Emerald Firefly Dress|Premium Shop
 Emerald Firefly Heels
-Emerald Firefly Suit
+Emerald Firefly Suit|Premium Shop
 Emerald Firefly Wings
 Emerald Zip-up Hoodie|Scrooge's Store
 Enchanted Candy Glasses
