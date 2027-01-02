@@ -1195,24 +1195,24 @@ Fairy Haircut|The Frost & Fairies Star Path
 Fairytale Armor
 Fall Fashion Boots|Premium Shop, 1,750 Moonstones
 Fall Fashion Handbag|Premium Shop, Fall Fashion Ensemble bundle for 1,750 Moonstones
-Fall Fashion Jumper Dress
+Fall Fashion Jumper Dress|Premium Shop, Fall Fashion Ensemble bundle for 1,750 Moonstones
 Fancy Raincoat|A Day at Disney Star Path
-Fancy Snowflake Gift Bag
+Fancy Snowflake Gift Bag|Premium Shop, 1,000 Moonstones
 Faux-Fur Hat|Winter Warmth Star Path
 Fiery Butterfly Wings|Premium Shop
-Figment's Handheld Popcorn Bucket
+Figment's Handheld Popcorn Bucket|Dreamlight Parks Fest
 Firework Waistcoat|Scrooge's Store
 First Frost Dress|The Frost & Fairies Star Path
 First Frost Jacket|The Frost & Fairies Star Path
 Fix-It Repair Gloves|Scrooge's Store
 Flik Facemask|Elements of Nature Star Path
-Floral Mini Dress
+Floral Mini Dress|Premium Shop, Floral Ensemble bundle for 1,500 Moonstones
 Flowery Blue Capris|Scrooge's Store
 Flowery Blue Shorts|Scrooge's Store
-Flowing Snowdrop Dress
+Flowing Snowdrop Dress|Premium Shop
 Forest Camo Drawstring Cargo Pants|Scrooge's Store
-Forest Fairy Lantern
-Forest of Valor Crown
+Forest Fairy Lantern|Garden of Whimsy Star Path (T6 Premium); Godly Glamor Star Path (Vault Reward)
+Forest of Valor Crown|Grand Exhibition (Forest of Valor Room)
 Forest Spirit Gown|Premium Shop
 Formal Green Holiday Blazer|Winter Warmth Star Path
 Formal Scarlet Holiday Blazer|Winter Warmth Star Path
