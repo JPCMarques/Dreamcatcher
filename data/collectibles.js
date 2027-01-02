@@ -48,24 +48,24 @@ Blue Raven|Ravens|dv|Forgotten Lands|U@0-12 TRF
 White Raven|Ravens|dv|Forgotten Lands|U@12-24 TWS
 Red Raven|Ravens|dv|Forgotten Lands|U@0-12 MWF
 Brown Raven|Ravens|dv|Forgotten Lands|T@18-24
-Classic Monkey|Monkeys|ei|Ancient's Landing|*
-Beige Monkey|Monkeys|ei|Ancient's Landing|UR MWF@12-24
-Black and Brown Monkey|Monkeys|ei|Ancient's Landing|WS UTR@12-24
-Red and Beige Monkey|Monkeys|ei|Ancient's Landing|TS MWF@0-12
-Black and Gray Monkey|Monkeys|ei|Ancient's Landing|T@18-24
-Toon Monkey|Monkeys|ei|Ancient's Landing|*
-Classic Cobra|Cobras|ei|Glittering Dunes|*
-Blue and Red Striped Cobra|Cobras|ei|Glittering Dunes|UR MTS@12-24
-Pink Spotted Cobra|Cobras|ei|Glittering Dunes|MF UWR@0-12
-Yellow and Purple Striped Cobra|Cobras|ei|Glittering Dunes|TS UWR@12-24
-Green and White Striped Cobra|Cobras|ei|Glittering Dunes|R@6-12
-Toon Cobra|Cobras|ei|Glittering Dunes|*
-Classic Capybara|Capybaras|ei|Wild Tangle|*
-Black and White Capybara|Capybaras|ei|Wild Tangle|TR UFS@12-24
-Blue Striped Capybara|Capybaras|ei|Wild Tangle|RS MTW@0-12
-Gray Spotted Capybara|Capybaras|ei|Wild Tangle|UF MTW@12-24
-Red and White Striped Capybara|Capybaras|ei|Wild Tangle|S@12-18
-Toon Capybara|Capybaras|ei|Wild Tangle|*
+Classic Monkey|Monkeys|ei|Ancient's Landing: The Docks|*
+Beige Monkey|Monkeys|ei|Ancient's Landing: The Ruins|UR MWF@12-24
+Black and Brown Monkey|Monkeys|ei|Ancient's Landing: The Courtyard|WS UTR@12-24
+Red and Beige Monkey|Monkeys|ei|Ancient's Landing: The Overlook|TS MWF@0-12
+Black and Gray Monkey|Monkeys|ei|Ancient's Landing: The Ruins|T@18-24
+Toon Monkey|Monkeys|ei|Ancient's Landing: The Docks|*
+Classic Cobra|Cobras|ei|Glittering Dunes: The Plains|*
+Blue and Red Striped Cobra|Cobras|ei|Glittering Dunes: The Wastes|UR MTS@12-24
+Pink Spotted Cobra|Cobras|ei|Glittering Dunes: The Oasis|MF UWR@0-12
+Yellow and Purple Striped Cobra|Cobras|ei|Glittering Dunes: The Borderlands|TS UWR@12-24
+Green and White Striped Cobra|Cobras|ei|Glittering Dunes: The Borderlands|R@6-12
+Toon Cobra|Cobras|ei|Glittering Dunes: The Wastes|*
+Classic Capybara|Capybaras|ei|Wild Tangle: The Grasslands|*
+Black and White Capybara|Capybaras|ei|Wild Tangle: The Promenade|TR UFS@12-24
+Blue Striped Capybara|Capybaras|ei|Wild Tangle: The Grove|RS MTW@0-12
+Gray Spotted Capybara|Capybaras|ei|Wild Tangle: The Lagoon|UF MTW@12-24
+Red and White Striped Capybara|Capybaras|ei|Wild Tangle: The Lagoon|S@12-18
+Toon Capybara|Capybaras|ei|Wild Tangle: The Grove|*
 Brown Owl|Owls|sv|The Bind: Library of Lore|MTWRF|One source adds Saturday
 Dark Owl|Owls|sv|The Bind: Library of Lore|US|One source lists Sunday only
 White Owl|Owls|sv|The Bind|*@15-20
@@ -79,7 +79,7 @@ Blue Baby Dragon|Baby Dragons|sv|Everafter: Wild Woods|TWRF
 Green Baby Dragon|Baby Dragons|sv|Everafter: Fallen Fortress|UMTWR@10-18
 Purple Baby Dragon|Baby Dragons|sv|Everafter: Beanstalk Marshes|*@0-12
 Red Baby Dragon|Baby Dragons|sv|Everafter: Teapot Falls|US|One source adds Monday
-Teal Baby Dragon|Baby Dragons|sv|Everafter: Beanstalk Marshes|UWRFS|One source lists weekend mornings only
+Teal Baby Dragon|Baby Dragons|sv|Everafter: Wild Woods|UWRFS|One source lists weekend mornings only
 Goose|Geese|wm|Wishing Alps: Wishblossom Ranch|UMWF|One source adds Saturday
 True North Goose|Geese|wm|Wishing Alps: Ranch Highlands|TRS|One source leaves out Saturday
 Black Goose|Geese|wm|Wishing Alps: Silver Summit|*@5-11
@@ -101,7 +101,7 @@ Shade Toucan|Toucans|ks|Shipwreck Shores: Barnacle Bay|*
 Sun Toucan|Toucans|ks|Shipwreck Shores: Infernal Fortress|*@0-12
 Cloud Toucan|Toucans|ks|Shipwreck Shores: Peddler's Post|*@12-24
 Sea Toucan|Toucans|ks|Shipwreck Shores: Galleon Gulf|UWS@0-12
-Jungle Toucan|Toucans|ks|Shipwreck Shores: Galleon Gulf|WS@12-24 U@0-12
+Jungle Toucan|Toucans|ks|Shipwreck Shores: Galleon Gulf|UWS@12-24
 Salted Licorice Meringuin|Meringuins|ks|Candy Cove: Frosted Fjord|*
 Cherry Soda Meringuin|Meringuins|ks|Candy Cove: Peppermint Plaza|*@0-12
 Raspberry Sherbet Meringuin|Meringuins|ks|Candy Cove: Shortcake Summit|*@12-24
