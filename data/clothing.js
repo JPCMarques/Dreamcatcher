@@ -1231,9 +1231,9 @@ Gilded Shell
 Glade of Trust Umbrella|Grand Exhibition (Glade of Trust Room)
 Gladiator Sandals|Godly Glamor Star Path
 Gleam Ears Headband|Redemption codes
-Glow Ears Headband
-Glowing Necklace
-Go Go Glow Light Stick
+Glow Ears Headband|Redemption codes
+Glowing Necklace|A Raccoon's Return quest (Pocahontas friendship level 10)
+Go Go Glow Light Stick|Get Up and Glow! quest (from Sadness)
 Gold and Blue Jeweled Frames|Scrooge's Store
 Gold and Purple Jeweled Frames|Scrooge's Store
 Gold Dreamlight Signet Rings|Scrooge's Store
@@ -1245,14 +1245,14 @@ Gold Swan-Feather Pearl Necklace|Scrooge's Store
 Gold Treasure Medallion|Scrooge's Store
 Gold Triple Stud Earrings|Scrooge's Store
 Gold-Clasped Short Twists|Scrooge's Store
-Golden Castle Spirit Jersey
+Golden Castle Spirit Jersey|Founder's Pack: Ultimate Edition
 Golden Fleece Pants|Scrooge's Store
 Golden Floral Gown|Scrooge's Store
 Golden Orange Long-Sleeved Gown|Scrooge's Store
 Golden Orange Sweetheart Strapless Gown|Scrooge's Store
 Golden Perfect Petals Dress|Elements of Nature Star Path
-Good Witch Dress
-Good Witch Gloves
+Good Witch Dress|Premium Shop, Good Witch Ensemble bundle for 1,750 Moonstones
+Good Witch Gloves|Premium Shop, Good Witch Ensemble bundle for 1,750 Moonstones
 Good Witch Hat
 Good Witch Shoes
 Grand Exhibition Backpack
