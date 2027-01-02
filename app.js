@@ -4,7 +4,7 @@
 
   // ---- Saved progress ----
   const allAreas = Object.keys(DC.areas);
-  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, levels: {}, areas: allAreas.slice(), hideCollected: false, compact: false, premium: false, duties: false, hideMaxed: false, pick: "", pickList: "", chooseRoll: false, rollOff: {}, zonesOff: {}, farm: DC.farm.cleanFarm() });
+  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, levels: {}, areas: allAreas.slice(), hideCollected: false, compact: false, premium: false, duties: false, hideMaxed: false, pick: "", pickList: "", chooseRoll: false, rollOff: {}, zonesOff: {}, filled: false, farm: DC.farm.cleanFarm() });
   const renamed = new Map(Object.entries(DC.renamed));
   // Hangout roles: [name, base chance, area that unlocks it].
   const ROLES = [["Gardening", 20, "dv"], ["Fishing", 25, "dv"], ["Foraging", 25, "dv"], ["Digging", 25, "dv"], ["Mining", 25, "dv"], ["Timebending", 25, "ei"], ["Snippet Catching", 25, "sv"]];
@@ -54,6 +54,7 @@
     s.duties = !!raw.duties;
     s.hideMaxed = !!raw.hideMaxed;
     s.chooseRoll = !!raw.chooseRoll;
+    s.filled = !!raw.filled;
     // What's unticked is what gets saved, so a type added later starts out ticked.
     for (const key of rollKeys()) if (raw.rollOff && raw.rollOff[key]) s.rollOff[key] = 1;
     for (const zone of Object.values(ZONES).flat()) if (raw.zonesOff && raw.zonesOff[zone]) s.zonesOff[zone] = 1;
@@ -565,7 +566,9 @@
         Object.assign(state.hangouts, add.hangouts); Object.assign(state.levels, add.levels); Object.assign(state.farm.plans, add.farm.plans);
         state.areas = add.areas; state.hideCollected = add.hideCollected; state.premium = state.premium || add.premium;
         state.chooseRoll = add.chooseRoll; state.rollOff = add.rollOff; state.zonesOff = add.zonesOff;
+        const filled = fillGaps(Object.keys(add.done));
         save(); settingsPage(); say(`Imported ${Object.keys(add.done).length} ticks.`);
+        sayFilled(filled, `Imported ${Object.keys(add.done).length} ticks, and also ticked`);
       } catch (err) { say("That file isn't a Dreamcatcher export. Nothing was changed."); e.target.value = ""; }
     };
   }
@@ -810,6 +813,23 @@
     const q = linkable.find(x => x.id === id), added = q ? neededBy(q).filter(x => !isDone(x)) : [];
     added.forEach(x => { state.done[x.id] = 1; });
     return added;
+  }
+  // Ticks whatever these ticked quests needed and returns what was added.
+  function fillGaps(ids) {
+    const added = [];
+    for (const id of ids) added.push(...tickNeeded(id));
+    return added;
+  }
+  function sayFilled(added, text) {
+    if (added.length) say(text + ` ${added.length} earlier quest${added.length === 1 ? "" : "s"} that ticked ones needed.`, () => { added.forEach(x => { delete state.done[x.id]; }); save(); render(); });
+  }
+  // Quests ticked before ticking filled in the earlier ones get that done once, so later unticking sticks.
+  function fillOnce() {
+    if (state.filled) return;
+    const added = fillGaps(Object.keys(state.done));
+    state.filled = true;
+    if (Object.keys(state.done).length) save();
+    sayFilled(added, "Ticked");
   }
   // Who a quest can't be done without. Story and realm quests introduce new villagers along the way, so for those only
   // the giver counts, unless the quest is how you get them. Friendship and event quests need everyone their steps name.
@@ -1071,5 +1091,6 @@
   }
   setInterval(tick, 20000);
   document.addEventListener("visibilitychange", () => { if (!document.hidden) tick(); });
+  fillOnce();
   render();
 })();
