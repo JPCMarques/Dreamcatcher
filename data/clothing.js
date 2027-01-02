@@ -1048,16 +1048,16 @@ Botanical Witch Hat|Premium Shop, Botanical Witch Ensemble bundle for 1,500 Moon
 Botanical Witch Shoes|Premium Shop, Botanical Witch Ensemble bundle for 1,500 Moonstones
 Bowler Hat|Premium Shop, 1,500 Moonstones
 Braided Floral Updo|Strut Your Stuff quest
-Braids and Bows Hairdo
-Brassy Buckled Shoes
-Bright Ears Headband
+Braids and Bows Hairdo|Premium Shop, Celestial Tulle Ensemble bundle for 1,500 Moonstones
+Brassy Buckled Shoes|Premium Shop, Green and Gold Ensemble bundle for 1,500 Moonstones
+Bright Ears Headband|Redemption codes
 Bronze Solid Bond Ring|Scrooge's Store
 Bronze Square Pendant Necklace|Scrooge's Store
 Bronze Triple Stud Earrings|Scrooge's Store
 Brown Adventurer Boots|Scrooge's Store
 Brown Knee-High Boots|Scrooge's Store
 Brown Lace-Up Boots|Scrooge's Store
-Brown Moccasins
+Brown Moccasins|Scrooge's Store, 750 Star Coins
 Brown Oversized Glasses|Scrooge's Store
 Brown Pirate Captain's Longcoat|Scrooge's Store
 Brown Rectangular Glasses|Scrooge's Store
@@ -1065,7 +1065,7 @@ Brown Sliders|The Oasis Retreat Star Path
 Brown Sunglasses|Scrooge's Store
 Brown Watch|Scrooge's Store
 Brown Woven Sandals|Scrooge's Store
-Bumble Breeze Umbrella
+Bumble Breeze Umbrella|Given by Piglet
 Bunny Costume Plushie|Premium Shop
 Burgundy Belted Cargo Pants|Scrooge's Store
 Burgundy Heart Overall Dress|Scrooge's Store
@@ -1075,7 +1075,7 @@ Camera Vacation Shirt|Retro Roadtrip Star Path
 Candy Cane Staff|Festive Star Path
 Candy Corn Manicure|Scrooge's Store
 Candy Swirl Parka|Scrooge's Store
-Cap of Song
+Cap of Song|The Ink-Stained World
 Cardboard Crown
 Cardboard Wings
 Cartomancer's Dress Ensemble
