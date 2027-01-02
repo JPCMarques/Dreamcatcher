@@ -1324,16 +1324,16 @@ Honey Wand|Premium Shop
 Honeybee Gold Earrings|Green reward chest in Braveheart Grove (Everoak Tree)
 Honeybee Gold Necklace
 Hope Necklace
-Horizontal Algae
-Horizontal Flamboyance
-Horizontal Frog Pad
-Horizontal Jellyfish
-Horizontal Padded Fins
+Horizontal Algae|Trial of Discovery completed (7)
+Horizontal Flamboyance|Reward chest in Shortcake Summit
+Horizontal Frog Pad|Reward chest in Frosted Fjord (Candy Cove, Keepsake Sea)
+Horizontal Jellyfish|Trial of Belief completed (20)
+Horizontal Padded Fins|Reward chest in Peppermint Plaza
 Horsey Headband
 Horsey Headband (2)
 Icy Blue Long-Sleeved Gown|Scrooge's Store
 Icy Blue Sweetheart Strapless Gown|Scrooge's Store
-Illuminate Ears Headband
+Illuminate Ears Headband|Redemption codes
 Incense Lantern
 Incredible Umbrella
 Indigo Drawstring Cargo Pants|Scrooge's Store
