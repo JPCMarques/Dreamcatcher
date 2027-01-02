@@ -1447,12 +1447,12 @@ Pale Yellow Cottage Dress|Scrooge's Store
 Peaceful Meadow Green Ensemble|Grand Exhibition (Peaceful Meadow Room)
 Perfect Petals Dress|Elements of Nature Star Path
 Petal|Keepsake Sea, Salvage Treasure Daily (14) achievement
-Petrified Wood Bracelet
-Pink & Purple Umbrella
+Petrified Wood Bracelet|Scrooge's Store (Storybook Vale), 360 Star Coins
+Pink & Purple Umbrella|Premium Shop, 1,200 Moonstones
 Pink and Purple Long-Sleeved Gown|Scrooge's Store
 Pink and Purple Sweetheart Strapless Gown|Scrooge's Store
 Pink Baseball Cap|Probably Scrooge's Store, where its other colors are sold
-Pink Bowtie 'n' Suspenders Shirt
+Pink Bowtie 'n' Suspenders Shirt|Lovely Monsters Star Path (T1)
 Pink Cropped Cardigan|Scrooge's Store
 Pink Headscarf|Probably Scrooge's Store, where its other colors are sold
 Pink Kitten Couture Dress|Pop City Star Path
@@ -1473,11 +1473,11 @@ Pirate's Tricorn Hat|Probably Scrooge's Store, where its other colors are sold
 Pixar Fest 2022 T-Shirt|Pixar Fest Star Path
 Plague Mask|Villains' Star Path
 Plain Gray T-Shirt|Scrooge's Store
-Plain Turquoise T-Shirt
+Plain Turquoise T-Shirt|Scrooge's Store (Storybook Vale), 360 Star Coins
 Plain White T-Shirt
-Platinum Dreamlight Signet Rings
-Pointed Monster Ears — Blue
-Polka Dot Dress
+Platinum Dreamlight Signet Rings|Scrooge's Store, 1,200 Star Coins
+Pointed Monster Ears — Blue|Escape Claws
+Polka Dot Dress|Premium Shop, Polka Dot Ensemble bundle for 1,200 Moonstones
 Polka Dot Heels
 Polka Dot Umbrella
 Polo Shirt
