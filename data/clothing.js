@@ -1334,18 +1334,18 @@ Horsey Headband (2)
 Icy Blue Long-Sleeved Gown|Scrooge's Store
 Icy Blue Sweetheart Strapless Gown|Scrooge's Store
 Illuminate Ears Headband|Redemption codes
-Incense Lantern
-Incredible Umbrella
+Incense Lantern|A Reminder in Stone quest
+Incredible Umbrella|Premium Shop, 1,200 Moonstones
 Indigo Drawstring Cargo Pants|Scrooge's Store
-Iridescent Holographic Choker
-Island Surf Glider
-Island Swim Shorts
-Jade Necklace
+Iridescent Holographic Choker|Scrooge's Store, 1,125 Star Coins
+Island Surf Glider|Premium Shop, 4,000 Moonstones
+Island Swim Shorts|Premium Shop, 4,000 Moonstones
+Jade Necklace|Scrooge's Store, 450 Star Coins
 Jasmine Ear Headband|A Day at Disney Star Path
 Jean Jacket and White Hoodie|Scrooge's Store
-Jellyfish (Merfolk Torso)
+Jellyfish (Merfolk Torso)|Reward chest on Toucan Island in Shipwreck Shores (Keepsake Sea)
 Jewel-Toned Cottage Dress|Scrooge's Store
-Joy and Rainbows Sweater
+Joy and Rainbows Sweater|Redemption codes
 Joy and Rainbows Umbrella
 Joyful Flower Sunglasses|Retro Roadtrip Star Path
 Keeper of Lore Ensemble
