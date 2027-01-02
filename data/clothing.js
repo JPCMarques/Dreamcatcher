@@ -1562,14 +1562,14 @@ Regal Feline Gown|Premium Shop, 4,500 Moonstones
 Regal Feline Heels|Premium Shop, 4,500 Moonstones
 Regal Feline Nobleman's Suit|Premium Shop, 4,500 Moonstones
 Regal Feline Poulaines|Premium Shop, 4,500 Moonstones
-Regal Prowess Diadem
-Regal Prowess Earrings
-Regal Prowess Ensemble
-Regal Prowess Gown
-Regal Prowess Sandals
-Renaissance Faire Boots
-Renaissance Faire Dress
-Renaissance Faire Quiver
+Regal Prowess Diadem|Premium Shop, 2,000 Moonstones
+Regal Prowess Earrings|Premium Shop, 2,000 Moonstones
+Regal Prowess Ensemble|Premium Shop, Regal Prowess Ensemble bundle for 2,000 Moonstones
+Regal Prowess Gown|Premium Shop, 2,000 Moonstones
+Regal Prowess Sandals|Premium Shop, 2,000 Moonstones
+Renaissance Faire Boots|Premium Shop, Renaissance Faire Ensemble bundle for 1,750 Moonstones
+Renaissance Faire Dress|Premium Shop, Renaissance Faire Ensemble bundle for 1,750 Moonstones
+Renaissance Faire Quiver|Premium Shop, Renaissance Faire Ensemble bundle for 1,750 Moonstones
 Retro Summer Dress|Retro Roadtrip Star Path
 Rock Star Combat Boots|The Night Show Star Path
 Rock Star Moto Jacket
