@@ -1078,18 +1078,18 @@ Candy Swirl Parka|Scrooge's Store
 Cap of Song|The Ink-Stained World
 Cardboard Crown
 Cardboard Wings
-Cartomancer's Dress Ensemble
-Cartomancer's Pants Ensemble
-Cartomancer's Shoes
-Castaway Glam (Merfolk Torso)
+Cartomancer's Dress Ensemble|Premium Shop
+Cartomancer's Pants Ensemble|Premium Shop
+Cartomancer's Shoes|Premium Shop
+Castaway Glam (Merfolk Torso)|Reward chest in Underwater Crossing (Shipwreck Shores)
 Cave of Wonders Spirit Jersey|A Day at Disney Star Path
-Celestial Stunner Crown
-Celestial Stunner Gown
-Celestial Stunner Shoes
-Celestial Tulle Shoes
-Cheshire Cat Slippers
+Celestial Stunner Crown|Premium Shop, 1,750 Moonstones
+Celestial Stunner Gown|Premium Shop, 1,750 Moonstones
+Celestial Stunner Shoes|Premium Shop, 1,750 Moonstones
+Celestial Tulle Shoes|Premium Shop, 1,500 Moonstones
+Cheshire Cat Slippers|Mannequin Madness quest, 2,000 Star Coins
 Chunky Scarf|Scrooge's Store
-Cinderella Handheld Popcorn Bucket
+Cinderella Handheld Popcorn Bucket|Dreamlight Parks Fest
 Classic Black Tuxedo|Scrooge's Store
 Classic Black Vest|Scrooge's Store
 Classic Bronze Hoops|Scrooge's Store
