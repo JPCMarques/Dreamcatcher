@@ -1313,15 +1313,15 @@ Greenleaf Creepy Capotain|Scrooge's Store, 2,000 Star Coins
 Handheld Dug Pupcorn Bucket|Dreamlight Parks Fest
 Handheld Mine Cart Popcorn Bucket|Dreamlight Parks Fest
 Handheld Plushie|Premium Shop
-Haunted Festival Dress
+Haunted Festival Dress|The Haunted Floating Festival
 Haunted Moth Wings|Premium Shop
-Helmet of Resilience
-Hero of the Vale Coat
-Hiking Backpack
-Hockey Stick
+Helmet of Resilience|Scrooge's Store (Keepsake Sea), 300 Star Coins
+Hero of the Vale Coat|A Hero of Ink and Paper quest (The Lorekeeper)
+Hiking Backpack|Savor Some Sweetness special task
+Hockey Stick|Memory Mania, Spark Joy special task
 Holiday Reindeer Sweater|Holiday Vacay Star Path
 Honey Wand|Premium Shop
-Honeybee Gold Earrings
+Honeybee Gold Earrings|Green reward chest in Braveheart Grove (Everoak Tree)
 Honeybee Gold Necklace
 Hope Necklace
 Horizontal Algae
