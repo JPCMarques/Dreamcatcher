@@ -1162,8 +1162,8 @@ Elegant Black Vest with Tie Clip|Scrooge's Store
 Elegant Butler Shoes|Painting Scraps (8)
 Elegant Fan|Keepsake Sea, Salvage Treasure Daily (10) achievement
 Elegant Firework Dress|Premium Shop, 1,750 Moonstones (bundle)
-Elegant Firework Gloves
-Elegant Firework Shoes
+Elegant Firework Gloves|Premium Shop, 1,750 Moonstones
+Elegant Firework Shoes|Premium Shop, 1,750 Moonstones
 Elegant Firework Wings|Premium Shop
 Elegant Gray Vest with Tie Clip|Scrooge's Store
 Elegant Nightmare Boots|Haunting Elegance Star Path
@@ -1185,11 +1185,11 @@ Emerald Firefly Wings
 Emerald Zip-up Hoodie|Scrooge's Store
 Enchanted Candy Glasses
 Enchanted Castle Tuxedo|Scrooge's Store
-Ethereal Butterfly Wings
-Evil Witch Dress
+Ethereal Butterfly Wings|Premium Shop, Butterfly Wings Set bundle for 2,500 Moonstones
+Evil Witch Dress|Premium Shop, Bad Witch Ensemble bundle for 1,750 Moonstones
 Evil Witch Gloves
 Evil Witch Hat
-Evil Witch Shoes
+Evil Witch Shoes|Premium Shop, Bad Witch Ensemble bundle for 1,750 Moonstones
 Expedition Boots (2)
 Fairy Haircut|The Frost & Fairies Star Path
 Fairytale Armor
