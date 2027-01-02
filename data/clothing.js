@@ -1127,27 +1127,27 @@ Crimson Western Dress|Premium Shop, 1,750 Moonstones
 Crimson Western Fascinator|Premium Shop, 1,750 Moonstones
 Criss-Cross Your Heart Top|Lovely Monsters Star Path (T6 Premium)
 Crown of Helios|Scrooge's Store
-D23 Varsity Jacket 2026
+D23 Varsity Jacket 2026|Redemption codes
 Dandelion Tuft Umbrella|Elements of Nature Star Path
-Dapper Green Umbrella
-Dapper Suit
+Dapper Green Umbrella|Dapper Delights Star Path (T5)
+Dapper Suit|Strut Your Stuff (WALL-E)
 Dark Brown Pirate's Tricorn Hat|Scrooge's Store
 Dark Brown Woven Sandals|Scrooge's Store
 Dark Pinstripe Creepy Trousers|Scrooge's Store
-Dazzle Beach Button-Up
-Dazzle Ears Headband
-De Vil Couture Gown
-De Vil Couture Hat
+Dazzle Beach Button-Up|Grand Exhibition (Dazzle Beach Room)
+Dazzle Ears Headband|Redemption codes
+De Vil Couture Gown|Premium Shop, De Vil Couture Ensemble bundle for 1,500 Moonstones
+De Vil Couture Hat|Premium Shop, De Vil Couture Ensemble bundle for 1,500 Moonstones
 De Vil Couture Wings|Premium Shop
 Double-Bun Half-Updo with Fringe|Scrooge's Store
-Dream Earrings
+Dream Earrings|Premium Shop, 1,500 Moonstones
 Dreamlight Armor|Scrooge's Store
 Dreamlight Armor Helmet|Scrooge's Store
-Dreamlight Glitter
-Dreamlight Magic Carpet
+Dreamlight Glitter|The Decay quest (Tinker Bell, given by Tigger)
+Dreamlight Magic Carpet|Available from the start
 Dreamlight Magic Overall Dress|Scrooge's Store
-Dreamlight Umbrella
-Dreamlight Valley Crew Socks
+Dreamlight Umbrella|Available from the start
+Dreamlight Valley Crew Socks|Redemption codes
 Dreamlight Valley Sneakers
 Dreamlight Valley Tee
 Dreamlight Valley Thigh-High Socks
