@@ -211,11 +211,12 @@
   }
   let materialsOpen = true;
   function materialsList(active) {
-    const needed = [...new Set(active.filter(i => foodOf(i) && !isDone(i)).map(foodOf))];
+    const needed = new Map();
+    for (const i of active) { const food = foodOf(i); if (food && !isDone(i)) needed.set(food, (needed.get(food) || 0) + 1); }
     if (!active.some(foodOf)) return "";
-    return `<details id="materials"${materialsOpen ? " open" : ""}><summary><h2>Materials needed</h2> <span class="count">${needed.length}</span></summary>
-      ${needed.length ? `<p class="note">Favorite foods of the uncollected critters below.</p>
-      <ul class="mats">${needed.map(food => `<li>${icon(food.split(" or ")[0])}${esc(food)}</li>`).join("")}</ul>` : `<p class="empty">You've collected every critter that's out now.</p>`}</details>`;
+    return `<details id="materials"${materialsOpen ? " open" : ""}><summary><h2>Materials needed</h2> <span class="count">${needed.size}</span></summary>
+      ${needed.size ? `<p class="note">Favorite foods of the uncollected critters out now, including those out at any time, enough to feed each one once. Befriending takes several days of feeding, and how many varies.</p>
+      <ul class="mats">${[...needed].map(([food, n]) => `<li>${icon(food.split(" or ")[0])}${esc(food)} <b>× ${n}</b></li>`).join("")}</ul>` : `<p class="empty">You've collected every critter that's out now.</p>`}</details>`;
   }
   const weather = i => /\brain/.test(i.note || "");
   function nowPage() {
