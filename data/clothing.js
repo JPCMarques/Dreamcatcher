@@ -1594,14 +1594,14 @@ Seaside Royal Outfit (2)|Premium Shop, 4,000 Moonstones
 Shadow Wings|Friendship level 10 with The Forgotten
 Shark|Reward chest on Memento Island
 Shark Eye Pendant|These Legs Were Made for Walking (Ursula)
-Sharp Candy Corn Manicure
-Shimmer Ears Headband
-Shimmering Green Scaled Pants
-Shimmering Pink Scaled Pants
-Shine Ears Headband
-Short Black Heels
-Short Fingerless Gloves
-Short Pink Heels
+Sharp Candy Corn Manicure|Scrooge's Store, 1,500 Star Coins
+Shimmer Ears Headband|Redemption codes
+Shimmering Green Scaled Pants|Scrooge's Store, 13,000 Star Coins
+Shimmering Pink Scaled Pants|Scrooge's Store, 13,000 Star Coins
+Shine Ears Headband|Redemption codes
+Short Black Heels|Scrooge's Store, 300 Star Coins
+Short Fingerless Gloves|Scrooge's Store (Storybook Vale), 600 Star Coins
+Short Pink Heels|Scrooge's Store, 300 Star Coins
 Short Red Heels
 Showstopping Romance Dress
 Showstopping Romance Heels
