@@ -4,13 +4,36 @@
 
   // ---- Saved progress ----
   const allAreas = Object.keys(DC.areas);
-  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, levels: {}, areas: allAreas.slice(), hideCollected: false, compact: false, premium: false, duties: false, hideMaxed: false, pick: "", pickList: "", chooseRoll: false, rollOff: {}, farm: DC.farm.cleanFarm() });
+  const blank = () => ({ done: {}, tasks: {}, hangouts: {}, levels: {}, areas: allAreas.slice(), hideCollected: false, compact: false, premium: false, duties: false, hideMaxed: false, pick: "", pickList: "", chooseRoll: false, rollOff: {}, zonesOff: {}, farm: DC.farm.cleanFarm() });
   const renamed = new Map(Object.entries(DC.renamed));
   // Hangout roles: [name, base chance, area that unlocks it].
   const ROLES = [["Gardening", 20, "dv"], ["Fishing", 25, "dv"], ["Foraging", 25, "dv"], ["Digging", 25, "dv"], ["Mining", 25, "dv"], ["Timebending", 25, "ei"], ["Snippet Catching", 25, "sv"]];
   // What the random pick can roll, when you choose it in Settings.
   const ROLLS = [["quests", "Quests"], ["starpath", "Star Path duties"], ["friendship", "Friendship levels"]];
   const rollKeys = () => ROLLS.map(r => r[0]).concat(DC.menu.map(c => "c:" + c.id));
+  // The zones of each area that can still be locked, for the random pick. The Plaza is open from the start.
+  const ZONES = {
+    dv: ["Peaceful Meadow", "Dazzle Beach", "Forest of Valor", "Glade of Trust", "Sunlit Plateau", "Frosted Heights", "Forgotten Lands"],
+    ei: ["Ancient's Landing", "Glittering Dunes", "Wild Tangle"],
+    sv: ["The Bind", "Everafter", "Mythopia"],
+    wm: ["Pixie Acres", "Wishing Alps", "Glamour Gulch"],
+    ks: ["Candy Cove", "Kingdom of Oublié", "Shipwreck Shores"],
+    hw: ["Drowsybloom Acre", "Gloommeadow", "Nectar Apiary", "Braveheart Grove"]
+  };
+  // Other names the sources use for a place inside a zone.
+  const ZONE_ALIASES = Object.fromEntries(Object.entries({
+    "Ancient's Landing": "The Docks, The Courtyard, The Ruins, The Overlook",
+    "Glittering Dunes": "The Plains, The Borderlands, The Wastes, Oasis",
+    "Wild Tangle": "The Grasslands, The Lagoon, The Grove, The Promenade",
+    Mythopia: "Elysian Fields, Fiery Plains, Statue's Shadow, Mount Olympus",
+    Everafter: "Beanstalk Marshes, Wild Woods, Teapot Falls, Fallen Fortress",
+    "Wishing Alps": "Wishblossom Ranch, Ranch Highlands, Silver Summit, Wishing Way, Delver Dale",
+    "Glamour Gulch": "Runway River, Paisley Park, Modish Marsh, Haute Plateau",
+    "Pixie Acres": "Sundae Shores, Hundred-Acre Fields, Pixie Flats, Hunny Falls",
+    "Kingdom of Oublié": "Oublié"
+  }).flatMap(([zone, names]) => names.split(", ").flatMap(n => (n.startsWith("The ") ? [n, "t" + n.slice(1)] : [n]).map(x => [x, zone]))));
+  const ZONE_NAMES = new RegExp(`(?<![\\w-])(${Object.values(ZONES).flat().concat(Object.keys(ZONE_ALIASES)).sort((a, b) => b.length - a.length).join("|")})(?![\\w-])(?! Glass)`, "g");
+  const zonesIn = text => [...String(text).matchAll(ZONE_NAMES)].map(m => ZONE_ALIASES[m[1]] || m[1]);
   // Accepts only the shapes we write, so a damaged or foreign backup can't break the page.
   function clean(raw) {
     const s = blank();
@@ -33,6 +56,7 @@
     s.chooseRoll = !!raw.chooseRoll;
     // What's unticked is what gets saved, so a type added later starts out ticked.
     for (const key of rollKeys()) if (raw.rollOff && raw.rollOff[key]) s.rollOff[key] = 1;
+    for (const zone of Object.values(ZONES).flat()) if (raw.zonesOff && raw.zonesOff[zone]) s.zonesOff[zone] = 1;
     if (typeof raw.pick === "string") { s.pick = renamed.get(raw.pick) || raw.pick; s.pickList = String(raw.pickList || ""); }
     s.farm = DC.farm.cleanFarm(raw.farm);
     return s;
@@ -451,7 +475,7 @@
       <p><a href="${wiki(g.link)}">More on the wiki</a></p>`;
   }
 
-  let rollOpen = false;
+  let rollOpen = false, zonesOpen = false;
   function rollSettings() {
     const box = (key, name, small) => `<li><label><input type="checkbox" data-roll="${esc(key)}"${state.rollOff[key] ? "" : " checked"}><span><b>${esc(name)}</b>${small ? `<small>${small}</small>` : ""}</span></label></li>`;
     const on = DC.menu.filter(c => !state.rollOff["c:" + c.id]).length;
@@ -461,15 +485,31 @@
       <ul class="rows opts">${ROLLS.map(([key, name]) => box(key, name, small[key])).join("")}<li><label><input type="checkbox" id="rollall"${on ? " checked" : ""}><span><b>Collections</b><small>${on} of ${DC.menu.length} ticked</small></span></label></li></ul>
       <details id="rollmenu"${rollOpen ? " open" : ""}><summary>Choose which collections</summary><ul class="rows opts">${DC.menu.map(c => box("c:" + c.id, c.title)).join("")}</ul></details>` : ""}`;
   }
+  function zoneSettings() {
+    const mine = allAreas.filter(a => state.areas.includes(a) && ZONES[a]), zones = mine.flatMap(a => ZONES[a]);
+    const on = zones.filter(z => !state.zonesOff[z]).length;
+    return `<details id="zones"${zonesOpen ? " open" : ""}><summary>Zones you've unlocked: ${on} of ${zones.length}</summary>
+      <p class="note">Untick the zones you can't reach yet. The random pick then skips anything that can only be had there, and quests whose steps go there. Where it can't tell the zone, it still suggests the thing and says "Zone unknown".</p>
+      ${mine.map(a => `<h3>${esc(DC.areas[a])}</h3><ul class="rows opts">${ZONES[a].map(z => `<li><label><input type="checkbox" data-zone="${esc(z)}"${state.zonesOff[z] ? "" : " checked"}><span><b>${esc(z)}</b></span></label></li>`).join("")}</ul>`).join("")}</details>`;
+  }
+  // Draws Settings again without losing your place or what you had open.
+  function redrawSettings(at) {
+    const y = window.scrollY, menu = document.getElementById("rollmenu"), zones = document.getElementById("zones");
+    rollOpen = !!menu && menu.open; zonesOpen = !!zones && zones.open;
+    settingsPage(); window.scrollTo(0, y); main.querySelector(at).focus({ preventScroll: true });
+  }
+  function setZone(box) {
+    if (box.checked) delete state.zonesOff[box.dataset.zone]; else state.zonesOff[box.dataset.zone] = 1;
+    if (state.pick && !pickInReach()) state.pick = state.pickList = "";
+    save(); redrawSettings(`[data-zone="${CSS.escape(box.dataset.zone)}"]`);
+  }
   // Saves a change to those ticks, drops a pick whose type was just turned off, and keeps your place on the page.
   function setRoll(box) {
     if (box.id === "chooseroll") state.chooseRoll = box.checked;
     else for (const key of box.id === "rollall" ? DC.menu.map(c => "c:" + c.id) : [box.dataset.roll]) { if (box.checked) delete state.rollOff[key]; else state.rollOff[key] = 1; }
     if (state.chooseRoll && state.pick && state.rollOff[kindOfPick()]) state.pick = state.pickList = "";
     save();
-    const y = window.scrollY, at = box.id ? "#" + box.id : `[data-roll="${CSS.escape(box.dataset.roll)}"]`, menu = document.getElementById("rollmenu");
-    rollOpen = !!menu && menu.open;
-    settingsPage(); window.scrollTo(0, y); main.querySelector(at).focus({ preventScroll: true });
+    redrawSettings(box.id ? "#" + box.id : `[data-roll="${CSS.escape(box.dataset.roll)}"]`);
   }
   function kindOfPick() {
     const id = state.pick;
@@ -486,11 +526,12 @@
       <ul class="rows opts">${allAreas.map(a => `<li><label><input type="checkbox" data-area="${a}"${state.areas.includes(a) ? " checked" : ""}${a === "dv" ? " disabled" : ""}><span><b>${esc(DC.areas[a])}</b>${a === "dv" ? "<small>Base game</small>" : ""}</span></label></li>`).join("")}</ul>
       <h2>Star Path</h2><ul class="rows opts"><li><label><input type="checkbox" id="premium"${state.premium ? " checked" : ""}><span><b>I have the Premium Star Path</b><small>6 duties on the board instead of 3, and any open routine set</small></span></label></li></ul>
       ${rollSettings()}
+      ${zoneSettings()}
       <h2>Move your progress</h2><p>Progress is saved in this browser only. Export a file here, then import it on your other device. Importing adds to the ticks already there.</p>
       <p class="buttons"><button id="export">Export progress</button> <label class="button">Import progress<input type="file" id="import" accept="application/json,.json"></label></p>`;
     const all = document.getElementById("rollall"), ticked = DC.menu.filter(c => !state.rollOff["c:" + c.id]).length;
     if (all) all.indeterminate = ticked > 0 && ticked < DC.menu.length;
-    main.querySelectorAll("[data-area]").forEach(b => b.onchange = () => { state.areas = allAreas.filter(a => a === "dv" || main.querySelector(`[data-area="${a}"]`).checked); save(); });
+    main.querySelectorAll("[data-area]").forEach(b => b.onchange = () => { state.areas = allAreas.filter(a => a === "dv" || main.querySelector(`[data-area="${a}"]`).checked); save(); redrawSettings(`[data-area="${b.dataset.area}"]`); });
     document.getElementById("export").onclick = () => {
       const a = document.createElement("a");
       a.href = URL.createObjectURL(new Blob([JSON.stringify(Object.assign({ app: KEY }, state))], { type: "application/json" }));
@@ -506,7 +547,7 @@
         for (const [id, t] of Object.entries(add.tasks)) state.tasks[id] = Math.max(t, state.tasks[id] || 0);
         Object.assign(state.hangouts, add.hangouts); Object.assign(state.levels, add.levels); Object.assign(state.farm.plans, add.farm.plans);
         state.areas = add.areas; state.hideCollected = add.hideCollected; state.premium = state.premium || add.premium;
-        state.chooseRoll = add.chooseRoll; state.rollOff = add.rollOff;
+        state.chooseRoll = add.chooseRoll; state.rollOff = add.rollOff; state.zonesOff = add.zonesOff;
         save(); settingsPage(); say(`Imported ${Object.keys(add.done).length} ticks.`);
       } catch (err) { say("That file isn't a Dreamcatcher export. Nothing was changed."); e.target.value = ""; }
     };
@@ -720,6 +761,11 @@
     if (/^event:/.test(q.id) || lookups().friendship.has(q.id)) return peopleHere([walk.who, ...(walk.steps || [])].join(". "), walk.who);
     return !walk.who || (walk.reward || "").includes(walk.who) || /realm/i.test(q.id + q.group + walk.needs) || peopleHere(walk.who, walk.who);
   }
+  // Somewhere named is enough to rule a thing out only when every zone it names is still locked.
+  const inReach = text => { const zones = zonesIn(text); return !zones.length || zones.some(z => !state.zonesOff[z]); };
+  // A quest's steps all have to be done, so any locked zone they name rules it out.
+  const questText = q => { const walk = q.walk || {}; return [walk.needs, walk.who, ...(walk.steps || [])].join(". "); };
+  const questInReach = q => zonesIn(questText(q)).every(z => !state.zonesOff[z]);
   function questReady(q) {
     if (isDone(q)) return true;
     const k = lookups(), previous = k.before.get(q.id), giver = /^quest:/.test(q.id) && k.chars.get(q.group);
@@ -729,7 +775,7 @@
     const exact = DC.findQuest(needs);
     if (exact && !found.includes(exact)) found.push(exact);
     const people = rest.replace(/Chez Remy|Alice in Wonderland|Beauty and the Beast|Lady and the Tramp/g, " ");
-    return found.every(x => x === q || isDone(x)) && levelsMet(people) && peopleHere(people, q.group) && castHere(q);
+    return found.every(x => x === q || isDone(x)) && levelsMet(people) && peopleHere(people, q.group) && castHere(q) && questInReach(q);
   }
   // The same for one way of getting a thing: a quest reward, something found during a quest or a friendship reward.
   function wayReady(w) {
@@ -744,15 +790,19 @@
     if (openCache.has(f.key)) return openCache.get(f.key);
     openCache.set(f.key, f.ways.map(w => ({ w, limit: "" }))); // stops a recipe that leads back to itself
     const check = w => {
-      let limit = wayReady(w) ? limitOf(w, now) : null;
+      const where = w.how + " " + w.text;
+      let limit = wayReady(w) && inReach(where) ? limitOf(w, now) : null;
+      // Whether any zone is known for this way, here or through what it's made from.
+      let placed = zonesIn(where + " " + (w.quest ? questText(w.quest) : "")).length > 0;
       for (const part of (w.materials || "").split(", ")) {
         const m = limit !== null && finds().get(DC.slug(part.replace(/ \([^)]*\)/g, "").replace(/^[\d,]+ (× )?/, "")));
         if (!m || !m.ways.some(x => x.sure)) continue;
         const ok = openWays(m, now).filter(x => x.w.sure);
+        if (ok.length && ok.every(x => x.placed)) placed = true;
         if (!ok.length) limit = null;
         else if (ok.every(x => x.limit)) limit = (limit ? limit + " " : "") + m.name + ": " + ok[0].limit;
       }
-      return { w, limit };
+      return { w, limit, placed };
     };
     const all = f.ways.map(check), blocked = all.some(x => x.w.materials && x.limit === null);
     // "Crafting station" on a furniture entry is the same recipe as the crafting way beside it.
@@ -767,6 +817,15 @@
     // Premium & Limited Time items only count while the event that gives them is running.
     return i.special ? open.some(x => running.some(e => x.limit.startsWith(e.title))) : open.length > 0;
   }
+  const anyLocked = () => Object.keys(state.zonesOff).length > 0;
+  const unplaced = `<p><em class="tag">Zone unknown</em> We can't tell where this takes you, so check you can get there.</p>`;
+  const dutyNow = (path, now) => { const sets = path && dutiesOf(path); return sets && sets.regular.concat(...sets.weeks.map(w => w.list)).find(d => d.id === state.pick); };
+  // Whether the current pick can still be had with the zones that are ticked.
+  function pickInReach() {
+    const now = new Date(); freshen(now);
+    const quest = linkable.find(q => q.id === state.pick), duty = dutyNow(starPath(now), now), i = every().find(x => x.id === state.pick);
+    return quest ? questInReach(quest) : duty ? inReach(duty.text) : i ? canGoAfter(i, now) : true;
+  }
   const freshen = now => { openCache = new Map(); running = eventsOn(now); };
   const starPath = now => DC.events.find(e => e.slots && isOn(e, now));
   // Quests that can be started now: story, realm and friendship quests, and those of events that are on.
@@ -776,7 +835,7 @@
   function pickOne() {
     const now = new Date(); freshen(now);
     const choose = state.chooseRoll, wanted = key => !choose || !state.rollOff[key];
-    const path = (choose ? wanted("starpath") : state.duties) && starPath(now), board = path ? boardOf(path, now).filter(d => d.id !== state.pick && peopleHere(d.text)) : [];
+    const path = (choose ? wanted("starpath") : state.duties) && starPath(now), board = path ? boardOf(path, now).filter(d => d.id !== state.pick && peopleHere(d.text) && inReach(d.text)) : [];
     const take = (id, title) => { state.pick = id; state.pickList = title; };
     const duty = () => take(oneOf(board).id, path.title);
     // With duties switched on, and no choosing in Settings, half of all picks are one from the board.
@@ -800,7 +859,7 @@
   function questCard(q, about, button) {
     const walk = q.walk || {}, e = /^event:/.test(q.id) && DC.events.find(e => e.items.includes(q));
     return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what"><div><h3>${esc(q.name)}</h3><p class="note">${esc(state.pickList)}${walk.who ? " · " + esc(walk.who) : ""}</p></div></div>
-      ${e ? `<p><em class="tag">Limited</em> ${esc(e.title)} only, which ends ${day(lastDay(e))}.</p>` : ""}${walk.needs ? `<p>Needs: ${esc(walk.needs)}</p>` : ""}
+      ${e ? `<p><em class="tag">Limited</em> ${esc(e.title)} only, which ends ${day(lastDay(e))}.</p>` : ""}${anyLocked() && !zonesIn(questText(q)).length ? unplaced : ""}${walk.needs ? `<p>Needs: ${esc(walk.needs)}</p>` : ""}
       <p><label><input type="checkbox" data-id="${esc(q.id)}"${isDone(q) ? " checked" : ""}> Done</label> · <a href="#/quest/${encodeURIComponent(q.id)}">Steps</a></p><p>${button}</p>${about}</section>`;
   }
   function levelCard(i, about, button) {
@@ -813,7 +872,7 @@
   function dutyCard(e, d, now, about, button) {
     const on = boardOf(e, now).some(x => x.id === d.id);
     return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what"><div><h3>${esc(d.text)}</h3><p class="note">${esc(e.title)} ${d.routine ? `routine duty, week ${d.routine}` : "duty"}</p></div></div>
-      <p><em class="tag">Limited</em> ${esc(d.tokens)} tokens. The Star Path ends ${day(lastDay(e))}.</p>
+      <p><em class="tag">Limited</em> ${esc(d.tokens)} tokens. The Star Path ends ${day(lastDay(e))}.</p>${anyLocked() && !zonesIn(d.text).length ? unplaced : ""}
       <p><label><input type="checkbox" data-id="${esc(d.id)}"${isDone(d) ? " checked" : ""}> Done${on || isDone(d) ? "" : " (not on your board)"}</label> · <a href="#/events/${e.id}">All duties</a></p>${about}<p>${button}</p></section>`;
   }
   // The pick stays through reloads. Once it's done, wherever it was ticked, the next one is rolled.
@@ -826,7 +885,7 @@
   function goAfterCard() {
     replaceFinishedPick();
     const now = new Date(), path = starPath(now);
-    const sets = path && dutiesOf(path), duty = sets && sets.regular.concat(...sets.weeks.map(w => w.list)).find(d => d.id === state.pick);
+    const duty = dutyNow(path, now);
     const friend = state.pick.startsWith("level:") && friends().concat(pals()).find(x => "level:" + x.id === state.pick);
     const i = state.pick && every().find(x => x.id === state.pick), f = i && findOf(i);
     freshen(new Date());
@@ -834,7 +893,7 @@
     // Only called limited when every way that works now has a limit.
     const limits = open.length && open.every(x => x.limit) ? [...new Set(open.map(x => x.limit))] : [];
     const button = `<button type="button" id="go-after">${i || friend || duty || linkable.some(q => q.id === state.pick) ? "Give me another" : "Pick something for me to get"}</button>`;
-    const about = `<p class="note">Only things you can get right now. If one is only around for a while, it says so. Quests, quest rewards and duties only come up once the villagers they need are ticked, and quests and rewards also wait for their earlier quests and friendship levels. Opened areas and realms aren't tracked. Shop stock and weather are left out, because the site can't know them. <a href="#/settings">Choose what gets rolled</a></p>`;
+    const about = `<p class="note">Only things you can get right now. If one is only around for a while, it says so. Quests, quest rewards and duties only come up once the villagers they need are ticked, and quests and rewards also wait for their earlier quests and friendship levels. Zones you've unticked in Settings are skipped; opened realms aren't tracked. Shop stock and weather are left out, because the site can't know them. <a href="#/settings">Choose what gets rolled</a></p>`;
     const quest = linkable.find(q => q.id === state.pick);
     const toggle = path && !state.chooseRoll ? `<label class="check"><input type="checkbox" id="duties-too"${state.duties ? " checked" : ""}> Make half of picks ${esc(path.title)} duties</label>` : "";
     if (duty) return dutyCard(path, duty, now, toggle, button);
@@ -842,7 +901,7 @@
     if (quest) return questCard(quest, toggle + about, button);
     if (!i) return `<section class="answer goafter"><h2>Something to go after</h2>${toggle}${about}<p>${button}</p></section>`;
     return `<section class="answer goafter" aria-live="polite"><h2>Something to go after</h2><div class="what">${iconOf(i)}<div><h3>${esc(i.name)}</h3><p class="note">${esc(state.pickList)}</p></div></div>
-      ${limits.length ? `<p><em class="tag">Limited</em> ${esc(limits.join(" "))}</p>` : ""}${open.length ? `<ul class="ways">${open.map(x => wayRow(x.w)).join("")}</ul>` : `<p class="empty">Not obtainable right now. Keep it for later or ask for another.</p>`}
+      ${limits.length ? `<p><em class="tag">Limited</em> ${esc(limits.join(" "))}</p>` : ""}${anyLocked() && open.length && open.every(x => !x.placed) ? unplaced : ""}${open.length ? `<ul class="ways">${open.map(x => wayRow(x.w)).join("")}</ul>` : `<p class="empty">Not obtainable right now. Keep it for later or ask for another.</p>`}
       <p><label><input type="checkbox" data-id="${esc(i.id)}"${isDone(i) ? " checked" : ""}> Got it</label> · <a href="${whereUrl(f)}">Open in Where to get</a></p><p>${button}</p>${toggle}</section>`;
   }
 
@@ -900,7 +959,7 @@
     else if (page === "guides") main.innerHTML = `<h1>Guides</h1><p class="lead">How each activity works, and the quests that unlock or upgrade it.</p><ul class="cards">${DC.guides.filter(owned).map(g => `<li><a href="#/guides/${g.id}"><b>${esc(g.title)}</b><small>${g.quests.filter(q => owned(DC.findQuest(q[0]))).length} quests</small></a></li>`).join("")}</ul>`;
     else if (page === "hangout") hangoutPage();
     else if (page === "farm") farmPage();
-    else if (page === "settings") { rollOpen = false; settingsPage(); }
+    else if (page === "settings") { rollOpen = zonesOpen = false; settingsPage(); }
     else if (page === "sources") sourcesPage();
     else home();
     document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#/" + (page === "quest" ? "quests" : page === "scan" ? "collect" : page) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
@@ -914,6 +973,7 @@
     if (e.target.id === "compact") { state.compact = on; save(); showCompact(); }
     if (e.target.id === "duties-too") { state.duties = on; save(); }
     if (e.target.id === "premium") { state.premium = on; save(); }
+    if (e.target.dataset.zone) setZone(e.target);
     if (e.target.dataset.roll || e.target.id === "chooseroll" || e.target.id === "rollall") setRoll(e.target);
     if (e.target.id === "hidemaxed") { state.hideMaxed = on; save(); hangoutPage(); document.getElementById("hidemaxed").focus(); }
     if (id) { if (on) state.done[id] = 1; else delete state.done[id]; save(); if (main.ondone) main.ondone(id, on); }
