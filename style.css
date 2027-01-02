@@ -65,3 +65,5 @@ input[type=number],#dish,#planname{font:inherit;color:inherit;background:var(--c
 .island{margin:1rem 0}.island canvas{display:block;width:100%;max-width:40rem;aspect-ratio:1;border-radius:8px}
 .key{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 1rem}.key li{display:flex;align-items:center;gap:.4rem}.key i{width:1rem;height:1rem;border-radius:4px;border:1px solid var(--soft)}
 .scroll{overflow-x:auto}table{border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:.35rem .6rem;border-bottom:1px solid var(--line)}th:first-child{text-align:left}td small{white-space:nowrap}
+.teams{grid-template-columns:repeat(auto-fill,minmax(min(100%,15rem),1fr))}.teams>li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem}.teams h3{margin:0;color:var(--ink);font-size:1.1rem}.teams ol{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}.teams ol li{display:flex;gap:.6rem}.teams ol span{min-width:0}
+.totals small{margin:0}

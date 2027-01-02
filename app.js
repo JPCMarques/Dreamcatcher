@@ -383,6 +383,11 @@
     });
   }
 
+  // ---- Scramblecoin ----
+  function scramblePage() {
+    DC.scramble.page(main, { esc, icon, state, isDone, redraw: scramblePage });
+  }
+
   // ---- Where to get ----
   let findsCache;
   const finds = () => findsCache || (findsCache = DC.buildFinds());
@@ -972,6 +977,7 @@
     else if (page === "guides") main.innerHTML = `<h1>Guides</h1><p class="lead">How each activity works, and the quests that unlock or upgrade it.</p><ul class="cards">${DC.guides.filter(owned).map(g => `<li><a href="#/guides/${g.id}"><b>${esc(g.title)}</b><small>${g.quests.filter(q => owned(DC.findQuest(q[0]))).length} quests</small></a></li>`).join("")}</ul>`;
     else if (page === "hangout") hangoutPage();
     else if (page === "farm") farmPage();
+    else if (page === "scramblecoin") scramblePage();
     else if (page === "settings") { rollOpen = zonesOpen = false; settingsPage(); }
     else if (page === "sources") sourcesPage();
     else home();
@@ -1010,7 +1016,7 @@
   let hourSeen = new Date().toDateString() + new Date().getHours();
   function tick() {
     const h = new Date().toDateString() + new Date().getHours();
-    if (h !== hourSeen) { hourSeen = h; if (/^#\/(now|tasks|events$)/.test(location.hash) || location.hash.length < 3) render(); }
+    if (h !== hourSeen) { hourSeen = h; if (/^#\/(now|tasks|scramblecoin$|events$)/.test(location.hash) || location.hash.length < 3) render(); }
   }
   setInterval(tick, 20000);
   document.addEventListener("visibilitychange", () => { if (!document.hidden) tick(); });
