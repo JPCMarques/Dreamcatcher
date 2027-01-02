@@ -1579,21 +1579,21 @@ Rock Star Top|The Night Show Star Path
 Rose Pearl Earrings|Premium Shop, Floral Ensemble bundle for 1,500 Moonstones
 Rosy Maple Moth Wings|Premium Shop
 Rosy Pet Care Purse|Paw-fect Romance Star Path
-Round
+Round|Reward chest on Hideout Island
 Royal Guard
 Royal Winter Cloak|Holiday Vacay Star Path
-Ruffled
+Ruffled|Trial of Boldness completed (15)
 Rúna Handheld Purse|Redemption codes
 Sage Button-Down Shirt|Scrooge's Store, 900 Star Coins
-Sally's Nightmarish Witch Hat
-Sanguine Evening Ensemble
+Sally's Nightmarish Witch Hat|Headdress to Impress (Cruella, friendship level 10)
+Sanguine Evening Ensemble|Premium Shop, 1,500 Moonstones
 Seashell Backpack|Adventures in Never Land Star Path
-Seashell Princess
+Seashell Princess|Merfolk form default option
 Seaside Prince Side Part|Friendship level 2 with Prince Eric
-Seaside Royal Outfit (2)
+Seaside Royal Outfit (2)|Premium Shop, 4,000 Moonstones
 Shadow Wings|Friendship level 10 with The Forgotten
-Shark
-Shark Eye Pendant
+Shark|Reward chest on Memento Island
+Shark Eye Pendant|These Legs Were Made for Walking (Ursula)
 Sharp Candy Corn Manicure
 Shimmer Ears Headband
 Shimmering Green Scaled Pants
