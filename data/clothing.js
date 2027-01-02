@@ -1181,20 +1181,20 @@ Elliott's Electric Dragon Wings|Premium Shop
 Emerald Firefly Dress|Premium Shop
 Emerald Firefly Heels
 Emerald Firefly Suit|Premium Shop
-Emerald Firefly Wings
+Emerald Firefly Wings|Premium Shop
 Emerald Zip-up Hoodie|Scrooge's Store
-Enchanted Candy Glasses
+Enchanted Candy Glasses|Donut of Destiny
 Enchanted Castle Tuxedo|Scrooge's Store
 Ethereal Butterfly Wings|Premium Shop, Butterfly Wings Set bundle for 2,500 Moonstones
 Evil Witch Dress|Premium Shop, Bad Witch Ensemble bundle for 1,750 Moonstones
-Evil Witch Gloves
-Evil Witch Hat
+Evil Witch Gloves|Premium Shop, 1,750 Moonstones
+Evil Witch Hat|Premium Shop, 1,750 Moonstones
 Evil Witch Shoes|Premium Shop, Bad Witch Ensemble bundle for 1,750 Moonstones
 Expedition Boots (2)
 Fairy Haircut|The Frost & Fairies Star Path
 Fairytale Armor
-Fall Fashion Boots
-Fall Fashion Handbag
+Fall Fashion Boots|Premium Shop, 1,750 Moonstones
+Fall Fashion Handbag|Premium Shop, Fall Fashion Ensemble bundle for 1,750 Moonstones
 Fall Fashion Jumper Dress
 Fancy Raincoat|A Day at Disney Star Path
 Fancy Snowflake Gift Bag
