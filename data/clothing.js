@@ -1360,17 +1360,17 @@ Laurel of Olympus|Godly Glamor Star Path
 Lava Flow Bodysuit|Elements of Nature Star Path
 Lava Flow Helmet|Elements of Nature Star Path
 Leafy Camping Hat|Premium Shop, Leafy Camping Pack and Hat bundle for 1,200 Moonstones
-Leafy Camping Pack
+Leafy Camping Pack|Premium Shop
 Lenses of Shadows
 Light Pinstripe Creepy Trousers|Friendship level 10 with Oogie Boogie
-Long Black Fingerless Gloves
+Long Black Fingerless Gloves|Scrooge's Store, 1,500 Star Coins
 Long Black Pleated Skirt|Scrooge's Store
-Long Blue Fingerless Gloves
-Long Gray Fingerless Gloves
-Long Green Fingerless Gloves
-Long Jacket with Gilded Roses
+Long Blue Fingerless Gloves|Scrooge's Store, 1,500 Star Coins
+Long Gray Fingerless Gloves|Scrooge's Store, 1,500 Star Coins
+Long Green Fingerless Gloves|Scrooge's Store, 1,500 Star Coins
+Long Jacket with Gilded Roses|Premium Shop, Royal Jacket Set bundle for 1,200 Moonstones
 Long Pink Pleated Skirt|Scrooge's Store
-Long Red Fingerless Gloves
+Long Red Fingerless Gloves|Scrooge's Store, 1,500 Star Coins
 Long Tan Pleated Skirt|Scrooge's Store
 Lovely Knitted Cardigan
 Lucky Shirt
