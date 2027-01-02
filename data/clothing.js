@@ -1106,26 +1106,26 @@ Classic White Tuxedo|Scrooge's Store
 Classical Merfolk Robes|Scrooge's Store
 Classical Merfolk Sandals|Scrooge's Store
 Cloche Hat|Scrooge's Store
-Cloudy Umbrella
-Coat of Companionship
-Comfy Black Hoodie
+Cloudy Umbrella|Premium Shop, 1,200 Moonstones
+Coat of Companionship|A Dream Come True quest
+Comfy Black Hoodie|Scrooge's Store, 600 Star Coins
 Comfy Pink Hoodie|Scrooge's Store
 Comfy Red Hoodie|Scrooge's Store
 Commodore's Powdered Curls|Scrooge's Store
-Confectioner's Dress
-Confectioner's Hat
-Confectioner's Outfit
+Confectioner's Dress|A Piece of Cake quest
+Confectioner's Hat|A Piece of Cake quest
+Confectioner's Outfit|A Piece of Cake quest
 Corinthian Earrings|Scrooge's Store
-Court of Hearts Parasol
-Cozy Acorn Beret
-Crackling Firework Wings
+Court of Hearts Parasol|Garden of Whimsy Star Path (T4 Premium)
+Cozy Acorn Beret|Green reward chest in Nectar Apiary
+Crackling Firework Wings|Premium Shop, Elegant Firework Wings bundle for 2,000 Moonstones
 Cream and Blue Gloves|Scrooge's Store
 Cream and Red Gloves|Scrooge's Store
 Cream Evening Gloves|Scrooge's Store
 Crimson Wayfinder Patterned Skirt|Scrooge's Store
-Crimson Western Dress
-Crimson Western Fascinator
-Criss-Cross Your Heart Top
+Crimson Western Dress|Premium Shop, 1,750 Moonstones
+Crimson Western Fascinator|Premium Shop, 1,750 Moonstones
+Criss-Cross Your Heart Top|Lovely Monsters Star Path (T6 Premium)
 Crown of Helios|Scrooge's Store
 D23 Varsity Jacket 2026
 Dandelion Tuft Umbrella|Elements of Nature Star Path
