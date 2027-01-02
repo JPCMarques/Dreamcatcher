@@ -1384,16 +1384,16 @@ Maple Key Wings|Premium Shop
 Masquerade Ball Dress|Premium Shop
 Masquerade Ball Mask|Premium Shop
 Masquerade Ball Shoes|Premium Shop
-Masquerade Ball Top Hat
-Masquerade Mask
-Mermaid Fantasy Asymmetrical Skirt
-Mermaid Fantasy Asymmetrical Top
-Mermaid Fantasy Bracelet
-Mermaid Fantasy Heels
+Masquerade Ball Top Hat|Premium Shop
+Masquerade Mask|Belle, Book, and Candle
+Mermaid Fantasy Asymmetrical Skirt|Premium Shop
+Mermaid Fantasy Asymmetrical Top|Premium Shop
+Mermaid Fantasy Bracelet|Premium Shop
+Mermaid Fantasy Heels|Premium Shop
 Metallic Holiday Purse|Holiday Vacay Star Path
 Metallic Holiday Sunhat|Holiday Vacay Star Path
-Metallic Mickey's Handheld Popcorn Bucket
-Mickey BOO! Loungefly Backpack
+Metallic Mickey's Handheld Popcorn Bucket|Dreamlight Parks Fest
+Mickey BOO! Loungefly Backpack|Redemption codes
 Mickey's Bubble Machine
 Midnight Sun Gown
 Midnight Sun Headpiece
