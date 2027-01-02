@@ -1426,7 +1426,7 @@ Nightmarish Boots|Reaching Level 29
 Ocean Knight (Merfolk Torso)|Salvaging in Shipwreck Shores
 Ocean Swirl Socks|Scrooge's Store (Storybook Vale), 750 Star Coins
 Olympian Bracelet|Godly Glamor Star Path
-Onyx Crown
+Onyx Crown|Scrooge's Catalog, 10,000 Star Coins
 Orange and Green Beaded Sandals|Probably Scrooge's Store, where its other colors are sold
 Orange Cat Ears|Scrooge's Store, 300 Star Coins
 Orange Knee-High Boots|Probably Scrooge's Store, where its other colors are sold
@@ -1434,19 +1434,19 @@ Orange Turban|Probably Scrooge's Store, where its other colors are sold
 Orchard Harvest Boots|Premium Shop
 Orchard Harvest Skirt|Premium Shop
 Orchard Harvest Top|Premium Shop
-Orchard Harvest Trousers
-Orchard Harvester
-Origami Paper Mask
-Ornate Hand Fan
-Oswaldian Pencil
+Orchard Harvest Trousers|Premium Shop
+Orchard Harvester|Premium Shop
+Origami Paper Mask|Scrooge's Store (Storybook Vale), 3,000 Star Coins
+Ornate Hand Fan|Majesty and Magnolias Star Path (T2)
+Oswaldian Pencil|Oswald's Many Dimensions
 Pale Brown Lace-Up Boots|Probably Scrooge's Store, where its other colors are sold
 Pale Green T-Shirt Dress|Scrooge's Store
 Pale Pink Cottage Dress|Scrooge's Store
 Pale Yellow Cottage Dress|Scrooge's Store
 "Patchy" Travel Backpack|Retro Roadtrip Star Path
-Peaceful Meadow Green Ensemble
+Peaceful Meadow Green Ensemble|Grand Exhibition (Peaceful Meadow Room)
 Perfect Petals Dress|Elements of Nature Star Path
-Petal
+Petal|Keepsake Sea, Salvage Treasure Daily (14) achievement
 Petrified Wood Bracelet
 Pink & Purple Umbrella
 Pink and Purple Long-Sleeved Gown|Scrooge's Store
