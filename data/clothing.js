@@ -1487,16 +1487,16 @@ Prep & Landing Elf Hat|Holiday Vacay Star Path
 Pretty in Pearl|Reward chest in Galleon Gulf (Shipwreck Shores)
 Pride — Bright Tee|Redemption codes
 Pride — Dazzle Tee|Redemption codes
-Pride — Gleam Tee
-Pride — Glow Tee
-Pride — Illuminate Tee
-Pride — Radiate Tee
-Pride — Shimmer Tee
-Pride — Shine Tee
+Pride — Gleam Tee|Redemption codes
+Pride — Glow Tee|Redemption codes
+Pride — Illuminate Tee|Redemption codes
+Pride — Radiate Tee|Redemption codes
+Pride — Shimmer Tee|Redemption codes
+Pride — Shine Tee|Redemption codes
 Princess Combat Boots|The Night Show Star Path
 Princess of Pearls Gown|Scrooge's Store
-Printed Winter Leggings
-Puka Shell Necklace
+Printed Winter Leggings|The Winter Floating Festival
+Puka Shell Necklace|Premium Shop, Island Getaway House Bundle for 4,000 Moonstones
 Pumpkin Helmet|Witchful Thinking Star Path
 Punk Cut|The Night Show Star Path
 Punk Princess Bottoms|The Night Show Star Path
