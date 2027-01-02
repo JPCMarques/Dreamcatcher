@@ -1405,18 +1405,18 @@ Mint Blue Cottage Dress|Scrooge's Store
 Mistress of All Evil Staff|Premium Shop, 2,000 Moonstones
 Moss-Green Belted Cargo Pants|Scrooge's Store
 Moss-Green Drawstring Cargo Pants|Scrooge's Store
-Mushroom Bubble Shorts
-Mushroom Cap Hat
-Mushroom Knee-High Socks
-Mushroom Leg Warmer Shoes
-Mushroom Peasant Top
+Mushroom Bubble Shorts|Premium Shop
+Mushroom Cap Hat|Premium Shop
+Mushroom Knee-High Socks|Premium Shop
+Mushroom Leg Warmer Shoes|Premium Shop
+Mushroom Peasant Top|Premium Shop
 Mythic Serpentine Dress|Godly Glamor Star Path
 Mythic Serpentine Headpiece|Godly Glamor Star Path
-Mythical Emblem Helmet
+Mythical Emblem Helmet|Pegasus Level 10
 Nature's Protector Boots|Elements of Nature Star Path
 Nature's Protector Pauldron Top|Elements of Nature Star Path
 Navy Blue Activewear Headscarf|Probably Scrooge's Store, where its other colors are sold
-Navy Blue Bootcut Jeans
+Navy Blue Bootcut Jeans|Available from the start
 Navy Blue Jean Shorts|Scrooge's Store
 Navy Blue Long-Sleeved Boatneck|Scrooge's Store
 Newspaper Dress|Scrooge's Store
