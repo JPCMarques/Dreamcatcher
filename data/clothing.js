@@ -1394,15 +1394,15 @@ Metallic Holiday Purse|Holiday Vacay Star Path
 Metallic Holiday Sunhat|Holiday Vacay Star Path
 Metallic Mickey's Handheld Popcorn Bucket|Dreamlight Parks Fest
 Mickey BOO! Loungefly Backpack|Redemption codes
-Mickey's Bubble Machine
-Midnight Sun Gown
-Midnight Sun Headpiece
-Midnight Sun Slippers
-Midnight Sun Tunic
-Mind Worker Gloves
-Minnie's Bubble Machine
+Mickey's Bubble Machine|Premium Shop, Park's Bubble Machines bundle for 1,200 Moonstones
+Midnight Sun Gown|Premium Shop
+Midnight Sun Headpiece|Premium Shop
+Midnight Sun Slippers|Premium Shop
+Midnight Sun Tunic|Premium Shop
+Mind Worker Gloves|Emotional Rescue quest (Joy, Inside Out)
+Minnie's Bubble Machine|Premium Shop, Park's Bubble Machines bundle for 1,200 Moonstones
 Mint Blue Cottage Dress|Scrooge's Store
-Mistress of All Evil Staff
+Mistress of All Evil Staff|Premium Shop, 2,000 Moonstones
 Moss-Green Belted Cargo Pants|Scrooge's Store
 Moss-Green Drawstring Cargo Pants|Scrooge's Store
 Mushroom Bubble Shorts
