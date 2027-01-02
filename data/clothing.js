@@ -1148,20 +1148,20 @@ Dreamlight Magic Carpet|Available from the start
 Dreamlight Magic Overall Dress|Scrooge's Store
 Dreamlight Umbrella|Available from the start
 Dreamlight Valley Crew Socks|Redemption codes
-Dreamlight Valley Sneakers
-Dreamlight Valley Tee
-Dreamlight Valley Thigh-High Socks
+Dreamlight Valley Sneakers|Promotional in-game mail
+Dreamlight Valley Tee|Promotional in-game mail
+Dreamlight Valley Thigh-High Socks|Redemption codes
 Dreamlight Varsity Jacket|Scrooge's Store
-DreamSnaps Loafers
-Duo-Tone Rain Boots
-Duo-Tone Rain Hat
-Eel Ruffle (Fin)
-Eeyore Purple Earmuffs
-Elegant Alpine Hat
+DreamSnaps Loafers|Reaching Pixel Dust Level 2
+Duo-Tone Rain Boots|Premium Shop, Duo-Tone Rain Ensemble bundle for 1,500 Moonstones
+Duo-Tone Rain Hat|Premium Shop, 1,500 Moonstones
+Eel Ruffle (Fin)|Reward chest in Grand Garden
+Eeyore Purple Earmuffs|Given by Sadness
+Elegant Alpine Hat|Premium Shop, 1,500 Moonstones
 Elegant Black Vest with Tie Clip|Scrooge's Store
-Elegant Butler Shoes
-Elegant Fan
-Elegant Firework Dress
+Elegant Butler Shoes|Painting Scraps (8)
+Elegant Fan|Keepsake Sea, Salvage Treasure Daily (10) achievement
+Elegant Firework Dress|Premium Shop, 1,750 Moonstones (bundle)
 Elegant Firework Gloves
 Elegant Firework Shoes
 Elegant Firework Wings|Premium Shop
