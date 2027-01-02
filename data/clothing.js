@@ -1218,9 +1218,9 @@ Formal Green Holiday Blazer|Winter Warmth Star Path
 Formal Scarlet Holiday Blazer|Winter Warmth Star Path
 Fortune Teller Dress|Premium Shop
 Freestyle
-Frilly Alpine Dress
+Frilly Alpine Dress|Premium Shop, Frilly Alpine Outfit bundle for 1,500 Moonstones
 Frog Hawaiian Shirt|Scrooge's Store
-Frosted Heights Puffy Parka
+Frosted Heights Puffy Parka|Grand Exhibition (Frosted Heights Room)
 Frosty Fairy Eye Makeup|The Frost & Fairies Star Path
 Frosty Fairy Facepaint|The Frost & Fairies Star Path
 Frosty Fairy Wings|The Frost & Fairies Star Path
@@ -1228,9 +1228,9 @@ Frozone Glider|Premium Shop
 Ghost Lantern
 Gilded Royalty Outfit
 Gilded Shell
-Glade of Trust Umbrella
+Glade of Trust Umbrella|Grand Exhibition (Glade of Trust Room)
 Gladiator Sandals|Godly Glamor Star Path
-Gleam Ears Headband
+Gleam Ears Headband|Redemption codes
 Glow Ears Headband
 Glowing Necklace
 Go Go Glow Light Stick
