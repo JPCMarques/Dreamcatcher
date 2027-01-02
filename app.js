@@ -771,6 +771,46 @@
   const PLACE_NAMES = /Chez Remy|Tiana's Palace|Goofy's Stall|Scrooge's Store|Alice in Wonderland|Beauty and the Beast|Lady and the Tramp|The Forgotten Lands/g;
   const peopleHere = (text, giver) => [...text.replace(PLACE_NAMES, " ").matchAll(lookups().name)]
     .every(m => isDone(lookups().chars.get(m[1])) || (m[1] === "Jack" && giver === "Captain Jack Sparrow"));
+  // The quests that must already be finished for this one to be: the ones its "needs" names, the friendship quest before
+  // it, and theirs in turn. A quest it only says to be in the middle of isn't finished, but what that one needs is.
+  function neededBy(q, seen = new Set()) {
+    const needs = (q.walk && q.walk.needs) || "", previous = lookups().before.get(q.id), found = [];
+    const add = (other, underWay) => {
+      if (other === q || seen.has(other.id)) return;
+      seen.add(other.id);
+      if (!underWay) found.push(other);
+      found.push(...neededBy(other, seen));
+    };
+    if (previous) add(previous);
+    if (/^Any one of /.test(needs)) return found; // can't tell which one was done
+    for (const clause of needs.split(/\. /)) {
+      let rest = clause;
+      for (const other of linkable) {
+        const at = rest.indexOf(other.name);
+        // A few quests share their name with a place or a dish, so those only count when they stand alone.
+        if (at < 0 || (places.has(other.name) && !clause.split(/, | and /).includes(other.name))) continue;
+        add(other, /\b(during|part of|near the end of)\b/i.test(rest.slice(0, at)) || rest.slice(at + other.name.length).startsWith(" started"));
+        rest = rest.split(other.name).join("\u0001");
+      }
+    }
+    return found;
+  }
+  // Draws the page again without losing your place or what you had open.
+  function redraw(focus) {
+    const name = d => { const s = d.querySelector("summary").cloneNode(true); s.querySelectorAll(".count, progress").forEach(x => x.remove()); return s.textContent.trim(); };
+    const was = new Map([...main.querySelectorAll("details")].map(d => [name(d), d.open])), y = window.scrollY;
+    render();
+    main.querySelectorAll("details").forEach(d => { if (was.has(name(d))) d.open = was.get(name(d)); });
+    window.scrollTo(0, y);
+    const box = main.querySelector(`[data-id="${CSS.escape(focus)}"]`);
+    if (box) box.focus({ preventScroll: true });
+  }
+  // Ticking a quest ticks everything it needed too, with one Undo for the lot.
+  function tickNeeded(id) {
+    const q = linkable.find(x => x.id === id), added = q ? neededBy(q).filter(x => !isDone(x)) : [];
+    added.forEach(x => { state.done[x.id] = 1; });
+    return added;
+  }
   // Who a quest can't be done without. Story and realm quests introduce new villagers along the way, so for those only
   // the giver counts, unless the quest is how you get them. Friendship and event quests need everyone their steps name.
   function castHere(q) {
@@ -995,7 +1035,18 @@
     if (e.target.dataset.zone) setZone(e.target);
     if (e.target.dataset.roll || e.target.id === "chooseroll" || e.target.id === "rollall") setRoll(e.target);
     if (e.target.id === "hidemaxed") { state.hideMaxed = on; save(); hangoutPage(); document.getElementById("hidemaxed").focus(); }
-    if (id) { if (on) state.done[id] = 1; else delete state.done[id]; save(); if (main.ondone) main.ondone(id, on); }
+    if (id) {
+      const pick = state.pick, list = state.pickList, added = on ? tickNeeded(id) : [];
+      if (on) state.done[id] = 1; else delete state.done[id];
+      save();
+      // The home page draws itself again; elsewhere other rows and totals need it after a cascade.
+      if (added.length && location.hash.length > 2) redraw(id);
+      else if (main.ondone) main.ondone(id, on);
+      if (added.length) say(`Also ticked ${added.length} quest${added.length === 1 ? "" : "s"} it needed.`, () => {
+        [id, ...added.map(x => x.id)].forEach(x => { delete state.done[x]; });
+        state.pick = pick; state.pickList = list; save(); redraw(id);
+      });
+    }
     if (task) { if (on) state.tasks[task] = Date.now(); else delete state.tasks[task]; save(); }
   });
   // Remember which explanations are open, so changing a level doesn't close them.
