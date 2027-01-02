@@ -1478,15 +1478,15 @@ Plain White T-Shirt
 Platinum Dreamlight Signet Rings|Scrooge's Store, 1,200 Star Coins
 Pointed Monster Ears — Blue|Escape Claws
 Polka Dot Dress|Premium Shop, Polka Dot Ensemble bundle for 1,200 Moonstones
-Polka Dot Heels
-Polka Dot Umbrella
+Polka Dot Heels|Premium Shop, Polka Dot Ensemble bundle for 1,200 Moonstones
+Polka Dot Umbrella|Premium Shop, Rainy Day Essentials 1 bundle for 1,200 Moonstones
 Polo Shirt
-Pooh's Handheld Popcorn Bucket
+Pooh's Handheld Popcorn Bucket|Dreamlight Parks Fest
 Prep & Landing Elf Boots|Holiday Vacay Star Path
 Prep & Landing Elf Hat|Holiday Vacay Star Path
-Pretty in Pearl
-Pride — Bright Tee
-Pride — Dazzle Tee
+Pretty in Pearl|Reward chest in Galleon Gulf (Shipwreck Shores)
+Pride — Bright Tee|Redemption codes
+Pride — Dazzle Tee|Redemption codes
 Pride — Gleam Tee
 Pride — Glow Tee
 Pride — Illuminate Tee
