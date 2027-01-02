@@ -1503,25 +1503,25 @@ Punk Princess Bottoms|The Night Show Star Path
 Punk Princess Jacket|The Night Show Star Path
 Punky Mohawk|The Night Show Star Path
 Punky Nails|The Night Show Star Path
-Punky Vest
-Purple and Blue Seashell Satchel
-Purple and Tan Seashell Satchel
+Punky Vest|Redemption codes
+Purple and Blue Seashell Satchel|Scrooge's Store, 4,400 Star Coins
+Purple and Tan Seashell Satchel|Scrooge's Store, 4,400 Star Coins
 Purple Bold-Print Jacket|Probably Scrooge's Store, where its other colors are sold
-Purple Cat Ears
+Purple Cat Ears|Scrooge's Store, 300 Star Coins
 Purple Dress Pants|Probably Scrooge's Store, where its other colors are sold
 Purple Floral Jumpsuit|Scrooge's Store
 Purple Floral Scarf|Probably Scrooge's Store, where its other colors are sold
-Purple Forest Fairy Lantern
+Purple Forest Fairy Lantern|Garden of Whimsy Star Path (Bonus: T1 Premium)
 Purple Good-to-Be-Bad T-Shirt|Probably Scrooge's Store, where its other colors are sold
 Purple High-Waisted Jean Shorts|Probably Scrooge's Store, where its other colors are sold
 Purple Perfect Petals Dress|Elements of Nature Star Path
-Purple Scaled Stilettos
-Purple Sleeveless Turtleneck Crop Top
+Purple Scaled Stilettos|Scrooge's Store, 300 Star Coins
+Purple Sleeveless Turtleneck Crop Top|Scrooge's Catalog, Scrooge's Store, 360 Star Coins
 Purple Witch Book Glider|Witchful Thinking Star Path
 Purple Witch Boots|Witchful Thinking Star Path
 Purple Witch Gloves|Witchful Thinking Star Path
 Purple Witch Hat|Witchful Thinking Star Path
-Purple Witch Purse
+Purple Witch Purse|Witchful Thinking Star Path (T6 Premium)
 Purple Witch Robes|Witchful Thinking Star Path
 Queen Iduna Costume Gown
 Radiate Ears Headband
