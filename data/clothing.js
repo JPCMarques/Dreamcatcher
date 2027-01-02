@@ -1253,20 +1253,20 @@ Golden Orange Sweetheart Strapless Gown|Scrooge's Store
 Golden Perfect Petals Dress|Elements of Nature Star Path
 Good Witch Dress|Premium Shop, Good Witch Ensemble bundle for 1,750 Moonstones
 Good Witch Gloves|Premium Shop, Good Witch Ensemble bundle for 1,750 Moonstones
-Good Witch Hat
-Good Witch Shoes
-Grand Exhibition Backpack
+Good Witch Hat|Premium Shop, Good Witch Ensemble bundle for 1,750 Moonstones
+Good Witch Shoes|Premium Shop, Good Witch Ensemble bundle for 1,750 Moonstones
+Grand Exhibition Backpack|Grand Exhibition (Plaza Room)
 Grand Jacket
 Grand Skirt
 Gray Backpack|Scrooge's Store
 Gray Baseball Cap|Scrooge's Store
 Gray Bootcut Jeans|Scrooge's Store
-Gray Jean Overalls
+Gray Jean Overalls|Scrooge's Store, 3,000 Star Coins
 Gray Knitted Winter Gloves|Scrooge's Store
 Gray Oxfords|Royal Winter Star Path
 Gray Rolled-Cuff Jean Capris|Scrooge's Store
 Gray Rolled-Cuff Skinny Jeans|Scrooge's Store
-Gray Round Wireframe Glasses
+Gray Round Wireframe Glasses|Green reward chest in the Dreamlight Library
 Gray Watch|Scrooge's Store
 Gray Wetsuit|Scrooge's Store
 Gray Winter Gala Boots|Royal Winter Star Path
