@@ -1523,9 +1523,9 @@ Purple Witch Gloves|Witchful Thinking Star Path
 Purple Witch Hat|Witchful Thinking Star Path
 Purple Witch Purse|Witchful Thinking Star Path (T6 Premium)
 Purple Witch Robes|Witchful Thinking Star Path
-Queen Iduna Costume Gown
-Radiate Ears Headband
-Rain Boots of Resilience
+Queen Iduna Costume Gown|Lorekeeper Tale
+Radiate Ears Headband|Redemption codes
+Rain Boots of Resilience|Scrooge's Store (Keepsake Sea), 300 Star Coins
 Rainbow Phoenix Wings|Premium Shop
 Raven Feathers|Haunting Elegance Star Path
 Raven Wings|Villains' Star Path
@@ -1554,14 +1554,14 @@ Red Skinny Jeans|Probably Scrooge's Store, where its other colors are sold
 Red Slip-On Boots|Probably Scrooge's Store, where its other colors are sold
 Red Sweetheart Strapless Gown|Scrooge's Store
 Red Tang Suit Jacket|Probably Scrooge's Store, where its other colors are sold
-Red Thigh-High Socks
+Red Thigh-High Socks|Stitch's Sock Stash
 Red Varsity Jacket|Probably Scrooge's Store, where its other colors are sold
 Red Velvet Shoe|Winter Warmth Star Path
 Red Winter Hat|Probably Scrooge's Store, where its other colors are sold
-Regal Feline Gown
-Regal Feline Heels
-Regal Feline Nobleman's Suit
-Regal Feline Poulaines
+Regal Feline Gown|Premium Shop, 4,500 Moonstones
+Regal Feline Heels|Premium Shop, 4,500 Moonstones
+Regal Feline Nobleman's Suit|Premium Shop, 4,500 Moonstones
+Regal Feline Poulaines|Premium Shop, 4,500 Moonstones
 Regal Prowess Diadem
 Regal Prowess Earrings
 Regal Prowess Ensemble
