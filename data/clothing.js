@@ -1275,12 +1275,12 @@ Gray Winter Gala Gown|Royal Winter Star Path
 Gray Winter Hat|Scrooge's Store
 Gray Zip-up Hoodie|Scrooge's Store
 Grayish White Evening Gloves
-Green and Gold Hat
+Green and Gold Hat|Premium Shop, 1,500 Moonstones
 Green Ankle Socks|Scrooge's Store
 Green Backpack|Scrooge's Store
 Green Chino Shorts|Scrooge's Store
 Green Creepy Top|Scrooge's Store
-Green Crew Socks
+Green Crew Socks|Available from the start
 Green Fingerless Gloves|Scrooge's Store
 Green Flannel Jacket|Scrooge's Store
 Green Floral Jumpsuit|Scrooge's Store
@@ -1300,18 +1300,18 @@ Green Rolled-Cuff Skinny Jeans|Scrooge's Store
 Green Royal Roses Gown|Scrooge's Store
 Green Silk Gloves|Probably Scrooge's Store, where its other colors are sold
 Green Sweetheart Strapless Gown|Scrooge's Store
-Green Thigh-High Socks
+Green Thigh-High Socks|Stitch's Sock Stash
 Green Varsity Jacket|Scrooge's Store
 Green Witch Book Glider|Witchful Thinking Star Path
 Green Witch Boots|Witchful Thinking Star Path
 Green Witch Dress|Witchful Thinking Star Path
 Green Witch Gloves|Witchful Thinking Star Path
 Green Witch Hat|Witchful Thinking Star Path
-Green Witch Staff
+Green Witch Staff|Witchful Thinking Star Path (T3 Premium)
 Green Woven Sandals|Probably Scrooge's Store, where its other colors are sold
-Greenleaf Creepy Capotain
-Handheld Dug Pupcorn Bucket
-Handheld Mine Cart Popcorn Bucket
+Greenleaf Creepy Capotain|Scrooge's Store, 2,000 Star Coins
+Handheld Dug Pupcorn Bucket|Dreamlight Parks Fest
+Handheld Mine Cart Popcorn Bucket|Dreamlight Parks Fest
 Handheld Plushie|Premium Shop
 Haunted Festival Dress
 Haunted Moth Wings|Premium Shop
