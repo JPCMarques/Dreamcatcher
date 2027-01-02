@@ -1602,8 +1602,8 @@ Shine Ears Headband|Redemption codes
 Short Black Heels|Scrooge's Store, 300 Star Coins
 Short Fingerless Gloves|Scrooge's Store (Storybook Vale), 600 Star Coins
 Short Pink Heels|Scrooge's Store, 300 Star Coins
-Short Red Heels
-Showstopping Romance Dress
+Short Red Heels|Scrooge's Store, 300 Star Coins
+Showstopping Romance Dress|Premium Shop
 Showstopping Romance Heels
 Showstopping Romance Purse
 Silver and Blue Jeweled Frames|Probably Scrooge's Store, where its other colors are sold
@@ -1615,13 +1615,13 @@ Silver Solid Bond Ring|Probably Scrooge's Store, where its other colors are sold
 Silver Square Pendant Necklace|Probably Scrooge's Store, where its other colors are sold
 Silver Swan-Feather Pearl Necklace|Probably Scrooge's Store, where its other colors are sold
 Silver Triple Stud Earrings|Probably Scrooge's Store, where its other colors are sold
-Simple Copper Bracelets
+Simple Copper Bracelets|Scrooge's Store, 360 Star Coins
 Simple Gold Bracelets
 Simple Silver Bracelets
 Slinky Dog Handheld Popcorn Bucket
 Snippet Wings
 Snowball Holiday Earrings|Holiday Vacay Star Path
-Snowdrop Heels
+Snowdrop Heels|Premium Shop
 Sorcerer's Bubble Machine
 Sparkly Wings
 Spiderweb Makeup|Haunting Elegance Star Path
