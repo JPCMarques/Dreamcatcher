@@ -1422,18 +1422,18 @@ Navy Blue Long-Sleeved Boatneck|Scrooge's Store
 Newspaper Dress|Scrooge's Store
 Newspaper Jacket|Scrooge's Store
 Night Thorn Coat
-Nightmarish Boots
-Ocean Knight (Merfolk Torso)
-Ocean Swirl Socks
+Nightmarish Boots|Reaching Level 29
+Ocean Knight (Merfolk Torso)|Salvaging in Shipwreck Shores
+Ocean Swirl Socks|Scrooge's Store (Storybook Vale), 750 Star Coins
 Olympian Bracelet|Godly Glamor Star Path
 Onyx Crown
 Orange and Green Beaded Sandals|Probably Scrooge's Store, where its other colors are sold
-Orange Cat Ears
+Orange Cat Ears|Scrooge's Store, 300 Star Coins
 Orange Knee-High Boots|Probably Scrooge's Store, where its other colors are sold
 Orange Turban|Probably Scrooge's Store, where its other colors are sold
-Orchard Harvest Boots
-Orchard Harvest Skirt
-Orchard Harvest Top
+Orchard Harvest Boots|Premium Shop
+Orchard Harvest Skirt|Premium Shop
+Orchard Harvest Top|Premium Shop
 Orchard Harvest Trousers
 Orchard Harvester
 Origami Paper Mask
