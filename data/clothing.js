@@ -1372,18 +1372,18 @@ Long Jacket with Gilded Roses|Premium Shop, Royal Jacket Set bundle for 1,200 Mo
 Long Pink Pleated Skirt|Scrooge's Store
 Long Red Fingerless Gloves|Scrooge's Store, 1,500 Star Coins
 Long Tan Pleated Skirt|Scrooge's Store
-Lovely Knitted Cardigan
+Lovely Knitted Cardigan|Lovely Monsters Star Path (T4 Premium); Premium Shop, Valentine Clothing Set bundle for 1,200 Moonstones
 Lucky Shirt
-Luminous Firework Wings
-Luxo Jr. Spirit Jersey
+Luminous Firework Wings|Premium Shop, Elegant Firework Wings bundle for 2,000 Moonstones
+Luxo Jr. Spirit Jersey|Founder's Pack: Deluxe Edition
 Luxurious Buttoned Gloves|Winter Warmth Star Path
 Luxurious Holiday Coat|Winter Warmth Star Path
 Luxurious Lilac Gloves|Winter Warmth Star Path
-Manta Ray
+Manta Ray|Trial of Expression completed (15)
 Maple Key Wings|Premium Shop
-Masquerade Ball Dress
-Masquerade Ball Mask
-Masquerade Ball Shoes
+Masquerade Ball Dress|Premium Shop
+Masquerade Ball Mask|Premium Shop
+Masquerade Ball Shoes|Premium Shop
 Masquerade Ball Top Hat
 Masquerade Mask
 Mermaid Fantasy Asymmetrical Skirt
