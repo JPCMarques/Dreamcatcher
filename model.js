@@ -236,6 +236,13 @@
   // One entry per name, with every way we know to get it. `sure` is false when we only know part of the answer.
   const KIND = { characters: "Character", critters: "Critter", companions: "Companion", fish: "Fish", gems: "Gem", foraging: "Material", ingredients: "Ingredient", meals: "Meal", crafting: "Crafted item", memories: "Memory", timebending: "Timebending find", snippets: "Snippet", mounts: "Mount", gear: "Mount gear", scramblecoin: "Scramblecoin figure", tales: "Lorekeeper tale", puzzles: "Puzzle", furniture: "Furniture", clothing: "Clothing", motifs: "Motif" };
   const ACTIONS = [[/, flowers$/, "Pick the flower"], [/, digging$/, "Dig"], [/, mining$/, "Mine rocks"], [/, fishing$/, "Fish"], [/, on the ground$/, "Pick it up from the ground"]];
+  // Different things can share a name: Cinderella is a villager, a Scramblecoin figure and a Lorekeeper tale. Each way of
+  // getting something belongs to one of these, so one is never offered for another. Everything else with the same name,
+  // such as a recipe and the furniture it makes, is one object.
+  const OWN = { characters: "character", scramblecoin: "scramblecoin", tales: "tales", puzzles: "puzzles", clothing: "clothing", motifs: "motifs" };
+  // A furniture rock from a Star Path, not the material you dig up.
+  const APART = { "furniture:volcanic-rock": "furniture" };
+  DC.family = i => APART[i.id] || OWN[i.id.split(":")[0]] || "object";
   DC.buildFinds = function () {
     const finds = new Map();
     const entry = (name, kind, icon) => {
@@ -280,7 +287,7 @@
     for (const c of DC.collections) for (const i of c.items) {
       const f = entry(i.name, KIND[c.id], i.icon);
       f.items.push(i);
-      if (DC.extraWhere[i.name]) { const [how, text] = extra(i.name); way(f, how, text, { area: i.area }); } else place(f, i, c.id);
+      if (DC.extraWhere[i.name]) { const [how, text] = extra(i.name); way(f, how, text, { area: i.area, family: DC.family(i) }); } else place(f, i, c.id);
     }
     // Quest and event rewards. "2 Carrot Seed; Gray Jean Overalls" gives two things.
     const CURRENCY = /^(Friendship|Dreamlight|Star Coins|Mist|Storybook Magic|Moonstones)\b/;
@@ -309,10 +316,14 @@ const parts = part.split(/ and | or /).map(tidy), list = finds.has(slug(part)) |
       if (DC.extraWhere[n] && !f.ways.length) { const [how, text] = extra(n); way(f, how, text); }
     });
     for (const f of finds.values()) {
-      if (!f.ways.length && f.items.some(i => i.detail === "Quest reward")) way(f, "Quest reward", "We don't know which quest yet.", { sure: false });
+      // A quest that gives something by this name gives the object if there is one, and otherwise the villager.
+      const has = new Set(f.items.map(DC.family)), reward = ["object", "clothing", "motifs", "character", "tales", "puzzles", "scramblecoin"].find(x => has.has(x)) || "object";
+      for (const w of f.ways) w.family = w.family || (w.item ? DC.family(w.item) : w.quest ? reward : "object");
+      f.ways = f.ways.filter((w, n) => f.ways.findIndex(x => x.how === w.how && x.text === w.text && x.family === w.family && x.quest === w.quest && x.materials === w.materials) === n);
+      if (!f.ways.length && f.items.some(i => i.detail === "Quest reward")) way(f, "Quest reward", "We don't know which quest yet.", { sure: false, family: reward });
       const crop = / Seed$/.test(f.name) && (finds.get(slug(f.name.replace(/ Seed$/, ""))) || finds.get(slug(f.name.replace(/ Seed$/, "s"))));
       const stall = crop && crop.ways.find(w => w.how === "Buy or grow");
-      if (stall) f.ways.unshift({ how: "Buy the seeds", text: stall.item.detail, area: stall.area, sure: true });
+      if (stall) f.ways.unshift({ how: "Buy the seeds", text: stall.item.detail, area: stall.area, sure: true, family: "object" });
       f.sure = f.ways.some(w => w.sure);
     }
     return finds;

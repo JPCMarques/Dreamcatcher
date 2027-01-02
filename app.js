@@ -412,13 +412,25 @@
     if (w.area && w.area !== "dv" && !lines.join().includes(esc(DC.areas[w.area]))) lines.push("Needs " + esc(DC.areas[w.area]));
     return `<li><h3>${esc(w.how)}</h3>${lines.map(l => `<div>${l}</div>`).join("")}${w.materials ? materialLinks(w.materials) : ""}</li>`;
   }
+  // When one name covers different things, their ways are listed apart, each under what it is.
+  const THING = { character: "The villager", scramblecoin: "The Scramblecoin figure", tales: "The Lorekeeper tale", puzzles: "The puzzle", clothing: "The clothing", motifs: "The motif", furniture: "The furniture" };
+  function waysByThing(f) {
+    const list = ways => `<ul class="ways">${ways.map(wayRow).join("")}</ul>`;
+    const families = [...new Set(f.items.map(DC.family).concat(f.ways.map(w => w.family)))];
+    if (families.length < 2) return list(f.ways);
+    return families.map(family => {
+      const ways = f.ways.filter(w => w.family === family), kinds = f.items.filter(i => DC.family(i) === family);
+      const title = THING[family] || "The " + ([...new Set(ways.map(w => w.how))].some(h => h === "Cook it") ? "meal" : "item");
+      return `<h3 class="thing">${esc(title)}${kinds.some(isDone) ? " · ticked" : ""}</h3>${ways.length ? list(ways) : `<p class="empty">We don't know where this one comes from yet.</p>`}`;
+    }).join("");
+  }
   function wherePage(key) {
     const f = finds().get(key), MOST = 10;
     main.innerHTML = `<h1>Where to get</h1><p class="lead">Search for any item, ingredient, critter or character to see where it comes from.</p>
       <div class="find"><label for="find">Item</label><input id="find" type="text" role="combobox" aria-expanded="false" aria-controls="found" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" value="${f ? esc(f.name) : ""}">
       <ul id="found" role="listbox" aria-label="Matching items" hidden></ul></div><p class="note" id="matches" role="status"></p>
       ${f ? `<section class="answer"><div class="what">${icon(f.icon)}<div><h2>${esc(f.name)}</h2><p class="note">${esc(f.kinds.join(", "))}${f.items.some(isDone) ? " · Ticked in your checklist" : ""}</p></div></div>
-      ${f.ways.length ? `<ul class="ways">${f.ways.map(wayRow).join("")}</ul>` : `<p class="empty">We don't know where this comes from yet. The wiki may have it.</p>`}
+      ${f.ways.length ? waysByThing(f) : `<p class="empty">We don't know where this comes from yet. The wiki may have it.</p>`}
       <p><a href="${wiki(encodeURIComponent(f.icon.replace(/ /g, "_")))}">More on the wiki</a></p></section>` : key ? `<p class="empty">There's no item at this address. Search for it above.</p>` : ""}`;
     const box = document.getElementById("find"), list = document.getElementById("found"), status = document.getElementById("matches");
     let shown = [], at = -1;
@@ -786,9 +798,10 @@
     return !aboutQuests || questsIn(text).found.every(questReady);
   }
   // The ways that work right now, each with what limits it ("" for nothing).
-  function openWays(f, now) {
-    if (openCache.has(f.key)) return openCache.get(f.key);
-    openCache.set(f.key, f.ways.map(w => ({ w, limit: "" }))); // stops a recipe that leads back to itself
+  function openWays(f, family, now) {
+    const key = f.key + "/" + family, ways = f.ways.filter(w => w.family === family);
+    if (openCache.has(key)) return openCache.get(key);
+    openCache.set(key, ways.map(w => ({ w, limit: "" }))); // stops a recipe that leads back to itself
     const check = w => {
       const where = w.how + " " + w.text;
       let limit = wayReady(w) && inReach(where) ? limitOf(w, now) : null;
@@ -796,24 +809,24 @@
       let placed = zonesIn(where + " " + (w.quest ? questText(w.quest) : "")).length > 0;
       for (const part of (w.materials || "").split(", ")) {
         const m = limit !== null && finds().get(DC.slug(part.replace(/ \([^)]*\)/g, "").replace(/^[\d,]+ (× )?/, "")));
-        if (!m || !m.ways.some(x => x.sure)) continue;
-        const ok = openWays(m, now).filter(x => x.w.sure);
+        if (!m || !m.ways.some(x => x.sure && x.family === "object")) continue;
+        const ok = openWays(m, "object", now).filter(x => x.w.sure);
         if (ok.length && ok.every(x => x.placed)) placed = true;
         if (!ok.length) limit = null;
         else if (ok.every(x => x.limit)) limit = (limit ? limit + " " : "") + m.name + ": " + ok[0].limit;
       }
       return { w, limit, placed };
     };
-    const all = f.ways.map(check), blocked = all.some(x => x.w.materials && x.limit === null);
+    const all = ways.map(check), blocked = all.some(x => x.w.materials && x.limit === null);
     // "Crafting station" on a furniture entry is the same recipe as the crafting way beside it.
     const open = all.filter(x => x.limit !== null && !(blocked && /^crafting station$/i.test(x.w.text)));
-    openCache.set(f.key, open);
+    openCache.set(key, open);
     return open;
   }
   function canGoAfter(i, now) {
     const f = i && owned(i) && !isDone(i) && findOf(i);
     if (!f) return false;
-    const open = openWays(f, now).filter(x => x.w.sure);
+    const open = openWays(f, DC.family(i), now).filter(x => x.w.sure);
     // Premium & Limited Time items only count while the event that gives them is running.
     return i.special ? open.some(x => running.some(e => x.limit.startsWith(e.title))) : open.length > 0;
   }
@@ -889,7 +902,7 @@
     const friend = state.pick.startsWith("level:") && friends().concat(pals()).find(x => "level:" + x.id === state.pick);
     const i = state.pick && every().find(x => x.id === state.pick), f = i && findOf(i);
     freshen(new Date());
-    const open = f ? openWays(f, new Date()) : [];
+    const open = f ? openWays(f, DC.family(i), new Date()) : [];
     // Only called limited when every way that works now has a limit.
     const limits = open.length && open.every(x => x.limit) ? [...new Set(open.map(x => x.limit))] : [];
     const button = `<button type="button" id="go-after">${i || friend || duty || linkable.some(q => q.id === state.pick) ? "Give me another" : "Pick something for me to get"}</button>`;
