@@ -1346,20 +1346,20 @@ Jean Jacket and White Hoodie|Scrooge's Store
 Jellyfish (Merfolk Torso)|Reward chest on Toucan Island in Shipwreck Shores (Keepsake Sea)
 Jewel-Toned Cottage Dress|Scrooge's Store
 Joy and Rainbows Sweater|Redemption codes
-Joy and Rainbows Umbrella
+Joy and Rainbows Umbrella|Redemption codes
 Joyful Flower Sunglasses|Retro Roadtrip Star Path
-Keeper of Lore Ensemble
-Keeper of Lore Loafers
-Keeper of Lore Outfit
-Keeper of Lore Socks
-Keeper of Lore Tam
-Kelp Wrap (Merfolk Torso)
+Keeper of Lore Ensemble|The Storybook Vale login reward
+Keeper of Lore Loafers|The Storybook Vale login reward
+Keeper of Lore Outfit|The Storybook Vale login reward
+Keeper of Lore Socks|The Storybook Vale login reward
+Keeper of Lore Tam|The Storybook Vale login reward
+Kelp Wrap (Merfolk Torso)|Salvaging in Shipwreck Shores
 Lady Ruffled Parasol|Friendship level 10 with Lady
 Ladybug Backpack|Premium Shop
 Laurel of Olympus|Godly Glamor Star Path
 Lava Flow Bodysuit|Elements of Nature Star Path
 Lava Flow Helmet|Elements of Nature Star Path
-Leafy Camping Hat
+Leafy Camping Hat|Premium Shop, Leafy Camping Pack and Hat bundle for 1,200 Moonstones
 Leafy Camping Pack
 Lenses of Shadows
 Light Pinstripe Creepy Trousers|Friendship level 10 with Oogie Boogie
