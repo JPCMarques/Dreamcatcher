@@ -1604,7 +1604,7 @@ Short Fingerless Gloves|Scrooge's Store (Storybook Vale), 600 Star Coins
 Short Pink Heels|Scrooge's Store, 300 Star Coins
 Short Red Heels|Scrooge's Store, 300 Star Coins
 Showstopping Romance Dress|Premium Shop
-Showstopping Romance Heels
+Showstopping Romance Heels|Premium Shop
 Showstopping Romance Purse
 Silver and Blue Jeweled Frames|Probably Scrooge's Store, where its other colors are sold
 Silver Dreamlight Signet Rings|Probably Scrooge's Store, where its other colors are sold
@@ -1616,18 +1616,18 @@ Silver Square Pendant Necklace|Probably Scrooge's Store, where its other colors 
 Silver Swan-Feather Pearl Necklace|Probably Scrooge's Store, where its other colors are sold
 Silver Triple Stud Earrings|Probably Scrooge's Store, where its other colors are sold
 Simple Copper Bracelets|Scrooge's Store, 360 Star Coins
-Simple Gold Bracelets
-Simple Silver Bracelets
+Simple Gold Bracelets|Scrooge's Store, 360 Star Coins
+Simple Silver Bracelets|Scrooge's Store, 360 Star Coins
 Slinky Dog Handheld Popcorn Bucket
 Snippet Wings
 Snowball Holiday Earrings|Holiday Vacay Star Path
 Snowdrop Heels|Premium Shop
 Sorcerer's Bubble Machine
-Sparkly Wings
+Sparkly Wings|Reaching Level 22
 Spiderweb Makeup|Haunting Elegance Star Path
 Spiky
 Spirit of Spring Glider|Elements of Nature Star Path
-Spring Flower Fest Dress
+Spring Flower Fest Dress|Premium Shop, 1,500 Moonstones
 Spring Flower Fest Heels
 Spring Flower Fest Sunhat
 Spring Thaw Crystal Tiara|The Frost & Fairies Star Path
